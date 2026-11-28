@@ -42,6 +42,14 @@ no 2027. gada 5. janvāra līdz 5.februārim», «VASARAS UZŅEMŠANA: Dokumentu
 pieņemam no 2027. gada 1. jūlija» (даты окончания летнего приёма нет — в базе
 пусто). Надпись — на языке источника, как названия программ.
 
+R1MK (добавлено 2026-11-28): правила приёма 2027./2028. на странице
+rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-
+izglitibas-uznemsanas-noteikumi/ (lēmums 05.11.2026 Nr. 33; копия —
+docs/source-documents/r1mk/uznemsanas-noteikumi-2027-28.html), п. 5:
+документы электронно с 28.06.2027, лично с 05.07.2027, до 20.08.2027; три тура
+(п. 5.3.1–5.3.3) — каждый тур отдельной записью, оговорка про подачу лично —
+в первом туре.
+
 Запуск:
   python src/seed_deadlines.py             # записать черновики
   python src/seed_deadlines.py --selftest  # самотест без базы
@@ -96,10 +104,39 @@ JK_ROUNDS = [
     },
 ]
 
+R1MK_SOURCE_URL = "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/"
+
+# Туры относятся к обеим программам R1MK — degree_level и язык не заданы.
+R1MK_ROUNDS = [
+    {
+        "label": "1. kārta 2027",
+        "opens_on": date(2027, 6, 28),
+        "closes_on": date(2027, 7, 16),
+        "note": (
+            "LU R1MK uzņemšanas noteikumi 2027./2028.: pirmā kārta – pieteikšanās uz valsts budžeta finansētajām un "
+            "maksas studiju vietām no 2027. gada 28. jūnija līdz 16. jūlijam. Dokumentus elektroniski pieņem no "
+            "28. jūnija, klātienē – no 5. jūlija."
+        ),
+    },
+    {
+        "label": "2. kārta 2027",
+        "opens_on": date(2027, 7, 17),
+        "closes_on": date(2027, 7, 30),
+        "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: otrā kārta – uz pirmajā kārtā neaizpildītajām vietām, no 2027. gada 17. jūlija līdz 30. jūlijam.",
+    },
+    {
+        "label": "3. kārta 2027",
+        "opens_on": date(2027, 8, 2),
+        "closes_on": date(2027, 8, 20),
+        "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: trešā kārta – uz otrajā kārtā neaizpildītajām vietām, no 2027. gada 2. augusta līdz 20. augustam.",
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
     "juridiska-koledza": (JK_ROUNDS, JK_SOURCE_URL),
+    "r1mk": (R1MK_ROUNDS, R1MK_SOURCE_URL),
 }
 
 
@@ -202,6 +239,10 @@ def selftest() -> None:
     summer = jk.written["application_round"][1]
     assert summer["opens_on"] == "2027-07-01" and summer["closes_on"] is None, summer
     assert summer["degree_level"] is None and summer["language_of_instruction"] is None, summer
+
+    # туры R1MK идут подряд, без наложения
+    for earlier, later in zip(R1MK_ROUNDS, R1MK_ROUNDS[1:]):
+        assert earlier["closes_on"] < later["opens_on"], (earlier["label"], later["label"])
     print("самотест пройден")
 
 
