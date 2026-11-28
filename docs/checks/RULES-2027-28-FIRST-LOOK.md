@@ -145,7 +145,7 @@ multimedia-communication, physiotherapy-0-lv, public-relations, social-work-0. �
    (новая, с обязательным испытанием по рисунку); в `requirements_lbtu.py` поменять реквизиты документа.
    ~~JK — сроки~~ — подтверждены 2026-11-22.
 4. 1 декабря и позже — `rules_watch.py` снова, по остальным 11 вузам; документ VPK. RISEBA и R1MK —
-   реквизиты в `requirements_private.py`; сроки R1MK — черновик записан 2026-11-28, ждёт подтверждения.
+   реквизиты в `requirements_private.py`; сроки R1MK записаны 2026-11-28 и в тот же день подтверждены владельцем.
 5. Turība (в `rules_watch.py` её нет, сайт закрыт для ИИ-агентов): на 2026-11-22, по словам владельца, дат
    2027/28 ещё нет. После 30 ноября владелец смотрит `turiba.lv/lv/uznemsana` и присылает даты с цитатой —
    я пишу черновик в `seed_deadlines.py`. Там же: английские окна Turība (Autumn/Winter intake) стоят

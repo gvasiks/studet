@@ -120,6 +120,39 @@
       "source_url": "https://jk.lv/uznemsana/uznemsana/uznemsanas-noteikumi/",
       "university_slug": "juridiska-koledza",
       "verified_at": "2026-11-22T09:55:29.580984+00:00"
+    },
+    {
+      "closes_on": "2027-07-16",
+      "degree_level": null,
+      "label": "1. kārta 2027",
+      "language_of_instruction": null,
+      "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: pirmā kārta – pieteikšanās uz valsts budžeta finansētajām un maksas studiju vietām no 2027. gada 28. jūnija līdz 16. jūlijam. Dokumentus elektroniski pieņem no 28. jūnija, klātienē – no 5. jūlija.",
+      "opens_on": "2027-06-28",
+      "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
+      "university_slug": "r1mk",
+      "verified_at": "2026-11-28T21:36:36.35714+00:00"
+    },
+    {
+      "closes_on": "2027-07-30",
+      "degree_level": null,
+      "label": "2. kārta 2027",
+      "language_of_instruction": null,
+      "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: otrā kārta – uz pirmajā kārtā neaizpildītajām vietām, no 2027. gada 17. jūlija līdz 30. jūlijam.",
+      "opens_on": "2027-07-17",
+      "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
+      "university_slug": "r1mk",
+      "verified_at": "2026-11-28T21:36:36.35714+00:00"
+    },
+    {
+      "closes_on": "2027-08-20",
+      "degree_level": null,
+      "label": "3. kārta 2027",
+      "language_of_instruction": null,
+      "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: trešā kārta – uz otrajā kārtā neaizpildītajām vietām, no 2027. gada 2. augusta līdz 20. augustam.",
+      "opens_on": "2027-08-02",
+      "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
+      "university_slug": "r1mk",
+      "verified_at": "2026-11-28T21:36:36.35714+00:00"
     }
   ],
   "country_costs": [
