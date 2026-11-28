@@ -17,9 +17,13 @@ vastuvõtutingimused», 24.11.2026 № 40), а конкурсы SAIS появл�
 Разбор приложения 1 строгий, как у ee_rules.taltech_rule: правило записывается, только
 если у программы одни госэкзамены (математика, эстонский, английский), а
 каждая строка с порогами узнана. Тест, собеседование, средняя оценка, две
-формы обучения — правила нет, и сайт его не показывает.
+формы обучения — пороги не разбираются; с 2026-11-28 такая программа получает
+правило «results»: столбец «нужный результат» решения текстом, по строкам
+(в «куда можно поступить» оно не участвует). Объединённые ячейки, общие для
+нескольких программ (колледжи, Mereakadeemia), читаются как общие условия.
 
-Программа привязывается к каталогу по эстонскому названию и уровню.
+Программа привязывается к каталогу по эстонскому названию и уровню (у
+правила «results» — и по эстонскому названию в скобках, язык обучения любой).
 Двойники (версии одного учебного плана, src/lib/ee-variants.ts) получают
 одно правило: в решении у названия одна строка.
 
@@ -60,9 +64,13 @@ def _column(reference: str) -> str:
     return re.sub(r"\d+", "", reference)
 
 
+ROW = "#"  # ключ с номером строки листа в словаре строки
+
+
 def xlsx_rows(data: bytes) -> list[dict[str, str]]:
-    """Первый лист Excel-файла: строка -> {буква столбца: текст}. Пустые
-    ячейки пропускаются, пустые строки тоже."""
+    """Первый лист Excel-файла: строка -> {буква столбца: текст}, номер
+    строки листа — под ключом ROW. Пустые ячейки пропускаются, пустые
+    строки тоже."""
     archive = zipfile.ZipFile(io.BytesIO(data))
     shared: list[str] = []
     if "xl/sharedStrings.xml" in archive.namelist():
@@ -85,8 +93,21 @@ def xlsx_rows(data: bytes) -> list[dict[str, str]]:
             if text:
                 cells[_column(cell.get("r", ""))] = text
         if cells:
+            cells[ROW] = row.get("r", "")
             rows.append(cells)
     return rows
+
+
+def xlsx_merges(data: bytes) -> list[tuple[str, int, int]]:
+    """Объединённые ячейки первого листа в одном столбце: (столбец, первая
+    строка, последняя). Текст объединённой ячейки лежит в первой строке."""
+    sheet = ET.fromstring(zipfile.ZipFile(io.BytesIO(data)).read("xl/worksheets/sheet1.xml"))
+    merges = []
+    for merge in sheet.iter(f"{_NS}mergeCell"):
+        match = re.fullmatch(r"([A-Z]+)(\d+):([A-Z]+)(\d+)", merge.get("ref", ""))
+        if match and match.group(1) == match.group(3):
+            merges.append((match.group(1), int(match.group(2)), int(match.group(4))))
+    return merges
 
 
 # ---------------------------------------------------------------- разбор
@@ -94,26 +115,73 @@ def xlsx_rows(data: bytes) -> list[dict[str, str]]:
 _START = re.compile(r"^\d+\.\d+\s+(.+)$")
 
 
-def blocks_of(rows: list[dict[str, str]]) -> list[dict]:
+def blocks_of(rows: list[dict[str, str]], merges: list[tuple[str, int, int]] = ()) -> list[dict]:
     """Строки приложения -> программы: название (как в столбце B), уровень,
     условия (D) и пороги (E). Программа начинается строкой с номером «1.1» в
-    столбце B, продолжается строками без него; сноски («* …») её закрывают."""
+    столбце B, продолжается строками без него; сноски («* …») её закрывают.
+
+    Объединённая ячейка D или E, которая заходит на строки нескольких
+    программ, — общие условия этих программ (так в решении 24.11.2026 № 40
+    оформлены колледжи и Mereakadeemia: у Virumaa четыре программы под одной
+    ячейкой). Такие программы получают условия и пороги всей группы."""
     blocks: list[dict] = []
     current: dict | None = None
+    end = 0  # строка, на которой закончилась последняя программа
     for cells in rows:
+        number = int(cells.get(ROW) or 0)
         if cells.get("A", "").startswith("*"):
+            if current is not None:
+                end = number - 1
             current = None
             continue
         start = _START.match(cells.get("B", ""))
         if start:
-            current = {"title": start.group(1), "level": cells.get("C", ""), "conditions": [], "results": []}
+            current = {"title": start.group(1), "level": cells.get("C", ""), "conditions": [], "results": [], "first": number}
             blocks.append(current)
         if current is None:
             continue
+        end = number
         if "D" in cells:
             current["conditions"].append(cells["D"])
         if "E" in cells:
             current["results"].append(cells["E"])
+
+    def owners(first: int, last: int) -> list[int]:
+        found = []
+        for index, block in enumerate(blocks):
+            block_last = blocks[index + 1]["first"] - 1 if index + 1 < len(blocks) else end
+            if block["first"] <= last and first <= block_last:
+                found.append(index)
+        return found
+
+    # группы программ под общими ячейками (объединение пересекающихся)
+    group = list(range(len(blocks)))
+
+    def root(index: int) -> int:
+        while group[index] != index:
+            index = group[index]
+        return index
+
+    for column, first, last in merges:
+        if column not in {"D", "E"}:
+            continue
+        indexes = owners(first, last)
+        for index in indexes[1:]:
+            group[root(index)] = root(indexes[0])
+    members: dict[int, list[int]] = {}
+    for index in range(len(blocks)):
+        members.setdefault(root(index), []).append(index)
+    for indexes in members.values():
+        if len(indexes) < 2:
+            continue
+        conditions = [line for index in indexes for line in blocks[index]["conditions"]]
+        results = [line for index in indexes for line in blocks[index]["results"]]
+        for index in indexes:
+            blocks[index]["conditions"], blocks[index]["results"] = list(conditions), list(results)
+            blocks[index]["shared"] = True
+    for block in blocks:
+        block.pop("first")
+        block.setdefault("shared", False)
     return blocks
 
 
@@ -143,7 +211,7 @@ def _threshold_set(match: re.Match) -> dict:
 
 def rule_of(block: dict) -> dict | None:
     """Правило в форме ee_admission.rule у TalTech; None — не узнано."""
-    if any(condition not in _EXAMS for condition in block["conditions"]):
+    if block.get("shared") or any(condition not in _EXAMS for condition in block["conditions"]):
         return None
     apply = guarantee = places = None
     for line in block["results"]:
@@ -166,6 +234,21 @@ def rule_of(block: dict) -> dict | None:
     if english != any(condition.startswith("3)") for condition in block["conditions"]):
         return None
     return {"model": "thresholds", "apply": apply, "guarantee": guarantee, "places": places, "ranking": ranking, "wide_math": True}
+
+
+def results_rule_of(block: dict) -> dict | None:
+    """Правило «results» для программы, у которой пороги не разбираются
+    (тест, собеседование, средняя оценка, две формы обучения): столбец
+    «нужный результат» решения как есть, по строкам, без сносок. Столбец
+    условий не берётся — в решении 24.11.2026 № 40 он местами неполный (у
+    Veeteede haldamine нет пункта «1)»), а столбец результатов называет всё.
+    None — строк нет."""
+    lines = [line for line in (_clean(text) for text in block["results"]) if line]
+    if not lines:
+        return None
+    # сноска «****» приложения 1: SAT для иностранцев, кроме окончивших школу
+    # в ЕС, ЕАСТ, ОЭСР, Украине, Грузии или Молдове
+    return {"model": "results", "lines": lines, "sat": any("SAT" in line for line in lines)}
 
 
 def name_of(title: str) -> tuple[str, bool]:
@@ -290,8 +373,9 @@ def master_names_of(title: str) -> tuple[list[str], bool]:
 # ---------------------------------------------------------------- самотест
 
 
-def _xlsx(rows: list[list[str]]) -> bytes:
-    """Маленький Excel для самотеста: все ячейки — общие строки."""
+def _xlsx(rows: list[list[str]], merges: list[str] = ()) -> bytes:
+    """Маленький Excel для самотеста: все ячейки — общие строки; merges —
+    объединённые ячейки («D3:D5»)."""
     shared: list[str] = []
     sheet_rows = []
     for number, row in enumerate(rows, start=1):
@@ -306,7 +390,9 @@ def _xlsx(rows: list[list[str]]) -> bytes:
     buffer = io.BytesIO()
     with zipfile.ZipFile(buffer, "w") as archive:
         archive.writestr("xl/sharedStrings.xml", f"<sst {ns}>{strings}</sst>")
-        archive.writestr("xl/worksheets/sheet1.xml", f'<worksheet {ns}><sheetData>{"".join(sheet_rows)}</sheetData></worksheet>')
+        merged = "".join(f'<mergeCell ref="{ref}"/>' for ref in merges)
+        merged = f'<mergeCells count="{len(merges)}">{merged}</mergeCells>' if merges else ""
+        archive.writestr("xl/worksheets/sheet1.xml", f'<worksheet {ns}><sheetData>{"".join(sheet_rows)}</sheetData>{merged}</worksheet>')
     return buffer.getvalue()
 
 
@@ -337,7 +423,7 @@ def _selftest() -> None:
         ["* laia matemaatika riigieksamit asendab vajadusel …", "", "", "", ""],
     ])
     rows = xlsx_rows(data)
-    assert rows[0] == {"E": "Lisa 1"}, rows[0]
+    assert rows[0] == {"E": "Lisa 1", ROW: "1"}, rows[0]
     blocks = blocks_of(rows)
     assert [b["title"] for b in blocks] == [
         "Informaatika ja tehisintellekt (IAIB)",
@@ -363,6 +449,35 @@ def _selftest() -> None:
         "places": None, "ranking": False, "wide_math": True,
     }, taab
     assert rdrr is None, "средняя оценка — не разбираем"
+    iaab_text = results_rule_of(blocks[1])
+    assert iaab_text == {"model": "results", "lines": ["Päevaõppes:"], "sat": False}, iaab_text
+    assert results_rule_of(blocks[3])["lines"][0].endswith("ja vestlus vähemalt 5 punkti."), results_rule_of(blocks[3])
+
+    # общие ячейки: Virumaa — четыре программы под одной ячейкой D и E,
+    # Mereakadeemia — пункт «2)» в строке второй программы, результат общий
+    # (как в приложении 1 решения 24.11.2026 № 40)
+    shared_data = _xlsx([
+        ["", "1.4 Cyber Security Engineering (IVSB) (Küberturbe tehnoloogiad)", "B", "1) laia matemaatika riigieksam",
+         "Õppekoha tagab tulemus: matemaatika vähemalt 85 punkti. Väliskandidaatidel on kandideerimise eeltingimuseks SAT testi sooritamine. ****"],
+        ["", "", "", "2) motivatsioonikiri ja vestlus", ""],
+        ["", "5.1 Laevajuhtimine (VDLR)", "R", "1) lõputunnistuse keskmine hinne VÕI laia matemaatika riigieksam",
+         "Õppekoha tagab tulemus: keskmine hinne vähemalt 3,80 VÕI matemaatika vähemalt 50 punkti."],
+        ["", "5.2 Laevamehaanika (VDXR)", "R", "2) vastuvõtuankeet ja vestlus", ""],
+        ["", "7.1 Keemiatehnoloogia (EDKR), päeva- või sessioonõpe", "R", "1) lõputunnistuse keskmine hinne VÕI laia matemaatika riigieksam 2) vestlus",
+         "Õppekoha tagab tulemus: keskmine hinne vähemalt 3,80 VÕI matemaatika vähemalt 50 punkti ning vestlus vähemalt 5 punkti."],
+        ["", "7.2 Masinaehitus- ja energiatehnoloogia protsesside juhtimine (EDJR), päeva- või sessioonõpe", "R", "", ""],
+        ["", "7.4 Ringmajandus ja kestlik tootmine (RDRR), päevaõpe***", "R", "", ""],
+        ["* laia matemaatika riigieksamit asendab vajadusel …", "", "", "", ""],
+    ], merges=["E3:E4", "D5:D7", "E5:E7", "B1:B2"])
+    shared = blocks_of(xlsx_rows(shared_data), xlsx_merges(shared_data))
+    assert [b["shared"] for b in shared] == [False, True, True, True, True, True], [b["shared"] for b in shared]
+    cyber_b, ship, mech, chem, machine, circular = (results_rule_of(b) for b in shared)
+    assert cyber_b["sat"] and cyber_b["lines"][0].endswith("SAT testi sooritamine."), cyber_b
+    assert ship == mech and ship["lines"] == ["Õppekoha tagab tulemus: keskmine hinne vähemalt 3,80 VÕI matemaatika vähemalt 50 punkti."], mech
+    assert shared[1]["conditions"] == shared[2]["conditions"] and len(shared[2]["conditions"]) == 2
+    assert chem == machine == circular and not chem["sat"], circular
+    assert results_rule_of({"results": [], "conditions": []}) is None
+    assert master_names_of(shared[0]["title"])[0] == ["Cyber Security Engineering", "Küberturbe tehnoloogiad"]
 
     assert name_of("Keskkonna- energia- ja keemiatehnoloogia (EACB)") == ("Keskkonna- energia- ja keemiatehnoloogia", False)
     assert name_of("Logistika ja liikuvus EALB)") == ("Logistika ja liikuvus", False)
@@ -442,7 +557,8 @@ def main() -> None:
     load_dotenv()
     decision = decision_of(polite.fetch_text(DECISION_URL))
     with polite.open_url(decision["annex_url"]) as response:
-        blocks = blocks_of(xlsx_rows(response.read()))
+        annex = response.read()
+    blocks = blocks_of(xlsx_rows(annex), xlsx_merges(annex))
     with polite.open_url(decision["masters_url"]) as response:
         masters = master_blocks_of(xlsx_rows(response.read()))
     print(
@@ -458,19 +574,26 @@ def main() -> None:
         .eq("university_id", university)
         .order("id")
     )
-    # Приложение 1: эстонские названия — у программ на эстонском; английские
-    # программы названы по-английски и с тестами, их правило не разбирается.
+    # Приложение 1: пороги — только у программ на эстонском (название в
+    # решении эстонское, а у английской программы с тем же названием условия
+    # другие).
     # Приложение 2: у английских магистратур эстонское название стоит в
     # скобках, поэтому язык обучения любой.
+    # Правило «results» — текст решения, он одинаково верен для программы на
+    # любом языке; у английских программ эстонское название — в скобках.
     by_name: dict[tuple[str, str], list[str]] = {}
+    any_language: dict[tuple[str, str], list[str]] = {}
     masters_by_name: dict[str, list[str]] = {}
     for programme in programmes:
         if not programme["name_et"]:
             continue
         if programme["degree_level"] == "master":
             masters_by_name.setdefault(normalized(programme["name_et"]), []).append(programme["id"])
-        elif programme["language_of_instruction"] == "et":
-            by_name.setdefault((normalized(programme["name_et"]), programme["degree_level"]), []).append(programme["id"])
+            continue
+        key = (normalized(programme["name_et"]), programme["degree_level"])
+        any_language.setdefault(key, []).append(programme["id"])
+        if programme["language_of_instruction"] == "et":
+            by_name.setdefault(key, []).append(programme["id"])
 
     now = datetime.now(timezone.utc).isoformat()
     rows: dict[str, dict] = {}
@@ -497,8 +620,14 @@ def main() -> None:
         name, new_curriculum = name_of(block["title"])
         level = LEVELS.get(block["level"])
         rule = rule_of(block)
-        ids = by_name.get((normalized(name), level or ""), [])
-        status = "правило" if rule else "не разобрано"
+        if rule is not None:
+            ids = by_name.get((normalized(name), level or ""), [])
+            status = "правило"
+        else:
+            rule = results_rule_of(block)
+            names, _ = master_names_of(block["title"])
+            ids = sorted({i for n in names for i in any_language.get((normalized(n), level or ""), [])})
+            status = "текст решения" if rule else "пусто"
         print(f"  {name} [{block['level']}]: {status}; в каталоге: {len(ids)}" + (" (новый учебный план)" if new_curriculum else ""))
         if rule is not None:
             add(ids, rule, new_curriculum)

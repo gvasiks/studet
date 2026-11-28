@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseRule, parseTextRule } from "./ee-rule";
+import { parseResultsRule, parseRule, parseTextRule } from "./ee-rule";
 
 // Образцы — в той форме, в какой их пишет pipeline/src/ee_rules.py.
 const informatics = {
@@ -110,5 +110,26 @@ describe("условия магистратуры текстом (модель t
     expect(parseTextRule({ ...raw, gre: "yes" })).toBeNull();
     expect(parseTextRule({ ...raw, model: "thresholds" })).toBeNull();
     expect(parseTextRule(null)).toBeNull();
+  });
+});
+
+describe("parseResultsRule", () => {
+  const raw = {
+    model: "results",
+    lines: ["Õppekoha tagab tulemus: keskmine hinne vähemalt 3,80 VÕI matemaatika vähemalt 50 punkti ning vestlus vähemalt 5 punkti."],
+    sat: false,
+  };
+
+  it("разбирает строки решения", () => {
+    expect(parseResultsRule(raw)).toEqual({ model: "results", lines: raw.lines, sat: false });
+    expect(parseResultsRule({ ...raw, sat: true })?.sat).toBe(true);
+  });
+
+  it("пустое или незнакомое — не показывается", () => {
+    expect(parseResultsRule({ ...raw, lines: [] })).toBeNull();
+    expect(parseResultsRule({ ...raw, lines: ["", "x"] })).toBeNull();
+    expect(parseResultsRule({ ...raw, sat: "no" })).toBeNull();
+    expect(parseResultsRule({ ...raw, model: "text" })).toBeNull();
+    expect(parseResultsRule(null)).toBeNull();
   });
 });

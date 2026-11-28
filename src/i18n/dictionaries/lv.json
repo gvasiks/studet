@@ -596,7 +596,10 @@
       "scaleNote": "Iestājpārbaudījumus vērtē skalā 0–10; pozitīvs rezultāts ir 5–10 punkti.",
       "plusNote": "“5+5” nozīmē, ka abām pārbaudījuma daļām jābūt vismaz 5 punktiem.",
       "gre": "Ārvalstu reflektantiem jākārto GRE General Test: verbālā daļa vismaz 145, kvantitatīvā daļa vismaz 150, rakstīšanas daļa vismaz 3.",
-      "textNote": "Nosacījumi norādīti tā, kā tie rakstīti augstskolas lēmumā, igauņu valodā."
+      "textNote": "Nosacījumi norādīti tā, kā tie rakstīti augstskolas lēmumā, igauņu valodā.",
+      "results": "Nepieciešamais rezultāts (lēmuma teksts)",
+      "resultsScaleNote": "Valsts eksāmenus un tos aizstājošos pārbaudījumus vērtē skalā 0–100, citus iestājpārbaudījumus — skalā 0–10.",
+      "sat": "Ārvalstu reflektantiem jākārto SAT, izņemot tos, kas vidējo izglītību, uz kuras pamata piesakās, ieguvuši ES, EBTA vai ESAO valstī, Ukrainā, Gruzijā vai Moldovā. SAT rezultātu ņem vērā divus gadus pēc testa."
     },
     "rule": {
       "scoreTitle": "No kā veidojas konkursa punkti",

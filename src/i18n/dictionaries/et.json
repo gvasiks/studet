@@ -601,7 +601,10 @@
       "scaleNote": "Sisseastumiskatsed on skaalal 0–10 punkti; positiivne tulemus on 5–10 punkti.",
       "plusNote": "„5+5“ tähendab, et mõlemad katse osad peavad olema vähemalt 5 punkti.",
       "gre": "Väliskandidaadil on kandideerimise eeltingimuseks GRE testi sooritamine: keele osa vähemalt 145, matemaatika osa vähemalt 150, kirjutamise osa vähemalt 3 punkti.",
-      "textNote": "Tingimused on esitatud nii, nagu need on kõrgkooli otsuses."
+      "textNote": "Tingimused on esitatud nii, nagu need on kõrgkooli otsuses.",
+      "results": "Nõutav tulemus (otsuse tekst)",
+      "resultsScaleNote": "Riigieksamid ja neid asendavad katsed on skaalal 0–100 punkti, muud sisseastumiskatsed skaalal 0–10 punkti.",
+      "sat": "Väliskandidaadid peavad sooritama SAT testi, v.a need, kes on kandideerimise aluseks oleva keskhariduse omandanud EL-is, EFTA või OECD liikmesriigis, Ukrainas, Gruusias või Moldovas. SAT testi tulemust arvestatakse kuni kahe aasta jooksul testi sooritamisest."
     },
     "rule": {
       "scoreTitle": "Kuidas kujuneb konkursipunktide summa",

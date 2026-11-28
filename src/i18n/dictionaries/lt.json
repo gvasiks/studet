@@ -601,7 +601,10 @@
       "scaleNote": "Stojamieji išbandymai vertinami 0–10 balų skalėje; teigiamas rezultatas – 5–10 balų.",
       "plusNote": "„5+5“ reiškia, kad abi išbandymo dalys turi būti įvertintos ne mažiau kaip 5 balais.",
       "gre": "Užsienio stojantieji turi laikyti GRE General Test: žodinė dalis – ne mažiau kaip 145, kiekybinė – ne mažiau kaip 150, rašymo – ne mažiau kaip 3.",
-      "textNote": "Sąlygos pateikiamos taip, kaip parašyta aukštosios mokyklos sprendime, estų kalba."
+      "textNote": "Sąlygos pateikiamos taip, kaip parašyta aukštosios mokyklos sprendime, estų kalba.",
+      "results": "Reikalaujamas rezultatas (sprendimo tekstas)",
+      "resultsScaleNote": "Valstybiniai egzaminai ir juos pakeičiantys testai vertinami 0–100 balų skalėje, kiti stojamieji išbandymai – 0–10 balų skalėje.",
+      "sat": "Užsienio stojantieji turi laikyti SAT, išskyrus tuos, kurie vidurinį išsilavinimą, kuriuo remiantis stoja, įgijo ES, ELPA ar EBPO valstybėje, Ukrainoje, Sakartvele ar Moldovoje. SAT rezultatas įskaitomas iki dvejų metų po testo."
     },
     "rule": {
       "scoreTitle": "Iš ko susideda konkursinis balas",

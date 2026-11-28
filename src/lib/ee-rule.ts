@@ -162,3 +162,24 @@ export function parseTextRule(value: unknown): EeTextRule | null {
   if (typeof value.gre !== "boolean") return null;
   return { model: "text", studyForm, education, tests, threshold, foreignTests, foreignThreshold, gre: value.gre };
 }
+
+// Условия бакалавриата, интегрированного и прикладного высшего, у которых
+// пороги не разбираются (тест, собеседование, средняя оценка, две формы
+// обучения): столбец «нужный результат» решения вуза по строкам, по-эстонски
+// (ee_next_rule, модель results). Сайт их не переводит и не разбирает.
+export type EeResultsRule = {
+  model: "results";
+  lines: string[];
+  /** Решение требует от иностранцев SAT (сноска с исключениями). */
+  sat: boolean;
+};
+
+export function parseResultsRule(value: unknown): EeResultsRule | null {
+  if (!isObject(value) || value.model !== "results") return null;
+  const lines = value.lines;
+  if (!Array.isArray(lines) || lines.length === 0) return null;
+  const parsed = lines.map(text);
+  if (parsed.some((line) => line === null)) return null;
+  if (typeof value.sat !== "boolean") return null;
+  return { model: "results", lines: parsed as string[], sat: value.sat };
+}

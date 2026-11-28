@@ -111,6 +111,10 @@ const LT_ROUTES = [
   // условия магистратуры TalTech 2027/28 текстом решения, со строкой для
   // иностранцев и GRE (с 2026-11-27)
   "/en-ee/programmes/taltech/puidu-plasti-ja-tekstiilitehnoloogia",
+  // бакалавриат и колледжи TalTech 2027/28 текстом решения: общая ячейка
+  // Mereakadeemia и строка про SAT (с 2026-11-28)
+  "/en-ee/programmes/taltech/laevamehaanika",
+  "/lv-ee/programmes/taltech/kuberturbe-tehnoloogiad-0",
   "/et/programmes/taltech/riistvara-arendus-ja-programmeerimine",
   "/et/survey",
   "/et-lv",

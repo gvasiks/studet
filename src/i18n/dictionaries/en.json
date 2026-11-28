@@ -596,7 +596,10 @@
       "scaleNote": "Admission tests are scored on a 0–10 scale; a positive result is 5–10 points.",
       "plusNote": "“5+5” means that both parts of the test must be at least 5 points.",
       "gre": "International applicants must take the GRE General Test: verbal reasoning at least 145, quantitative reasoning at least 150, analytical writing at least 3.",
-      "textNote": "The conditions are given as written in the university's decision, in Estonian."
+      "textNote": "The conditions are given as written in the university's decision, in Estonian.",
+      "results": "Result required (text of the decision)",
+      "resultsScaleNote": "State exams and the tests that replace them are scored 0–100; other admission tests 0–10.",
+      "sat": "International applicants must take the SAT, except those whose secondary education (the basis for applying) was obtained in the EU, EFTA, an OECD country, Ukraine, Georgia or Moldova. A SAT result counts for up to two years after the test."
     },
     "rule": {
       "scoreTitle": "How the competition score is made up",
