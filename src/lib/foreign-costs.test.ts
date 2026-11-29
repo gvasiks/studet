@@ -122,6 +122,14 @@ describe("итог первого года", () => {
     });
   });
 
+  it("взнос другого учебного года в сумму не идёт — итога нет", () => {
+    const fees = feesFor(
+      [fee({}), fee({ kind: "application_fee", amount: 50, period: "once", academicYear: "2026/27" })],
+      "non_eu",
+    );
+    expect(firstYearTotal(fees, costs, "non_eu")).toBeNull();
+  });
+
   it("без платы за обучение итога нет", () => {
     expect(firstYearTotal({}, costs, "non_eu")).toBeNull();
   });

@@ -114,7 +114,9 @@ export function costFor(costs: CountryCost[], code: CountryCostCode, appliesTo: 
  * вуза, пошлины за ВНЖ (рассмотрение и регистрация). Виза в сумму не входит —
  * она нужна не всем; подтверждение средств — не расход, а сумма, которую
  * нужно показать. null — без платы за обучение итог не считается вовсе:
- * сумма одних пошлин выглядела бы ценой года.
+ * сумма одних пошлин выглядела бы ценой года. null и тогда, когда взнос вуза
+ * известен только за другой учебный год, чем плата: такая сумма не была бы
+ * ценой ни одного из двух лет (ревью 2026-11-29). Сами строки показываются.
  */
 export function firstYearTotal(
   fees: Partial<Record<FeeKind, ProgrammeFee>>,
@@ -124,8 +126,11 @@ export function firstYearTotal(
   const tuition = fees.tuition;
   if (!tuition || tuition.period !== "year") return null;
   const parts: { amount: number; currency: string }[] = [tuition];
-  if (fees.application_fee) parts.push(fees.application_fee);
-  if (fees.enrolment_fee) parts.push(fees.enrolment_fee);
+  for (const fee of [fees.application_fee, fees.enrolment_fee]) {
+    if (!fee) continue;
+    if (fee.academicYear !== tuition.academicYear) return null;
+    parts.push(fee);
+  }
   for (const code of ["residence_permit_review", "residence_permit_registration"] as const) {
     const cost = costFor(costs, code, appliesTo);
     if (cost) parts.push(cost);
