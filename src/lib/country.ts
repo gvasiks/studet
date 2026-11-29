@@ -77,7 +77,9 @@ const profiles: Record<Country, CountryProfile> = {
     // "verification" (внутренняя очередь подтверждения) убрана: страница
     // закрыта решением владельца 2026-10-24 — адрес отдаёт 404, её очередь
     // закрыта от публичного ключа (миграция 20261024120000). Вернуть —
-    // добавить раздел сюда и выдать обратно select на verification_queue.
+    // добавить раздел сюда и выдать обратно select на verification_queue и
+    // pipeline_health (у второго — ещё security_invoker = false, миграция
+    // 20261129120000).
     features: ["favorites", "survey", "match", "calculator", "glossary", "rights", "privacy", "studentPermit", "studentDocuments"],
     filters: ["interest", "fee", "budget", "mode"],
     surveySteps: ["exams", "interests", "levelDuration", "fundingFee", "city", "languageMode", "kind"],
