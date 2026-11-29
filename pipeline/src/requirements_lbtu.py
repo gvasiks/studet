@@ -14,11 +14,18 @@ extraction_mode="layout")`, сохраняет расположение по к�
 программа с этим именем и degree_level='master' в каталоге, хотя документ
 называет её "2. cikla p." — тот же профессиональный второй цикл).
 
-Источник: "Uzņemšanas noteikumi pamatstudijās, ņemot vērā centralizēto
-eksāmenu rezultātus 2026./2027. studiju gadam" (LBTU Senāta 12.11.2025.
-lēmums Nr. 12-62, redakcija 12.05.2026.) —
-docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2026-27-arce-12052026.pdf
-https://www.lbtu.lv/sites/default/files/2026-05/Uznemsanas_noteikumi_pamatstudijas_2026_2027_arCE_12052026.pdf
+Источник (с 2026-11-29): "Uzņemšanas noteikumi pamatstudijās 2027./2028.
+studiju gadam" (LBTU Senāta 11.11.2026. lēmums Nr. 12-112) —
+docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2027-28-stg-11112026.pdf
+https://www.lbtu.lv/sites/default/files/2026-11/Uznemsanas_noteikumi_pamatstudijas_2027_2028_stg_11112026.pdf
+Обязательные ЦЭ у взятых программ те же, что в 2026/27; изменились только
+некоторые «Papildus, ja ir».
+
+Чего нет в BLOCKS:
+- "Lauksaimniecības inženierzinātne" (niid-208): в документе 2027/28 программы
+  нет. Её набор в базе остаётся по документу 2026/27 — вопрос к LBTU;
+- "Ainavu arhitektūra un plānošana" (niid-24576): новая строка, кроме ЦЭ нужен
+  экзамен по рисунку, модель требований его не выражает — решение за владельцем.
 
 Что взято: только "Obligātās" (обязательные) предметы из столбца
 "Personām, kuras vidējo izglītību ieguvušas, sākot no 2004. gada" (п. 2.6.1:
@@ -56,16 +63,15 @@ from datetime import date
 from formula_drafts import FOREIGN_LANGUAGE_CHOICE, DocumentMeta, RequirementDraft, write_requirement_drafts
 
 SOURCE_URL = (
-    "https://www.lbtu.lv/sites/default/files/2026-05/"
-    "Uznemsanas_noteikumi_pamatstudijas_2026_2027_arCE_12052026.pdf"
+    "https://www.lbtu.lv/sites/default/files/2026-11/"
+    "Uznemsanas_noteikumi_pamatstudijas_2027_2028_stg_11112026.pdf"
 )
 SOURCE_DOC = (
-    "Uzņemšanas noteikumi pamatstudijās, ņemot vērā centralizēto eksāmenu "
-    "rezultātus 2026./2027. studiju gadam (LBTU Senāta 12.11.2025. lēmums "
-    "Nr. 12-62, redakcija 12.05.2026.)"
+    "Uzņemšanas noteikumi pamatstudijās 2027./2028. studiju gadam "
+    "(LBTU Senāta 11.11.2026. lēmums Nr. 12-112)"
 )
-VALID_FROM = date(2025, 11, 12)
-COPY_PATH = "docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2026-27-arce-12052026.pdf"
+VALID_FROM = date(2026, 11, 11)
+COPY_PATH = "docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2027-28-stg-11112026.pdf"
 
 # «svešvaloda» в документе — любой иностранный (formula_drafts.FOREIGN_LANGUAGE_CHOICE)
 BASE_GROUPS: list[list[str]] = [["latvian"], list(FOREIGN_LANGUAGE_CHOICE), ["mathematics"]]
@@ -93,7 +99,7 @@ BLOCKS: list[LbtuBlock] = [
         "ESAF: Organizāciju un sabiedrības pārvaldes socioloģija, a(b)",
         ["sociology_of_organizations_and_public_administration"],
         "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā. "
-        "Papildus, ja ir: CE sociālajās zinātnēs.",
+        "Papildus, ja ir: CE sociālajās zinātnēs, CE kultūrā un mākslā.",
     ),
     LbtuBlock(
         "IITF: Biosistēmu mašinērija un tehnoloģijas, a(b)",
@@ -120,9 +126,8 @@ BLOCKS: list[LbtuBlock] = [
         "Papildus, ja ir: CE fizikā, CE programmēšanā, CE dizainā un tehnoloģijā.",
     ),
     LbtuBlock(
-        "IITF: Lauksaimniecības inženierzinātne, a(b) / Lietišķā enerģētika, p(b) / "
-        "Mašīnu projektēšana un ražošana, p(b)",
-        ["niid-208", "niid-226", "niid-170"],
+        "IITF: Lietišķā enerģētika, p(b) / Mašīnu projektēšana un ražošana, p(b)",
+        ["niid-226", "niid-170"],
         "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā. "
         "Papildus, ja ir: CE fizikā.",
     ),
@@ -130,21 +135,21 @@ BLOCKS: list[LbtuBlock] = [
         "LPTF: Ēdināšanas un viesnīcu vadība, p(b)",
         ["niid-155-lv", "niid-155-en"],
         "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā. "
-        "Papildus, ja ir: CE bioloģijā vai CE dabas zinībās.",
+        "Papildus, ja ir: CE sociālajās zinātnēs.",
     ),
     LbtuBlock(
         "LPTF: Lauksaimniecība, p(b)",
         ["niid-228"],
         "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā. "
-        "Papildus, ja ir: CE bioloģijā.",
+        "Papildus, ja ir: CE bioloģijā, CE dabaszinībās.",
     ),
     LbtuBlock(
         "LPTF: Pārtikas kvalitāte un inovācijas, a(b) / Pārtikas produktu tehnoloģija, p(b)",
         ["niid-224-lv", "niid-224-en", "niid-261"],
         "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā, "
-        "CE ķīmijā vai GA ķīmijā vai dabas zinībās. "
-        "Papildus, ja ir: CE bioloģijā vai CE dabas zinībās.",
-        not_resolved="обязательное «CE ķīmijā vai GA ķīmijā vai dabas zinībās» — два из трёх вариантов не CE",
+        "CE ķīmijā vai GA ķīmijā vai CE dabaszinības vai GA dabaszinībās. "
+        "Papildus, ja ir: CE bioloģijā.",
+        not_resolved="обязательное «CE ķīmijā vai GA ķīmijā vai CE/GA dabaszinībās» — часть вариантов не CE",
     ),
     LbtuBlock(
         "MVZF: Būvniecība, p(b), īsā cikla p.",
@@ -199,10 +204,10 @@ def seed(apply: bool) -> None:
         from seed_formulas import source_protocol
 
         protocol = source_protocol(
-            number="12-62",
-            doc_date=date(2026, 5, 12),
+            number="12-112",
+            doc_date=date(2026, 11, 11),
             copy_path=COPY_PATH,
-            fetched_on=date(2026, 9, 20),
+            fetched_on=date(2026, 11, 22),
         )
     write_requirement_drafts(DocumentMeta("lbtu", SOURCE_URL, SOURCE_DOC, VALID_FROM, protocol), drafts, apply)
 
@@ -212,8 +217,9 @@ def selftest() -> None:
     assert len(all_slugs) == len(set(all_slugs)), "один слаг попал в два разных блока — ошибка сопоставления"
     assert all(b.slugs for b in BLOCKS), "у блока нет ни одной программы"
     assert len(BLOCKS) == 16, len(BLOCKS)
-    assert sum(len(b.slugs) for b in BLOCKS) == 27, sum(len(b.slugs) for b in BLOCKS)
+    assert sum(len(b.slugs) for b in BLOCKS) == 26, sum(len(b.slugs) for b in BLOCKS)
     assert sum(1 for b in BLOCKS if b.not_resolved) == 2
+    assert "niid-208" not in all_slugs, "в правилах 2027/28 этой программы нет"
     print("самотест пройден")
 
 
