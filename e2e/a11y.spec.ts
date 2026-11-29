@@ -188,6 +188,8 @@ for (const locale of ["lt", "en-lt"] as const) {
     await inputs.nth(0).fill("80");
     await inputs.nth(1).fill("70");
     await inputs.nth(2).fill("60");
+    // курс заранее не выбран — без него литовский и математика в балл не идут
+    for (const courseA of await page.locator("label").filter({ hasText: /^A$/ }).all()) await courseA.click();
     await page.locator("details summary").first().click();
     await page.locator("button[aria-controls^='lt-match-programmes-']").first().click();
     const results = await new AxeBuilder({ page }).analyze();

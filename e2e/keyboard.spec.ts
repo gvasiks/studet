@@ -81,13 +81,11 @@ for (const path of CALCULATORS) {
         () => (document.activeElement?.matches('main input[type="text"]') ?? false) && (document.activeElement as HTMLInputElement).value === "",
       );
       await page.keyboard.type("80");
-      // латвийский калькулятор: уровень экзамена выбирается обязательно
-      // (решение владельца 2026-10-16) — Tab в группу уровней и пробел
-      if (!path.startsWith("/lt/")) {
-        await page.keyboard.press("Tab");
-        if (await page.evaluate(() => document.activeElement?.matches('input[type="radio"]') ?? false)) {
-          await page.keyboard.press("Space");
-        }
+      // уровень экзамена (Латвия) и курс (Литва) выбираются обязательно
+      // (решение владельца 2026-10-16) — Tab в группу и пробел
+      await page.keyboard.press("Tab");
+      if (await page.evaluate(() => document.activeElement?.matches('input[type="radio"]') ?? false)) {
+        await page.keyboard.press("Space");
       }
     }
     // итог объявляется экранному диктору: живая область с числом
@@ -236,12 +234,13 @@ for (const path of ["/en-lv/student-permit", "/lv/student-permit", "/en-lv/stude
 }
 
 // Эстонское «куда можно поступить» (2026-11-28): пороги TalTech 2027/28.
-// Результаты вводятся с клавиатуры, вид математики меняется стрелкой; после
-// ввода — группы по правилу владельца, и при узкой математике программы
+// Результаты вводятся с клавиатуры, вид экзамена выбирается пробелом (заранее
+// не выбран), вид математики меняется стрелкой; после
+// выбора — группы по правилу владельца, и при узкой математике программы
 // уходят в «нужна широкая математика». axe — уже на заполненной форме.
 test("Эстония, «куда можно поступить»: ввод с клавиатуры и группы по порогам", async ({ page }) => {
   const text = (JSON.parse(readFileSync("src/i18n/dictionaries/en.json", "utf8")) as {
-    eeMatch: { math: string; estonian: string; status: Record<string, string> };
+    eeMatch: { math: string; estonian: string; emptyNoKind: string; status: Record<string, string> };
   }).eeMatch;
   await page.goto("/en-ee/match");
   await tabTo(page, () => document.activeElement?.getAttribute("aria-label") === "Mathematics state exam");
@@ -249,6 +248,12 @@ test("Эстония, «куда можно поступить»: ввод с к
   await tabTo(page, () => document.activeElement?.getAttribute("aria-label") === "Estonian state exam");
   await page.keyboard.type("62");
   const results = page.locator('section[aria-labelledby="ee-match-results"]');
+  // без вида экзамена результаты не сравниваются
+  await expect(results.getByText(text.emptyNoKind)).toBeVisible();
+  await page.getByRole("radio", { name: /advanced/ }).focus();
+  await page.keyboard.press("Space");
+  await page.getByRole("radio", { name: "Estonian", exact: true }).focus();
+  await page.keyboard.press("Space");
   await expect(results.getByRole("heading", { name: new RegExp(text.status.applyPassed) })).toBeVisible();
   const { default: AxeBuilder } = await import("@axe-core/playwright");
   const axe = await new AxeBuilder({ page }).analyze();

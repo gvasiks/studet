@@ -28,8 +28,10 @@ const TWO_COURSE_SUBJECTS = new Set(["lithuanian", "mathematics"]);
 // Сколько программ группы видно сразу; остальные — по кнопке.
 const VISIBLE_PROGRAMMES = 8;
 
-type SubjectInput = { score: string; course: "A" | "B" };
-const EMPTY_INPUT: SubjectInput = { score: "", course: "A" };
+// Курс не выбирается за человека (как уровень в латвийских формах, решение
+// владельца 2026-10-16): курс A по умолчанию завышал балл тому, кто сдавал B.
+type SubjectInput = { score: string; course: "A" | "B" | null };
+const EMPTY_INPUT: SubjectInput = { score: "", course: null };
 // Карточка результата: программы, у которых при введённых оценках балл и его
 // разбор совпали полностью.
 type Scored = {
@@ -81,13 +83,19 @@ function LtMatchFormForm({
   const parsed = subjects.map((subject) => {
     const value = parsePercent(inputs[subject].score);
     const invalid = value.state === "invalid" || (value.state === "ok" && value.value < MIN_COUNTED_SCORE);
-    return { subject, value, invalid };
+    const needsCourse =
+      TWO_COURSE_SUBJECTS.has(subject) && value.state === "ok" && !invalid && inputs[subject].course === null;
+    return { subject, value, invalid, needsCourse };
   });
+  const needsCourse = parsed.some((item) => item.needsCourse);
   const hasInvalid = parsed.some((item) => item.invalid);
   const exams: LtExams = Object.fromEntries(
     parsed
-      .filter((item) => item.value.state === "ok" && !item.invalid)
-      .map((item) => [item.subject, { score: (item.value as { value: number }).value, course: inputs[item.subject].course }]),
+      .filter((item) => item.value.state === "ok" && !item.invalid && !item.needsCourse)
+      .map((item) => [
+        item.subject,
+        { score: (item.value as { value: number }).value, course: inputs[item.subject].course ?? undefined },
+      ]),
   );
   const hasExams = Object.keys(exams).length > 0;
 
@@ -158,7 +166,7 @@ function LtMatchFormForm({
         <p className="mt-1 max-w-[65ch] text-sm text-zinc-600">{dict.match.examsHint}</p>
 
         <div className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {parsed.map(({ subject, invalid }) => {
+          {parsed.map(({ subject, invalid, needsCourse }) => {
             const filled = inputs[subject].score !== "";
             const errorId = `lt-match-error-${subject}`;
             return (
@@ -203,6 +211,7 @@ function LtMatchFormForm({
                     {calculator.invalid}
                   </p>
                 )}
+                {needsCourse && <p className="mt-2 text-sm text-amber-800">{calculator.courseMissing}</p>}
               </div>
             );
           })}
@@ -221,7 +230,7 @@ function LtMatchFormForm({
         </h2>
 
         {!hasExams || hasInvalid ? (
-          <p className="surface p-6 text-zinc-700">{hasInvalid ? dict.calculator.fixInvalid : dict.match.emptyNoExams}</p>
+          <p className="surface p-6 text-zinc-700">{hasInvalid ? dict.calculator.fixInvalid : needsCourse ? text.emptyNoCourse : dict.match.emptyNoExams}</p>
         ) : (
           <>
             <div className="surface p-6 sm:p-8">

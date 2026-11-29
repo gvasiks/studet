@@ -122,11 +122,11 @@ export function isLvExamInput(value: unknown): value is { percent: string; level
   return typeof percent === "string" && percent.length <= MAX_LENGTH && (level === null || LEVELS.includes(level));
 }
 
-/** Поле литовского экзамена: оценка и курс математики. */
-export function isLtExamInput(value: unknown): value is { score: string; course: "A" | "B" } {
+/** Поле литовского экзамена: оценка и курс (null — курс не выбран). */
+export function isLtExamInput(value: unknown): value is { score: string; course: "A" | "B" | null } {
   if (value === null || typeof value !== "object") return false;
   const { score, course } = value as Record<string, unknown>;
-  return typeof score === "string" && score.length <= MAX_LENGTH && (course === "A" || course === "B");
+  return typeof score === "string" && score.length <= MAX_LENGTH && (course === "A" || course === "B" || course === null);
 }
 
 const EE_KINDS: readonly unknown[] = ["wide", "narrow", "native", "second", "none", "B1", "B2", "C1", ""];
@@ -134,7 +134,7 @@ const EE_KINDS: readonly unknown[] = ["wide", "narrow", "native", "second", "non
 /**
  * Поле эстонского экзамена: результат и вид — «широкая / узкая» у математики,
  * «эстонский / эстонский как второй» у эстонского, у английского — уровень
- * (результат пустой; "" — уровень не выбран).
+ * (результат пустой). "" — вид или уровень не выбран.
  */
 export function isEeExamInput(value: unknown): value is { score: string; kind: string } {
   if (value === null || typeof value !== "object") return false;

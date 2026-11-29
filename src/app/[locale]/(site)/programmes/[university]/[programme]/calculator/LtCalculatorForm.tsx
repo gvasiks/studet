@@ -22,8 +22,10 @@ const OFFICIAL_CALCULATOR = "https://lamabpo.lt/pirmosios-pakopos-ir-vientisosio
 // Предметы с двумя курсами: общий курс (B) считается с понижением.
 const TWO_COURSE_SUBJECTS = new Set(["lithuanian", "mathematics"]);
 
-type SubjectInput = { score: string; course: "A" | "B" };
-const EMPTY_INPUT: SubjectInput = { score: "", course: "A" };
+// Курс не выбирается за человека (как уровень в латвийских формах, решение
+// владельца 2026-10-16).
+type SubjectInput = { score: string; course: "A" | "B" | null };
+const EMPTY_INPUT: SubjectInput = { score: "", course: null };
 
 // Литовский расчёт балла. Формула общая на страну и приходит из базы уже
 // сверенной (см. src/lib/lt-score-queries.ts); сам расчёт — src/lib/lt-score.ts.
@@ -61,16 +63,24 @@ function LtCalculatorFormForm({
     return { subject, number, invalid };
   });
   const hasInvalid = parsed.some((item) => item.invalid);
+  // Оценка введена, а курс не выбран — итог не показывается: балл без этого
+  // экзамена выглядел бы настоящим.
+  const needsCourse = parsed
+    .filter(
+      ({ subject, number, invalid }) =>
+        TWO_COURSE_SUBJECTS.has(subject) && number.state === "ok" && !invalid && inputs[subject].course === null,
+    )
+    .map(({ subject }) => label(subject));
   const exams: LtExams = Object.fromEntries(
     parsed
       .filter((item) => item.number.state === "ok" && !item.invalid)
       .map((item) => [
         item.subject,
-        { score: (item.number as { value: number }).value, course: inputs[item.subject].course },
+        { score: (item.number as { value: number }).value, course: inputs[item.subject].course ?? undefined },
       ]),
   );
   const hasAny = Object.keys(exams).length > 0;
-  const result = hasAny && !hasInvalid ? ltScore(components, exams) : null;
+  const result = hasAny && !hasInvalid && needsCourse.length === 0 ? ltScore(components, exams) : null;
   // аналитика: балл показан (сам балл и оценки в событие не попадают)
   useTrackOnce("calculator_result_shown", result !== null);
 
@@ -143,7 +153,11 @@ function LtCalculatorFormForm({
               <p className="text-4xl font-bold tracking-tighter text-zinc-500" aria-hidden="true">
                 —
               </p>
-              <p className="mt-2 text-sm text-zinc-700">{hasInvalid ? dict.calculator.fixInvalid : text.empty}</p>
+              <p className="mt-2 text-sm text-zinc-700">{hasInvalid
+                  ? dict.calculator.fixInvalid
+                  : needsCourse.length > 0
+                    ? interpolate(text.chooseCourse, { list: needsCourse.join(", ") })
+                    : text.empty}</p>
             </>
           )}
         </div>

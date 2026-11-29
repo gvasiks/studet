@@ -25,6 +25,11 @@ import { HEROUI_FIELD_CLASSES } from "@/lib/field-text";
 // вуза пройден», ниже него — «остальные места по рейтингу». Ни процентов, ни
 // позиции, ни «скорее всего».
 //
+// Вид экзамена не выбирается за человека (как уровень в латвийских формах,
+// решение владельца 2026-10-16): «широкая математика» по умолчанию показала бы
+// пройденным порог тому, кто сдавал узкую. Пока вид не выбран, результат в
+// сравнение не идёт.
+//
 // Результаты живут только в этой вкладке браузера (exam-session.ts): не в
 // адресе и не на сервере (экзамены несовершеннолетних, CLAUDE.md).
 
@@ -32,7 +37,6 @@ const SUBJECTS = ["math", "estonian", "english"] as const;
 type Subject = (typeof SUBJECTS)[number];
 type Field = { score: string; kind: string };
 const EMPTY: Field = { score: "", kind: "" };
-const DEFAULT_KIND: Record<Subject, string> = { math: "wide", estonian: "native", english: "" };
 const ENGLISH_LEVELS = ["none", "B1", "B2", "C1"] as const;
 
 function EeMatchFormForm({
@@ -56,17 +60,19 @@ function EeMatchFormForm({
   const language = languageOf(locale);
   const estonian = language === "et" ? undefined : "et";
   const [inputs, setInputs, clearInputs] = useSessionExams(countryOf(locale), SUBJECTS, EMPTY, isEeExamInput);
-  const kindOf = (subject: Subject) => inputs[subject].kind || DEFAULT_KIND[subject];
   const set = (subject: Subject, patch: Partial<Field>) =>
-    setInputs((prev) => ({ ...prev, [subject]: { ...prev[subject], kind: prev[subject].kind || DEFAULT_KIND[subject], ...patch } }));
+    setInputs((prev) => ({ ...prev, [subject]: { ...prev[subject], ...patch } }));
 
   const math = parsePercent(inputs.math.score);
   const est = parsePercent(inputs.estonian.score);
   const invalid = { math: math.state === "invalid", estonian: est.state === "invalid" };
   const hasInvalid = invalid.math || invalid.estonian;
+  const mathKind = inputs.math.kind === "wide" || inputs.math.kind === "narrow" ? inputs.math.kind : null;
+  const estKind = inputs.estonian.kind === "native" || inputs.estonian.kind === "second" ? inputs.estonian.kind : null;
+  const needsKind = { math: math.state === "ok" && !mathKind, estonian: est.state === "ok" && !estKind };
   const exams: EeExams = {
-    ...(math.state === "ok" && { math: { score: math.value, kind: kindOf("math") === "narrow" ? "narrow" : "wide" } }),
-    ...(est.state === "ok" && { estonian: { score: est.value, kind: kindOf("estonian") === "second" ? "second" : "native" } }),
+    ...(math.state === "ok" && mathKind && { math: { score: math.value, kind: mathKind } }),
+    ...(est.state === "ok" && estKind && { estonian: { score: est.value, kind: estKind } }),
     ...(inputs.english.kind !== "" && { english: inputs.english.kind as EeEnglishInput }),
   };
   const hasExams = exams.math !== undefined || exams.estonian !== undefined;
@@ -117,7 +123,7 @@ function EeMatchFormForm({
             orientation="horizontal"
             size="sm"
             aria-label={`${text[subject]} — ${kindLabel}`}
-            value={kindOf(subject)}
+            value={inputs[subject].kind || null}
             onValueChange={(value) => set(subject, { kind: value })}
           >
             {kinds.map((kind) => (
@@ -132,6 +138,7 @@ function EeMatchFormForm({
             {text.invalid}
           </p>
         )}
+        {needsKind[subject] && <p className="mt-2 text-sm text-amber-800">{text.kindMissing}</p>}
       </div>
     );
   };
@@ -179,7 +186,7 @@ function EeMatchFormForm({
           {dict.match.title}
         </h2>
         {!hasExams || hasInvalid ? (
-          <p className="surface p-6 text-zinc-700">{hasInvalid ? dict.calculator.fixInvalid : dict.match.emptyNoExams}</p>
+          <p className="surface p-6 text-zinc-700">{hasInvalid ? dict.calculator.fixInvalid : needsKind.math || needsKind.estonian ? text.emptyNoKind : dict.match.emptyNoExams}</p>
         ) : (
           <>
             <p className="text-sm font-medium text-zinc-800" aria-live="polite">
