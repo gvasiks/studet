@@ -139,12 +139,13 @@ INSTITUTIONS: list[Institution] = [
     ),
     Institution(
         slug="riseba",
-        source_url="https://riseba.lv/wp-content/uploads/2025/12/nt0002-42_-uznemsanas-noteikumi_2026_2027_galaredakcija.pdf",
-        source_doc="RISEBA Uzņemšanas noteikumi 2026./2027. studiju gadam (NT0002-42), 2.5. punkts",
-        doc_number="25/1.1-7/12",
-        doc_date=date(2025, 11, 12),
-        valid_from=date(2025, 11, 12),
-        copy_path="docs/source-documents/riseba/uznemsanas-noteikumi-2026-27.pdf",
+        # с 2026-11-28 — правила 2027/28; п. 2.5 тот же, что в 2026/27 (NT0002-42)
+        source_url="https://riseba.lv/wp-content/uploads/2026/11/nt0002-43_-uznemsanas-noteikumi_2027_2028.pdf",
+        source_doc="RISEBA Uzņemšanas noteikumi 2027./2028. studiju gadam (NT0002-43), 2.5. punkts",
+        doc_number="26/1.1-7/8",
+        doc_date=date(2026, 11, 25),
+        valid_from=date(2026, 11, 25),
+        copy_path="docs/source-documents/riseba/uznemsanas-noteikumi-2027-28.pdf",
         excerpt=(
             "2.5. Vispārējās prasības reflektantu uzņemšanai studijām pirmā cikla (bakalaura) studiju programmās: "
             "2.5.1. Iegūta vidējā izglītība …; 2.5.2. Nokārtots centralizētais eksāmens latviešu valodā; 2.5.3. "
@@ -152,7 +153,7 @@ INSTITUTIONS: list[Institution] = [
         ),
         anchor="2.5.4. Nokārtots centralizētais eksāmens angļu valodā",
         groups=[["latvian"], ["mathematics"], ["english"]],
-        fetched_on=date(2026, 10, 23),
+        fetched_on=date(2026, 11, 28),
     ),
     Institution(
         slug="bvk",
@@ -196,22 +197,25 @@ INSTITUTIONS: list[Institution] = [
         source_url="https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
         source_doc=(
             "Uzņemšanas noteikumi Latvijas Universitātes Rīgas 1. medicīnas koledžas īsā cikla profesionālās augstākās "
-            "izglītības programmās 2026./2027., 12. punkts"
+            "izglītības programmās 2027./2028., 12. punkts"
         ),
-        doc_number="40",
-        doc_date=date(2025, 11, 6),
-        valid_from=date(2025, 11, 6),
-        copy_path="docs/source-documents/r1mk/uznemsanas-noteikumi-2026-27.html",
-        # 12.3: математика — у тех, кто получил среднее образование с 2008
-        # года, то есть у всех нынешних выпускников
+        # с 2026-11-28 — правила 2027/28 (в 2026/27 — lēmums Nr. 40, 06.11.2025)
+        doc_number="33",
+        doc_date=date(2026, 11, 5),
+        valid_from=date(2026, 11, 5),
+        copy_path="docs/source-documents/r1mk/uznemsanas-noteikumi-2027-28.html",
+        # 12.3: математика — «тем, кому это нужно по нормативным актам»
+        # (в 2026/27 — «с 2008 года»), то есть всем нынешним выпускникам.
+        # 12.4: в конкурс идут и ЦЭ по выбору — это способ расчёта, не
+        # обязательный экзамен
         excerpt=(
             "12. Uzņemšana pilna laika studiju programmās notiek atklāta un vienlīdzīga konkursa kārtībā, pamatojoties uz "
             "… centralizēto eksāmenu rezultātiem: 12.1. centralizētā eksāmena latviešu valodā; 12.2. centralizētā eksāmena "
-            "svešvalodā …; 12.3. centralizētā eksāmena matemātikā (personas, kuras vidējo izglītību ieguvušas, sākot ar "
-            "2008.gadu)"
+            "svešvalodā …; 12.3. centralizētā eksāmena matemātikā rezultātu – personām, kurām atbilstoši normatīvajiem "
+            "aktiem tas ir nepieciešams"
         ),
-        anchor="12.1. centralizētā eksāmena latviešu valodā",
-        fetched_on=date(2026, 10, 25),
+        anchor="12.3. centralizētā eksāmena matemātikā rezultātu – personām, kurām atbilstoši normatīvajiem aktiem",
+        fetched_on=date(2026, 11, 28),
     ),
     Institution(
         slug="vpk",
