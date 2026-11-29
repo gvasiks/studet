@@ -8,6 +8,11 @@
 Строки, конкурс которых с портала пропал, удаляются — иначе на сайте
 остался бы срок, которого в источнике уже нет.
 
+Когда у программы на портале появляется другой конкурс, условия и правило
+прежнего стираются: иначе они стояли бы рядом с новыми сроками, а у уже
+закрытого нового конкурса — навсегда (прошедшие не перечитываются).
+Условия нового читают следующие шаги.
+
 Сначала должен пройти сбор каталога:
   python src/main.py ee_haridusportaal
 
@@ -29,6 +34,22 @@ from datetime import datetime, timezone
 from sources.ee_haridusportaal import PORTAL, catalog_rows, university_slug
 
 SAIS_URL = re.compile(r"^https://(www\.)?sais\.ee/AdmissionSearch/View/\d+$")
+
+# Колонки, прочитанные со страницы конкретного конкурса
+# (ee_load_admission_details.py и ee_load_rules.py).
+OF_ONE_ADMISSION = (
+    "title",
+    "study_form",
+    "location",
+    "starts_on",
+    "funding",
+    "criteria_text",
+    "info_url",
+    "details_fetched_at",
+    "rule",
+    "rule_source_url",
+    "rule_extracted_at",
+)
 
 
 def moment(value: object) -> str | None:
@@ -77,6 +98,16 @@ def admissions_by_slug(records: list[dict]) -> tuple[dict[tuple[str, str], dict]
     return result, unreadable
 
 
+def replaced(rows: list[dict], stored: list[dict]) -> list[str]:
+    """Программы, у которых в базе записан другой конкурс, чем теперь."""
+    before = {row["programme_id"]: row["admission_id"] for row in stored}
+    return [
+        row["programme_id"]
+        for row in rows
+        if row["programme_id"] in before and before[row["programme_id"]] != row["admission_id"]
+    ]
+
+
 def _selftest() -> None:
     def record(nid: str, path: str, **fields: object) -> dict:
         base = {
@@ -123,6 +154,15 @@ def _selftest() -> None:
     )
     assert sorted(admissions) == [("ut", "informaatika"), ("ut", "informaatika-en"), ("ut", "oigusteadus")], sorted(admissions)
     assert unreadable == 1
+
+    # тот же конкурс и новая программа — не «сменившиеся»
+    old = [{"programme_id": "a", "admission_id": 1}, {"programme_id": "b", "admission_id": 2}]
+    new = [
+        {"programme_id": "a", "admission_id": 1},
+        {"programme_id": "b", "admission_id": 3},
+        {"programme_id": "c", "admission_id": 4},
+    ]
+    assert replaced(new, old) == ["b"], replaced(new, old)
     print("ee_load_admissions selftest: ok")
 
 
@@ -160,11 +200,22 @@ def main() -> None:
         f"программ в базе: {len(programme_id)} | к записи: {len(rows)} | срок ещё не прошёл: {still_open}"
     )
     print("по месяцам окончания подачи:", sorted(Counter((row["closes_at"] or "без срока")[:7] for row in rows).items()))
+    stored = fetch_all(lambda: client.table("ee_admission").select("programme_id, admission_id").order("programme_id"))
+    changed = replaced(rows, stored)
+    print(f"конкурс сменился (условия прежнего будут стёрты): {len(changed)}")
 
     if "--apply" not in args:
         print("\nзаписи не было (добавьте --apply)")
         return
 
+    # Сначала стереть, потом записать новый номер: если запуск оборвётся
+    # между этими двумя действиями, смена найдётся и в следующий раз.
+    for start in range(0, len(changed), 200):
+        execute(
+            client.table("ee_admission")
+            .update({column: None for column in OF_ONE_ADMISSION})
+            .in_("programme_id", changed[start : start + 200])
+        )
     for row in rows:
         row["extracted_at"] = now
     for start in range(0, len(rows), 500):
