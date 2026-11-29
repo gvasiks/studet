@@ -105,7 +105,7 @@ async function loadLevelCoefficientSource(): Promise<LevelCoefficientSource> {
   if (error) throw error;
 
   const rows = data ?? [];
-  const sourceUrl = rows.find((row) => row.source_url)?.source_url ?? null;
+  const sourceUrl = httpUrl(rows.find((row) => row.source_url)?.source_url);
   const dates = rows.map((row) => row.verified_at as string | null);
   const verifiedAt = rows.length > 0 && dates.every(Boolean) ? (dates as string[]).sort()[0] : null;
   return { sourceUrl, verifiedAt };

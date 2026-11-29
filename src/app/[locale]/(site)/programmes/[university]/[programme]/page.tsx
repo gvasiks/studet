@@ -244,7 +244,7 @@ export default async function ProgrammePage({ params }: { params: Params }) {
     provider: {
       "@type": "CollegeOrUniversity",
       name: universityName,
-      ...(record.university.website_url ? { sameAs: record.university.website_url } : {}),
+      ...(httpUrl(record.university.website_url) ? { sameAs: httpUrl(record.university.website_url) } : {}),
     },
     ...(record.tuition_fee_amount !== null
       ? {

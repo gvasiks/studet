@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase";
+import { httpUrl } from "@/lib/application-channel";
 import type { Language } from "@/i18n/config";
 import { listProgrammes } from "@/lib/catalog";
 import { getEeVariants } from "@/lib/ee-variant-queries";
@@ -86,7 +87,7 @@ export async function getEeMatchData(language: Language): Promise<EeMatchData> {
     programmes: result,
     academicYear: year,
     decidedOn: first?.decided_on ?? null,
-    sourceUrl: first?.source_url ?? null,
+    sourceUrl: httpUrl(first?.source_url),
     sourceTitle: first?.source_title ?? null,
   };
 }
