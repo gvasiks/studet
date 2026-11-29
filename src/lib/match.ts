@@ -123,6 +123,9 @@ export function matchProgrammes(
 ): MatchGroups {
   const groups: MatchGroups = { computed: [], missing_exams: [], missing_extras: [], gate_failed: [] };
   for (const formula of formulas) {
+    // формула без слагаемых — недочитанные или недописанные данные; балл
+    // «0,00» по ней выглядел бы настоящим
+    if (formula.terms.length === 0) continue;
     const item = matchFormula(formula, exams, levelCoefficients);
     groups[item.status].push(item);
   }

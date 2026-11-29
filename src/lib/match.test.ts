@@ -226,3 +226,10 @@ describe("обратный поиск: matchRequirements", () => {
     expect(matchRequirements([], MATH_ENGLISH)).toEqual([]);
   });
 });
+
+describe("формула без слагаемых", () => {
+  it("в список не попадает — балла 0,00 не бывает", () => {
+    const groups = matchProgrammes([formula({ programmeName: "Empty", terms: [] })], MATH_ENGLISH, LEVELS);
+    expect(Object.values(groups).flat()).toEqual([]);
+  });
+});

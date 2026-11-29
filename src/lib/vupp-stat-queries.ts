@@ -1,6 +1,7 @@
 import { cache } from "react";
 import { supabase } from "@/lib/supabase";
 import { remember } from "@/lib/server-memo";
+import { readAllRows, readAllRowsFor } from "@/lib/paging";
 import { latestVuppYear, type VuppStat, type VuppYear } from "@/lib/vupp-stats";
 
 // Прошлогодний конкурс латвийской программы из базы. Связь программы с
@@ -17,16 +18,16 @@ function getLinks(): Promise<Map<string, ProgrammeCodes>> {
 }
 
 async function loadLinks(): Promise<Map<string, ProgrammeCodes>> {
-  const { data, error } = await supabase
-    .from("programme_vupp_link")
-    .select("programme_id, university_slug, programme_code")
-    .not("verified_at", "is", null)
-    .order("id")
-    // база отдаёт не больше 1000 строк за запрос; связей на порядок меньше
-    .range(0, 999);
-  if (error) throw error;
+  const data = await readAllRows((from, to) =>
+    supabase
+      .from("programme_vupp_link")
+      .select("programme_id, university_slug, programme_code")
+      .not("verified_at", "is", null)
+      .order("id")
+      .range(from, to),
+  );
   const links = new Map<string, ProgrammeCodes>();
-  for (const row of data ?? []) {
+  for (const row of data) {
     const entry: ProgrammeCodes = links.get(row.programme_id) ?? { university: row.university_slug, codes: [] };
     entry.codes.push(row.programme_code);
     links.set(row.programme_id, entry);
@@ -43,14 +44,18 @@ export async function getVuppYears(programmeIds: string[]): Promise<Map<string, 
   const years = new Map<string, number>();
   if (linked.length === 0) return years;
   const codes = [...new Set(linked.flatMap((id) => links.get(id)!.codes))];
-  const { data, error } = await supabase
-    .from("vupp_admission_stat")
-    .select("university_slug, programme_code, admission_year")
-    .in("programme_code", codes);
-  if (error) throw error;
+  // строк на код — за несколько лет и форм обучения: всего больше тысячи
+  const data = await readAllRowsFor(codes, (part, from, to) =>
+    supabase
+      .from("vupp_admission_stat")
+      .select("university_slug, programme_code, admission_year")
+      .in("programme_code", part)
+      .order("id")
+      .range(from, to),
+  );
   for (const id of linked) {
     const link = links.get(id)!;
-    for (const row of data ?? []) {
+    for (const row of data) {
       if (row.university_slug !== link.university || !link.codes.includes(row.programme_code)) continue;
       years.set(id, Math.max(years.get(id) ?? 0, row.admission_year));
     }
