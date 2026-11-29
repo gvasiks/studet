@@ -63,6 +63,16 @@ export type ScoreResult = {
   failedGates: FormulaGate[];
 };
 
+/** Предметы, которых нет в слагаемых формулы, но которые входят в «средний %
+ * по всем CE». Без такого слагаемого — пусто: лишние поля спрашивать незачем.
+ * Раньше калькулятор считал среднее только по предметам формулы и расходился
+ * с /match, который берёт все введённые экзамены (ревью 2026-11-29). */
+export function otherExamSubjects(terms: FormulaTerm[], allSubjects: readonly string[]): string[] {
+  if (!terms.some((term) => term.kind === "ce_average")) return [];
+  const named = new Set(terms.flatMap((term) => (term.kind === "ce" && term.subject ? [term.subject] : [])));
+  return allSubjects.filter((subject) => !named.has(subject));
+}
+
 export function calculateScore(
   terms: FormulaTerm[],
   gates: FormulaGate[],

@@ -426,6 +426,8 @@
     "notAvailable": "The competition-score calculation for this programme isn't published yet — either the formula hasn't been collected, or it's still awaiting review.",
     "totalLabel": "Competition score",
     "invalidPercent": "Enter a number from 0 to 100.",
+    "otherExamsTitle": "Other state exams taken",
+    "otherExamsHint": "The formula uses the average across all state exams, so add the other exams you took. Empty fields are not counted.",
     "invalidNumber": "Enter a number that is 0 or higher.",
     "incomplete": "Still to enter: {list}.",
     "fixInvalid": "Fix the marked fields to see the score.",

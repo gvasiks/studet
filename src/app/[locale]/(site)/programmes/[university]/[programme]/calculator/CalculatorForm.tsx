@@ -13,6 +13,7 @@ import {
   type FormulaGate,
   type FormulaTerm,
   lineFormula,
+  otherExamSubjects,
 } from "@/lib/formula";
 import { interpolate } from "@/lib/outcomes";
 import { subjectLabel, termLabel } from "@/lib/term-labels";
@@ -55,10 +56,13 @@ function CalculatorFormForm({
   coefficientSource: { sourceUrl: string | null; verifiedAt: string | null } | null;
   locale: Locale;
 }) {
-  const subjects = useMemo(
+  const formulaSubjects = useMemo(
     () => [...new Set(terms.filter((t) => t.kind === "ce" && t.subject).map((t) => t.subject as string))],
     [terms],
   );
+  // Остальные экзамены — только если формула берёт «средний % по всем CE».
+  const otherSubjects = useMemo(() => otherExamSubjects(terms, Object.keys(dict.survey.exams.subjects)), [terms, dict]);
+  const subjects = useMemo(() => [...formulaSubjects, ...otherSubjects], [formulaSubjects, otherSubjects]);
   // certificate/entrance_exam — формула может нести несколько таких
   // слагаемых сразу (RTU Rīgas Biznesa skola: тест английского +
   // собеседование + тест математики — три разных числа), различаются
@@ -127,64 +131,66 @@ function CalculatorFormForm({
   // аналитика: балл показан (сам балл и оценки в событие не попадают)
   useTrackOnce("calculator_result_shown", result !== null);
 
+  // Поле одного экзамена: и предметы формулы, и остальные сданные.
+  function renderSubject({ subject, parsed }: (typeof parsedSubjects)[number]) {
+    const invalid = parsed.state === "invalid";
+    const errorId = `calculator-error-${subject}`;
+    return (
+      <div key={subject} className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span className="w-40 shrink-0 text-sm font-medium text-zinc-700">
+          {subjectLabel(dict, subject)}
+        </span>
+        {/* Текстовое поле, а не type="number": так запятая в «72,5» не
+            теряется в браузере с английской локалью, а разбор — наш
+            (exam-input.ts). inputMode даёт цифровую клавиатуру на телефоне. */}
+        <Input
+          type="text"
+          inputMode="decimal"
+          maxLength={6}
+          size="sm"
+          className="w-24"
+          classNames={HEROUI_FIELD_CLASSES}
+          // Видимый <span> рядом — не <label>, программно ни с чем
+          // не связан; без aria-label скринридер объявил бы просто
+          // "edit text" без указания предмета (ревью 2026-09,
+          // пункт 15: "читаются ли подписи к полям калькулятора").
+          aria-label={subjectLabel(dict, subject)}
+          aria-describedby={invalid ? errorId : undefined}
+          isInvalid={invalid}
+          value={inputs[subject].percent}
+          onValueChange={(value) =>
+            setInputs((prev) => ({ ...prev, [subject]: { ...prev[subject], percent: value } }))
+          }
+          endContent={<span className="text-zinc-500">%</span>}
+        />
+        <RadioGroup
+          orientation="horizontal"
+          size="sm"
+          aria-label={subjectLabel(dict, subject)}
+          value={inputs[subject].level}
+          onValueChange={(value) =>
+            setInputs((prev) => ({ ...prev, [subject]: { ...prev[subject], level: value as ExamLevel } }))
+          }
+        >
+          {LEVELS.map((level) => (
+            <Radio key={level} value={level}>
+              {dict.calculator.levels[level]}
+            </Radio>
+          ))}
+        </RadioGroup>
+        {invalid && (
+          <p id={errorId} className="basis-full text-sm text-red-700">
+            {dict.calculator.invalidPercent}
+          </p>
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="mt-8">
       <div className="space-y-5">
-        {parsedSubjects.map(({ subject, parsed }) => {
-          const invalid = parsed.state === "invalid";
-          const errorId = `calculator-error-${subject}`;
-          return (
-            <div key={subject} className="flex flex-wrap items-center gap-x-4 gap-y-2">
-              <span className="w-40 shrink-0 text-sm font-medium text-zinc-700">
-                {subjectLabel(dict, subject)}
-              </span>
-              {/* Текстовое поле, а не type="number": так запятая в «72,5» не
-                  теряется в браузере с английской локалью, а разбор — наш
-                  (exam-input.ts). inputMode даёт цифровую клавиатуру на телефоне. */}
-              <Input
-                type="text"
-                inputMode="decimal"
-                maxLength={6}
-                size="sm"
-                className="w-24"
-                classNames={HEROUI_FIELD_CLASSES}
-                // Видимый <span> рядом — не <label>, программно ни с чем
-                // не связан; без aria-label скринридер объявил бы просто
-                // "edit text" без указания предмета (ревью 2026-09,
-                // пункт 15: "читаются ли подписи к полям калькулятора").
-                aria-label={subjectLabel(dict, subject)}
-                aria-describedby={invalid ? errorId : undefined}
-                isInvalid={invalid}
-                value={inputs[subject].percent}
-                onValueChange={(value) =>
-                  setInputs((prev) => ({ ...prev, [subject]: { ...prev[subject], percent: value } }))
-                }
-                endContent={<span className="text-zinc-500">%</span>}
-              />
-              <RadioGroup
-                orientation="horizontal"
-                size="sm"
-                aria-label={subjectLabel(dict, subject)}
-                value={inputs[subject].level}
-                onValueChange={(value) =>
-                  setInputs((prev) => ({ ...prev, [subject]: { ...prev[subject], level: value as ExamLevel } }))
-                }
-              >
-                {LEVELS.map((level) => (
-                  <Radio key={level} value={level}>
-                    {dict.calculator.levels[level]}
-                  </Radio>
-                ))}
-              </RadioGroup>
-              {invalid && (
-                <p id={errorId} className="basis-full text-sm text-red-700">
-                  {dict.calculator.invalidPercent}
-                </p>
-              )}
-            </div>
-          );
-        })}
-
+        {parsedSubjects.slice(0, formulaSubjects.length).map(renderSubject)}
         {parsedExtras.map(({ term, key, parsed }) => {
           const invalid = parsed.state === "invalid";
           const errorId = `calculator-error-${key}`;
@@ -215,6 +221,13 @@ function CalculatorFormForm({
             </div>
           );
         })}
+        {otherSubjects.length > 0 && (
+          <fieldset className="space-y-5 border-t border-zinc-200 pt-5">
+            <legend className="pr-3 text-sm font-semibold text-zinc-900">{dict.calculator.otherExamsTitle}</legend>
+            <p className="text-sm text-zinc-600">{dict.calculator.otherExamsHint}</p>
+            {parsedSubjects.slice(formulaSubjects.length).map(renderSubject)}
+          </fieldset>
+        )}
       </div>
 
       {anyFilled && (

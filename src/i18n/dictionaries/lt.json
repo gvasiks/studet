@@ -431,6 +431,8 @@
     "notAvailable": "Šios programos konkursinio balo skaičiavimas dar nepaskelbtas — formulė dar nesurinkta arba laukia patikros.",
     "totalLabel": "Konkursinis balas",
     "invalidPercent": "Įveskite skaičių nuo 0 iki 100.",
+    "otherExamsTitle": "Kiti laikyti CE egzaminai",
+    "otherExamsHint": "Formulėje naudojamas visų CE egzaminų procentų vidurkis, todėl nurodykite ir kitus laikytus egzaminus. Tušti laukai neįskaičiuojami.",
     "invalidNumber": "Įveskite skaičių, ne mažesnį už 0.",
     "incomplete": "Dar reikia įvesti: {list}.",
     "fixInvalid": "Pataisykite pažymėtus laukus, kad pamatytumėte balą.",

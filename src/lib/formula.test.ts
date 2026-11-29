@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { academicYearOf, calculateScore, extraKey, type ExamResult, type FormulaTerm, lineFormula } from "./formula";
+import { academicYearOf, calculateScore, extraKey, type ExamResult, type FormulaTerm, lineFormula, otherExamSubjects } from "./formula";
 
 // Пример расчёта ЛУ из docs/PLAN.md, раздел 6 (опубликован университетом):
 // математика 56% (augstākais) × 1,00 × 6,5 = 364,00
@@ -145,5 +145,33 @@ describe("academicYearOf", () => {
     expect(academicYearOf("Uzņemšanas noteikumi (RSU 1-PB-9/36/2025)")).toBeNull();
     expect(academicYearOf("2026./2028. akadēmiskajā gadā")).toBeNull();
     expect(academicYearOf(null)).toBeNull();
+  });
+});
+
+describe("otherExamSubjects", () => {
+  const ALL = ["mathematics", "latvian", "english", "physics", "history"];
+
+  it("со «средним по всем CE» спрашивает и остальные экзамены", () => {
+    expect(otherExamSubjects(LU_TERMS, ALL)).toEqual(["physics", "history"]);
+  });
+
+  it("без этого слагаемого лишних полей нет", () => {
+    expect(otherExamSubjects(LU_TERMS.filter((term) => term.kind !== "ce_average"), ALL)).toEqual([]);
+  });
+
+  it("остальные экзамены меняют только средний %", () => {
+    const named: ExamResult[] = [
+      { subject: "latvian", percent: 80, level: "augstakais" },
+      { subject: "english", percent: 70, level: "augstakais" },
+      { subject: "mathematics", percent: 60, level: "augstakais" },
+    ];
+    const all: ExamResult[] = [
+      ...named,
+      { subject: "physics", percent: 95, level: "augstakais" },
+      { subject: "history", percent: 40, level: "augstakais" },
+    ];
+    const few = calculateScore(LU_TERMS, [], named, LEVEL_COEFFICIENTS);
+    const full = calculateScore(LU_TERMS, [], all, LEVEL_COEFFICIENTS);
+    expect(few.total - full.total).toBeCloseTo(70 - 69);
   });
 });

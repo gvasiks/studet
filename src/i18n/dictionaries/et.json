@@ -431,6 +431,8 @@
     "notAvailable": "Selle õppekava konkursipunktide arvutust ei ole veel avaldatud — valem on kas kogumata või ootab kontrollimist.",
     "totalLabel": "Konkursipunktid",
     "invalidPercent": "Sisestada tuleb arv vahemikus 0–100.",
+    "otherExamsTitle": "Muud sooritatud riigieksamid",
+    "otherExamsHint": "Valemis arvestatakse kõigi riigieksamite keskmist protsenti, seetõttu tuleb märkida ka muud sooritatud eksamid. Tühje välju ei arvestata.",
     "invalidNumber": "Sisestada tuleb arv, mis ei ole väiksem kui 0.",
     "incomplete": "Veel tuleb sisestada: {list}.",
     "fixInvalid": "Punktide nägemiseks tuleb märgitud väljad parandada.",
