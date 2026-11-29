@@ -5,7 +5,7 @@ import Link from "next/link";
 import { countries, countryOf, languageOf, type Country, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { enumLabel, getProgrammesByIds, localizedName, type ProgrammeWithUniversity } from "@/lib/catalog";
-import { matchRounds, type ApplicationRound } from "@/lib/deadlines";
+import { matchRounds, nextClosingRound, type ApplicationRound } from "@/lib/deadlines";
 import { openDeadline, tallinnDate } from "@/lib/ee-admission";
 import { CARD_SPECIALIZATION_CHARS, variantLines, variantTexts, type EeVariant } from "@/lib/ee-variants";
 import { getFavoriteIds, removeFavorites, subscribeToFavorites } from "@/lib/favorites";
@@ -165,13 +165,11 @@ export function FavoritesList({
   function deadlineOf(programme: ProgrammeWithUniversity): string | null {
     const eeClosesAt = openDeadline(eeDeadlines, programme.id, now);
     if (eeClosesAt) return `${dict.programme.deadlinesCloses} ${tallinnDate(eeClosesAt, languageOf(locale))}`;
-    const nextRound = matchRounds(
-      applicationRounds,
-      programme.university_id,
-      programme.degree_level,
-      programme.language_of_instruction,
-    ).find((round) => round.closesOn !== null);
-    return nextRound ? `${dict.programme.deadlinesCloses} ${formatDate(nextRound.closesOn!, languageOf(locale))}` : null;
+    const nextRound = nextClosingRound(
+      matchRounds(applicationRounds, programme.university_id, programme.degree_level, programme.language_of_instruction),
+      now,
+    );
+    return nextRound ? `${dict.programme.deadlinesCloses} ${formatDate(nextRound.closesOn, languageOf(locale))}` : null;
   }
 
   const rows: Row[] = [

@@ -7,7 +7,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { buildAlternates } from "@/lib/site";
 import { getApplicationRoundsForCards } from "@/lib/deadline-queries";
 import { getCalculatorProgrammeIds } from "@/lib/calculator-ids";
-import { matchRounds } from "@/lib/deadlines";
+import { matchRounds, nextClosingRound } from "@/lib/deadlines";
 import { openDeadline, tallinnDate } from "@/lib/ee-admission";
 import { getEeOpenDeadlines } from "@/lib/ee-admission-queries";
 import { getEeVariants } from "@/lib/ee-variant-queries";
@@ -154,14 +154,12 @@ export default async function ProgrammesPage({
             <>
               <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
                 {view.visible.map((programme) => {
-                  // Только ближайший подходящий раунд с известной датой закрытия —
-                  // полный перечень окон уместнее на странице самой программы.
-                  const nextRound = matchRounds(
-                    applicationRounds,
-                    programme.university_id,
-                    programme.degree_level,
-                    programme.language_of_instruction,
-                  ).find((round) => round.closesOn !== null);
+                  // Только ближайший ещё не прошедший срок — полный перечень
+                  // окон уместнее на странице самой программы.
+                  const nextRound = nextClosingRound(
+                    matchRounds(applicationRounds, programme.university_id, programme.degree_level, programme.language_of_instruction),
+                    now,
+                  );
                   // У эстонской программы — срок её действующего конкурса.
                   const eeClosesAt = openDeadline(eeDeadlines, programme.id, now);
 
@@ -178,7 +176,7 @@ export default async function ProgrammesPage({
                         eeClosesAt
                           ? `${dict.programme.deadlinesCloses} ${tallinnDate(eeClosesAt, languageOf(locale))}`
                           : nextRound
-                            ? `${dict.programme.deadlinesCloses} ${formatDate(nextRound.closesOn!, languageOf(locale))}`
+                            ? `${dict.programme.deadlinesCloses} ${formatDate(nextRound.closesOn, languageOf(locale))}`
                             : null
                       }
                     />

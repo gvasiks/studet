@@ -45,3 +45,15 @@ export function roundSources(rounds: ApplicationRound[]): { sourceUrl: string | 
   }
   return [...seen.values()];
 }
+
+// Срок для чипа «до …» на карточке: ближайшее закрытие, которое ещё не прошло
+// (день закрытия — включительно, по Риге). Раньше брался первый попавшийся
+// раунд из базы, и после конца тура на карточке мог остаться прошедший срок
+// (ревью 2026-11-29). Нет будущих сроков — чипа нет.
+export function nextClosingRound(rounds: ApplicationRound[], now: Date): (ApplicationRound & { closesOn: string }) | undefined {
+  // en-CA пишет день как «2027-07-16» — так же, как closesOn из базы
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Riga" }).format(now);
+  return rounds
+    .filter((round): round is ApplicationRound & { closesOn: string } => round.closesOn !== null && round.closesOn >= today)
+    .sort((a, b) => a.closesOn.localeCompare(b.closesOn))[0];
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { matchRounds, roundSources, type ApplicationRound } from "./deadlines";
+import { matchRounds, nextClosingRound, roundSources, type ApplicationRound } from "./deadlines";
 
 const round = (overrides: Partial<ApplicationRound>): ApplicationRound => ({
   universityId: "uni-1",
@@ -52,5 +52,29 @@ describe("roundSources", () => {
   it("разные источники — разные строки; не-http адрес ссылкой не становится", () => {
     const rounds = [round({ sourceUrl: "https://a.lv" }), round({ sourceUrl: "javascript:alert(1)" })];
     expect(roundSources(rounds).map((s) => s.sourceUrl)).toEqual(["https://a.lv/", null]);
+  });
+});
+
+describe("nextClosingRound", () => {
+  // туры R1MK 2027, нарочно не по порядку — база порядок не обещает
+  const rounds = [
+    round({ label: "3", closesOn: "2027-08-20" }),
+    round({ label: "1", closesOn: "2027-07-16" }),
+    round({ label: "open", closesOn: null }),
+    round({ label: "2", closesOn: "2027-07-30" }),
+  ];
+  const at = (moment: string) => nextClosingRound(rounds, new Date(moment))?.label;
+
+  it("берёт ближайшее закрытие, а не первое в списке", () => {
+    expect(at("2027-06-01T12:00:00Z")).toBe("1");
+  });
+
+  it("в день закрытия срок ещё действует, на следующий — уже следующий тур (по Риге)", () => {
+    expect(at("2027-07-16T20:00:00Z")).toBe("1"); // 23:00 в Риге
+    expect(at("2027-07-16T22:00:00Z")).toBe("2"); // уже 17 июля в Риге
+  });
+
+  it("все сроки прошли — чипа нет", () => {
+    expect(at("2027-09-01T12:00:00Z")).toBeUndefined();
   });
 });
