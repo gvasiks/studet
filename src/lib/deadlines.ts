@@ -51,9 +51,21 @@ export function roundSources(rounds: ApplicationRound[]): { sourceUrl: string | 
 // раунд из базы, и после конца тура на карточке мог остаться прошедший срок
 // (ревью 2026-11-29). Нет будущих сроков — чипа нет.
 export function nextClosingRound(rounds: ApplicationRound[], now: Date): (ApplicationRound & { closesOn: string }) | undefined {
+  return rounds
+    .filter((round): round is ApplicationRound & { closesOn: string } => round.closesOn !== null && !isPastRound(round, now))
+    .sort((a, b) => a.closesOn.localeCompare(b.closesOn))[0];
+}
+
+// Прошёл — только тур с известным закрытием: день закрытия ещё действует.
+export function isPastRound(round: ApplicationRound, now: Date): boolean {
   // en-CA пишет день как «2027-07-16» — так же, как closesOn из базы
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Riga" }).format(now);
-  return rounds
-    .filter((round): round is ApplicationRound & { closesOn: string } => round.closesOn !== null && round.closesOn >= today)
-    .sort((a, b) => a.closesOn.localeCompare(b.closesOn))[0];
+  return round.closesOn !== null && round.closesOn < today;
+}
+
+// Перечень на странице программы — по датам: по закрытию, а у окна без него —
+// по открытию. Без обеих дат — в конце. Исходный массив не меняется.
+export function sortRounds(rounds: ApplicationRound[]): ApplicationRound[] {
+  const key = (round: ApplicationRound) => round.closesOn ?? round.opensOn ?? "9999";
+  return [...rounds].sort((a, b) => key(a).localeCompare(key(b)));
 }

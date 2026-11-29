@@ -268,6 +268,7 @@
     "deadlinesNotAvailable": "Uzņemšanas datumi šai programmai vēl nav apstiprināti.",
     "deadlinesOpens": "no",
     "deadlinesCloses": "līdz",
+    "deadlinesRoundClosed": "noslēdzies",
     "deadlinesCurrentFrom": "Pieteikumus pieņem no {from} līdz {to}",
     "deadlinesCurrent": "Pieteikumus pieņem līdz {to}",
     "deadlinesPast": "Valsts izglītības portālā jaunas uzņemšanas termiņu vēl nav. Iepriekšējā uzņemšanā pieteikumus pieņēma līdz {date}",

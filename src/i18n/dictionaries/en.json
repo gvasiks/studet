@@ -268,6 +268,7 @@
     "deadlinesNotAvailable": "Admission dates for this programme aren't confirmed yet.",
     "deadlinesOpens": "from",
     "deadlinesCloses": "to",
+    "deadlinesRoundClosed": "closed",
     "deadlinesCurrentFrom": "Applications are accepted from {from} to {to}.",
     "deadlinesCurrent": "Applications are accepted until {to}.",
     "deadlinesPast": "The state education portal doesn't list dates for a new admission round yet. In the previous round applications closed on {date}.",

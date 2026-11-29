@@ -18,7 +18,7 @@ import { getEeAdmission, getEeNextRule } from "@/lib/ee-admission-queries";
 import { getEeVariants } from "@/lib/ee-variant-queries";
 import { variantLines, variantTexts } from "@/lib/ee-variants";
 import { getApplicationRoundsForCards } from "@/lib/deadline-queries";
-import { matchRounds, roundSources } from "@/lib/deadlines";
+import { isPastRound, matchRounds, roundSources, sortRounds } from "@/lib/deadlines";
 import { getAdmissionType } from "@/lib/admission-type-queries";
 import { httpUrl, matchChannel } from "@/lib/application-channel";
 import { getApplicationChannels } from "@/lib/application-channel-queries";
@@ -205,12 +205,10 @@ export default async function ProgrammePage({ params }: { params: Params }) {
   // Блок "что стало с выпускниками" (пункт 14 ревью) — только при
   // подтверждённом направлении программы, см. outcome-queries.ts.
   const outcomeSnapshots = outcome ? pickOutcomes(outcome.rows, record.degree_level, new Date().getFullYear()) : [];
-  const applicationRounds = matchRounds(
-    rounds,
-    record.university_id,
-    record.degree_level,
-    record.language_of_instruction,
+  const applicationRounds = sortRounds(
+    matchRounds(rounds, record.university_id, record.degree_level, record.language_of_instruction),
   );
+  const now = new Date();
   // Пункт 06 ревью 2026-09: без формулы карточка молчала одинаково и
   // там, где формулу ещё не собрали, и там, где конкурсного балла нет
   // в принципе (8 из 14 вузов — все частные). Если тип отбора
@@ -472,6 +470,7 @@ export default async function ProgrammePage({ params }: { params: Params }) {
                     {round.closesOn && `${dict.programme.deadlinesCloses} ${formatDate(round.closesOn, language)}`}
                   </>
                 )}
+                {isPastRound(round, now) && <span className="text-zinc-500"> ({dict.programme.deadlinesRoundClosed})</span>}
               </li>
             ))}
           </ul>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { matchRounds, nextClosingRound, roundSources, type ApplicationRound } from "./deadlines";
+import { isPastRound, matchRounds, nextClosingRound, roundSources, sortRounds, type ApplicationRound } from "./deadlines";
 
 const round = (overrides: Partial<ApplicationRound>): ApplicationRound => ({
   universityId: "uni-1",
@@ -76,5 +76,25 @@ describe("nextClosingRound", () => {
 
   it("все сроки прошли — чипа нет", () => {
     expect(at("2027-09-01T12:00:00Z")).toBeUndefined();
+  });
+});
+
+describe("перечень туров на странице программы", () => {
+  // окна JK 2027: у летнего нет даты закрытия
+  const rounds = [
+    round({ label: "без дат" }),
+    round({ label: "лето", opensOn: "2027-07-01" }),
+    round({ label: "зима", opensOn: "2027-01-05", closesOn: "2027-02-05" }),
+  ];
+
+  it("по датам, без дат — в конце; исходный массив цел", () => {
+    expect(sortRounds(rounds).map((r) => r.label)).toEqual(["зима", "лето", "без дат"]);
+    expect(rounds[0].label).toBe("без дат");
+  });
+
+  it("прошедшим считается только тур с закрытием раньше сегодняшнего дня", () => {
+    const later = new Date("2027-03-01T12:00:00Z");
+    expect(rounds.map((r) => isPastRound(r, later))).toEqual([false, false, true]);
+    expect(isPastRound(rounds[2], new Date("2027-02-05T12:00:00Z"))).toBe(false);
   });
 });
