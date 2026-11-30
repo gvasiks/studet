@@ -239,17 +239,30 @@ export async function listProgrammes(
 // с клиента (страница /favorites читает список из localStorage браузера).
 // Список в браузере один на весь сайт, поэтому программы другой страны
 // здесь отсеиваются: под этим адресом у них нет страницы.
+//
+// Номера уходят в адрес запроса, а у адреса есть предел длины; список в
+// браузере ничем не ограничен. Поэтому номера идут кусками по
+// IDS_PER_REQUEST (100 uuid — около 4 КБ адреса), куски — одновременно.
+const IDS_PER_REQUEST = 100;
+
 export async function getProgrammesByIds(country: Country, ids: string[]): Promise<ProgrammeWithUniversity[]> {
-  if (ids.length === 0) return [];
+  const chunks: string[][] = [];
+  for (let start = 0; start < ids.length; start += IDS_PER_REQUEST) {
+    chunks.push(ids.slice(start, start + IDS_PER_REQUEST));
+  }
 
-  const { data, error } = await supabase
-    .from("programme")
-    .select(`${CATALOG_LIST_COLUMNS}, university!inner(${UNIVERSITY_LIST_COLUMNS})`)
-    .eq("university.country", country)
-    .in("id", ids);
-
-  if (error) throw error;
-  return data as unknown as ProgrammeWithUniversity[];
+  const results = await Promise.all(
+    chunks.map(async (chunk) => {
+      const { data, error } = await supabase
+        .from("programme")
+        .select(`${CATALOG_LIST_COLUMNS}, university!inner(${UNIVERSITY_LIST_COLUMNS})`)
+        .eq("university.country", country)
+        .in("id", chunk);
+      if (error) throw error;
+      return data as unknown as ProgrammeWithUniversity[];
+    }),
+  );
+  return results.flat();
 }
 
 export type UniversityOption = Pick<University, "slug" | "name_lv" | "name_lt" | "name_et" | "name_en"> & {
