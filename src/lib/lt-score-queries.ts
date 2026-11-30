@@ -4,7 +4,7 @@ import { listProgrammes } from "@/lib/catalog";
 import { localizedName } from "@/lib/names";
 import { httpUrl } from "@/lib/application-channel";
 import { supabase } from "@/lib/supabase";
-import type { LtComponent } from "@/lib/lt-score";
+import { sharedFormulaSource, type LtComponent } from "@/lib/lt-score";
 
 // Литовские формулы балла из базы. Формула записана у строки общего приёма
 // (lt_admission_unit), а не у программы: строк приёма у программы может
@@ -150,12 +150,14 @@ export const getLtMatchData = cache(async (language: Language): Promise<LtMatchD
 
   const groups = new Map<string, LtMatchGroup>();
   let withoutCalculator = 0;
+  const used = new Set<FormulaRow>();
   for (const programme of programmes) {
     const formula = formulas.get(formulaIds.get(programme.id) ?? "");
     if (!formula) {
       withoutCalculator += 1;
       continue;
     }
+    used.add(formula);
     const components = [...formula.lt_formula_component]
       .sort((a, b) => a.position - b.position)
       .map((component) => ({
@@ -182,12 +184,12 @@ export const getLtMatchData = cache(async (language: Language): Promise<LtMatchD
     group.programmes.sort((a, b) => collator.compare(a.name, b.name) || collator.compare(a.universityName, b.universityName));
   }
 
-  const [any] = formulas.values();
-  return {
-    groups: [...groups.values()],
-    withoutCalculator,
-    admissionYear: any?.admission_year ?? null,
-    checkedAt: any?.checked_at ?? null,
-    sourceUrl: httpUrl(any?.source_url),
-  };
+  const source = sharedFormulaSource(
+    [...used].map((formula) => ({
+      admissionYear: formula.admission_year,
+      checkedAt: formula.checked_at,
+      sourceUrl: httpUrl(formula.source_url),
+    })),
+  );
+  return { groups: [...groups.values()], withoutCalculator, ...source };
 });

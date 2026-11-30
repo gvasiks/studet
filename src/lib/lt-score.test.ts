@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { examValue, ltInputSubjects, ltScore, type LtFormula } from "./lt-score";
+import { examValue, ltInputSubjects, ltScore, sharedFormulaSource, type LtFormula } from "./lt-score";
 
 // Формулы — как в открытом файле официального калькулятора (2026 год).
 const ANY_THIRD = [
@@ -233,5 +233,28 @@ describe("ltScore — выбор предметов", () => {
   it("искусство: балл целиком — вступительный экзамен", () => {
     const arts: LtFormula = [{ position: 1, weight: 1, mode: "one_of", subjects: ["entrance_exam"] }];
     expect(ltScore(arts, { entrance_exam: { score: 85 }, lithuanian: { score: 100 } }).total).toBe(8.5);
+  });
+});
+
+describe("sharedFormulaSource", () => {
+  const url = "https://lamabpo.lt/x.js";
+  it("общие год и ссылка, самая ранняя дата сверки", () => {
+    expect(
+      sharedFormulaSource([
+        { admissionYear: 2026, checkedAt: "2026-10-08", sourceUrl: url },
+        { admissionYear: 2026, checkedAt: "2026-10-06", sourceUrl: url },
+      ]),
+    ).toEqual({ admissionYear: 2026, checkedAt: "2026-10-06", sourceUrl: url });
+  });
+  it("разные годы или ссылки и несверенная формула — без подписи", () => {
+    expect(
+      sharedFormulaSource([
+        { admissionYear: 2026, checkedAt: "2026-10-06", sourceUrl: url },
+        { admissionYear: 2027, checkedAt: null, sourceUrl: "https://lamabpo.lt/y.js" },
+      ]),
+    ).toEqual({ admissionYear: null, checkedAt: null, sourceUrl: null });
+  });
+  it("пустой список", () => {
+    expect(sharedFormulaSource([])).toEqual({ admissionYear: null, checkedAt: null, sourceUrl: null });
   });
 });

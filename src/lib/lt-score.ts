@@ -191,3 +191,19 @@ export function ltScore(formula: LtFormula, exams: LtExams): LtScore {
   const total = chosen.reduce((sum, choice, index) => sum + (choice.value ?? 0) * components[index].weight, 0);
   return { total: round2(total), items };
 }
+
+// Подпись под общим списком «куда можно поступить»: год, дата сверки и
+// источник — одни на все показанные формулы. Год и ссылка выводятся, только
+// если они у всех формул одинаковы; дата — самая ранняя (сверено не позже
+// неё), и только если сверены все.
+export function sharedFormulaSource(
+  formulas: { admissionYear: number; checkedAt: string | null; sourceUrl: string | null }[],
+): { admissionYear: number | null; checkedAt: string | null; sourceUrl: string | null } {
+  const only = <T,>(values: T[]): T | null => (values.length > 0 && values.every((value) => value === values[0]) ? values[0] : null);
+  const dates = formulas.map((formula) => formula.checkedAt);
+  return {
+    admissionYear: only(formulas.map((formula) => formula.admissionYear)),
+    checkedAt: dates.length > 0 && dates.every(Boolean) ? (dates as string[]).sort()[0] : null,
+    sourceUrl: only(formulas.map((formula) => formula.sourceUrl)),
+  };
+}
