@@ -1,0 +1,705 @@
+[
+ {
+  "formula_id": "e87239c6-390f-46ee-af51-29f81e38f429",
+  "university": "lu",
+  "programme": "accountancy-and-finance-lv-college",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "a018efdd-91b2-45fd-9ff8-8c85be03b7a8",
+  "university": "lu",
+  "programme": "accounting-analysis-and-audit",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "f8cecd3e-005b-49ad-8b5a-726c9d01e908",
+  "university": "lu",
+  "programme": "art-1",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "477b15ce-48a1-44db-b3fd-236378dcd9eb",
+  "university": "lu",
+  "programme": "biology",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "62191bbb-8048-4f89-b342-21dfcfecc992",
+  "university": "lu",
+  "programme": "business-administration-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "eeaef89e-b4b8-486c-b948-8a5f89e1ced7",
+  "university": "lu",
+  "programme": "business-administration-lv",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "37bbfae7-cd6a-453b-b66d-2204e190a846",
+  "university": "lu",
+  "programme": "business-process-management-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "da22b7fb-e95f-423c-9f29-01998c0bff88",
+  "university": "lu",
+  "programme": "business-process-management-lv",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "86287760-a03c-4a3a-ba24-0a259d40088f",
+  "university": "lu",
+  "programme": "communication-science",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "7151d448-427b-4d7b-914f-9bef2ed34cb8",
+  "university": "lu",
+  "programme": "computer-science",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "72b5243a-8b91-4aa7-8c66-d37b9e8778ab",
+  "university": "lu",
+  "programme": "computer-science-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "fd171991-7b32-41df-a1ac-a97b08ff49b1",
+  "university": "lu",
+  "programme": "cultural-and-social-anthropology",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "d686bad5-ba92-4845-a0f5-83bc7ad8dd2d",
+  "university": "lu",
+  "programme": "cultural-and-social-anthropology-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "89893209-63ec-4469-88de-a5df7f83f1a7",
+  "university": "lu",
+  "programme": "e-business-management",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "00e0ee0c-4609-45a5-906d-bada242004a2",
+  "university": "lu",
+  "programme": "economics",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "f0b4915b-687d-443f-baa9-a95937379daa",
+  "university": "lu",
+  "programme": "english-european-languages-and-business-studies",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "d38b8e5f-6e08-4bf0-895c-753f9aedc5d8",
+  "university": "lu",
+  "programme": "environmental-science",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "4423ef7b-8ad1-426f-9262-4ea06009ff75",
+  "university": "lu",
+  "programme": "finance-lv",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "eea7cab3-3b16-4d06-9187-928b3635be2a",
+  "university": "lu",
+  "programme": "finance-management-information-systems-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "88b501ae-507e-471c-ac93-d1a139261f9f",
+  "university": "lu",
+  "programme": "financial-management",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "7151d7a7-0479-4135-be58-81c20f5c7800",
+  "university": "lu",
+  "programme": "geography",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "ccb7719d-5387-4acd-bdcc-f28fe6efe59a",
+  "university": "lu",
+  "programme": "geoinformatics",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "6564778d-e8e3-4407-805f-0c32c1079966",
+  "university": "lu",
+  "programme": "geology",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "722b2e81-dd3d-4dad-9383-1ed7c4951731",
+  "university": "lu",
+  "programme": "history-and-archeology",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "fe4bfb5f-b157-45df-8a78-030db50be7f7",
+  "university": "lu",
+  "programme": "industrial-engineering-and-management-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "c2f72c6f-81ee-4c60-b4db-2f7b431c1840",
+  "university": "lu",
+  "programme": "industrial-engineering-and-management-lv",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "a170b911-5f76-43d7-bc04-1dfdd101f72d",
+  "university": "lu",
+  "programme": "information-management",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "fa542b7c-4498-44c6-b6a8-5e02ca8f683d",
+  "university": "lu",
+  "programme": "international-economics-and-commercial-diplomacy-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "d28d7469-600f-44ff-bec0-f141db1c3a13",
+  "university": "lu",
+  "programme": "international-economics-and-commercial-diplomacy-lv",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "fb3d5e61-af80-41cf-bbe3-b47a63bd93d8",
+  "university": "lu",
+  "programme": "international-finance-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "6c089852-f9f0-42ca-907f-6e691f0ab5dd",
+  "university": "lu",
+  "programme": "labour-protection-college",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "russian",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "a03333a7-6143-4468-82d0-53b83ae3811a",
+  "university": "lu",
+  "programme": "latvian-studies",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "cf182bb6-1b4b-4987-8d79-33e44993f631",
+  "university": "lu",
+  "programme": "mathematician-statistician",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "b91ca167-8f71-4629-92cf-76fcda5e656b",
+  "university": "lu",
+  "programme": "mathematics",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "9dbcd548-eccf-4149-a020-56db196ab0fc",
+  "university": "lu",
+  "programme": "occupational-health-and-safety-at-work",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "3ddd8e8d-3dd3-400d-9d88-546f739483af",
+  "university": "lu",
+  "programme": "optometry-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "713553b8-a294-4fd2-93e8-8837eeb1d762",
+  "university": "lu",
+  "programme": "optometry-lv",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "1f8da71c-a6dd-49c6-91b3-997f520e8645",
+  "university": "lu",
+  "programme": "philosophy",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "69b20c01-3904-4a9f-8a59-2c2680b55e75",
+  "university": "lu",
+  "programme": "political-science",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "ba891098-2c2e-47b3-bd58-b8e734569de8",
+  "university": "lu",
+  "programme": "preschool-teacher-college",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "russian",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "4278c3f5-5e52-4746-8d7c-7c84cb2a850f",
+  "university": "lu",
+  "programme": "primary-education-teacher",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "russian",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "05fccccd-2624-4fcd-8413-32f843e859c0",
+  "university": "lu",
+  "programme": "programming-and-computer-network-administration-college",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "f8d46dcb-f7d0-4530-878f-7b060741bcf9",
+  "university": "lu",
+  "programme": "psychology-1",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "b4babdf9-d43c-4b5a-8214-ffb695f3a141",
+  "university": "lu",
+  "programme": "research-and-protection-of-cultural-and-environmental-heritage",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "7ad3ed6c-9c68-499a-b626-4f914fe2b059",
+  "university": "lu",
+  "programme": "social-work-in-riga-and-ul-branches",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "cdc6b596-ce2d-4185-a22a-6f7a6030a18c",
+  "university": "lu",
+  "programme": "sociology",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "49ac1f29-8a9b-4aee-ba62-9acf58611a47",
+  "university": "lu",
+  "programme": "sports-technology-and-public-health",
+  "variant": "ce",
+  "alternatives": [
+   "french",
+   "german"
+  ]
+ },
+ {
+  "formula_id": "c2e4e821-7307-42fc-a060-d460c5ee7e1d",
+  "university": "rsu",
+  "programme": "dentistry",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "420abda1-dad6-4e3b-a3fb-14d4cdff8245",
+  "university": "rsu",
+  "programme": "dentistry-lv",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "7480da9a-b020-4e33-a9a6-27c6722484a1",
+  "university": "rsu",
+  "programme": "international-business-and-start-up-entrepreneurship",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "27afdda1-30aa-481c-86e6-41215a8593e0",
+  "university": "rsu",
+  "programme": "international-business-and-sustainable-economy",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "f56410aa-c988-47f3-bb4b-f9931fd86e7e",
+  "university": "rsu",
+  "programme": "international-marketing-and-advertising",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "2c493b7e-ea66-4e05-b6c0-767983b41f3e",
+  "university": "rsu",
+  "programme": "international-relations-european-studies",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "53a160bd-b977-4c44-8e8a-4684c53bb283",
+  "university": "rsu",
+  "programme": "journalism",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "d248a57e-0d1e-4cf1-a7ee-7b1810870c70",
+  "university": "rsu",
+  "programme": "law",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "845e6e36-beef-431e-b17c-ee6816eb4289",
+  "university": "rsu",
+  "programme": "medical-massage-liepaja-branch",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "01fc7b55-377a-4857-8392-1d38cc54948a",
+  "university": "rsu",
+  "programme": "multimedia-communication",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "03817956-af7d-4c68-9434-3f82078ae35d",
+  "university": "rsu",
+  "programme": "physician-assistant-liepaja-branch",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "3c8b5a2d-0a43-4c95-a756-935c18e9de6e",
+  "university": "rsu",
+  "programme": "physiotherapy-0-lv",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "aadfe71d-903f-49cc-97da-68953f344244",
+  "university": "rsu",
+  "programme": "psychology-0",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "d32bb215-0363-47b2-b056-d74a94e36626",
+  "university": "rsu",
+  "programme": "public-relations",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "f25bfaef-a933-4572-9bfb-b780e9903235",
+  "university": "rsu",
+  "programme": "social-work-0",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "3bc3a611-08ac-43d0-8871-4ee9ccf4c961",
+  "university": "rsu",
+  "programme": "sports-coach",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "79ad5e27-5253-4bb1-9894-5c312db7db07",
+  "university": "rsu",
+  "programme": "sports-coach-liepaja-branch",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "1e447438-b29e-46ca-a405-17b07a16f700",
+  "university": "rtu",
+  "programme": "dbt-02c60",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "295de755-0c6e-4392-8460-a0bb2b4adab5",
+  "university": "rtu",
+  "programme": "ibx-02c60",
+  "variant": "ce",
+  "alternatives": [
+   "german",
+   "french",
+   "russian"
+  ]
+ },
+ {
+  "formula_id": "323ecadf-218e-4e4a-9fe1-3f196c76378a",
+  "university": "venta",
+  "programme": "biznesa-vadiba-bakalaurs",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "3bd231e0-0bb4-4b62-a829-36605a3d9756",
+  "university": "venta",
+  "programme": "datorzinatnes-bakalaurs",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "584f0291-d376-4c95-ac33-6aae34910d07",
+  "university": "venta",
+  "programme": "datorzinatnes-bakalaurs-en",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "3029609c-6259-44a2-ae63-390c1b744f63",
+  "university": "venta",
+  "programme": "elektronika-bakalaurs",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "49669f67-d0cd-4efa-8148-05274fa2d46e",
+  "university": "venta",
+  "programme": "jaunuznemumu-vadiba",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "52b328c4-1839-4456-b37d-d3cf7b577e3e",
+  "university": "venta",
+  "programme": "programmesanas-specialists",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "8c5887d2-34c6-4564-9f53-c2520118ab16",
+  "university": "venta",
+  "programme": "vadibzinatne-en-full_time",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "e25a4d9a-2ece-4ea2-bd48-16de64251e8e",
+  "university": "venta",
+  "programme": "vadibzinatne-lv-distance",
+  "variant": "ce",
+  "alternatives": []
+ },
+ {
+  "formula_id": "8831bc22-7146-4a44-85e4-d69e824e6404",
+  "university": "venta",
+  "programme": "valodas-sazina-un-kulturvide",
+  "variant": "ce",
+  "alternatives": []
+ }
+]
