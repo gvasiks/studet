@@ -62,7 +62,15 @@ RSU_2027["dentistry-lv"] = RSU_2027["dentistry"]
 
 # (вуз, дата акта новой редакции, программы -> слагаемые, решение владельца).
 # Пусто — ничего не подтверждено.
-DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = []
+DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [
+    (
+        "rsu",
+        date(2026, 11, 13),
+        RSU_2027,
+        "Gvasiks (решение владельца 2026-11-30 в чате: «Подтверждаю RSU» — таблица раздела RSU "
+        "docs/checks/RULES-2027-28-REVIEW.md, 14 программ)",
+    ),
+]
 
 
 def term_key(term: dict) -> Term:
