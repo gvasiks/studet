@@ -1,3 +1,4 @@
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import { cache } from "react";
 import { supabase } from "@/lib/supabase";
 
@@ -19,7 +20,7 @@ export type LtFieldOutcome = {
 };
 
 /** Самые свежие показатели направления на этой ступени; null — в источнике их нет. */
-export const getLtFieldOutcome = cache(async (degreeLevel: string, fieldCode: string): Promise<LtFieldOutcome | null> => {
+const loadLtFieldOutcome = cache(async (degreeLevel: string, fieldCode: string): Promise<LtFieldOutcome | null> => {
   const { data, error } = await supabase
     .from("lt_field_outcome")
     .select(
@@ -46,3 +47,8 @@ export const getLtFieldOutcome = cache(async (degreeLevel: string, fieldCode: st
     publishedOn: data.published_on,
   };
 });
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getLtFieldOutcome = cache((degreeLevel: string, fieldCode: string) =>
+  remember(`card-lt-field-outcome:${degreeLevel}:${fieldCode}`, CARD_MEMORY_MS, () => loadLtFieldOutcome(degreeLevel, fieldCode)),
+);

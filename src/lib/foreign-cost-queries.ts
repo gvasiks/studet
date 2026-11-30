@@ -1,7 +1,7 @@
 import { cache } from "react";
 import type { Country } from "@/i18n/config";
 import { supabase } from "@/lib/supabase";
-import { remember } from "@/lib/server-memo";
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import {
   COUNTRY_COST_CODES,
   EU_SCOPES,
@@ -79,7 +79,7 @@ export async function getHousingCosts(universityId: string): Promise<HousingCost
   });
 }
 
-export const getProgrammeFees = cache(async (programmeId: string): Promise<ProgrammeFee[]> => {
+const loadProgrammeFees = cache(async (programmeId: string): Promise<ProgrammeFee[]> => {
   const { data, error } = await supabase
     .from("programme_fee")
     .select("kind, applies_to, amount, currency, period, academic_year, source_url, verified_at, eu_scope")
@@ -213,3 +213,8 @@ export async function getCountryDocumentLists(country: Country): Promise<Univers
       );
   });
 }
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getProgrammeFees = cache((programmeId: string) =>
+  remember(`card-programme-fees:${programmeId}`, CARD_MEMORY_MS, () => loadProgrammeFees(programmeId)),
+);

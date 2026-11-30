@@ -1,6 +1,6 @@
 import { cache } from "react";
 import { supabase } from "@/lib/supabase";
-import { remember } from "@/lib/server-memo";
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import { readAllRows, readAllRowsFor } from "@/lib/paging";
 import { latestVuppYear, type VuppStat, type VuppYear } from "@/lib/vupp-stats";
 
@@ -63,7 +63,7 @@ export async function getVuppYears(programmeIds: string[]): Promise<Map<string, 
   return years;
 }
 
-export const getVuppYear = cache(async (programmeId: string): Promise<VuppYear | null> => {
+const loadVuppYear = cache(async (programmeId: string): Promise<VuppYear | null> => {
   const link = (await getLinks()).get(programmeId);
   if (!link) return null;
   const { data, error } = await supabase
@@ -93,3 +93,8 @@ export const getVuppYear = cache(async (programmeId: string): Promise<VuppYear |
   }));
   return latestVuppYear(stats);
 });
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getVuppYear = cache((programmeId: string) =>
+  remember(`card-vupp-year:${programmeId}`, CARD_MEMORY_MS, () => loadVuppYear(programmeId)),
+);

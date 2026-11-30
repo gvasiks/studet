@@ -1,3 +1,4 @@
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import { cache } from "react";
 import { supabase } from "@/lib/supabase";
 
@@ -15,7 +16,7 @@ export type LtProgrammeField = {
   fieldName: string;
 };
 
-export const getLtProgrammeField = cache(async (programmeId: string): Promise<LtProgrammeField | null> => {
+const loadLtProgrammeField = cache(async (programmeId: string): Promise<LtProgrammeField | null> => {
   const { data, error } = await supabase
     .from("lt_programme_field")
     .select("group_name, field_code, field_name")
@@ -26,3 +27,8 @@ export const getLtProgrammeField = cache(async (programmeId: string): Promise<Lt
   if (!data) return null;
   return { groupName: data.group_name, fieldCode: data.field_code, fieldName: data.field_name };
 });
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getLtProgrammeField = cache((programmeId: string) =>
+  remember(`card-lt-programme-field:${programmeId}`, CARD_MEMORY_MS, () => loadLtProgrammeField(programmeId)),
+);

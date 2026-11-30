@@ -1,3 +1,4 @@
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import { cache } from "react";
 import { supabase } from "@/lib/supabase";
 import type { OutcomeRow } from "@/lib/outcomes";
@@ -22,7 +23,7 @@ export type ProgrammeOutcome = {
 // Проверка здесь, в приложении, а не в RLS: сам код направления
 // безобиден и открыт для фильтра в анкете (пункт 16), вредно только
 // показывать под ним доходы.
-export const getProgrammeOutcome = cache(
+const loadProgrammeOutcome = cache(
   async (programmeId: string, universityId: string): Promise<ProgrammeOutcome | null> => {
     // Направление программы и все строки статистики её вуза — одновременно,
     // одним кругом к базе; нужная группа выбирается ниже. Строк у вуза —
@@ -59,4 +60,9 @@ export const getProgrammeOutcome = cache(
       })),
     };
   },
+);
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getProgrammeOutcome = cache((programmeId: string, universityId: string) =>
+  remember(`card-programme-outcome:${programmeId}:${universityId}`, CARD_MEMORY_MS, () => loadProgrammeOutcome(programmeId, universityId)),
 );

@@ -1,3 +1,4 @@
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import { cache } from "react";
 import type { Language } from "@/i18n/config";
 import { listProgrammes } from "@/lib/catalog";
@@ -34,7 +35,7 @@ type UnitRow = {
   } | null;
 };
 
-export const getLtFormula = cache(async (programmeId: string): Promise<LtProgrammeFormula | null> => {
+const loadLtFormula = cache(async (programmeId: string): Promise<LtProgrammeFormula | null> => {
   const { data, error } = await supabase
     .from("lt_admission_unit")
     .select(
@@ -193,3 +194,8 @@ export const getLtMatchData = cache(async (language: Language): Promise<LtMatchD
   );
   return { groups: [...groups.values()], withoutCalculator, ...source };
 });
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getLtFormula = cache((programmeId: string) =>
+  remember(`card-lt-formula:${programmeId}`, CARD_MEMORY_MS, () => loadLtFormula(programmeId)),
+);

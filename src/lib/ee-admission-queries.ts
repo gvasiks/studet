@@ -2,7 +2,7 @@ import { cache } from "react";
 import { supabase } from "@/lib/supabase";
 import { parseFunding, type EeAdmission } from "@/lib/ee-admission";
 import { parseResultsRule, parseRule, parseTextRule, type EeResultsRule, type EeRule, type EeTextRule } from "@/lib/ee-rule";
-import { remember } from "@/lib/server-memo";
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 
 // Последний конкурс эстонской программы (таблица ee_admission). Сроки и
 // ссылку пишет pipeline/src/ee_load_admissions.py из данных государственного
@@ -10,7 +10,7 @@ import { remember } from "@/lib/server-memo";
 // правило конкурса — ee_load_rules.py.
 // Действующий он или прошлый, решает ee-admission.ts по сроку.
 
-export const getEeAdmission = cache(async (programmeId: string): Promise<EeAdmission | null> => {
+const loadEeAdmission = cache(async (programmeId: string): Promise<EeAdmission | null> => {
   const { data, error } = await supabase
     .from("ee_admission")
     .select(
@@ -83,7 +83,7 @@ export type EeNextRule = {
 // PGRST205 / 42P01 — таблицы ещё нет: миграция 20261127130000 не применена.
 const MISSING_TABLE = new Set(["PGRST205", "42P01"]);
 
-export const getEeNextRule = cache(async (programmeId: string): Promise<EeNextRule | null> => {
+const loadEeNextRule = cache(async (programmeId: string): Promise<EeNextRule | null> => {
   const { data, error } = await supabase
     .from("ee_next_rule")
     .select("academic_year, rule, new_curriculum, source_url, source_title, decided_on, extracted_at")
@@ -108,3 +108,13 @@ export const getEeNextRule = cache(async (programmeId: string): Promise<EeNextRu
     extractedAt: data.extracted_at,
   };
 });
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getEeAdmission = cache((programmeId: string) =>
+  remember(`card-ee-admission:${programmeId}`, CARD_MEMORY_MS, () => loadEeAdmission(programmeId)),
+);
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getEeNextRule = cache((programmeId: string) =>
+  remember(`card-ee-next-rule:${programmeId}`, CARD_MEMORY_MS, () => loadEeNextRule(programmeId)),
+);

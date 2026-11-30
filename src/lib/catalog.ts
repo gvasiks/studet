@@ -5,7 +5,7 @@ import { filterProgrammes } from "@/lib/catalog-filter";
 import { fieldCodesForInterests, type InterestKey } from "@/lib/fields";
 import { ltFieldCodesForInterests } from "@/lib/lt-fields";
 import { eeInterestOf } from "@/lib/ee-fields";
-import { remember } from "@/lib/server-memo";
+import { CARD_MEMORY_MS, remember, rememberFound } from "@/lib/server-memo";
 
 export type University = {
   id: string;
@@ -291,7 +291,7 @@ export async function listUniversities(country: Country): Promise<UniversityOpti
   return [...universities];
 }
 
-export const getProgramme = cache(
+const loadProgramme = cache(
   async (
     country: Country,
     universitySlug: string,
@@ -316,4 +316,10 @@ export const getProgramme = cache(
 
     return data as unknown as Programme & { university: University };
   },
+);
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+// Адрес приходит от посетителя — «не найдено» не запоминается (rememberFound).
+export const getProgramme = cache((country: Country, universitySlug: string, programmeSlug: string) =>
+  rememberFound(`card-programme:${country}:${universitySlug}:${programmeSlug}`, CARD_MEMORY_MS, () => loadProgramme(country, universitySlug, programmeSlug)),
 );

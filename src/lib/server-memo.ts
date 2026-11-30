@@ -33,6 +33,8 @@ type Entry = {
 
 const RETRY_AFTER_MS = 30_000;
 
+const MISSING = Symbol("missing");
+
 const entries = new Map<string, Entry>();
 const firstLoads = new Map<string, Promise<unknown>>();
 
@@ -51,6 +53,11 @@ export function remember<T>(
           entries.set(key, { value, staleAt: now() + ttlMs, refreshing: false });
         })
         .catch((error) => {
+          // Записи больше нет (rememberFound) — забыть, а не держать прежнюю.
+          if (error === MISSING) {
+            entries.delete(key);
+            return;
+          }
           console.error(`remember("${key}"): обновить не удалось, остаётся прежнее значение`, error);
           entry.staleAt = now() + RETRY_AFTER_MS;
           entry.refreshing = false;
@@ -80,4 +87,39 @@ export function remember<T>(
 export function forgetEverything(): void {
   entries.clear();
   firstLoads.clear();
+}
+
+/**
+ * Данные карточки программы (решение владельца 2026-11-30): как у каталога,
+ * пять минут. Подтверждённое в Studio появляется на карточке с той же задержкой.
+ */
+export const CARD_MEMORY_MS = 5 * 60 * 1000;
+
+/**
+ * Как remember(), но для поиска по адресу от посетителя: найденное
+ * запоминается, «не найдено» (null) — нет. Иначе перебор случайных адресов
+ * копил бы в памяти записи без конца. Если запись пропала из базы, при
+ * следующем обновлении она забывается и следующий запрос получит null.
+ */
+export async function rememberFound<T>(
+  key: string,
+  ttlMs: number,
+  load: () => Promise<T | null>,
+  now: () => number = Date.now,
+): Promise<T | null> {
+  try {
+    return await remember(
+      key,
+      ttlMs,
+      async () => {
+        const value = await load();
+        if (value === null) throw MISSING;
+        return value;
+      },
+      now,
+    );
+  } catch (error) {
+    if (error === MISSING) return null;
+    throw error;
+  }
 }

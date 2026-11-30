@@ -1,6 +1,6 @@
 import { cache } from "react";
 import { supabase } from "@/lib/supabase";
-import { remember } from "@/lib/server-memo";
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import { httpUrl } from "@/lib/application-channel";
 import { academicYearOf, type AcademicYear, type ExamLevel, type FormulaGate, type FormulaTerm } from "@/lib/formula";
 
@@ -31,7 +31,7 @@ export type FormulaRecord = {
 // Один запрос: слагаемые и пороги приходят вложенными (связь по formula_id),
 // а не вторым кругом к базе — карточка и калькулятор ждут на один круг
 // меньше (замер 2026-10-17: карточка 230 мс, калькулятор 300 мс).
-export const getFormula = cache(async (programmeId: string): Promise<FormulaRecord | null> => {
+const loadFormula = cache(async (programmeId: string): Promise<FormulaRecord | null> => {
   const { data: formula, error } = await supabase
     .from("formula")
     .select(
@@ -128,3 +128,8 @@ const loadLevelCoefficients = cache(async (): Promise<Record<ExamLevel, number>>
   }
   return result;
 });
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getFormula = cache((programmeId: string) =>
+  remember(`card-formula:${programmeId}`, CARD_MEMORY_MS, () => loadFormula(programmeId)),
+);

@@ -1,3 +1,4 @@
+import { CARD_MEMORY_MS, remember } from "@/lib/server-memo";
 import { cache } from "react";
 import { supabase } from "@/lib/supabase";
 import { CHANNEL_TYPES, type ApplicationChannel, type ChannelType } from "@/lib/application-channel";
@@ -6,7 +7,7 @@ import { CHANNEL_TYPES, type ApplicationChannel, type ChannelType } from "@/lib/
 // стоит и здесь, и в политике доступа application_channel_public_read
 // (она и есть настоящая граница: anon-ключ публичный). Запрос узкий — по
 // одному вузу: карточке программы другие не нужны.
-export const getApplicationChannels = cache(async (universityId: string): Promise<ApplicationChannel[]> => {
+const loadApplicationChannels = cache(async (universityId: string): Promise<ApplicationChannel[]> => {
   const { data, error } = await supabase
     .from("application_channel")
     .select("university_id, degree_level, channel_type, url, source_url, verified_at")
@@ -30,3 +31,8 @@ export const getApplicationChannels = cache(async (universityId: string): Promis
       verifiedAt: row.verified_at,
     }));
 });
+
+// Карточка программы: из памяти сервера на CARD_MEMORY_MS (server-memo.ts).
+export const getApplicationChannels = cache((universityId: string) =>
+  remember(`card-application-channels:${universityId}`, CARD_MEMORY_MS, () => loadApplicationChannels(universityId)),
+);

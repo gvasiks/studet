@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { forgetEverything, remember } from "./server-memo";
+import { forgetEverything, remember, rememberFound } from "./server-memo";
 
 const TTL = 5 * 60_000;
 
@@ -96,5 +96,33 @@ describe("память серверного процесса", () => {
   it("сбой первой загрузки уходит вызывающему и не запоминается", async () => {
     await expect(remember("k", TTL, async () => Promise.reject(new Error("нет связи")), now)).rejects.toThrow("нет связи");
     expect(await remember("k", TTL, async () => "value", now)).toBe("value");
+  });
+});
+
+describe("rememberFound", () => {
+  it("найденное запоминается, «не найдено» — нет", async () => {
+    const load = vi.fn(async (): Promise<string | null> => null);
+    expect(await rememberFound("missing", TTL, load, now)).toBeNull();
+    expect(await rememberFound("missing", TTL, load, now)).toBeNull();
+    expect(load).toHaveBeenCalledTimes(2);
+
+    const found = vi.fn(async () => "card");
+    expect(await rememberFound("found", TTL, found, now)).toBe("card");
+    expect(await rememberFound("found", TTL, found, now)).toBe("card");
+    expect(found).toHaveBeenCalledTimes(1);
+  });
+
+  it("пропавшая из базы запись забывается при обновлении", async () => {
+    let value: string | null = "card";
+    const load = vi.fn(async () => value);
+    expect(await rememberFound("k", TTL, load, now)).toBe("card");
+
+    value = null;
+    clock += TTL;
+    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    expect(await rememberFound("k", TTL, load, now)).toBe("card");
+    await settle();
+    expect(await rememberFound("k", TTL, load, now)).toBeNull();
+    expect(error).not.toHaveBeenCalled();
   });
 });
