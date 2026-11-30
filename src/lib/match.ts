@@ -24,6 +24,7 @@ import {
   type FormulaGate,
   type FormulaTerm,
   type ScoreResult,
+  termSubjects,
 } from "./formula";
 
 export type MatchFormula = {
@@ -56,7 +57,8 @@ export type MatchItem = {
   // Только у computed и gate_failed: у missing_* балла нет, чтобы не
   // показывать частичное число, которое читается как настоящее.
   score: ScoreResult | null;
-  missingSubjects: string[];
+  // Группы, из которых не сдано ни одного: [["physics"]], [["english", "german", "french"]]
+  missingSubjects: string[][];
   // Слагаемые, для которых нужен ввод, которого в этой форме нет
   // (вступительное испытание, оценка аттестата): считать такие программы
   // надо в калькуляторе самой программы.
@@ -66,15 +68,21 @@ export type MatchItem = {
 
 export type MatchGroups = Record<MatchStatus, MatchItem[]>;
 
-function requiredSubjects(formula: MatchFormula): string[] {
-  const subjects = new Set<string>();
+// Группы экзаменов, из каждой нужен хотя бы один: CE-слагаемое с заменами
+// (английский или немецкий, или французский) — одна группа из нескольких
+// предметов, порог — группа из одного.
+function requiredGroups(formula: MatchFormula): string[][] {
+  const groups = new Map<string, string[]>();
   for (const term of formula.terms) {
     // необязательное слагаемое ("ja nav CE …, tad 0") не делает экзамен
     // недостающим: без него программа доступна, балл просто без этой части
-    if (term.kind === "ce" && term.subject && !term.optional) subjects.add(term.subject);
+    if (term.kind === "ce" && term.subject && !term.optional) {
+      const group = termSubjects(term);
+      groups.set(group.join("|"), group);
+    }
   }
-  for (const gate of formula.gates) subjects.add(gate.subject);
-  return [...subjects];
+  for (const gate of formula.gates) groups.set(gate.subject, [gate.subject]);
+  return [...groups.values()];
 }
 
 export function matchFormula(
@@ -83,7 +91,7 @@ export function matchFormula(
   levelCoefficients: Record<ExamLevel, number>,
 ): MatchItem {
   const taken = new Set(exams.map((exam) => exam.subject));
-  const missingSubjects = requiredSubjects(formula).filter((subject) => !taken.has(subject));
+  const missingSubjects = requiredGroups(formula).filter((group) => !group.some((subject) => taken.has(subject)));
   // "ce_average" считается по СДАННЫМ экзаменам, поэтому без единого
   // экзамена посчитать нельзя
   const needsAnyExam = formula.terms.some((term) => term.kind === "ce_average") && exams.length === 0;

@@ -175,3 +175,35 @@ describe("otherExamSubjects", () => {
     expect(few.total - full.total).toBeCloseTo(70 - 69);
   });
 });
+
+describe("calculateScore — замена предмета (alternatives)", () => {
+  const LEVELS = { augstakais: 1, optimalais: 0.75, vispaarigais: 0.5 } as const;
+  const terms: FormulaTerm[] = [{ kind: "ce", subject: "english", coefficient: 2, alternatives: ["french", "german"] }];
+
+  it("берётся лучший результат с учётом уровня", () => {
+    // английский 80 % оптимальный = 60, немецкий 70 % высший = 70 -> немецкий
+    const exams: ExamResult[] = [
+      { subject: "english", percent: 80, level: "optimalais" },
+      { subject: "german", percent: 70, level: "augstakais" },
+    ];
+    const result = calculateScore(terms, [], exams, LEVELS);
+    expect(result.total).toBeCloseTo(140);
+    expect(result.lines[0].examSubject).toBe("german");
+  });
+
+  it("при равенстве — сам предмет формулы", () => {
+    const exams: ExamResult[] = [
+      { subject: "german", percent: 60, level: "augstakais" },
+      { subject: "english", percent: 60, level: "augstakais" },
+    ];
+    expect(calculateScore(terms, [], exams, LEVELS).lines[0].examSubject).toBe("english");
+  });
+
+  it("замена не входит в «остальные экзамены» калькулятора", () => {
+    const withAverage: FormulaTerm[] = [...terms, { kind: "ce_average", subject: null, coefficient: 1 }];
+    expect(otherExamSubjects(withAverage, ["english", "german", "french", "russian", "physics"])).toEqual([
+      "russian",
+      "physics",
+    ]);
+  });
+});

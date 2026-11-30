@@ -14,9 +14,10 @@ import {
   type FormulaTerm,
   lineFormula,
   otherExamSubjects,
+  termSubjects,
 } from "@/lib/formula";
 import { interpolate } from "@/lib/outcomes";
-import { subjectLabel, termLabel } from "@/lib/term-labels";
+import { lineLabel, subjectLabel, termLabel } from "@/lib/term-labels";
 import { formatDate } from "@/lib/dates";
 import { useTrackOnce } from "@/components/Analytics";
 import { Providers } from "@/app/[locale]/providers";
@@ -57,7 +58,13 @@ function CalculatorFormForm({
   locale: Locale;
 }) {
   const formulaSubjects = useMemo(
-    () => [...new Set(terms.filter((t) => t.kind === "ce" && t.subject).map((t) => t.subject as string))],
+    // замены (немецкий вместо английского) — отдельными полями сразу после предметов формулы
+    () => [...new Set(terms.filter((t) => t.kind === "ce").flatMap((t) => termSubjects(t)))],
+    [terms],
+  );
+  // Слагаемые с заменами — пояснение под полями: «Aizstājami eksāmeni: …».
+  const interchangeable = useMemo(
+    () => terms.filter((t) => t.kind === "ce" && (t.alternatives?.length ?? 0) > 0).map((t) => termSubjects(t)),
     [terms],
   );
   // Остальные экзамены — только если формула берёт «средний % по всем CE».
@@ -72,9 +79,10 @@ function CalculatorFormForm({
     [terms],
   );
   // Экзамен обязателен, если хотя бы одно его слагаемое не помечено
-  // «ja nav …, tad 0» (optional) — то же правило, что в match.ts.
-  const requiredSubjects = useMemo(
-    () => new Set(terms.filter((t) => t.kind === "ce" && t.subject && !t.optional).map((t) => t.subject as string)),
+  // «ja nav …, tad 0» (optional) — то же правило, что в match.ts. У слагаемого
+  // с заменами обязательна группа: хватит любого одного её предмета.
+  const requiredGroups = useMemo(
+    () => terms.filter((t) => t.kind === "ce" && t.subject && !t.optional).map((t) => termSubjects(t)),
     [terms],
   );
 
@@ -114,9 +122,11 @@ function CalculatorFormForm({
   // экзамена — число, неотличимое от настоящего результата (аудит
   // 2026-10-04, пункт 2).
   const missing = [
-    ...parsedSubjects
-      .filter(({ subject, parsed }) => parsed.state === "empty" && requiredSubjects.has(subject))
-      .map(({ subject }) => subjectLabel(dict, subject)),
+    ...[...new Map(requiredGroups.map((group) => [group.join("|"), group])).values()]
+      .filter((group) =>
+        group.every((subject) => parsedSubjects.find((item) => item.subject === subject)?.parsed.state === "empty"),
+      )
+      .map((group) => group.map((subject) => subjectLabel(dict, subject)).join(" / ")),
     ...parsedExtras
       .filter(({ term, parsed }) => parsed.state === "empty" && !term.optional)
       .map(({ term }) => termLabel(dict, term)),
@@ -191,6 +201,13 @@ function CalculatorFormForm({
     <div className="mt-8">
       <div className="space-y-5">
         {parsedSubjects.slice(0, formulaSubjects.length).map(renderSubject)}
+        {interchangeable.map((group) => (
+          <p key={group.join("|")} className="text-sm text-zinc-600">
+            {interpolate(dict.calculator.alternativesNote, {
+              list: group.map((subject) => subjectLabel(dict, subject)).join(" / "),
+            })}
+          </p>
+        ))}
         {parsedExtras.map(({ term, key, parsed }) => {
           const invalid = parsed.state === "invalid";
           const errorId = `calculator-error-${key}`;
@@ -276,7 +293,7 @@ function CalculatorFormForm({
           <dl className="mt-4 space-y-1 text-sm text-zinc-600">
             {result.lines.map((line, index) => (
               <div key={index} className="flex justify-between">
-                <dt>{termLabel(dict, line.term)}</dt>
+                <dt>{lineLabel(dict, line)}</dt>
                 <dd className="text-right tabular-nums">
                   {line.input === null && line.term.optional ? (
                     // необязательное слагаемое не введено — не «0,00», а пояснение

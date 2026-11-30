@@ -10,7 +10,7 @@ import { lineFormula, type ExamLevel, type ExamResult } from "@/lib/formula";
 import { matchProgrammes, matchRequirements, type MatchItem, type MatchStatus } from "@/lib/match";
 import type { MatchFormula, MatchRequirement, RequirementMatchItem } from "@/lib/match";
 import { interpolate } from "@/lib/outcomes";
-import { subjectLabel, termLabel } from "@/lib/term-labels";
+import { subjectLabel, termLabel, lineLabel } from "@/lib/term-labels";
 import { ArrowRightIcon, CheckIcon, InfoIcon } from "@/components/icons";
 import { formatDate } from "@/lib/dates";
 import { useTrackOnce } from "@/components/Analytics";
@@ -434,7 +434,7 @@ function ResultRow({
         <p className="mt-2 text-sm leading-relaxed text-zinc-700">
           <span className="font-medium">{t.missingPrefix}</span>
           {": "}
-          {item.missingSubjects.map((subject) => subjectLabel(dict, subject)).join(", ")}
+          {item.missingSubjects.map((group) => group.map((subject) => subjectLabel(dict, subject)).join(" / ")).join(", ")}
         </p>
       )}
       {item.status === "missing_extras" && (
@@ -510,7 +510,7 @@ function ResultRow({
           <dl className="mt-3 space-y-1.5 text-sm">
             {item.score.lines.map((line, index) => (
               <div key={index} className="flex justify-between gap-4 border-b border-dashed border-zinc-100 pb-1.5 last:border-0">
-                <dt className="text-zinc-600">{termLabel(dict, line.term)}</dt>
+                <dt className="text-zinc-600">{lineLabel(dict, line)}</dt>
                 <dd className="shrink-0 text-right tabular-nums">
                   {line.input === null && line.term.optional ? (
                     // необязательное слагаемое не введено — не «0,00», а пояснение

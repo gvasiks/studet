@@ -50,14 +50,14 @@ describe("обратный поиск: matchFormula", () => {
     const item = matchFormula(f, MATH_ENGLISH, LEVELS);
     expect(item.status).toBe("missing_exams");
     expect(item.score).toBeNull();
-    expect(item.missingSubjects).toEqual(["physics"]);
+    expect(item.missingSubjects).toEqual([["physics"]]);
   });
 
   it("предмет из порога (formula_gate) тоже обязателен", () => {
     const f = formula({ programmeName: "Law", gates: [{ subject: "history", minPercent: 30 }] });
     const item = matchFormula(f, MATH_ENGLISH, LEVELS);
     expect(item.status).toBe("missing_exams");
-    expect(item.missingSubjects).toEqual(["history"]);
+    expect(item.missingSubjects).toEqual([["history"]]);
   });
 
   it("порог не пройден — балл показывается, но группа отдельная", () => {
@@ -231,5 +231,37 @@ describe("формула без слагаемых", () => {
   it("в список не попадает — балла 0,00 не бывает", () => {
     const groups = matchProgrammes([formula({ programmeName: "Empty", terms: [] })], MATH_ENGLISH, LEVELS);
     expect(Object.values(groups).flat()).toEqual([]);
+  });
+});
+
+describe("обратный поиск: замена английского (formula_term.alternatives)", () => {
+  const withAlternatives = formula({
+    programmeName: "History",
+    terms: [
+      { kind: "ce", subject: "mathematics", coefficient: 0.5 },
+      { kind: "ce", subject: "english", coefficient: 0.3, alternatives: ["french", "german"] },
+    ],
+  });
+  const MATH_GERMAN: ExamResult[] = [
+    { subject: "mathematics", percent: 80, level: "augstakais" },
+    { subject: "german", percent: 60, level: "optimalais" },
+  ];
+
+  it("немецкий вместо английского — балл считается", () => {
+    const item = matchFormula(withAlternatives, MATH_GERMAN, LEVELS);
+    expect(item.status).toBe("computed");
+    expect(item.score?.total).toBeCloseTo(53.5);
+    expect(item.score?.lines[1].examSubject).toBe("german");
+  });
+
+  it("без замены у формулы немецкий не подходит — не хватает группы из одного английского", () => {
+    const item = matchFormula(formula({ programmeName: "Economics" }), MATH_GERMAN, LEVELS);
+    expect(item.status).toBe("missing_exams");
+    expect(item.missingSubjects).toEqual([["english"]]);
+  });
+
+  it("ни одного языка группы — недостаёт вся группа", () => {
+    const item = matchFormula(withAlternatives, [MATH_GERMAN[0]], LEVELS);
+    expect(item.missingSubjects).toEqual([["english", "french", "german"]]);
   });
 });

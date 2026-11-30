@@ -1,7 +1,8 @@
 // Подписи предметов и слагаемых формулы — общие для калькулятора программы и
 // обратного поиска (раньше жили внутри CalculatorForm.tsx).
 import type { Dictionary } from "@/i18n/dictionaries";
-import type { FormulaTerm } from "@/lib/formula";
+import type { FormulaTerm, ScoreLine } from "@/lib/formula";
+import { interpolate } from "@/lib/outcomes";
 
 export function subjectLabel(dict: Dictionary, subject: string): string {
   const known = dict.survey.exams.subjects as Record<string, string>;
@@ -16,4 +17,17 @@ export function termLabel(dict: Dictionary, term: FormulaTerm): string {
   // безымянное (Вентспилс) — просто по виду термина.
   if (term.subject) return known[`${term.kind}_${term.subject}`] ?? term.subject;
   return known[term.kind] ?? term.kind;
+}
+
+// Строка разбора балла: если в CE-слагаемое засчитана замена (немецкий
+// вместо английского), это видно в подписи — «Vācu valoda (aizstāj: Angļu valoda)».
+export function lineLabel(dict: Dictionary, line: ScoreLine): string {
+  const { term, examSubject } = line;
+  if (term.kind === "ce" && term.subject && examSubject && examSubject !== term.subject) {
+    return interpolate(dict.calculator.insteadOf, {
+      subject: subjectLabel(dict, examSubject),
+      original: subjectLabel(dict, term.subject),
+    });
+  }
+  return termLabel(dict, term);
 }

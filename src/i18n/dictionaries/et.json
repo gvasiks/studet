@@ -374,7 +374,9 @@
         "history": "Ajalugu",
         "literature": "Läti kirjandus",
         "socialstudies": "Sotsiaalteadused",
-        "german": "Saksa keel"
+        "german": "Saksa keel",
+        "french": "Prantsuse keel",
+        "russian": "Vene keel"
       }
     },
     "interests": {
@@ -461,6 +463,8 @@
     "levelPlaceholder": "Tase…",
     "levelMissing": "Tuleb valida tase — ilma selleta eksamit ei arvestata.",
     "optionalSkipped": "sisestamata — pole kohustuslik",
+    "insteadOf": "{subject} (asendab: {original})",
+    "alternativesNote": "Asendatavad eksamid: {list} — arvesse läheb parim tulemus.",
     "levelCoefficientsSource": "Tasemekoefitsiendid (kõrgem 1,00, optimaalne 0,75, üldine 0,50) on kehtestatud Läti Ministrite Kabineti määruse nr 846 punktidega 10 ja 20.",
     "levelCoefficientsUnverified": "Allikat ei ole veel inimene kontrollinud.",
     "levelCoefficientsLink": "Määruse tekst",

@@ -26,7 +26,17 @@ export type FormulaTerm = {
   // доступной. calculateScore считает так же (нет данных — 0); флаг нужен
   // тем, кто решает, чего "не хватает" (обратный поиск).
   optional?: boolean;
+  // Чем правила разрешают заменить subject (formula_term.alternatives):
+  // ЛУ — «CE angļu valodā vai CE franču valodā, vai CE vācu valodā». Если
+  // сдано несколько подходящих, в балл идёт лучший результат с учётом
+  // коэффициента уровня. Пусто или нет — замены нет.
+  alternatives?: string[];
 };
+
+/** Предметы, которыми можно закрыть CE-слагаемое: сам subject и его замены. */
+export function termSubjects(term: Pick<FormulaTerm, "subject" | "alternatives">): string[] {
+  return term.subject ? [term.subject, ...(term.alternatives ?? [])] : [];
+}
 
 // Ключ для extras — один формула может нести несколько отдельных
 // certificate/entrance_exam слагаемых (RTU Rīgas Biznesa skola: тест
@@ -55,6 +65,9 @@ export type ScoreLine = {
   // нет данных).
   percent: number | null;
   levelCoefficient: number | null;
+  // Какой экзамен засчитан в CE-слагаемое — subject или его замена
+  // («Vācu valoda (angļu vietā)»). null — не CE или экзамена нет.
+  examSubject?: string | null;
 };
 
 export type ScoreResult = {
@@ -69,7 +82,7 @@ export type ScoreResult = {
  * с /match, который берёт все введённые экзамены (ревью 2026-11-29). */
 export function otherExamSubjects(terms: FormulaTerm[], allSubjects: readonly string[]): string[] {
   if (!terms.some((term) => term.kind === "ce_average")) return [];
-  const named = new Set(terms.flatMap((term) => (term.kind === "ce" && term.subject ? [term.subject] : [])));
+  const named = new Set(terms.flatMap((term) => (term.kind === "ce" ? termSubjects(term) : [])));
   return allSubjects.filter((subject) => !named.has(subject));
 }
 
@@ -84,11 +97,24 @@ export function calculateScore(
 
   const lines: ScoreLine[] = terms.map((term) => {
     if (term.kind === "ce") {
-      const result = term.subject ? bySubject.get(term.subject) : undefined;
-      if (!result) return { term, input: null, points: 0, percent: null, levelCoefficient: null };
-      const levelCoefficient = levelCoefficients[result.level];
-      const input = result.percent * levelCoefficient;
-      return { term, input, points: input * term.coefficient, percent: result.percent, levelCoefficient };
+      // Лучший из сданных подходящих экзаменов; при равенстве — первый
+      // (сам subject раньше замен).
+      let best: { result: ExamResult; input: number } | null = null;
+      for (const subject of termSubjects(term)) {
+        const result = bySubject.get(subject);
+        if (!result) continue;
+        const input = result.percent * levelCoefficients[result.level];
+        if (!best || input > best.input) best = { result, input };
+      }
+      if (!best) return { term, input: null, points: 0, percent: null, levelCoefficient: null, examSubject: null };
+      return {
+        term,
+        input: best.input,
+        points: best.input * term.coefficient,
+        percent: best.result.percent,
+        levelCoefficient: levelCoefficients[best.result.level],
+        examSubject: best.result.subject,
+      };
     }
 
     if (term.kind === "ce_average") {

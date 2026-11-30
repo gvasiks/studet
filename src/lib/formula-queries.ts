@@ -35,7 +35,7 @@ const loadFormula = cache(async (programmeId: string): Promise<FormulaRecord | n
   const { data: formula, error } = await supabase
     .from("formula")
     .select(
-      "id, variant, source_url, source_doc, verified_at, formula_term(kind, subject, coefficient, optional), formula_gate(subject, min_percent)",
+      "id, variant, source_url, source_doc, verified_at, formula_term(kind, subject, coefficient, optional, alternatives), formula_gate(subject, min_percent)",
     )
     .eq("programme_id", programmeId)
     .is("valid_to", null)
@@ -60,6 +60,7 @@ const loadFormula = cache(async (programmeId: string): Promise<FormulaRecord | n
       subject: term.subject,
       coefficient: Number(term.coefficient),
       optional: term.optional,
+      alternatives: term.alternatives ?? [],
     })),
     gates: (gates ?? []).map((gate) => ({
       subject: gate.subject,

@@ -90,7 +90,7 @@ const loadMatchData = cache(async (language: Language, country: Country): Promis
     readAllRowsFor(ids, (part, from, to) =>
       supabase
         .from("formula_term")
-        .select("formula_id, kind, subject, coefficient, optional")
+        .select("formula_id, kind, subject, coefficient, optional, alternatives")
         .in("formula_id", part)
         .order("id")
         .range(from, to),
@@ -116,6 +116,7 @@ const loadMatchData = cache(async (language: Language, country: Country): Promis
       subject: term.subject,
       coefficient: Number(term.coefficient),
       optional: term.optional,
+      alternatives: term.alternatives ?? [],
     });
     termsByFormula.set(term.formula_id, list);
   }

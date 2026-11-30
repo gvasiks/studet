@@ -374,7 +374,9 @@
         "history": "Istorija",
         "literature": "Latvių literatūra",
         "socialstudies": "Socialiniai mokslai",
-        "german": "Vokiečių kalba"
+        "german": "Vokiečių kalba",
+        "french": "Prancūzų kalba",
+        "russian": "Rusų kalba"
       }
     },
     "interests": {
@@ -461,6 +463,8 @@
     "levelPlaceholder": "Lygis…",
     "levelMissing": "Pasirinkite lygį — be jo egzaminas neįskaičiuojamas.",
     "optionalSkipped": "neįvesta — neprivaloma",
+    "insteadOf": "{subject} (vietoj: {original})",
+    "alternativesNote": "Pakeičiami egzaminai: {list} — skaičiuojamas geriausias rezultatas.",
     "levelCoefficientsSource": "Lygio koeficientus (aukštesnysis 1,00, optimalusis 0,75, bendrasis 0,50) nustato Latvijos Ministrų kabineto taisyklės Nr. 846, 10 ir 20 punktai.",
     "levelCoefficientsUnverified": "Šaltinio dar nepatikrino žmogus.",
     "levelCoefficientsLink": "Taisyklių tekstas",
