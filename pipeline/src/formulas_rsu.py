@@ -34,7 +34,7 @@ from pathlib import Path
 
 import pypdf
 
-from formula_drafts import Draft, DocumentMeta, ParsedTerm, write_drafts
+from formula_drafts import FOREIGN_LANGUAGE_ALTERNATIVES, Draft, DocumentMeta, ParsedTerm, write_drafts
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 COPY_PATH = "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2026-27-rev1.pdf"
@@ -197,15 +197,15 @@ def load_text(pdf_path: Path = PDF_PATH) -> str:
     return "\n".join((page.extract_text() or "") for page in reader.pages)
 
 
-def _classify(percent: float, description: str) -> tuple[str, str | None, float] | str:
-    """(kind, subject, coefficient) или строка с причиной, почему слагаемое не берётся."""
+def _classify(percent: float, description: str) -> tuple[str, str | None, float, list[str]] | str:
+    """(kind, subject, coefficient, замены) или строка с причиной, почему слагаемое не берётся."""
     text = re.sub(r"\s+", " ", description).strip(" ,.;").lower()
     # PDF местами рвёт слова: "tes- tēšanas", "vērtēj ums"
     text = re.sub(r"-\s+", "", text)
     text = text.replace("vērtēj ums", "vērtējums")
 
     if text.startswith("iestājpārbaudījums osppp") or text == "osppp":
-        return ("entrance_exam", "osppp", round(percent / OSPPP_RAW_MAX, 6))
+        return ("entrance_exam", "osppp", round(percent / OSPPP_RAW_MAX, 6), [])
 
     text = re.sub(r"^(?:ce )?(?:veido |ietekmē )?", "", text)
     text = re.sub(r"^ce ", "", text)
@@ -217,14 +217,14 @@ def _classify(percent: float, description: str) -> tuple[str, str | None, float]
     subject_phrase = match.group(1).strip()
     if match.group(2):  # язык: "svešvalodā vai ... svešvalodā"
         if subject_phrase == "svešvalodā":
-            return ("ce", "english", percent / 100)
+            return ("ce", "english", percent / 100, list(FOREIGN_LANGUAGE_ALTERNATIVES))
         if subject_phrase == "angļu valodā":
-            return ("ce", "english", percent / 100)
+            return ("ce", "english", percent / 100, [])
         return f"неизвестный язык: «{subject_phrase}»"
     if " vai " in subject_phrase:
         return f"альтернатива (как считать, если сданы несколько, документ не говорит): «{subject_phrase}»"
     if subject_phrase in CE_SUBJECTS:
-        return ("ce", CE_SUBJECTS[subject_phrase], percent / 100)
+        return ("ce", CE_SUBJECTS[subject_phrase], percent / 100, [])
     return f"не выражается моделью: «{subject_phrase[:80]}»"
 
 
@@ -261,8 +261,8 @@ def parse_criteria(criteria: str) -> ParsedFormula:
             if isinstance(classified, str):
                 result.problems.append(classified)
             else:
-                kind, subject, coefficient = classified
-                result.terms.append(ParsedTerm(kind, subject, coefficient))
+                kind, subject, coefficient, alternatives = classified
+                result.terms.append(ParsedTerm(kind, subject, coefficient, alternatives=alternatives))
     if abs(total - 100) > 0.01:
         result.problems.append(f"сумма процентов {total:g}, а должна быть 100 (п. 25)")
     return result
@@ -327,7 +327,10 @@ def seed(items: list[ParsedAppendix], apply: bool, edition: Edition = EDITIONS[2
             fetched_on=edition.fetched_on,
         )
     meta = DocumentMeta("rsu", edition.source_url, edition.source_doc, edition.valid_from, protocol)
-    write_drafts(meta, drafts, apply)
+    # Формулы прошлого года не закрываются: черновики сайт не видит, и до
+    # подтверждения новых калькулятор считает по прошлогодним (подпись под
+    # баллом называет год правил). Закрываются при подтверждении.
+    write_drafts(meta, drafts, apply, supersede_older=False)
 
 
 def selftest() -> None:
@@ -343,6 +346,20 @@ def selftest() -> None:
         "• 45% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas tes- tēšanas institūcijas "
         "pārbaudījuma vērtējums svešvalodā."
     ) == [("ce", "mathematics", 0.1), ("ce", "latvian", 0.45), ("ce", "english", 0.45)]
+
+    # «svešvalodā» — любой иностранный: замены английского; «angļu valodā» — без замен
+    foreign = parse_criteria(
+        "• 50% no kopējā vērtējuma veido CE vērtējums matemātikā, "
+        "• 50% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas testēšanas institūcijas "
+        "pārbaudījuma vērtējums svešvalodā."
+    )
+    assert foreign.terms[1].alternatives == ["german", "french", "russian"], foreign.terms
+    english = parse_criteria(
+        "• 50% no kopējā vērtējuma veido CE vērtējums matemātikā, "
+        "• 50% no kopējā vērtējuma veido CE vērtējums angļu valodā vai starptautiskas testēšanas institūcijas "
+        "pārbaudījuma vērtējums angļu valodā."
+    )
+    assert english.terms[1].alternatives == [], english.terms
 
     # OSPPP: 10-балльная шкала, 50% -> коэффициент 5
     osppp = terms(
@@ -374,8 +391,8 @@ if __name__ == "__main__":
         selftest()
     else:
         # --year 2027 — правила 2027/28; без флага — 2026/27, как раньше.
-        # --apply закрывает формулы прошлого года (valid_to) — до подтверждения
-        # новых у программ RSU на сайте формулы не будет.
+        # --apply пишет черновики; формулы прошлого года остаются действующими
+        # до подтверждения новых (seed(), supersede_older=False).
         year = int(sys.argv[sys.argv.index("--year") + 1]) if "--year" in sys.argv else 2026
         edition = EDITIONS[year]
         parsed = parse_document(load_text(REPO_ROOT / edition.copy_path), edition)

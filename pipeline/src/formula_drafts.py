@@ -9,7 +9,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, timedelta
 
 
@@ -23,12 +23,19 @@ from datetime import date, timedelta
 # ['english']. В формулах язык — по-прежнему слот 'english': там это вес.
 FOREIGN_LANGUAGE_CHOICE: list[str] = ["english", "german"]
 
+# Чем можно заменить английский в слагаемом формулы, когда документ говорит
+# «svešvalodā» — любой иностранный язык, по которому в Латвии сдают CE
+# (решение владельца 2026-11-30, docs/checks/FOREIGN-LANGUAGE-SLOT-REVIEW.md).
+FOREIGN_LANGUAGE_ALTERNATIVES: list[str] = ["german", "french", "russian"]
+
 @dataclass
 class ParsedTerm:
     kind: str
     subject: str | None
     coefficient: float
     optional: bool = False
+    # formula_term.alternatives: чем правила разрешают заменить subject
+    alternatives: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -111,6 +118,7 @@ def write_drafts(meta: DocumentMeta, drafts: list[Draft], apply: bool, supersede
                         "subject": t.subject,
                         "coefficient": t.coefficient,
                         "optional": t.optional,
+                        "alternatives": t.alternatives,
                     }
                     for t in draft.terms
                 ]
