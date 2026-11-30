@@ -6,7 +6,7 @@
     "description": "Estijos aukštojo mokslo programų katalogas vienoje vietoje — iš valstybinio švietimo portalo."
   },
   "coverage": {
-    "notice": "Kol kas čia yra tik Estijos aukštojo mokslo programų katalogas. Konkursinio balo skaičiavimo, terminų ir informacijos užsienio stojantiesiems dar nėra."
+    "notice": "Čia yra Estijos aukštojo mokslo programų katalogas su paraiškų terminais ir priėmimo sąlygomis iš valstybinio švietimo portalo ir SAIS. Užsienio stojantiesiems yra aprašas apie leidimą gyventi ir dokumentų sąrašai. Dar nėra: konkursinio balo skaičiavimo atskiroms programoms („Reikalavimų patikra“ apima tik TalTech programas su valstybinių egzaminų slenksčiais) ir metų išlaidų."
   },
   "catalog": {
     "degreeLevel": {

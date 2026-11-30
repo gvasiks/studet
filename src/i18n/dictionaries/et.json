@@ -13,7 +13,7 @@
     "rightsText": "Mida seadus kandidaadile tagab: tähtajad, leping, tulemused ja otsuse vaidlustamine."
   },
   "coverage": {
-    "notice": "Praegu on siin ainult Eesti kõrghariduse õppekavade kataloog. Konkursipunktide arvutust, tähtaegu ja teavet välismaalt kandideerijatele veel ei ole.",
+    "notice": "Siin on Eesti kõrghariduse õppekavade kataloog koos vastuvõtu tähtaegade ja tingimustega riiklikust haridusportaalist ja SAIS-ist. Välismaalt kandideerijatele on juhend elamisloa kohta ja dokumentide loendid. Veel ei ole: konkursipunktide arvutust üksikute õppekavade jaoks („Tingimuste kontroll“ hõlmab ainult TalTechi riigieksamite lävenditega õppekavu) ja õppeaasta kulusid.",
     "label": "Saidi ulatusest"
   },
   "catalog": {

@@ -6,7 +6,7 @@
     "description": "A catalogue of Estonian higher-education programmes in one place, taken from the state education portal."
   },
   "coverage": {
-    "notice": "This currently covers only the catalogue of Estonian higher-education programmes. Score calculation, deadlines and information for international applicants aren't built yet."
+    "notice": "This covers the catalogue of Estonian higher-education programmes, with application deadlines and admission conditions from the state education portal and SAIS. For international applicants there is a residence permit guide and document checklists. Not built yet: score calculation for individual programmes (the “Requirements check” covers only TalTech programmes with state exam thresholds) and the cost of a year."
   },
   "catalog": {
     "degreeLevel": {
