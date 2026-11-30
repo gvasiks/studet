@@ -60,6 +60,21 @@ RSU_2027 = {
 }
 RSU_2027["dentistry-lv"] = RSU_2027["dentistry"]
 
+# Medicīna и Farmācija (прил. 8 и 5): «CE ķīmijā vai bioloģijā» — химия с заменой
+# биологией, лучший результат (решение владельца 2026-11-30 «Да, лучший»).
+# Таблица — тот же документ, раздел «Medicīna, Farmācija». Ждёт подтверждения.
+RSU_2027_SCIENCE = {
+    "medicine": {
+        ("ce", "chemistry", 0.8, ("biology",)), ("ce", "mathematics", 0.05, ()),
+        ("ce", "latvian", 0.1, ()), ("ce", "english", 0.05, FL),
+    },
+    "pharmacy-lv-0": {
+        ("ce", "chemistry", 0.85, ("biology",)), ("ce", "mathematics", 0.05, ()),
+        ("ce", "latvian", 0.05, ()), ("ce", "english", 0.05, FL),
+    },
+}
+RSU_2027_SCIENCE["medicine-lv"] = RSU_2027_SCIENCE["medicine"]
+
 # (вуз, дата акта новой редакции, программы -> слагаемые, решение владельца).
 # Пусто — ничего не подтверждено.
 DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [

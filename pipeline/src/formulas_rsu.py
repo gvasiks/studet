@@ -13,8 +13,9 @@ vērtējuma veido CE vērtējums <предмет>". Итог — 100 балло�
 
 Как и в formulas_lu.py, ничего не додумываем: что модель не выражает, идёт в
 отчёт с причиной и в базу не попадает.
-- "CE ķīmijā vai bioloģijā", "gala atzīme bioloģijā vai dabaszinībās" —
-  альтернативы, как считать при нескольких, документ не говорит;
+- "CE ķīmijā vai bioloģijā" — химия с заменой биологией, засчитывается лучший
+  результат (решение владельца 2026-11-30);
+- "gala atzīme bioloģijā vai dabaszinībās" — школьная оценка, шкала вне модели;
 - "iestājpārbaudījums fiziskajā sagatavotībā", "Sports" — шкала вне
   документа (таблица Nr. 29 / "перенос в 100 баллов").
 - OSPPP (objektīvi strukturētais profesionālās piemērotības pārbaudījums):
@@ -222,6 +223,12 @@ def _classify(percent: float, description: str) -> tuple[str, str | None, float,
             return ("ce", "english", percent / 100, [])
         return f"неизвестный язык: «{subject_phrase}»"
     if " vai " in subject_phrase:
+        # «CE ķīmijā vai bioloģijā» (Medicīna, Farmācija): первый предмет — слагаемое,
+        # остальные — замены, засчитывается лучший (решение владельца 2026-11-30
+        # «Да, лучший»). Только когда все предметы — CE; «gala atzīme …» не берётся.
+        options = subject_phrase.split(" vai ")
+        if all(option in CE_SUBJECTS for option in options):
+            return ("ce", CE_SUBJECTS[options[0]], percent / 100, [CE_SUBJECTS[o] for o in options[1:]])
         return f"альтернатива (как считать, если сданы несколько, документ не говорит): «{subject_phrase}»"
     if subject_phrase in CE_SUBJECTS:
         return ("ce", CE_SUBJECTS[subject_phrase], percent / 100, [])
@@ -372,13 +379,24 @@ def selftest() -> None:
     )
     assert osppp[0] == ("entrance_exam", "osppp", 5.0), osppp
 
-    # альтернатива не берётся молча
+    # «CE ķīmijā vai bioloģijā»: химия, замена — биология (лучший результат)
+    either = parse_criteria(
+        "Studiju programmas Z reflektantus imatrikulē saskaņā ar kopvērtējumu, kurā: "
+        "• 80% no kopējā vērtējuma veido CE ķīmijā vai bioloģijā; "
+        "• 20% no kopējā vērtējuma veido CE vērtējums matemātikā."
+    )
+    assert either.ok, either.problems
+    assert (either.terms[0].subject, either.terms[0].coefficient, either.terms[0].alternatives) == (
+        "chemistry", 0.8, ["biology"]
+    ), either.terms
+
+    # школьная оценка как альтернатива не берётся молча
     alt = parse_criteria(
         "Studiju programmas Z reflektantus imatrikulē saskaņā ar kopvērtējumu, kurā: "
-        "• 85% no kopējā vērtējuma veido CE vērtējums ķīmijā vai bioloģijā, "
+        "• 85% no kopējā vērtējuma veido gala atzīme bioloģijā vai dabaszinībās, "
         "• 15% no kopējā vērtējuma veido CE vērtējums matemātikā."
     )
-    assert not alt.ok and "альтернатива" in alt.problems[0]
+    assert not alt.ok, alt.terms
 
     # сумма не 100
     assert not parse_criteria("• 10% no kopējā vērtējuma veido CE vērtējums matemātikā.").ok
