@@ -73,6 +73,24 @@ DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [
 ]
 
 
+# Формулы прошлого года, у которых в новой редакции нет пары: закрываются
+# (valid_to = день до новой редакции), чтобы сайт не считал по отменённым
+# правилам. (вуз, дата акта новой редакции, программы, решение владельца).
+CLOSE_WITHOUT_PAIR: list[tuple[str, date, tuple[str, ...], str]] = [
+    (
+        "rsu",
+        date(2026, 11, 13),
+        (
+            "medical-massage-liepaja-branch",
+            "physician-assistant-liepaja-branch",
+            "sports-coach",
+            "sports-coach-liepaja-branch",
+        ),
+        "решение владельца 2026-11-30 в чате: «Да, закрыть» — вопрос 2 docs/checks/RULES-2027-28-REVIEW.md",
+    ),
+]
+
+
 def term_key(term: dict) -> Term:
     return (
         term["kind"],
@@ -110,7 +128,7 @@ def main(apply: bool) -> None:
     from db import get_service_client
 
     load_dotenv()
-    if not DECISIONS:
+    if not DECISIONS and not CLOSE_WITHOUT_PAIR:
         print("Решений нет — подтверждать нечего.")
         return
     client = get_service_client()
@@ -151,6 +169,29 @@ def main(apply: bool) -> None:
                     execute(client.table("formula").update({"valid_to": closes_on}).eq("id", formula["id"]))
             done += 1
         print(f"{university}: {'подтверждено' if apply else 'к подтверждению'} {done} из {len(programmes)}")
+    for university, valid_from, slugs, _decision in CLOSE_WITHOUT_PAIR:
+        university_id = execute(client.table("university").select("id").eq("slug", university)).data[0]["id"]
+        closes_on = (valid_from - timedelta(days=1)).isoformat()
+        for slug in slugs:
+            programme = execute(
+                client.table("programme").select("id").eq("university_id", university_id).eq("slug", slug)
+            ).data
+            if not programme:
+                print(f"{university} {slug}: программы нет в каталоге — пропуск")
+                continue
+            formulas = execute(
+                client.table("formula")
+                .select("id, valid_from")
+                .eq("programme_id", programme[0]["id"])
+                .is_("valid_to", "null")
+            ).data
+            if any(f["valid_from"] >= valid_from.isoformat() for f in formulas):
+                print(f"{university} {slug}: есть формула новой редакции — не закрываю")
+                continue
+            print(f"{university} {slug}: закрыть без пары: {len(formulas)}")
+            if apply:
+                for formula in formulas:
+                    execute(client.table("formula").update({"valid_to": closes_on}).eq("id", formula["id"]))
     if not apply:
         print("Без --apply ничего не изменено.")
 
