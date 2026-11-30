@@ -23,7 +23,11 @@ from pathlib import Path
 DRAFT = Path(__file__).resolve().parents[2] / "docs" / "checks" / "foreign-language-slot-2026-27.json"
 
 # Вуз -> решение владельца в чате. Пусто — ничего не пишется.
-CONFIRMED: dict[str, str] = {}
+CONFIRMED: dict[str, str] = {
+    university: "Gvasiks (решение владельца 2026-11-30 в чате: «Запустил, подтверждаю все» — все четыре пачки "
+    "docs/checks/FOREIGN-LANGUAGE-SLOT-REVIEW.md и правило «засчитывается лучший результат»)"
+    for university in ("lu", "rsu", "venta", "rtu")
+}
 
 KNOWN = {"german", "french", "russian"}
 
