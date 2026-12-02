@@ -122,6 +122,17 @@
       "verified_at": "2026-11-22T09:55:29.580984+00:00"
     },
     {
+      "closes_on": "2027-07-22",
+      "degree_level": null,
+      "label": "Pieteikšanās 2027",
+      "language_of_instruction": null,
+      "note": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028.: pieteikšanās studijām no 2027. gada 6. jūlija līdz 22. jūlijam (3.1. p.); konkurss – 2027. gada 23. jūlijā (4.15. p.).",
+      "opens_on": "2027-07-06",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
+      "university_slug": "psmk",
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
+    },
+    {
       "closes_on": "2027-07-16",
       "degree_level": null,
       "label": "1. kārta 2027",
@@ -4071,9 +4082,35 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "dental-hygiene",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Zobu higiēnists \n 2. Studiju programmas līme-\nnis, cikls \n Īsā cikla profesionālās augstākās izglītības studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \n– / Zobu higiēnists \n 4. Studiju ilgums 2 gadi (4 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elektro-\nniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflektan-\ntam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no 1997./1998. mā-\ncību gada līdz tekošajam uzņemšanas periodam, sekmju izrakstā obligāto un \nizvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk 8. punktā; \n6. dokuments par otro vai trešo profesionālās kvalifikācijas izglītību un tā pieli-\nkums “Sekmju izraksts”; \n7. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n8. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiādēs \n(saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n9. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, tad \njāpievieno arī dokuments, kas apliecina personas datu maiņu; \n10. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārvalstīs \n(izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pieteiku-\nmam pievieno Akadēmiskās informācijas centra izzi ņu par to, kādam Latvijā \npiešķirtam izglītības dokumentam vai akadēmiskajam grādam atbilst ārvalstīs \niegūtais izglītības dokuments vai grāds. Šādu izziņu nepievieno, ja saskaņā ar \nUniversitātes tīmekļvietnē pieejamo informāciju noteiktā ārvalstī iegūto izglī-\ntības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības Vidējā speciālā izglītība (zobārsta asistents, zobārstniecības māsa, māsa, zobu tehni-\nķis, ārsta palīgs (feldšeris)) \n 8. Uzņemšanai nepieciešamie \ncentralizēto eksāmenu ser-\ntifikāti, starptautiskas tes-\ntēšanas institūcijas pārbau-\ndījumu dokumenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbaudī-\njuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n• Iestājpārbaudījums - OSPPP (objektīvi strukturizētais profesionālās piemēro-\ntības pārbaudījums). \n• Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kritē-\nriji \nStudiju programmas Zobu higiēnists reflektantus imatrikulē saskaņā ar uzņemšanas re-\nzultātu kopvērtējumu, kuru veido 100% OSPPP no kopējā vērtējuma. \nVienādu vērtējumu gadījumā priekšroku dod personām, kurām ir augstāks vērtējums \nCE latviešu valodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1. -\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 punkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: \nDabaszinātnes, Medicīna un veselības zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijas: Da-\nbaszinātnes; \n• Medicīna un veselības zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā \n16",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 10.0,
+          "kind": "entrance_exam",
+          "optional": false,
+          "subject": "osppp"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4121,9 +4158,59 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "dentistry",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Zobārstniecība \n 2. Studiju programmas lī-\nmenis, cikls \nOtrā cikla augstākās izglītības programma (pēc vidējās izglītības ieguves) \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \n- / Zobārsta grāds \n 4. Studiju ilgums 5 gadi (10 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sis-\ntēmā https://uz-\nnemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju iz-\nrakstā obligāto un izvēlēto pamatpriekšmetu vē rtējums ir vismaz 4 balles \n10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpi-\nādēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārval-\nstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), \npieteikumam pievieno Akadēmiskās informācijas centra izziņu par to, kā-\ndam Latvijā piešķirtam izglītības dokumentam vai akadēmiskajam grādam \natbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepie-\nvieno, ja saskaņā ar Universitātes tīmekļvietnē pieejamo informāciju no-\nteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts ķīmijā \n• CE sertifikāts bioloģijā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \nVēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Zobārstniecība reflektantus imatrikulē saskaņā ar uzņemšanas \nrezultātu kopvērtējumu, kurā veido: \n• 40% no kopējā vērtējuma veido CE vērtējums bioloģijā; \n• 40% no kopējā vērtējuma veido CE vērtējums ķīmijā; \n• 5% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 10% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 5% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas \ntestēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nUzņemšanas rezultāta kopvērtējums nevar būt zemāks par 50 punktiem. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \n57 \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1. -\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sekci-\njās: Dabaszinātnes, Medicīna un veselības zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: Da-\nbaszinātnes, Medicīna un veselības zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n58",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "biology"
+        },
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "chemistry"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4171,9 +4258,59 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "dentistry-lv",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Zobārstniecība \n 2. Studiju programmas lī-\nmenis, cikls \nOtrā cikla augstākās izglītības programma (pēc vidējās izglītības ieguves) \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \n- / Zobārsta grāds \n 4. Studiju ilgums 5 gadi (10 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sis-\ntēmā https://uz-\nnemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju iz-\nrakstā obligāto un izvēlēto pamatpriekšmetu vē rtējums ir vismaz 4 balles \n10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpi-\nādēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārval-\nstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), \npieteikumam pievieno Akadēmiskās informācijas centra izziņu par to, kā-\ndam Latvijā piešķirtam izglītības dokumentam vai akadēmiskajam grādam \natbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepie-\nvieno, ja saskaņā ar Universitātes tīmekļvietnē pieejamo informāciju no-\nteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts ķīmijā \n• CE sertifikāts bioloģijā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \nVēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Zobārstniecība reflektantus imatrikulē saskaņā ar uzņemšanas \nrezultātu kopvērtējumu, kurā veido: \n• 40% no kopējā vērtējuma veido CE vērtējums bioloģijā; \n• 40% no kopējā vērtējuma veido CE vērtējums ķīmijā; \n• 5% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 10% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 5% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas \ntestēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nUzņemšanas rezultāta kopvērtējums nevar būt zemāks par 50 punktiem. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \n57 \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1. -\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sekci-\njās: Dabaszinātnes, Medicīna un veselības zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: Da-\nbaszinātnes, Medicīna un veselības zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n58",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "biology"
+        },
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "chemistry"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4209,9 +4346,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "international-business-and-start-up-entrepreneurship",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Starptautiskais bizness un jaunuzņēmumu darbība \n(studiju valoda - angļu) \n 2. Studiju programmas līme-\nnis, cikls \n Pirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds starptautiskajā biznesā un jaunuzņēmumu darbībā / - \n 4. Studiju ilgums 3 gadi (6 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā RSU \nUzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nĀrvalstu reflektantiem: \nReflektanta elektroniskā \npieteikuma izdruka no \nhttps://admis-\nsion.rsu.lv/en/login \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elektro-\nniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflektan-\ntam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no 1997./1998. mā-\ncību gada līdz tekošajam uzņemšanas periodam, sekmju izrakstā obligāto un \nizvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk 8. punktā; \n6. piesakoties klātienē jāuzrāda apliecinājums par pieteikuma reģistrēšanas pa-\nkalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām sk olēnu mācību priekšmetu olimpiādēs \n(saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, tad \njāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izg lītības dokumentu vai akadēmisko grādu ir ieguvis ārvalstīs \n(izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pieteiku-\nmam pievieno Akadēmiskās informācijas centra izziņu par to, kādam Latvijā \npiešķirtam izglītības dokumentam vai akadēmiskaj am grādam atbilst ārvalstīs \niegūtais izglītības dokuments vai grāds. Šādu izziņu nepievieno, ja saskaņā ar \nUniversitātes tīmekļvietnē pieejamo informāciju noteiktā ārvalstī iegūto izglī-\ntības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepieciešamie \ncentralizēto eksāmenu ser-\ntifikāti, starptautiskas testē-\nšanas institūcijas pārbaudī-\njumu dokumenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts angļu valodā vai starptautiskas testēšanas institūcijas pārbaudī-\njuma dokuments, kas apliecina angļu valodas apguvi B2 līmenī. \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu ol impiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Starptautiskais bizness un jaunuzņēmumu darbība reflektan-\ntus imatrikulē saskaņā ar uzņemšanas rezultātu kopvērtējumu, kurā: \n• 30% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 30% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 40% no kopējā vērtējuma veido CE vērtējums angļu valodā vai starptautiskas \ntestēšanas institūcijas pārbaudījuma vērtējums angļu valodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1.-\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 punkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sek-\ncijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sekcijā – \n2 punkti. \n44",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4247,9 +4422,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "international-business-and-sustainable-economy",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Starptautiskais bizness un ilgtspējīga ekonomika \n 2. Studiju programmas līme-\nnis, cikls \nPirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds starptautiskajā biznesā un ilgtspējīgā ekonomikā / - \n 4. Studiju ilgums 3 gadi (6 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju iz-\nrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles \n10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiā-\ndēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cit s personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārval-\nstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pie-\nteikumam pievieno Akadēmiskās informācijas centra izziņu par to, kādam \nLatvijā piešķirtam izglītības dokumentam vai akadēmiskajam grādam at-\nbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepie-\nvieno, ja saskaņā ar Universitātes tīmekļvietnē pieejamo in formāciju no-\nteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Starptautiskais bizness un ilgtspējīga ekonomika reflektantus \nimatrikulē saskaņā ar uzņemšanas rezultātu kopvērtējumu, ko veido: \n• 40% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 30% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 30% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas \ntestēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1.-\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n42 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu \nsekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sekcijā \n– 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n43",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4285,9 +4498,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "international-marketing-and-advertising",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Starptautiskais mārketings un reklāma \n 2. Studiju programmas līme-\nnis, cikls \n Pirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds starptautiskajā mārketingā un reklāmā / - \n 4. Studiju ilgums 3 gadi (6 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu \nelektroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Ref-\nlektantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju \nizrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 \nballes 10 ballu sistēmā; \n5. centralizēto eksāmenu (tu rpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olim-\npiādēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ār-\nvalstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luk semburgā vai Nīder-\nlandē), pieteikumam pievieno Akadēmiskās informācijas centra izziņu \npar to, kādam Latvijā piešķirtam izglītības dokumentam vai akadēmis-\nkajam grādam atbilst ārvalstīs iegūtais izglītības dokuments vai grāds. \nŠādu izziņu nepievieno, ja sask aņā ar Universitātes tīmekļvietnē piee-\njamo informāciju noteiktā ārvalstī iegūto izglītības dokumentu eksper-\ntīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepieciešamie \ncentralizēto eksāmenu ser-\ntifikāti, starptautiskas tes-\ntēšanas institūcijas pārbau-\ndījumu dokumenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pār-\nbaudījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kritē-\nriji \nStudiju programmas Starptautiskais mārketings un reklāma reflektantus imatri-\nkulē saskaņā ar uzņemšanas rezultātu kopvērtējumu, kurā: \n• 15% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 45% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 40% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptau-\ntiskas testēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu \nvalodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu \n(1.-3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n45 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zi-\nnātņu sekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sek-\ncijā – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n46",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.45,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.15,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4323,9 +4574,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "international-relations-european-studies",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Starptautiskās attiecības – Eiropas studijas \n 2. Studiju programmas līme-\nnis, cikls \nPirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds starptautiskajās attiecības / - \n 4. Studiju ilgums 3 gadi (6 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju iz-\nrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles \n10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiā-\ndēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārval-\nstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pie-\nteikumam pievieno Akadēmiskās informācijas centra izziņu par to, kādam \nLatvijā piešķirtam izglītības dokumentam vai akadēmiskaj am grādam at-\nbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepie-\nvieno, ja saskaņā ar Universitātes tīmekļvietnē pieejamo informāciju no-\nteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas 10. \npunktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Starptautiskās attiecības – Eiropas studijas reflektantus \nimatrikulē saskaņā ar uzņemšanas rezultātu kopvērtējumu, kurā: \n• 10% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 45% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 45% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas \ntestēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1.-\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n47 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu \nsekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sekcijā \n– 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n48",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.45,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.45,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4361,9 +4650,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "journalism",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Žurnālistika \n 2. Studiju programmas līme-\nnis, cikls \nPirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds žurnālistikā / - \n 4. Studiju ilgums 3 gadi (6 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju iz-\nrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles \n10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiā-\ndēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārval-\nstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pie-\nteikumam pievieno Akadēmiskās informācijas centra izziņu par to, kādam \nLatvijā piešķirtam izglītības dokumentam vai akadēmiskajam grādam at-\nbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepie-\nvieno, ja sask aņā ar Universitātes tīmekļvietnē pieejamo informāciju no-\nteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Žurnālistika reflektantus imatrikulē saskaņā ar uzņemšanas \nrezultātu kopvērtējumu, kurā veido: \n• 10% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 55% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 35% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas \ntestēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1.-\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n59 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu \nsekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sekcijā \n– 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n60 \nPielikums Nr. 26 \nFiziskās sagatavotības vērtēšanas punktu tabulas \nVērtēšanas tabula sievietēm un vīriešiem \nPunktu summa Vērtējums (balles) \n351 un vairāk 10 \n301-350 9 \n251-300 8 \n201-250 7 \n151-200 6 \n101-150 5 \n51-100 4 \nmazāk par 50 - \niestājpārbaudījums nav nokārtots \n3 \n2 \n1 \nSIEVIETĒM \n1. Roku saliekšana un iztaisnošana balstā guļus, rokas uz vingrošanas sola \nRez. \n/reizes/ \nPunkti Rez. \n/reizes/ \nPunkti Rez. \n/reizes/ \nPunkti Rez. \n/reizes/ \nPunkti Rez. \n/reizes/ \nPunkti Rez. \n/reizes/ \nPunkti \n53 100 42 92 35 75 28 47 21 20 14 6 \n49-52 99 41 91 34 72 27 43 20 17 13 5 \n47-48 98 40 89 33 68 26 39 19 15 12 4 \n46 97 39 87 32 64 25 35 18 12 11 3 \n45 96 38 84 31 60 24 31 17 10 9-10 2 \n44 95 37 81 30 56 23 27 16 9 1-8 1 \n43 94 36 78 29 51 22 24 15 7 \n2. Vertikālais lēciens \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \n/cm/ /cm/ /cm/ /cm/ /cm/ /cm/ \n34,9 100 33,2 83 31,0-31,1 66 27,7-27,8 49 24,5 32 22,4 15 \n34,8 99 33,1 82 30,9 65 27,5-27,6 48 24,3-24,4 31 22,3 14 \n34,7 98 33,0 81 30,7-30,8 64 27,3-27,4 47 24,1-24,2 30 22,2 13 \n34,6 97 32,9 80 30,5-30,6 63 27,1-27,2 46 24,0 29 22,1 12 \n34,5 96 32,8 79 30,3-30,4 62 26,9-27,0 45 23,9 28 22,0 11 \n34,4 95 32,7 78 30,1-30,2 61 26,7-26,8 44 23,7-23,8 27 21,9 10 \n34,3 94 32,6 77 29,9-30,0 60 26,5-26,6 43 23,6 26 21,8 9 \n34,2 93 32,4-32,5 76 29,7-29,8 59 26,3-26,4 42 23,5 25 21,7 8 \n34,1 92 32,3 75 29,5-29,6 58 26,1-26,2 41 23,4 24 21,6 7 \n34,0 91 32,2 74 29,3-29,4 57 25,9-26,0 40 23,2-23,3 23 21,5 6 \n61 \n33,9 90 32,1 73 29,1-29,2 56 25,7-25,8 39 23,1 22 21,4 5 \n33,8 89 31,9-32,0 72 28,9-29,0 55 25,5-25,6 38 23 21 21,3 4 \n33,7 88 31,8 71 28,7-28,8 54 25,3-25,4 37 22,9 20 21,2 3 \n33,6 87 31,6-31,7 70 28,5-28,6 53 25,1-25,2 36 22,8 19 21,1 2 \n33,5 86 31,5 69 28,3-28,4 52 25,0 35 22,7 18 21,0 1 \n33,4 85 31,3-31,4 68 28,1-28,2 51 24,8-24,9 34 22,6 17 \n 33,3 84 31,2 67 27,9-28,0 50 24,6-24,7 33 22,5 16 \n3. 20 metru skrējiens \nRez. /min,s/ Punkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti \n2,45-2,50 100 2,65 90 2,75 73 2,85 48 2,95 23 3,05 8 \n2,51-2,53 99 2,66 89 2,76 70 2,86 45 2,96 21 3,06 7 \n2,54-2,55 98 2,67 87 2,77 68 2,87 42 2,97 20 3,07-3,08 6 \n2,56-2,57 97 2,68 86 2,78 66 2,88 40 2,98 18 3,09-3,10 5 \n2,58-2,59 96 2,69 84 2,79 63 2,89 37 2,99 16 3,11-3,12 4 \n2,60 95 2,70 83 2,80 61 2,90 35 3,0 14 3,13-3,15 3 \n2,61 94 2,71 81 2,81 58 2,91 32 3,01 13 3,16 2 \n2,62 93 2,72 79 2,82 56 2,92 30 3,02 12 3,17 1 \n2,63 92 2,73 77 2,83 53 2,93 28 3,03 10 \n2,64 91 2,74 75 2,84 50 2,94 25 3,04 9 \n4. “Atspoles skrējiens” \nRez. \n/s/ \nPunkti Rez. \n/s/ \nPunkti Rez. \n/s/ \nPunkti Rez. \n/s/ \nPunkti Rez. \n/s/ \nPunkti Rez. \n/s/ \nPun\nkti \n16,0 100 16,9 92 17,6 74 18,3 46 19,0 20 19,7 5 \n16,1 99 17,0 90 17,7 70 18,4 42 19,1 17 19,8 4 \n16,2-16,3 98 17,1 88 17,8 67 18,5 37 19,2 14 19,9-20,0 3 \n16,4-16,5 97 17,2 86 17,9 63 18,6 33 19,3 12 20,1-20,2 2 \n16,6 96 17,3 83 18,0 58 18,7 30 19,4 10 20,3 1 \n16,7 95 17,4 80 18,1 54 18,8 26 19,5 8 \n16,8 93 17,5 77 18,2 50 18,9 23 19,6 7 \n5. Izturības pārbaudes tests (Beep tests) (20 m) \npunkti līmenis distance punkti līmenis distance punkti līmenis distance punkti līmenis distance punkti līmenis distance \n100 12,9 2300 m 80 11,1 1900 m 60 9,3 1500 m 40 7,4 1100 m 20 5,3 700 m \n99 12,8 2280 m 79 10,11 1880 m 59 9,2 1480 m 39 7,3 1080 m 19 5,2 680 m \n98 12,7 2260 m 78 10,10 1860 m 58 9,1 1460 m 38 7,2 1060 m 18 5,1 660 m \n97 12,6 2240 m 77 10,9 1840 m 57 8,11 1440 m 37 7,1 1040 m 17 4,9 640 m \n96 12,5 2220 m 76 10,8 1820 m 56 8,10 1420 m 36 6,10 1020 m 16 4,8 620 m \n95 12,4 2200 m 75 10,7 1800 m 55 8,9 1400 m 35 6,9 1000 m 15 4,7 600 m \n62 \n94 12,3 2180 m 74 10,6 1780 m 54 8,8 1380 m 34 6,8 980 m 14 4,6 580 m \n93 12,2 2160 m 73 10,5 1760 m 53 8,7 1360 m 33 6,7 960 m 13 4,5 560 m \n92 12,1 2140 m 72 10,4 1740 m 52 8,6 1340 m 32 6,6 940 m 12 4,4 540 m \n91 11,12 2120 m 71 10,3 1720 m 51 8,5 1320 m 31 6,5 920 m 11 4,3 520 m \n90 11,11 2100 m 70 10,2 1700 m 50 8,4 1300 m 30 6,4 900 m 10 4,2 500 m \n89 11,10 2080 m 69 10,1 1680 m 49 8,3 1280 m 29 6,3 880 m 9 4,1 480 m \n88 11,9 2060 m 68 9,11 1660 m 48 8,2 1260 m 28 6,2 860 m 8 3,8 460 m \n87 11,8 2040 m 67 9,10 1640 m 47 8,1 1240 m 27 6,1 840 m 7 3,7 440 m \n86 11,7 2020 m 66 9,9 1620 m 46 7,10 1220 m 26 5,9 820 m 6 3,6 420 m \n85 11,6 2000 m 65 9,8 1600 m 45 7,9 1200 m 25 5,8 800 m 5 3,5 400 m \n84 11,5 1980 m 64 9,7 1580 m 44 7,8 1180 m 24 5,7 780 m 4 3,4 380 m \n83 11,4 1960 m 63 9,6 1560 m 43 7,7 1160 m 23 5,6 760 m 3 3,3 360 m \n82 11,3 1940 m 62 9,5 1540 m 42 7,6 1140 m 22 5,5 740 m 2 3,2 340 m \n81 11,2 1920 m 61 9,4 1520 m 41 7,5 1120 m 21 5,4 720 m 1 3,1 320 m \nVĪRIEŠIEM \n1. Pievilkšanās kārienā pie stieņa \nRez. \n/reizes/ Punkti Rez. /reizes/ Punkti Rez. /reizes/ Punkti Rez. /reizes/ Punkti Rez. /reizes/ Punkti Rez. /reizes/ Punkti \n29 100 25 96 21 79 17 45 13 15 9 4 \n28 99 24 94 20 72 16 36 12 10 8 3 \n27 98 23 90 19 64 15 28 11 6 7 2 \n26 97 22 85 18 55 14 21 10 5 5-6 1 \n2. Vertikālais lēciens \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \nRez. \nPunkti \n/cm/ /cm/ /cm/ /cm/ /cm/ /cm/ \n53,0 100 51,3 83 48,2-48,3 66 44,1-44,3 49 40,3-40,4 32 37,9 15 \n52,9 99 51,1-51,2 82 48,0-48,1 65 43,9-44,0 48 40,1-40,2 31 37,8 14 \n52,8 98 51 81 47,8-47,9 64 43,6-43,8 47 40,0 30 37,7 13 \n52,7 97 50,8-50,9 80 47,6-47,7 63 43,4-43,5 46 39,9 29 37,6 12 \n52,6 96 50,6-50,7 79 47,3-47,5 62 43,2-43,3 45 39,7-39,8 28 37,5 11 \n52,5 95 50,4-50,5 78 47,1-47,2 61 42,9-43,1 44 39,5-39,6 27 37,4 10 \n52,4 94 50,2-50,3 77 46,9-47,0 60 42,7-42,8 43 39,3-39,4 26 37,3 9 \n52,3 93 50,1 76 46,6-46,8 59 42,4-42,6 42 39,1-39,2 25 37,2 8 \n52,2 92 50,0 75 46,4-46,5 58 42,2-42,3 41 39,0 24 37,1 7 \n52,1 91 49,8-49,9 74 46,2-46,3 57 42,0-42,1 40 38,9 23 37,0 6 \n52,0 90 49,6-49,7 73 45,9-46,1 56 41,7-41,9 39 38,8 22 36,9 5 \n51,9 89 49,4-49,5 72 45,7-45,8 55 41,5-41,6 38 38,6-38,7 21 36,8 4 \n63 \n51,8 88 49,2-49,3 71 45,4-45,6 54 41,3-41,4 37 38,5 20 36,7 3 \n51,7 87 49,0-49,1 70 45,2-45,3 53 41,1-41,2 36 38,4 19 36,6 2 \n51,6 86 48,8-48,9 69 44,9-45,1 52 40,9-41,0 35 38,3 18 36,5 1 \n51,5 85 48,6-48,7 68 44,6-44,8 51 40,7-40,8 34 38,1-38,2 17 \n 51,4 84 48,4-48,5 67 44,4-44,5 50 40,5-40,6 33 38,0 16 \n3. 20 metru skrējiens ar startu gaitā \nRez. \n/min,s/ Punkti Rez. /min,s/ Punkti Rez. /min,s/ Punkti Rez. /min,s/ Punkti Rez. /min,s/ Punkti Rez. /min,s/ Punkti \n2,13-2,16 100 2,26 92 2,34 76 2,42 50 2,50 24 2,58 8 \n2,17-2,18 99 2,27 90 2,35 73 2,43 47 2,51 22 2,59 7 \n2,19-2,20 98 2,28 89 2,36 70 2,44 43 2,52 19 2,60 6 \n2,21 97 2,29 87 2,37 67 2,45 40 2,53 17 2,61 5 \n2,22 96 2,30 85 2,38 64 2,46 37 2,54 15 2,62-2,63 4 \n2,23 95 2,31 83 2,39 60 2,47 33 2,55 13 2,64-2,66 3 \n2,24 94 2,32 81 2,40 57 2,48 30 2,56 11 2,67 2 \n2,25 93 2,33 78 2,41 54 2,49 27 2,57 10 2,68 1 \n4. “Atspoles skrējiens” \nRez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti Rez. \n/min,s/ \nPunkti \n14,2 100 14,9 93 15,5 76 16,1 46 16,7 18 17,3 4 \n14,3-14,4 99 15,0 92 15,6 71 16,2 40 16,8 15 17,4 3 \n14,5 98 15,1 89 15,7 67 16,3 35 16,9 12 17,5-17,6 2 \n14,6 97 15,2 87 15,8 62 16,4 30 17,0 9 17,7 1 \n14,7 96 15,3 83 15,9 56 16,5 26 17,1 7 \n14,8 95 15,4 80 16,0 51 16,6 22 17,2 6 \n5. Izturības pārbaudes tests (Beep tests) (20 m) \npunkti līmenis distance punkti līmenis distance punkti līmenis distance punkti līmenis distance punkti līmenis distance \n100 13,10 2560 m 80 12,2 2160 m 60 10,5 1760 m 40 8,7 1360 m 20 6,7 960 m \n99 13,9 2540 m 79 12,1 2140 m 59 10,4 1740 m 39 8,6 1340 m 19 6,6 940 m \n98 13,8 2520 m 78 11,12 2120 m 58 10,3 1720 m 38 8,5 1320 m 18 6,5 920 m \n97 13,7 2500 m 77 11,11 2100 m 57 10,2 1700 m 37 8,4 1300 m 17 6,4 900 m \n96 13,6 2480 m 76 11,10 2080 m 56 10,1 1680 m 36 8,3 1280 m 16 6,3 880 m \n95 13,5 2460 m 75 11,9 2060 m 55 9,11 1660 m 35 8,2 1260 m 15 6,2 860 m \n94 13,4 2440 m 74 11,8 2040 m 54 9,10 1640 m 34 8,1 1240 m 14 6,1 840 m \n93 13,3 2420 m 73 11,7 2020 m 53 9,9 1620 m 33 7,10 1220 m 13 5,9 820 m \n92 13,2 2400 m 72 11,6 2000 m 52 9,8 1600 m 32 7,9 1200 m 12 5,8 800 m \n91 13,1 2380 m 71 11,5 1980 m 51 9,7 1580 m 31 7,8 1180 m 11 5,7 780 m \n90 12,12 2360 m 70 11,4 1960 m 50 9,6 1560 m 30 7,7 1160 m 10 5,6 760 m \n64 \n89 12,11 2340 m 69 11,3 1940 m 49 9,5 1540 m 29 7,6 1140 m 9 5,5 740 m \n88 12,10 2320 m 68 11,2 1920 m 48 9,4 1520 m 28 7,5 1120 m 8 5,4 720 m \n87 12,9 2300 m 67 11,1 1900 m 47 9,3 1500 m 27 7,4 1100 m 7 5,3 700 m \n86 12,8 2280 m 66 10,11 1880 m 46 9,2 1480 m 26 7,3 1080 m 6 5,2 680 m \n85 12,7 2260 m 65 10,10 1860 m 45 9,1 1460 m 25 7,2 1060 m 5 5,1 660 m \n84 12,6 2240 m 64 10,9 1840 m 44 8,11 1440 m 24 7,1 1040 m 4 4,9 640 m \n83 12,5 2220 m 63 10,8 1820 m 43 8,10 1420 m 23 6,10 1020 m 3 4,8 620 m \n82 12,4 2200 m 62 10,7 1800 m 42 8,9 1400 m 22 6,9 1000 m 2 4,7 600 m \n81 12,3 2180 m 61 10,6 1780 m 41 8,8 1380 m 21 6,8 980 m 1 4,6 580 m",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.35,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.55,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4399,9 +4726,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "law",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Tiesību zinātne \n 2. Studiju programmas līme-\nnis, cikls \n Pirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds tiesību zinātnē / - \n 4. Studiju ilgums 3 gadi (6 semestri pilna laika studijās) \n3 gadi un 6 mēneši (7 semestri nepilna laika studijās) \n3 gadi un 6 mēneši (7 semestri nepilna laika tālmācības studijās) \n 5. Studiju veids Pilna laika klātiene \nNepilna laika klātiene \nNepilna laika tālmācība \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no 1997./1998. \nmācību gada līdz tekošajam uzņemšanas periodam, sekmju izrakstā obligāto \nun izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiādēs \n(saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārvalstīs \n(izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pieteiku-\nmam pievieno Akadēmiskās informācijas centra izziņu par to, kādam Latvijā \npiešķirtam izglītības dokumentam vai akadēmiskajam grādam atbilst ār val-\nstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepievieno, ja sas-\nkaņā ar Universitātes tīmekļvietnē pieejamo informāciju noteiktā ārvalstī ie-\ngūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības Vidējā izglītība \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbaudī-\njuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10 punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Tiesību zinātne reflektantus imatrikulē saskaņā ar uzņemša-\nnas rezultātu kopvērtējumu, kurā: \n• 30% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 40% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 30% no kopējā vērtējuma ietekmē CE vērtējums svešvalodā vai starptautis-\nkas testēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1.-\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 punkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n51 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu \nsekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sekcijā – \n2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n52",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4437,9 +4802,97 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "medicine",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma \nMedicīna \n 2. Studiju programmas lī-\nmenis, cikls \n Otrā cikla augstākās izglītības programma (pēc vidējās izglītības ieguves) \n3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \n- / Ārsta grāds \n 4. Studiju ilgums 6 gadi (12 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sis-\ntēmā https://uz-\nnemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elektronis-\nkie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflektan-\ntam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no 1997./1998. mācību \ngada līdz tekošajam uzņemšanas periodam, sekmju izrakstā obligāto un izvēlēto \npamatpriekšmetu vērtējums ir vismaz 4 balles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk 8. punktā; \n6. apliecinājums par dokumentu reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiādēs \n(saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir c its personas kods nekā pasē, tad \njāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārvalstīs (iz-\nņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pieteikumam \npievieno Akadēmiskās informācijas centra izziņu par to, kādam Latvijā piešķir-\ntam izglītības dokumentam vai akadēmiskajam grādam atbilst ārvalstīs iegūtais \nizglītības dokuments vai grāds. . Šādu izziņu nepievieno, ja saskaņā ar Universi-\ntātes tīmekļvietnē pieejamo informāciju noteiktā ārvalstī iegūto izglītības doku-\nmentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts ķīmijā vai bioloģijā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbaudī-\njuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Medicīna reflektantus imatrikulē saskaņā ar uzņemšanas rezultātu \nkopvērtējumu, kurā: \n• 80% no kopējā vērtējuma veido CE ķīmijā vai bioloģijā; \n• 5% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 10% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 5% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas tes-\ntēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nUzņemšanas rezultāta kopvērtējums nevar būs zemāks par 50 punktiem. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu valodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1. -\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 punkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n27 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: \nDabaszinātnes, Medicīna un veselības zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: Dabaszi-\nnātnes, Medicīna un veselības zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n28",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.8,
+          "kind": "ce",
+          "optional": false,
+          "subject": "chemistry"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T17:58:10.492663+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "medicine-lv",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma \nMedicīna \n 2. Studiju programmas lī-\nmenis, cikls \n Otrā cikla augstākās izglītības programma (pēc vidējās izglītības ieguves) \n3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \n- / Ārsta grāds \n 4. Studiju ilgums 6 gadi (12 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sis-\ntēmā https://uz-\nnemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elektronis-\nkie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflektan-\ntam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no 1997./1998. mācību \ngada līdz tekošajam uzņemšanas periodam, sekmju izrakstā obligāto un izvēlēto \npamatpriekšmetu vērtējums ir vismaz 4 balles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk 8. punktā; \n6. apliecinājums par dokumentu reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiādēs \n(saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir c its personas kods nekā pasē, tad \njāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārvalstīs (iz-\nņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pieteikumam \npievieno Akadēmiskās informācijas centra izziņu par to, kādam Latvijā piešķir-\ntam izglītības dokumentam vai akadēmiskajam grādam atbilst ārvalstīs iegūtais \nizglītības dokuments vai grāds. . Šādu izziņu nepievieno, ja saskaņā ar Universi-\ntātes tīmekļvietnē pieejamo informāciju noteiktā ārvalstī iegūto izglītības doku-\nmentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts ķīmijā vai bioloģijā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbaudī-\njuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Medicīna reflektantus imatrikulē saskaņā ar uzņemšanas rezultātu \nkopvērtējumu, kurā: \n• 80% no kopējā vērtējuma veido CE ķīmijā vai bioloģijā; \n• 5% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 10% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 5% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas tes-\ntēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nUzņemšanas rezultāta kopvērtējums nevar būs zemāks par 50 punktiem. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu valodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1. -\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 punkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n27 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: \nDabaszinātnes, Medicīna un veselības zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: Dabaszi-\nnātnes, Medicīna un veselības zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n28",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.8,
+          "kind": "ce",
+          "optional": false,
+          "subject": "chemistry"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T17:58:10.492663+00:00"
     },
     {
       "gates": [],
@@ -4475,9 +4928,91 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "multimedia-communication",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Multimediju komunikācija \n 2. Studiju programmas lī-\nmenis, cikls \nPirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds \nun/vai iegūstamā profesi-\nonālā kvalifikācija \nBakalaura grāds multimediju komunikācijā / – \n 4. Studiju ilgums 3 gadi (6 semestri pilna laika studijās) \n4 gadi (8 semestri nepilna laika studijās) \n 5. Studiju veids Pilna laika klātiene \nNepilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sis-\ntēmā https://uz-\nnemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu \nelektroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Ref-\nlektantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju \nizrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 \nballes 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olim-\npiādēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā \npasē, tad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ār-\nvalstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīder-\nlandē), pieteikumam pievieno Akadēmiskās informācijas centra izziņu \npar to, kādam Latvijā piešķirtam izglītības dokumentam vai akadēmis-\nkajam grādam atbilst ārvalstīs iegūtais izglītības dokuments vai grāds. \nŠādu izziņu nepievieno, ja saskaņā ar Universitātes tīmekļvietnē piee-\njamo informāciju noteiktā ārvalstī iegūto izglītības dokumentu eksper-\ntīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starp-\ntautiskas testēšanas insti-\ntūcijas pārbaudījumu do-\nkumenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās \npapildu prasības \nVēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Multimediju komunikācija reflektantus imatrikulē saskaņā \nar uzņemšanas rezultātu kopvērtējumu, kurā: \n• 10% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 45% no kopējā vērtējuma CE veido vērtējums latviešu valodā; \n• 45% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautis-\nkas testēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu \nvalodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu \n(1.-3.vieta) iegūšanu: \n29 \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zi-\nnātņu sekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sek-\ncijā – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n30",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.45,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.45,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "pharmacy-lv-0",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma \nFarmācija \n 2. Studiju programmas līme-\nnis, cikls \nOtrā cikla augstākās izglītības programma (pēc vidējās izglītības ieguves) \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \n- / Farmaceits \n 4. Studiju ilgums 5 gadi (10 semestri pilna laika studijās) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā RSU \nUzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, k urš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju iz-\nrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles \n10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) se rtifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiā-\ndēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārval-\nstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pie-\nteikumam pievieno Akadēmiskās informācijas centra izziņu par to, kādam \nLatvijā piešķirtam izglītības dokumentam vai akadēmiskajam grādam at-\nbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepie-\nvieno, ja sask aņā ar Universitātes tīmekļvietnē pieejamo informāciju no-\nteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepieciešamie \ncentralizēto eksāmenu serti-\nfikāti, starptautiskas testē-\nšanas institūcijas pārbaudī-\njumu dokumenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts ķīmijā vai bioloģijā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n• Gala atzīme ķīmijā \n 9. Uzņemšanai noteiktās pa-\npildu prasības \n Vēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kritē-\nriji \nStudiju programmas Farmācija reflektantus imatrikulē saskaņā ar uzņemšanas re-\nzultātu kopvērtējumu, kurā: \n• 85% no kopējā vērtējuma veido CE vērtējums ķīmijā vai bioloģijā; \n• 5% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 5% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 5% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautis-\nkas testēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nUzņemšanas rezultāta kopvērtējums nevar būs zemāks par 40 punktiem. \nVienādu vērtējumu gadījumā priekšroku dod personām, kurām ir augstāks vērtējums \nCE latviešu valodā. \n21 \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1. -\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti, starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sek-\ncijās: Dabaszinātnes, Medicīna un veselības zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: \nDabaszinātnes, Medicīna un veselības zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n22",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.85,
+          "kind": "ce",
+          "optional": false,
+          "subject": "chemistry"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.05,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T17:58:10.492663+00:00"
     },
     {
       "gates": [],
@@ -4513,7 +5048,7 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
     },
@@ -4557,9 +5092,53 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "physiotherapy-0-lv",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Fizioterapija \n 2. Studiju programmas lī-\nmenis, cikls \nPirmā cikla (profesionālā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nProfesionālais bakalaura grāds fizioterapijā/ fizioterapeits \n 4. Studiju ilgums 4 gadi (8 semestri pilna laika studijās) \n5 gadi (10 semestri pilna laika studijās) \n 5. Studiju veids Pilna laika klātiene, \nNepilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sis-\ntēmā https://uz-\nnemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elektro-\nniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Reflek-\ntantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no 1997./1998. \nmācību gada līdz tekošajam uzņemšanas periodam, sekmju izrakstā obligāto \nun izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 balles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olimpiādēs \n(saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ārvalstīs \n(izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīderlandē), pieteiku-\nmam pievieno Akadēmiskās informācijas centra izziņu par to, kādam Latvijā \npiešķirtam izglītības dokumentam vai akadēmiskajam grādam atbilst ārval-\nstīs iegūtais izglītības dokuments vai grāds. Šādu izziņu nepievieno, ja sas-\nkaņā ar Universitātes tīmekļvietnē pieejamo informāciju noteiktā ārvalstī ie-\ngūto izglītības dokumentu ekspertīzi veic Universitāte. \n 7. Uzņemšanas prasības Vidējā izglītība \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts bioloģijā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbaudī-\njuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \nVēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas 10. \npunktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji: \nStudiju programmas Fizioterapija reflektantus imatrikulē saskaņā ar uzņemšanas re-\nzultātu kopvērtējumu, kurā: \n• 40% no kopējā vērtējuma veido CE vērtējums bioloģijā; \n• 20% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 20% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 20% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautiskas \ntestēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nUzņemšanas rezultāta kopvērtējums nevar būs zemāks par 40 punktiem. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu valodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1. -\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 punkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n23 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: \nDabaszinātnes, Medicīna un veselības zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: Dabas-\nzinātnes, Medicīna un veselības zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n24",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "biology"
+        },
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4595,9 +5174,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "psychology-0",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Psiholoģija \n 2. Studiju programmas līme-\nnis, cikls \nPirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds psiholoģijā / – \n 4. Studiju ilgums 3 gadi (6 semestri pilna laika studijās) \n3 gadi un 6 mēneši (7 semestri nepilna laika studijās) \n 5. Studiju veids Pilna laika klātiene \nNepilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Ref-\nlektantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju \nizrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 bal-\nles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olim-\npiādēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmisko grādu ir ieguvis ār-\nvalstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīder-\nlandē), pieteikumam pievien o Akadēmiskās informācijas centra izziņu \npar to, kādam Latvijā piešķirtam izglītības dokumentam vai akadēmiska-\njam grādam atbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu \nizziņu nepievieno, ja saskaņā ar Universitātes tīmekļvietnē pieejamo in-\nformāciju noteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic \nUniversitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepiecieša-\nmie centralizēto eksā-\nmenu sertifikāti, starptau-\ntiskas testēšanas institūci-\njas pārbaudījumu doku-\nmenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \nVēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kri-\ntēriji \nStudiju programmas Psiholoģija reflektantus imatrikulē saskaņā ar uzņemšanas \nrezultātu kopvērtējumu, kurā: \n• 30% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 35% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 35% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptautis-\nkas testēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nUzņemšanas rezultāta kopvērtējums nevar būs zemāks par 40 punktiem. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1.-\n3.vieta) iegūšanu: \n34 \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zi-\nnātņu sekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sek-\ncijā – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n35",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.35,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.35,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4633,9 +5250,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "public-relations",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Sabiedriskās attiecības \n 2. Studiju programmas līme-\nnis, cikls \n Pirmā cikla (akadēmiskā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds sabiedriskajās attiecībās / – \n 4. Studiju ilgums 3 gadi (6 semestri) \n 5. Studiju veids Pilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu \nelektroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Ref-\nlektantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju \nizrakstā obligāto un izvēlēto pamatpriekšmetu vē rtējums ir vismaz 4 \nballes 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām skolēnu mācību priekšmetu olim-\npiādēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā \npasē, tad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izglītības dokumentu vai akadēmis ko grādu ir ieguvis ār-\nvalstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīder-\nlandē), pieteikumam pievieno Akadēmiskās informācijas centra izziņu \npar to, kādam Latvijā piešķirtam izglītības dokumentam vai akadēmis-\nkajam grādam atbilst ārvalstīs ie gūtais izglītības dokuments vai grāds. \nŠādu izziņu nepievieno, ja saskaņā ar Universitātes tīmekļvietnē piee-\njamo informāciju noteiktā ārvalstī iegūto izglītības dokumentu eksper-\ntīzi veic Universitāte. \n 7. Uzņemšanas prasības • Vidējā izglītība \n• Studijām angļu valodā – angļu valodas zināšanas vismaz B2 līmenī. \n 8. Uzņemšanai nepieciešamie \ncentralizēto eksāmenu ser-\ntifikāti, starptautiskas tes-\ntēšanas institūcijas pārbau-\ndījumu dokumenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pār-\nbaudījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \nVēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n10. Konkursa vērtēšanas kritē-\nriji \nStudiju programmas Sabiedriskās attiecības reflektantus imatrikulē saskaņā ar \nuzņemšanas rezultātu kopvērtējumu, kurā: \n• 10% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 50% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 40% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptau-\ntiskas testēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu \nvalodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu \n(1.-3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n40 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi Sociālo zi-\nnātņu sekcijā – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi Sociālo zinātņu sek-\ncijā – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n41",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.5,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4671,9 +5326,47 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": null,
+      "programme_slug": "social-work-0",
+      "source_copy_fetched_on": "2026-11-21",
+      "source_copy_path": "docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
+      "source_copy_sha256": "d127086041752fa47240ab4754a4e052ee6fe23fb63f9c75ebb0514531585cae",
+      "source_doc": "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās 2027./2028. akadēmiskajam gadam (RSU 1-PB-9/85/2026, 13.11.2026.)",
+      "source_doc_date": "2026-11-13",
+      "source_doc_number": "1-PB-9/85/2026",
+      "source_excerpt": "1. Studiju programma Sociālais darbs \n 2. Studiju programmas līme-\nnis, cikls \nPirmā cikla (profesionālā bakalaura) studiju programma \n 3. Piešķiramais grāds un/vai \niegūstamā profesionālā \nkvalifikācija \nBakalaura grāds sociālajā darbā / sociālais darbinieks \n 4. Studiju ilgums 4 gadi (8 semestri pilna laika studijās) \n4 gadi un 6 mēneši (9 semestri nepilna laika studijās) \n 5. Studiju veids Pilna laika klātiene \nNepilna laika klātiene \n 6. Pievienojamie dokumenti \nreflektanta pieteikumā \nRSU Uzņemšanas sistēmā \nhttps://uznemsana.rsu.lv \nJāizpilda pieteikumā norādītā informācija un jāpievieno sekojoši dokumentu elek-\ntroniskie faili/datnes: \n1. pase (datu lapa) vai personas apliecība (eID abas puses); \n2. fotogrāfija (studējošā apliecībai); \n3. atestāts, kas apliecina vispārējās vidējās izglītības iegūšanu; \n4. atestāta par vispārējo vidējo izglītību pielikums “Sekmju izraksts\". Ref-\nlektantam, kurš vispārējo vidējo izglītību ir ieguvis laika posmā no \n1997./1998. mācību gada līdz tekošajam uzņemšanas periodam, sekmju \nizrakstā obligāto un izvēlēto pamatpriekšmetu vērtējums ir vismaz 4 bal-\nles 10 ballu sistēmā; \n5. centralizēto eksāmenu (turpmāk – CE) sertifikāti, kas minēti zemāk \n8. punktā; \n6. apliecinājums par pieteikuma reģistrēšanas pakalpojuma apmaksu; \n7. apliecinājumi par godalgotām vietām sk olēnu mācību priekšmetu olim-\npiādēs (saskaņā ar 10. punktu “Konkursa vērtēšanas kritēriji” – ja ir); \n8. ja kādā no iesniedzamajiem dokumentiem ir cits personas kods nekā pasē, \ntad jāpievieno arī dokuments, kas apliecina personas datu maiņu; \n9. ja reflektants izg lītības dokumentu vai akadēmisko grādu ir ieguvis ār-\nvalstīs (izņemot Beļģijā, Igaunijā, Lietuvā, Luksemburgā vai Nīder-\nlandē), pieteikumam pievieno Akadēmiskās informācijas centra izziņu \npar to, kādam Latvijā piešķirtam izglītības dokumentam vai akadēmiska-\njam grādam atbilst ārvalstīs iegūtais izglītības dokuments vai grāds. Šādu \nizziņu nepievieno, ja saskaņā ar Universitātes tīmekļvietnē pieejamo in-\nformāciju noteiktā ārvalstī iegūto izglītības dokumentu ekspertīzi veic \nUniversitāte. \n 7. Uzņemšanas prasības Vidējā izglītība \n 8. Uzņemšanai nepieciešamie \ncentralizēto eksāmenu ser-\ntifikāti, starptautiskas testē-\nšanas institūcijas pārbaudī-\njumu dokumenti \n• CE sertifikāts matemātikā \n• CE sertifikāts latviešu valodā \n• CE sertifikāts svešvalodā vai starptautiskas testēšanas institūcijas pārbau-\ndījuma dokuments \n 9. Uzņemšanai noteiktās pa-\npildu prasības \nVēlamas godalgotas vietas skolēnu mācību priekšmetu olimpiādēs (norādītas \n10. punktā “Konkursa vērtēšanas kritēriji”). \n 10. Konkursa vērtēšanas kritē-\nriji \nStudiju programmas Sociālais darbs reflektantus imatrikulē saskaņā ar uzņemša-\nnas rezultātu kopvērtējumu, kurā: \n• 10% no kopējā vērtējuma veido CE vērtējums matemātikā; \n• 45% no kopējā vērtējuma veido CE vērtējums latviešu valodā; \n• 45% no kopējā vērtējuma veido CE vērtējums svešvalodā vai starptau-\ntiskas testēšanas institūcijas pārbaudījuma vērtējums svešvalodā. \nVienādu vērtējumu summu gadījumā konkursu ietekmē CE vērtējums latviešu va-\nlodā. \nPapildu punkti pie kopējā konkursa rezultāta tiek piešķirti par godalgotu vietu (1.-\n3.vieta) iegūšanu: \n• Latvijas Republikas (nacionālajās) mācību priekšmetu olimpiādēs – 2 \npunkti; \n• Starptautiskajās mācību priekšmetu olimpiādēs – 4 punkti; \n38 \n• Latvijas (nacionālie) skolēnu zinātniski pētnieciskie darbi sekojošās sekci-\njās: Dabaszinātnes, Medicīna, veselības un sociālās zinātnes – 1 punkts; \n• Starptautiskie skolēnu zinātniski pētnieciskie darbi sekojošās sekcijās: Da-\nbaszinātnes, Medicīna, veselības un sociālās zinātnes – 2 punkti. \nPiezīme. Atsevišķos studiju kursos studiju programmā, kuru īsteno latviešu valodā, lekcijas un saziņa ar viesdo-\ncētājiem un patstāvīgo darbu izpilde notiek angļu valodā. \n39",
+      "source_url": "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf",
+      "terms": [
+        {
+          "coefficient": 0.45,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.45,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        }
+      ],
+      "university_slug": "rsu",
+      "valid_from": "2026-11-13",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-11-30T20:03:19.094719+00:00"
     },
     {
       "gates": [],
@@ -4715,7 +5408,7 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
     },
@@ -4759,7 +5452,7 @@
       ],
       "university_slug": "rsu",
       "valid_from": "2025-12-01",
-      "valid_to": null,
+      "valid_to": "2026-11-12",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
     },
@@ -4927,9 +5620,53 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Biznesa vadība",
+      "programme_slug": "biznesa-vadiba-bakalaurs",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": null,
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.6,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     },
     {
       "gates": [],
@@ -4971,9 +5708,53 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Datorzinātnes",
+      "programme_slug": "datorzinatnes-bakalaurs",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": null,
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.6,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     },
     {
       "gates": [],
@@ -5015,9 +5796,103 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-10-21T17:49:13.802724+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Datorzinātnes",
+      "programme_slug": "datorzinatnes-bakalaurs-en",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": null,
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.6,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Elektronikas inženierija",
+      "programme_slug": "elektronika-bakalaurs",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": "Pirmā cikla profesionālās augstākās izglītības (bakalaura) studiju programma “Elektronikas inženierija” … Vidējā izglītība; P1 - CE matemātikā; P2 - CE vai STIP angļu valodā; P3 – CE latviešu valodā; P4 – CE fizikā (ja ir kārtots); Konkursa rezultāta aprēķināšana: CE l.k*P1*0,6 + CE l.k *P2*0,2 + CE l.k*P3*0,1 + CE l.k *P4*0,1 + 0,1*visu CE kopvērtējumu vidējā vērtība. (Текст строки таблицы 1. pielikums, извлечён из PDF; таблица в PDF разбита на колонки.)",
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.6,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": true,
+          "subject": "physics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     },
     {
       "gates": [],
@@ -5059,9 +5934,53 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Jaunuzņēmumu vadība",
+      "programme_slug": "jaunuznemumu-vadiba",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": null,
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.15,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.15,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        },
+        {
+          "coefficient": 0.6,
+          "kind": "entrance_exam",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     },
     {
       "gates": [],
@@ -5103,9 +6022,53 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Programmēšanas speciālists",
+      "programme_slug": "programmesanas-specialists",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": null,
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.6,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     },
     {
       "gates": [],
@@ -5147,9 +6110,53 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Vadībzinātne",
+      "programme_slug": "vadibzinatne-en-full_time",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": "Pirmā cikla augstākās izglītības (bakalaura) studiju programma “Vadībzinātne” (ENG) … PLK, 3 gadi; Vidējā izglītība un angļu valodas zināšanas vismaz B2 līmenī. P1 – CE matemātikā; P2 – CE vai STIP angļu valodā; P3 – CE latviešu valodā; P3 – VeA iestājpārbaudījums (intervija); Konkursa rezultāta aprēķināšana: CE l.k.*P1*0,2+ CE l.k.*P2*0,3+ P3*0,4+ 0,1*visu CE kopvērtējumu vidējā vērtība. (Текст строки таблицы 1. pielikums, извлечён из PDF; в таблице два «P3» — в формуле P3 без CE l.k., то есть собеседование.)",
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.3,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.2,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        },
+        {
+          "coefficient": 0.4,
+          "kind": "entrance_exam",
+          "optional": false,
+          "subject": "interview"
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     },
     {
       "gates": [],
@@ -5191,9 +6198,53 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Vadībzinātne",
+      "programme_slug": "vadibzinatne-lv-distance",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": null,
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     },
     {
       "gates": [],
@@ -5235,9 +6286,53 @@
       ],
       "university_slug": "venta",
       "valid_from": "2025-11-27",
-      "valid_to": null,
+      "valid_to": "2026-11-29",
       "variant": "ce",
       "verified_at": "2026-09-20T15:01:26.162307+00:00"
+    },
+    {
+      "gates": [],
+      "programme_name": "Valodas, saziņa un kultūrvide",
+      "programme_slug": "valodas-sazina-un-kulturvide",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
+      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "26-45",
+      "source_excerpt": null,
+      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
+      "terms": [
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "english"
+        },
+        {
+          "coefficient": 0.4,
+          "kind": "ce",
+          "optional": false,
+          "subject": "latvian"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce",
+          "optional": false,
+          "subject": "mathematics"
+        },
+        {
+          "coefficient": 0.1,
+          "kind": "ce_average",
+          "optional": false,
+          "subject": null
+        }
+      ],
+      "university_slug": "venta",
+      "valid_from": "2026-11-30",
+      "valid_to": null,
+      "variant": "ce",
+      "verified_at": "2026-12-02T19:26:26.202797+00:00"
     }
   ],
   "housing_costs": [
@@ -24861,16 +25956,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Ārstnieciskā masāža",
@@ -24901,16 +25996,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Podoloģija",
@@ -24941,16 +26036,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Sterilizācijas tehniskais speciālists",
@@ -24981,16 +26076,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Ārstniecība",
@@ -25021,16 +26116,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Podoloģija",
@@ -25061,16 +26156,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Sociālā aprūpe",
@@ -25101,16 +26196,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Sociālā rehabilitācija",
@@ -25141,16 +26236,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Radiologa asistents",
@@ -25181,16 +26276,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Biomedicīnas laborants",
@@ -25221,16 +26316,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Ārstniecība",
@@ -25261,16 +26356,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Estētiskā kosmetoloģija",
@@ -25301,16 +26396,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-22",
-      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
-      "source_copy_sha256": "cb990a928a4e2883aff3aa0dc5cd24eac2ffa3f9d8ed3a7c539880c1dc4aacb7",
-      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-      "source_doc_date": "2025-11-13",
-      "source_doc_number": "6",
+      "source_copy_fetched_on": "2026-11-30",
+      "source_copy_path": "docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "4fee79ec212aa23cf08ff1562254516248d652c7c855c061e709920eb3e9c2ac",
+      "source_doc": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+      "source_doc_date": "2026-11-24",
+      "source_doc_number": "5",
       "source_excerpt": "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda) rezultāti",
-      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
+      "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
-      "verified_at": "2026-10-23T16:07:15.712375+00:00"
+      "verified_at": "2026-12-02T20:51:07.029891+00:00"
     },
     {
       "programme_name": "Farmācija",
