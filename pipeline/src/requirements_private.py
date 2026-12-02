@@ -82,18 +82,21 @@ INSTITUTIONS: list[Institution] = [
     ),
     Institution(
         slug="psmk",
-        source_url="https://psk.lu.lv/_files/ugd/4cfd02_bec1076fcdb24e46ac1b6873371b04b0.pdf",
-        source_doc="LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2026./2027. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
-        doc_number="6",
-        doc_date=date(2025, 11, 13),
-        valid_from=date(2025, 11, 13),
-        copy_path="docs/source-documents/psmk/uznemsanas-noteikumi-2026-27.pdf",
+        # с 2026-12-02 — правила 2027/28 (padome 24.11.2026, prot. Nr. 5); п. 4.1–4.2
+        # дословно те же, что в 2026/27 (prot. Nr. 6, 13.11.2025) — поменялись только даты
+        source_url="https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
+        source_doc="LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. akadēmiskam studiju gadam, 4.1.–4.2. punkts",
+        doc_number="5",
+        doc_date=date(2026, 11, 24),
+        valid_from=date(2026, 11, 24),
+        copy_path="docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf",
         excerpt=(
             "4.1. Uzņemšana pilna laika studijās notiek bez iestājpārbaudījumiem atklātā un vienlīdzīgā konkursa "
             "kārtībā. 4.2. Konkursa atlases kritērijs ir visu nokārtoto obligāto centralizēto eksāmenu (latviešu "
             "valoda, matemātika, svešvaloda) rezultāti"
         ),
         anchor="obligāto centralizēto eksāmenu (latviešu valoda, matemātika, svešvaloda)",
+        fetched_on=date(2026, 11, 30),
     ),
     Institution(
         slug="rnu",

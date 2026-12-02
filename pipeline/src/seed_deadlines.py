@@ -50,6 +50,10 @@ docs/source-documents/r1mk/uznemsanas-noteikumi-2027-28.html), п. 5:
 (п. 5.3.1–5.3.3) — каждый тур отдельной записью, оговорка про подачу лично —
 в первом туре.
 
+PSMK (добавлено 2026-12-02): правила приёма 2027./2028. (padome 24.11.2026,
+prot. Nr. 5; копия — docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf):
+подача 6–22.07.2027 (п. 3.1), конкурс 23.07.2027 (п. 4.15).
+
 Запуск:
   python src/seed_deadlines.py             # записать черновики
   python src/seed_deadlines.py --selftest  # самотест без базы
@@ -132,11 +136,29 @@ R1MK_ROUNDS = [
     },
 ]
 
+PSMK_SOURCE_URL = "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf"
+
+# LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028. (padomes
+# sēde 24.11.2026, prot. Nr. 5; копия — docs/source-documents/psmk/
+# uznemsanas-noteikumi-2027-28.pdf), п. 3.1 и 4.15. Одно окно на все программы.
+PSMK_ROUNDS = [
+    {
+        "label": "Pieteikšanās 2027",
+        "opens_on": date(2027, 7, 6),
+        "closes_on": date(2027, 7, 22),
+        "note": (
+            "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028.: pieteikšanās studijām no 2027. gada "
+            "6. jūlija līdz 22. jūlijam (3.1. p.); konkurss – 2027. gada 23. jūlijā (4.15. p.)."
+        ),
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
     "juridiska-koledza": (JK_ROUNDS, JK_SOURCE_URL),
     "r1mk": (R1MK_ROUNDS, R1MK_SOURCE_URL),
+    "psmk": (PSMK_ROUNDS, PSMK_SOURCE_URL),
 }
 
 
@@ -243,6 +265,8 @@ def selftest() -> None:
     # туры R1MK идут подряд, без наложения
     for earlier, later in zip(R1MK_ROUNDS, R1MK_ROUNDS[1:]):
         assert earlier["closes_on"] < later["opens_on"], (earlier["label"], later["label"])
+    # окно PSMK не перевёрнуто
+    assert all(r["opens_on"] < r["closes_on"] for r in PSMK_ROUNDS)
     print("самотест пройден")
 
 
