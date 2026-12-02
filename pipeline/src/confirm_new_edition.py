@@ -85,6 +85,13 @@ DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [
         "Gvasiks (решение владельца 2026-11-30 в чате: «Подтверждаю RSU» — таблица раздела RSU "
         "docs/checks/RULES-2027-28-REVIEW.md, 14 программ)",
     ),
+    (
+        "rsu",
+        date(2026, 11, 13),
+        RSU_2027_SCIENCE,
+        "Gvasiks (решение владельца 2026-11-30 в чате: «Подтверждаю» — таблица «Medicīna, Farmācija» "
+        "docs/checks/RULES-2027-28-REVIEW.md, 3 формулы)",
+    ),
 ]
 
 
