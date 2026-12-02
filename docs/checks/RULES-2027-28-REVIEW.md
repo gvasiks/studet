@@ -81,3 +81,40 @@ akadēmiskajam gadam, RSU 1-PB-9/85/2026 от 13.11.2026 — копия
 
 «Подтверждаю RSU» — подтверждение 14 программ таблицы и закрытие их формул 2026/27. Ответы на
 вопросы 1 и 2 — отдельно.
+
+## Ventspils
+
+Документ: Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028.
+akadēmiskajā gadā, 1. pielikums, VeA Senāta lēmums Nr. 26-45 от 30.11.2026 — копия
+`docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf` (с
+`irp.cdn-website.com/…/Uznemsanas_noteikumi_LV_2027-28.pdf`). Черновики — `pipeline/src/seed_formulas.py
+--venta-2027` (записаны 2026-12-02, 9 программ); сверка с таблицей ниже
+(`VENTA_2027` в `confirm_new_edition.py`): **9 из 9 совпадают**.
+
+Формула везде — CE l.k. × результат × вес; итог в 100 баллов. Иностранный язык — только английский
+(«CE vai STIP angļu valodā»), замен нет — как в 2026/27.
+
+| Программа | 2026/27 (действует) | 2027/28 (черновик) | |
+|---|---|---|---|
+| Programmēšanas speciālists (`programmesanas-specialists`) | матем. 0,6 · англ. 0,2 · латыш. 0,1 · среднее CE 0,1 | то же | без изменений |
+| Datorzinātnes, LV и ENG (`datorzinatnes-bakalaurs`, `datorzinatnes-bakalaurs-en`) | матем. 0,6 · англ. 0,2 · латыш. 0,1 · среднее 0,1 | то же | без изменений |
+| Elektronikas inženierija (`elektronika-bakalaurs`) | то же + физика 0,1 «ja ir kārtots» (необязательная) | то же | без изменений |
+| Biznesa vadība (`biznesa-vadiba-bakalaurs`) | матем. 0,6 · англ. 0,2 · латыш. 0,1 · среднее 0,1 | то же | без изменений |
+| Jaunuzņēmumu vadība, ENG (`jaunuznemumu-vadiba`) | матем. 0,15 · англ. 0,15 · испытание VeA 0,6 · среднее 0,1 | то же | без изменений |
+| Vadībzinātne, LV, заочно (`vadibzinatne-lv-distance`) | матем. 0,4 · англ. 0,4 · латыш. 0,1 · среднее 0,1 | то же | без изменений |
+| **Vadībzinātne, ENG, очно (`vadibzinatne-en-full_time`)** | матем. 0,4 · англ. 0,4 · латыш. 0,1 · среднее 0,1 | **матем. 0,2 · англ. 0,3 · собеседование 0,4 · среднее 0,1** | **изменилась** |
+| Valodas, saziņa un kultūrvide (`valodas-sazina-un-kulturvide`) | англ. 0,4 · латыш. 0,4 · матем. 0,1 · среднее 0,1 | то же | без изменений |
+
+Магистратуры (VSA — средняя оценка диплома) не берутся, как и раньше.
+
+### Вопрос к владельцу
+
+**Vadībzinātne (ENG):** в таблице два «P3» — «P3 – CE latviešu valodā» и «P3 – VeA iestājpārbaudījums
+(intervija)», а в формуле «P3*0,4» без «CE l.k.». Читаю как собеседование: только так сумма весов 1,0,
+и коэффициент уровня у испытания не ставится. Латышский CE в этой формуле не участвует. Если читать
+иначе, формулу не подтверждать, а спросить приёмную комиссию VeA.
+
+### Как подтвердить
+
+«Подтверждаю Ventspils» — подтверждение 9 программ таблицы (с прочтением P3 как собеседования) и
+закрытие их формул 2026/27.

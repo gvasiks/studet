@@ -75,6 +75,37 @@ RSU_2027_SCIENCE = {
 }
 RSU_2027_SCIENCE["medicine-lv"] = RSU_2027_SCIENCE["medicine"]
 
+# Правила Ventspils 2027/28 (VeA Senāta lēmums Nr. 26-45 от 30.11.2026), таблица —
+# docs/checks/RULES-2027-28-REVIEW.md, раздел Ventspils. Замен английского нет
+# («CE vai STIP angļu valodā»). Ждёт подтверждения.
+_VENTA_IT = {
+    ("ce", "mathematics", 0.6, ()), ("ce", "english", 0.2, ()), ("ce", "latvian", 0.1, ()),
+    ("ce_average", None, 0.1, ()),
+}
+VENTA_2027 = {
+    "programmesanas-specialists": _VENTA_IT,
+    "datorzinatnes-bakalaurs": _VENTA_IT,
+    "datorzinatnes-bakalaurs-en": _VENTA_IT,
+    "biznesa-vadiba-bakalaurs": _VENTA_IT,
+    "elektronika-bakalaurs": _VENTA_IT | {("ce", "physics", 0.1, ())},
+    "jaunuznemumu-vadiba": {
+        ("ce", "mathematics", 0.15, ()), ("ce", "english", 0.15, ()), ("entrance_exam", None, 0.6, ()),
+        ("ce_average", None, 0.1, ()),
+    },
+    "vadibzinatne-lv-distance": {
+        ("ce", "mathematics", 0.4, ()), ("ce", "english", 0.4, ()), ("ce", "latvian", 0.1, ()),
+        ("ce_average", None, 0.1, ()),
+    },
+    "vadibzinatne-en-full_time": {
+        ("ce", "mathematics", 0.2, ()), ("ce", "english", 0.3, ()), ("entrance_exam", "interview", 0.4, ()),
+        ("ce_average", None, 0.1, ()),
+    },
+    "valodas-sazina-un-kulturvide": {
+        ("ce", "english", 0.4, ()), ("ce", "latvian", 0.4, ()), ("ce", "mathematics", 0.1, ()),
+        ("ce_average", None, 0.1, ()),
+    },
+}
+
 # (вуз, дата акта новой редакции, программы -> слагаемые, решение владельца).
 # Пусто — ничего не подтверждено.
 DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [

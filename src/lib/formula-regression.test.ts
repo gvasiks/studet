@@ -72,6 +72,17 @@ const cases: Case[] = [
     expectedTotal: 100,
   },
   {
+    // Ventspils 2027/28: vadibzinatne-en-full_time (VENTA_2027_SEEDS) — собеседование вместо латышского
+    label: "Ventspils 2027/28 — math0.2/en0.3/interview0.4/avg0.1",
+    terms: [
+      { kind: "ce", subject: "mathematics", coefficient: 0.2 },
+      { kind: "ce", subject: "english", coefficient: 0.3 },
+      { kind: "entrance_exam", subject: "interview", coefficient: 0.4 },
+      { kind: "ce_average", subject: null, coefficient: 0.1 },
+    ],
+    expectedTotal: 100,
+  },
+  {
     // Ventspils: elektronika-bakalaurs. Физика — необязательное слагаемое
     // (optional в базе): при 100% по физике итог 110, без неё был бы 100.
     label: "Ventspils — elektronika-bakalaurs (CE физика сверху)",

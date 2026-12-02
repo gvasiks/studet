@@ -132,6 +132,7 @@ Studio (правило 6 CLAUDE.md).
 from __future__ import annotations
 
 import hashlib
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -660,6 +661,56 @@ RTU_FORMULA_SEEDS = [
 ]
 
 
+# === Ventspils 2027/28 (декабрьская сверка, план Д2) ===
+# "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā
+# 2027./2028. akadēmiskajā gadā", 1. pielikums (VeA Senāta lēmums Nr. 26-45,
+# 30.11.2026) — копия docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf.
+# Таблица на подтверждение — docs/checks/RULES-2027-28-REVIEW.md, раздел Ventspils.
+# Восемь формул совпадают с 2026/27; изменилась Vadībzinātne (ENG): математика
+# 0,2, английский 0,3, собеседование 0,4 (P3*0,4 без CE l.k.), среднее 0,1.
+# Черновики пишутся, формулы 2026/27 остаются действующими до подтверждения
+# (закрывает confirm_new_edition.py).
+VENTA_2027_SOURCE_URL = "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf"
+VENTA_2027_SOURCE_DOC = (
+    "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā "
+    "2027./2028. akadēmiskajā gadā, 1. pielikums "
+    "(VeA Senāta lēmums Nr. 26-45, 30.11.2026.)"
+)
+VENTA_2027_VALID_FROM = date(2026, 11, 30)
+
+
+def venta_2027_protocol() -> dict:
+    return source_protocol(
+        number="26-45",
+        doc_date=date(2026, 11, 30),
+        copy_path="docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
+        fetched_on=date(2026, 11, 30),
+    )
+
+
+VENTA_2027_SEEDS = [
+    entry for entry in FORMULA_SEEDS if entry["programme_slug"] != "vadibzinatne-en-full_time"
+] + [
+    {
+        "programme_slug": "vadibzinatne-en-full_time",
+        "terms": [
+            ("ce", "mathematics", 0.2),
+            ("ce", "english", 0.3),
+            ("entrance_exam", "interview", 0.4),
+            ("ce_average", None, 0.1),
+        ],
+        "excerpt": (
+            "Pirmā cikla augstākās izglītības (bakalaura) studiju programma “Vadībzinātne” (ENG) … PLK, 3 gadi; "
+            "Vidējā izglītība un angļu valodas zināšanas vismaz B2 līmenī. P1 – CE matemātikā; P2 – CE vai STIP "
+            "angļu valodā; P3 – CE latviešu valodā; P3 – VeA iestājpārbaudījums (intervija); Konkursa rezultāta "
+            "aprēķināšana: CE l.k.*P1*0,2+ CE l.k.*P2*0,3+ P3*0,4+ 0,1*visu CE kopvērtējumu vidējā vērtība. "
+            "(Текст строки таблицы 1. pielikums, извлечён из PDF; в таблице два «P3» — в формуле P3 без CE l.k., "
+            "то есть собеседование.)"
+        ),
+    },
+]
+
+
 def seed(
     university_slug: str,
     seeds: list[dict],
@@ -739,6 +790,16 @@ def seed(
 
 if __name__ == "__main__":
     load_dotenv()
+    if "--venta-2027" in sys.argv:
+        # черновики 2027/28; без --apply только список
+        for entry in VENTA_2027_SEEDS:
+            print(entry["programme_slug"], entry["terms"])
+        if "--apply" in sys.argv:
+            seed("venta", VENTA_2027_SEEDS, VENTA_2027_SOURCE_URL, VENTA_2027_SOURCE_DOC,
+                 VENTA_2027_VALID_FROM, venta_2027_protocol())
+        else:
+            print("сухой прогон; для записи — --apply")
+        sys.exit(0)
     seed("venta", FORMULA_SEEDS, VENTA_SOURCE_URL, VENTA_SOURCE_DOC, VENTA_VALID_FROM, VENTA_PROTOCOL)
     # ЛУ здесь больше не сеется: формулы 2025/26 (LU_FORMULA_SEEDS и
     # LU_FACULTY2_FORMULA_SEEDS выше — историческая справка, 22 из них
