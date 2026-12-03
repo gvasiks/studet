@@ -161,8 +161,18 @@ PSMK_ROUNDS = [
 # lu/uzn-prasibas-pamat-2027-28.pdf), п. 1.1.4. Летний приём — для бакалавриата и
 # колледжа (degree_level сравнивается точно, поэтому две записи). Ранний приём
 # (01.03–10.03.2027) есть только у семи программ бакалавриата с «formula agrajā
-# uzņemšanā», а срок вуза показывается на всех карточках уровня: решение владельца
-# 2026-12-03 «Показать с пометкой» — одна запись для бакалавриата, в note перечень.
+# uzņemšanā». Решения владельца 2026-12-03: «Показать с пометкой», затем «Да, сделай» —
+# срок только на карточках этих программ (programme_slugs, миграция 20261203120000).
+# Перечень сверяется с документом в самотесте (formulas_lu: has_early_admission).
+LU_EARLY_SLUGS = [
+    "industrial-engineering-and-management-lv",
+    "geoinformatics",
+    "business-process-management-lv",
+    "business-process-management-en",
+    "finance-lv",
+    "international-finance-en",
+    "occupational-health-and-safety-at-work",
+]
 LU_SOURCE_URL = (
     "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/"
     "Gribu_studet/Uznemsanas_dokumenti/uzn_pras_pamata_27_28.pdf"
@@ -173,8 +183,9 @@ _LU_SUMMER_NOTE = (
 )
 LU_ROUNDS = [
     {
-        "label": "Agrā uzņemšana 2027 (tikai dažās programmās)",
+        "label": "Agrā uzņemšana 2027",
         "degree_level": "bachelor",
+        "programme_slugs": LU_EARLY_SLUGS,
         "opens_on": date(2027, 3, 1),
         "closes_on": date(2027, 3, 10),
         "note": (
@@ -241,6 +252,10 @@ def seed(client, university_slug: str, rounds: list[dict], source_url: str) -> N
             "note": entry.get("note"),
             "source_url": source_url,
         }
+        # programme_slugs — только у сроков части программ: пока миграция
+        # 20261203120000 не применена, остальные записи пишутся как раньше
+        if "programme_slugs" in entry:
+            row["programme_slugs"] = entry["programme_slugs"]
         # upsert, не insert: повторный запуск не должен плодить дубли.
         # verified_at/verified_by в row нет вовсе — их ставит только человек.
         client.table("application_round").upsert(row, on_conflict="university_id,label").execute()
@@ -320,7 +335,12 @@ def selftest() -> None:
     assert {r["degree_level"] for r in LU_ROUNDS} == {"bachelor", "college"}
     # ранний приём — только бакалавриат, и пометка об этом в названии
     early = [r for r in LU_ROUNDS if r["label"].startswith("Agrā")]
-    assert len(early) == 1 and early[0]["degree_level"] == "bachelor" and "tikai" in early[0]["label"]
+    assert len(early) == 1 and early[0]["degree_level"] == "bachelor" and early[0]["programme_slugs"] == LU_EARLY_SLUGS
+    # перечень — ровно программы с формулой раннего приёма в документе 2027/28
+    import formulas_lu
+
+    parsed = formulas_lu.parse_document(formulas_lu.load_text(formulas_lu.REPO_ROOT / formulas_lu.EDITIONS[2027].copy_path))
+    assert sorted(s for p in parsed if p.has_early_admission for s in p.slugs) == sorted(LU_EARLY_SLUGS)
     assert len({r["label"] for r in LU_ROUNDS}) == len(LU_ROUNDS)
     print("самотест пройден")
 

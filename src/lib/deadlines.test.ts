@@ -5,6 +5,7 @@ const round = (overrides: Partial<ApplicationRound>): ApplicationRound => ({
   universityId: "uni-1",
   degreeLevel: null,
   languageOfInstruction: null,
+  programmeSlugs: null,
   label: "round",
   opensOn: null,
   closesOn: null,
@@ -17,19 +18,19 @@ const round = (overrides: Partial<ApplicationRound>): ApplicationRound => ({
 describe("matchRounds", () => {
   it("отбирает раунд другого вуза", () => {
     const rounds = [round({ universityId: "uni-2" })];
-    expect(matchRounds(rounds, "uni-1", "bachelor", "en")).toHaveLength(0);
+    expect(matchRounds(rounds, "uni-1", "bachelor", "en", "prog-a")).toHaveLength(0);
   });
 
   it("null в degree_level/language_of_instruction значит «для всех»", () => {
     const rounds = [round({})];
-    expect(matchRounds(rounds, "uni-1", "bachelor", "lv")).toHaveLength(1);
-    expect(matchRounds(rounds, "uni-1", "master", "en")).toHaveLength(1);
+    expect(matchRounds(rounds, "uni-1", "bachelor", "lv", "prog-a")).toHaveLength(1);
+    expect(matchRounds(rounds, "uni-1", "master", "en", "prog-a")).toHaveLength(1);
   });
 
   it("непустой degree_level должен совпасть точно", () => {
     const rounds = [round({ degreeLevel: "bachelor" })];
-    expect(matchRounds(rounds, "uni-1", "bachelor", "lv")).toHaveLength(1);
-    expect(matchRounds(rounds, "uni-1", "master", "lv")).toHaveLength(0);
+    expect(matchRounds(rounds, "uni-1", "bachelor", "lv", "prog-a")).toHaveLength(1);
+    expect(matchRounds(rounds, "uni-1", "master", "lv", "prog-a")).toHaveLength(0);
   });
 
   it("возвращает несколько подходящих раундов сразу — пример Turība EN (Autumn + Winter intake)", () => {
@@ -37,8 +38,16 @@ describe("matchRounds", () => {
       round({ label: "Autumn intake", languageOfInstruction: "en" }),
       round({ label: "Winter intake", languageOfInstruction: "en" }),
     ];
-    expect(matchRounds(rounds, "uni-1", "bachelor", "en")).toHaveLength(2);
-    expect(matchRounds(rounds, "uni-1", "bachelor", "lv")).toHaveLength(0);
+    expect(matchRounds(rounds, "uni-1", "bachelor", "en", "prog-a")).toHaveLength(2);
+    expect(matchRounds(rounds, "uni-1", "bachelor", "lv", "prog-a")).toHaveLength(0);
+  });
+});
+
+describe("matchRounds — срок части программ (programme_slugs)", () => {
+  it("срок с перечнем программ виден только у них; null — у всех", () => {
+    const rounds = [round({ label: "Agrā", programmeSlugs: ["prog-a", "prog-b"] }), round({ label: "Vasaras" })];
+    expect(matchRounds(rounds, "uni-1", "bachelor", "lv", "prog-a").map((r) => r.label)).toEqual(["Agrā", "Vasaras"]);
+    expect(matchRounds(rounds, "uni-1", "bachelor", "lv", "prog-c").map((r) => r.label)).toEqual(["Vasaras"]);
   });
 });
 

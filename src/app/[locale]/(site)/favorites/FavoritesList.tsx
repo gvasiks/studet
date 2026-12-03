@@ -166,7 +166,7 @@ export function FavoritesList({
     const eeClosesAt = openDeadline(eeDeadlines, programme.id, now);
     if (eeClosesAt) return `${dict.programme.deadlinesCloses} ${tallinnDate(eeClosesAt, languageOf(locale))}`;
     const nextRound = nextClosingRound(
-      matchRounds(applicationRounds, programme.university_id, programme.degree_level, programme.language_of_instruction),
+      matchRounds(applicationRounds, programme.university_id, programme.degree_level, programme.language_of_instruction, programme.slug),
       now,
     );
     return nextRound ? `${dict.programme.deadlinesCloses} ${formatDate(nextRound.closesOn, languageOf(locale))}` : null;

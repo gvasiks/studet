@@ -206,7 +206,7 @@ export default async function ProgrammePage({ params }: { params: Params }) {
   // подтверждённом направлении программы, см. outcome-queries.ts.
   const outcomeSnapshots = outcome ? pickOutcomes(outcome.rows, record.degree_level, new Date().getFullYear()) : [];
   const applicationRounds = sortRounds(
-    matchRounds(rounds, record.university_id, record.degree_level, record.language_of_instruction),
+    matchRounds(rounds, record.university_id, record.degree_level, record.language_of_instruction, record.slug),
   );
   const now = new Date();
   // Пункт 06 ревью 2026-09: без формулы карточка молчала одинаково и

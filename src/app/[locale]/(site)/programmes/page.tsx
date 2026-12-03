@@ -157,7 +157,7 @@ export default async function ProgrammesPage({
                   // Только ближайший ещё не прошедший срок — полный перечень
                   // окон уместнее на странице самой программы.
                   const nextRound = nextClosingRound(
-                    matchRounds(applicationRounds, programme.university_id, programme.degree_level, programme.language_of_instruction),
+                    matchRounds(applicationRounds, programme.university_id, programme.degree_level, programme.language_of_instruction, programme.slug),
                     now,
                   );
                   // У эстонской программы — срок её действующего конкурса.

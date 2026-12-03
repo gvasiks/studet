@@ -117,7 +117,7 @@ def _application_rounds(client) -> list[dict]:  # type: ignore[no-untyped-def]
     rows = (
         client.table("application_round")
         .select(
-            "degree_level, language_of_instruction, label, opens_on, closes_on, note, "
+            "degree_level, language_of_instruction, programme_slugs, label, opens_on, closes_on, note, "
             "source_url, verified_at, university!inner(slug)"
         )
         .not_.is_("verified_at", "null")
@@ -129,6 +129,7 @@ def _application_rounds(client) -> list[dict]:  # type: ignore[no-untyped-def]
             "university_slug": row["university"]["slug"],
             "degree_level": row["degree_level"],
             "language_of_instruction": row["language_of_instruction"],
+            "programme_slugs": row["programme_slugs"],
             "label": row["label"],
             "opens_on": row["opens_on"],
             "closes_on": row["closes_on"],
