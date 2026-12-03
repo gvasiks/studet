@@ -122,6 +122,17 @@
       "verified_at": "2026-11-22T09:55:29.580984+00:00"
     },
     {
+      "closes_on": "2027-03-10",
+      "degree_level": "bachelor",
+      "label": "Agrā uzņemšana 2027 (tikai dažās programmās)",
+      "language_of_instruction": null,
+      "note": "LU uzņemšanas prasības un kritēriji pamatstudiju programmās 2027./2028. akadēmiskajā gadā: agrajā uzņemšanā pieteikšanās no 01.03.2027. līdz 10.03.2027. (1.1.4. p.). Agrā uzņemšana notiek tikai programmās, kurām noteikta formula agrajā uzņemšanā (LU iestājpārbaudījums): Industriālā inženierija un vadība, Ģeoinformātika, Biznesa procesu vadība (latviešu un angļu valodā), Finanses, Starptautiskās finanses, Arodveselība un drošība darbā. Pārējās programmās – tikai vasaras uzņemšana.",
+      "opens_on": "2027-03-01",
+      "source_url": "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/Gribu_studet/Uznemsanas_dokumenti/uzn_pras_pamata_27_28.pdf",
+      "university_slug": "lu",
+      "verified_at": "2026-12-03T17:53:39.344378+00:00"
+    },
+    {
       "closes_on": "2027-07-19",
       "degree_level": "bachelor",
       "label": "Vasaras uzņemšana 2027",

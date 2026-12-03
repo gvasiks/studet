@@ -55,7 +55,7 @@ prot. Nr. 5; копия — docs/source-documents/psmk/uznemsanas-noteikumi-2027
 подача 6–22.07.2027 (п. 3.1), конкурс 23.07.2027 (п. 4.15).
 
 LU (добавлено 2026-12-03): правила 2027./2028. (rīkojums Nr. 1-4/411, 30.11.2026),
-п. 1.1.4 — летний приём 07.07–19.07.2027; ранний приём не пишется (см. LU_ROUNDS).
+п. 1.1.4 — летний приём 07.07–19.07.2027; ранний 01.03–10.03.2027 — с пометкой (см. LU_ROUNDS).
 
 Запуск:
   python src/seed_deadlines.py             # записать черновики
@@ -160,8 +160,9 @@ PSMK_ROUNDS = [
 # akadēmiskajā gadā (rīkojums Nr. 1-4/411, 30.11.2026; копия — docs/source-documents/
 # lu/uzn-prasibas-pamat-2027-28.pdf), п. 1.1.4. Летний приём — для бакалавриата и
 # колледжа (degree_level сравнивается точно, поэтому две записи). Ранний приём
-# (01.03–10.03.2027) не пишется: он есть только у программ с формулой раннего
-# приёма, а срок вуза показывается на всех карточках уровня — вопрос владельцу.
+# (01.03–10.03.2027) есть только у семи программ бакалавриата с «formula agrajā
+# uzņemšanā», а срок вуза показывается на всех карточках уровня: решение владельца
+# 2026-12-03 «Показать с пометкой» — одна запись для бакалавриата, в note перечень.
 LU_SOURCE_URL = (
     "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/"
     "Gribu_studet/Uznemsanas_dokumenti/uzn_pras_pamata_27_28.pdf"
@@ -171,6 +172,19 @@ _LU_SUMMER_NOTE = (
     "uzņemšanā pieteikšanās no 07.07.2027. līdz 19.07.2027. (1.1.4. p.)."
 )
 LU_ROUNDS = [
+    {
+        "label": "Agrā uzņemšana 2027 (tikai dažās programmās)",
+        "degree_level": "bachelor",
+        "opens_on": date(2027, 3, 1),
+        "closes_on": date(2027, 3, 10),
+        "note": (
+            "LU uzņemšanas prasības un kritēriji pamatstudiju programmās 2027./2028. akadēmiskajā gadā: agrajā "
+            "uzņemšanā pieteikšanās no 01.03.2027. līdz 10.03.2027. (1.1.4. p.). Agrā uzņemšana notiek tikai "
+            "programmās, kurām noteikta formula agrajā uzņemšanā (LU iestājpārbaudījums): Industriālā inženierija "
+            "un vadība, Ģeoinformātika, Biznesa procesu vadība (latviešu un angļu valodā), Finanses, Starptautiskās "
+            "finanses, Arodveselība un drošība darbā. Pārējās programmās – tikai vasaras uzņemšana."
+        ),
+    },
     {
         "label": "Vasaras uzņemšana 2027",
         "degree_level": "bachelor",
@@ -304,6 +318,9 @@ def selftest() -> None:
     assert all(r["opens_on"] < r["closes_on"] for r in PSMK_ROUNDS)
     # LU: по записи на уровень, метки разные (upsert по university_id,label)
     assert {r["degree_level"] for r in LU_ROUNDS} == {"bachelor", "college"}
+    # ранний приём — только бакалавриат, и пометка об этом в названии
+    early = [r for r in LU_ROUNDS if r["label"].startswith("Agrā")]
+    assert len(early) == 1 and early[0]["degree_level"] == "bachelor" and "tikai" in early[0]["label"]
     assert len({r["label"] for r in LU_ROUNDS}) == len(LU_ROUNDS)
     print("самотест пройден")
 
