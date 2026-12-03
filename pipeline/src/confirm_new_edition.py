@@ -108,6 +108,56 @@ VENTA_2027 = {
 
 # (вуз, дата акта новой редакции, программы -> слагаемые, решение владельца).
 # Пусто — ничего не подтверждено.
+# Правила ЛУ 2027/28 (rīkojums Nr. 1-4/411 от 30.11.2026), таблица —
+# docs/checks/RULES-2027-28-REVIEW.md, раздел LU. UNCHANGED — формула та же,
+# что подтверждённая 2026/27: черновик сверяется с ней (слагаемые, замены и
+# необязательность), а не с выписанным здесь набором.
+UNCHANGED: set[Term] = set()
+_FR_DE = ("french", "german")
+LU_2027_CHANGED: dict[str, set[Term]] = {
+    "social-work-in-riga-and-ul-branches": {
+        ("ce", "latvian", 3.5, ()), ("ce", "english", 3.5, FL), ("ce", "mathematics", 2.0, ()),
+        ("ce", "socialstudies", 1.0, ()), ("ce_average", None, 1.0, ()),
+    },
+    "geography": {
+        ("ce", "latvian", 1.5, ()), ("ce", "english", 1.5, _FR_DE), ("ce", "mathematics", 1.0, ()),
+        ("ce_average", None, 1.0, ()), ("certificate", "geography", 20.0, ()), ("ce", "geography", 3.0, ()),
+    },
+    "geoinformatics": {
+        ("ce", "latvian", 0.5, ()), ("ce", "english", 0.5, _FR_DE), ("ce", "mathematics", 1.0, ()),
+        ("ce_average", None, 0.5, ()), ("certificate", "geography", 10.0, ()), ("ce", "geography", 1.5, ()),
+        ("entrance_exam", None, 0.5, ()),
+    },
+    "preschool-teacher-college": {
+        ("ce", "latvian", 2.0, ()), ("ce", "english", 1.0, FL), ("ce", "mathematics", 1.0, ()),
+        ("ce_average", None, 1.0, ()), ("entrance_exam", None, 5.0, ()),
+    },
+    "psychology-1": {
+        ("ce", "latvian", 1.0, ()), ("ce", "english", 1.0, _FR_DE), ("ce", "mathematics", 0.5, ()),
+        ("ce_average", None, 0.5, ()), ("entrance_exam", None, 7.0, ()),
+    },
+    "occupational-health-and-safety-at-work": {
+        ("ce", "latvian", 0.8, ()), ("ce", "english", 0.2, _FR_DE), ("ce", "mathematics", 0.8, ()),
+        ("ce_average", None, 0.2, ()), ("entrance_exam", None, 0.8, ()),
+    },
+}
+LU_2027_UNCHANGED = (
+    "accounting-analysis-and-audit", "accountancy-and-finance-lv-college", "art-1",
+    "business-administration-en", "business-administration-lv", "business-process-management-en",
+    "business-process-management-lv", "communication-science", "computer-science", "computer-science-en",
+    "cultural-and-social-anthropology", "cultural-and-social-anthropology-en", "e-business-management", "economics",
+    "english-european-languages-and-business-studies", "environmental-science", "finance-lv",
+    "finance-management-information-systems-en", "financial-management", "geology", "history-and-archeology",
+    "industrial-engineering-and-management-lv", "information-management",
+    "international-economics-and-commercial-diplomacy-en", "international-economics-and-commercial-diplomacy-lv",
+    "international-finance-en", "labour-protection-college", "latvian-studies", "mathematician-statistician",
+    "mathematics", "optometry-en", "optometry-lv", "philosophy", "political-science", "primary-education-teacher",
+    "programming-and-computer-network-administration-college", "biology",
+    "research-and-protection-of-cultural-and-environmental-heritage", "sociology",
+    "sports-technology-and-public-health",
+)
+LU_2027: dict[str, set[Term]] = {**{slug: UNCHANGED for slug in LU_2027_UNCHANGED}, **LU_2027_CHANGED}
+
 DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [
     (
         "rsu",
@@ -164,6 +214,14 @@ def check(expected: set[Term], terms: list[dict]) -> bool:
     return {(k, s, round(c, 6), tuple(sorted(a))) for k, s, c, a in expected} == {term_key(t) for t in terms}
 
 
+def same_terms(old: list[dict], new: list[dict]) -> bool:
+    """Формула не изменилась: те же слагаемые, замены и необязательность."""
+    def keys(terms: list[dict]) -> set:
+        return {term_key(t) + (bool(t.get("optional")),) for t in terms}
+
+    return keys(old) == keys(new)
+
+
 def _selftest() -> None:
     terms = [
         {"kind": "ce", "subject": "english", "coefficient": "0.3500", "alternatives": ["german", "french", "russian"]},
@@ -177,6 +235,10 @@ def _selftest() -> None:
     # коэффициенты прошлого года — не совпадает
     old = [dict(t, coefficient=c) for t, c in zip(terms, (0.4, 0.4, 0.2))]
     assert not check(RSU_2027["psychology-0"], old)
+    # UNCHANGED: сверка с прошлогодней, включая необязательность
+    assert same_terms(terms, [dict(t) for t in terms])
+    assert not same_terms(terms, [dict(t, optional=True) for t in terms])
+    assert len(LU_2027) == 46 and not set(LU_2027_UNCHANGED) & set(LU_2027_CHANGED)
     print("selftest ok")
 
 
@@ -206,7 +268,7 @@ def main(apply: bool) -> None:
                 continue
             formulas = execute(
                 client.table("formula")
-                .select("id, valid_from, verified_at, formula_term(kind, subject, coefficient, alternatives)")
+                .select("id, valid_from, verified_at, formula_term(kind, subject, coefficient, alternatives, optional)")
                 .eq("programme_id", programme[0]["id"])
                 .eq("variant", "ce")
                 .is_("valid_to", "null")
@@ -216,7 +278,12 @@ def main(apply: bool) -> None:
             if len(new) != 1:
                 print(f"{university} {slug}: черновиков редакции {valid_from} {len(new)}, нужен один — пропуск")
                 continue
-            if not check(expected, new[0]["formula_term"]):
+            if expected is UNCHANGED:
+                verified_old = [f for f in old if f["verified_at"]]
+                if len(verified_old) != 1 or not same_terms(verified_old[0]["formula_term"], new[0]["formula_term"]):
+                    print(f"{university} {slug}: не совпадает с подтверждённой формулой прошлого года — пропуск")
+                    continue
+            elif not check(expected, new[0]["formula_term"]):
                 print(f"{university} {slug}: слагаемые не те, что показаны владельцу — пропуск")
                 continue
             print(f"{university} {slug}: совпадает; закрыть прошлогодних: {len(old)}")

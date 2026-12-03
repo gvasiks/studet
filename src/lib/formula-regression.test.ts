@@ -313,3 +313,33 @@ describe("calculateScore — RSU: сумма процентов приложен
     expect(scoreAllTermsAt100(terms)).toBeCloseTo(100, 2);
   });
 });
+
+// ЛУ 2027/28 (pipeline/src/formulas_lu.py --year 2027; LU_2027_CHANGED в
+// confirm_new_edition.py): шесть формул, изменившихся против 2026/27. Вход —
+// максимум каждого слагаемого по документу: CE 100 %, оценка аттестата 10,
+// испытание — по его шкале (100 или 1000). Итог по шкале ЛУ — 1000 (п. 1.10);
+// у Sociālais darbs необязательное CE sociālajās zinātnēs даёт сверху +100.
+type LuCase = [string, FormulaTerm[], number, number];
+const ce = (subject: string, coefficient: number, optional = false): FormulaTerm => ({ kind: "ce", subject, coefficient, optional });
+const luChanged2027: LuCase[] = [
+  ["Psiholoģija — испытание 7 × 100", [ce("latvian", 1), ce("english", 1), ce("mathematics", 0.5), { kind: "ce_average", subject: null, coefficient: 0.5 }, { kind: "entrance_exam", subject: null, coefficient: 7 }], 100, 1000],
+  ["Pirmsskolas skolotājs — испытание 5 × 100", [ce("latvian", 2), ce("english", 1), ce("mathematics", 1), { kind: "ce_average", subject: null, coefficient: 1 }, { kind: "entrance_exam", subject: null, coefficient: 5 }], 100, 1000],
+  ["Arodveselība — испытание 0,8 × 1000", [ce("latvian", 0.8), ce("english", 0.2), ce("mathematics", 0.8), { kind: "ce_average", subject: null, coefficient: 0.2 }, { kind: "entrance_exam", subject: null, coefficient: 0.8, optional: true }], 1000, 1000],
+  ["Ģeoinformātika — испытание 0,5 × 1000", [ce("latvian", 0.5), ce("english", 0.5), ce("mathematics", 1), ce("geography", 1.5, true), { kind: "ce_average", subject: null, coefficient: 0.5 }, { kind: "certificate", subject: "geography", coefficient: 10 }, { kind: "entrance_exam", subject: null, coefficient: 0.5, optional: true }], 1000, 1000],
+  ["Ģeogrāfija — CE ģeogrāfijā 3 × 100", [ce("latvian", 1.5), ce("english", 1.5), ce("mathematics", 1), ce("geography", 3, true), { kind: "ce_average", subject: null, coefficient: 1 }, { kind: "certificate", subject: "geography", coefficient: 20 }], 0, 1000],
+  ["Sociālais darbs — с необязательным CE sociālajās zinātnēs", [ce("latvian", 3.5), ce("english", 3.5), ce("mathematics", 2), ce("socialstudies", 1, true), { kind: "ce_average", subject: null, coefficient: 1 }], 0, 1100],
+];
+
+describe("calculateScore — ЛУ 2027/28: изменившиеся формулы при максимальном вводе", () => {
+  it.each(luChanged2027)("%s", (_label, terms, examMax, expected) => {
+    const examResults: ExamResult[] = terms
+      .filter((t) => t.kind === "ce" && t.subject)
+      .map((t) => ({ subject: t.subject as string, percent: 100, level: "augstakais" }));
+    const extras = Object.fromEntries(
+      terms
+        .filter((t) => t.kind === "certificate" || t.kind === "entrance_exam")
+        .map((t) => [extraKey(t), t.kind === "certificate" ? 10 : examMax]),
+    );
+    expect(calculateScore(terms, [], examResults, LEVEL_COEFFICIENTS, extras).total).toBeCloseTo(expected, 2);
+  });
+});

@@ -35,7 +35,9 @@ from formula_drafts import FOREIGN_LANGUAGE_CHOICE, DocumentMeta, RequirementDra
 from formulas_lu import (
     CE_SUBJECTS,
     LANGUAGE_SLOT,
+    EDITIONS,
     NUMBERS_RE,
+    Edition,
     _ce_phrase_parts,
     _find_v1_texts,
     _normalize,
@@ -45,17 +47,6 @@ from formulas_lu import (
 )
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-COPY_PATH = "docs/source-documents/lu/uzn-prasibas-pamat-2026-27.pdf"
-SOURCE_URL = (
-    "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/"
-    "Gribu_studet/Uznemsanas_dokumenti/uzn_prasibas_pamat_26_27.pdf"
-)
-SOURCE_DOC = (
-    "Uzņemšanas prasības un kritēriji pamatstudiju programmās 2026./2027. "
-    "akadēmiskajā gadā, 2. sadaļa (LU rīkojums Nr. 1-4/506, 27.11.2025., "
-    "ar grozījumiem līdz 03.07.2026.)"
-)
-VALID_FROM = date(2025, 11, 27)
 
 
 @dataclass
@@ -146,7 +137,9 @@ def report(items: list[ParsedRequirement]) -> None:
             print(f"  [{item.block}] «{item.doc_name}»: {item.note}")
 
 
-def seed(items: list[ParsedRequirement], apply: bool) -> None:
+def seed(items: list[ParsedRequirement], apply: bool, edition: Edition = EDITIONS[2026]) -> None:
+    """Реквизиты документа — те же, что у формул (formulas_lu.EDITIONS):
+    требования и формулы ЛУ берутся из одного документа."""
     ready = [item for item in items if item.note is None]
     drafts = [
         RequirementDraft(block=f"LU {item.block}", slugs=item.slugs, groups=item.groups, excerpt=item.excerpt)
@@ -157,12 +150,16 @@ def seed(items: list[ParsedRequirement], apply: bool) -> None:
         from seed_formulas import source_protocol
 
         protocol = source_protocol(
-            number="1-4/506 (grozījumi: 1-4/22, 1-4/105, 1-4/167, 1-4/195, 1-4/250)",
-            doc_date=date(2026, 7, 3),
-            copy_path=COPY_PATH,
-            fetched_on=date(2026, 9, 20),
+            number=edition.protocol_number,
+            doc_date=edition.protocol_date,
+            copy_path=edition.copy_path,
+            fetched_on=edition.fetched_on,
         )
-    write_requirement_drafts(DocumentMeta("lu", SOURCE_URL, SOURCE_DOC, VALID_FROM, protocol), drafts, apply)
+    # Подтверждённые наборы write_requirement_drafts не трогает: перевод на
+    # документ нового года — только по решению владельца (как у PSMK, RISEBA).
+    write_requirement_drafts(
+        DocumentMeta("lu", edition.source_url, edition.source_doc, edition.valid_from, protocol), drafts, apply
+    )
 
 
 def selftest() -> None:
@@ -221,6 +218,10 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv:
         selftest()
     else:
-        parsed = parse_all(load_text())
+        # --year 2027 — правила 2027/28; без флага — 2026/27, как раньше.
+        year = int(sys.argv[sys.argv.index("--year") + 1]) if "--year" in sys.argv else 2026
+        edition = EDITIONS[year]
+        print(f"редакция {year}/{year + 1 - 2000}: {edition.copy_path}")
+        parsed = parse_all(load_text(REPO_ROOT / edition.copy_path))
         report(parsed)
-        seed(parsed, apply="--apply" in sys.argv)
+        seed(parsed, apply="--apply" in sys.argv, edition=edition)

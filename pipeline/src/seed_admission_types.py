@@ -50,15 +50,15 @@ BSA_SOURCE_URL = "https://bsa.edu.lv/docs/admission/uznemsanas_noteikumi_BSA_202
 
 def source_urls() -> dict[str, str]:
     """Вуз -> ссылка на правила приёма, по которым определён тип отбора."""
+    import formulas_lu
     import formulas_rsu
     import requirements_du
     import requirements_lbtu
-    import requirements_lu
     import requirements_private
     from seed_formulas import RTU_SOURCE_URL, VENTA_SOURCE_URL
 
     urls = {
-        "lu": requirements_lu.SOURCE_URL,
+        "lu": formulas_lu.SOURCE_URL,  # тот же документ, что у требований ЛУ
         "rtu": RTU_SOURCE_URL,
         "venta": VENTA_SOURCE_URL,
         "rsu": formulas_rsu.SOURCE_URL,

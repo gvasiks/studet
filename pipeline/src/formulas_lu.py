@@ -139,6 +139,8 @@ CE_SUBJECTS = {
     "krievu valodā": "russian",
 }
 LANGUAGE_SLOT = {"angļu valodā", "franču valodā", "vācu valodā", "krievu valodā"}
+LANGUAGE_NAMES = r"angļu|franču|vācu|krievu"
+LANGUAGE_LIST_RE = re.compile(rf"^(?:(?:{LANGUAGE_NAMES})(?:, | vai ))+(?:{LANGUAGE_NAMES}) valodā$")
 
 # Испытание в тексте -> метка (formula_term.subject у entrance_exam); подписи
 # лежат в словарях: calculator.termKinds.entrance_exam_<метка>
@@ -219,7 +221,7 @@ def _normalize(description: str) -> str:
     местами вставляет: "c e kopvērtējumu v idējais", "i estāj…". Общая часть
     для formulas_lu.py и requirements_lu.py — оба разбирают один документ."""
     text = re.sub(r"\s+", " ", description).strip(" ;,.+(").lower()
-    for broken, fixed in (("c e ", "ce "), ("v idējais", "vidējais"), ("i estāj", "iestāj")):
+    for broken, fixed in (("c e ", "ce "), ("v idējais", "vidējais"), ("i estāj", "iestāj"), ("procen tos", "procentos")):
         text = text.replace(broken, fixed)
     return text
 
@@ -233,39 +235,45 @@ def _ce_phrase_parts(text: str) -> list[str] | None:
     match = CE_PROCENTOS_RE.match(text)
     if not match:
         return None
-    return [p.strip() for p in re.split(r",?\s*vai\s+ce\s+", match.group(1))]
+    parts = [p.strip() for p in re.split(r",?\s*vai\s+ce\s+", match.group(1))]
+    # 2027/28: «CE angļu, franču vai vācu valodā» — перечень языков одной фразой
+    if len(parts) == 1 and LANGUAGE_LIST_RE.match(parts[0]):
+        parts = [f"{name} valodā" for name in re.findall(LANGUAGE_NAMES, parts[0])]
+    return parts
 
 
-def _classify(description: str) -> tuple[str, str | None] | str:
-    """(kind, subject) или строка с причиной, почему слагаемое не берётся."""
+def _classify(description: str) -> tuple[str, str | None, list[str]] | str:
+    """(kind, subject, замены) или строка с причиной, почему слагаемое не берётся."""
     text = _normalize(description)
 
     if text.startswith(CE_AVERAGE_PREFIX):
-        return ("ce_average", None)
+        return ("ce_average", None, [])
 
     parts = _ce_phrase_parts(text)
     if parts is not None:
         if len(parts) == 1:
             subject = CE_SUBJECTS.get(parts[0])
-            return ("ce", subject) if subject else f"неизвестный предмет CE: «{parts[0]}»"
+            return ("ce", subject, []) if subject else f"неизвестный предмет CE: «{parts[0]}»"
         # язык: любые ≥2 из {en, fr, de, ru} с английским — один слот "english"
         # (так уже принято для всех формул ЛУ; п. 1.4 документа называет языки
         # равноправными)
+        # Замены (formula_term.alternatives, решение владельца 2026-11-30) —
+        # остальные языки фразы, засчитывается лучший результат.
         if set(parts) <= LANGUAGE_SLOT and "angļu valodā" in parts:
-            return ("ce", "english")
+            return ("ce", "english", sorted(CE_SUBJECTS[p] for p in parts if p != "angļu valodā"))
         phrase = " vai CE ".join(parts)
         return f"альтернатива между экзаменами (сколько брать, если сданы несколько, документ не говорит): «{phrase}»"
 
     for marker, label in ENTRANCE_LABELS:
         if marker in text:
-            return ("entrance_exam", label)
+            return ("entrance_exam", label, [])
     if "iestājpārbaudījums" in text:
-        return ("entrance_exam", None)
+        return ("entrance_exam", None, [])
 
     if text.startswith("vidējās izglītības dokumenta gada"):
         match = re.match(r"^vidējās izglītības dokumenta gada atzīme (\w+ ?\w*?)$", text)
         if match and match.group(1) in CE_SUBJECTS:
-            return ("certificate", CE_SUBJECTS[match.group(1)])
+            return ("certificate", CE_SUBJECTS[match.group(1)], [])
         return f"оценка аттестата в формуле 1-го варианта: «{text[:80]}»"
 
     return f"нераспознанное слагаемое: «{text[:90]}»"
@@ -295,8 +303,8 @@ def parse_formula(text: str) -> ParsedFormula:
         if isinstance(classified, str):
             result.problems.append(classified)
         else:
-            kind, subject = classified
-            result.terms.append(ParsedTerm(kind, subject, coefficient, optional))
+            kind, subject, alternatives = classified
+            result.terms.append(ParsedTerm(kind, subject, coefficient, optional, alternatives))
 
     # Сумма по шкале 1000: либо со всеми слагаемыми (необязательное вступительное
     # испытание добирает до 1000), либо без необязательных (необязательное CE
@@ -360,7 +368,10 @@ def _pick_v1_formula(block_text: str) -> tuple[ParsedFormula | None, str | None]
 
 
 def parse_document(text: str) -> list[ParsedProgramme]:
-    start = text.find("2. Uzņemšanas prasības un kritēriji īsā cikla")
+    # 2026/27: «2. Uzņemšanas prasības un kritēriji īsā cikla…»;
+    # 2027/28: «2. Uzņemšanas kritēriji īsā cikla…»
+    match = re.search(r"2\. Uzņemšanas (?:prasības un )?kritēriji īsā cikla", text)
+    start = match.start() if match else -1
     if start == -1:
         raise ValueError("не нашёл раздел 2 документа")
     body = text[start:]
@@ -426,7 +437,47 @@ VALID_FROM = date(2025, 11, 27)  # дата rīkojums; так же принят�
 COPY_PATH = "docs/source-documents/lu/uzn-prasibas-pamat-2026-27.pdf"
 
 
-def seed(programmes: list[ParsedProgramme], apply: bool) -> None:
+@dataclass
+class Edition:
+    copy_path: str
+    source_url: str
+    source_doc: str
+    valid_from: date
+    protocol_number: str
+    protocol_date: date
+    fetched_on: date
+
+
+EDITIONS: dict[int, Edition] = {
+    2026: Edition(
+        COPY_PATH, SOURCE_URL, SOURCE_DOC, VALID_FROM,
+        protocol_number="1-4/506 (grozījumi: 1-4/22, 1-4/105, 1-4/167, 1-4/195, 1-4/250)",
+        protocol_date=date(2026, 7, 3),
+        fetched_on=date(2026, 9, 20),
+    ),
+    # Правила 2027/28 (LU rīkojums Nr. 1-4/411 от 30.11.2026), найдены
+    # rules_watch.py 2026-12-02; сравнение — docs/checks/RULES-2027-28-REVIEW.md.
+    # Раздел 2 называется короче («Uzņemšanas kritēriji …»), блока
+    # «Industriālā inženierija un vadība (angļu valodā)» нет.
+    2027: Edition(
+        copy_path="docs/source-documents/lu/uzn-prasibas-pamat-2027-28.pdf",
+        source_url=(
+            "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/"
+            "Gribu_studet/Uznemsanas_dokumenti/uzn_pras_pamata_27_28.pdf"
+        ),
+        source_doc=(
+            "Uzņemšanas prasības un kritēriji pamatstudiju programmās 2027./2028. "
+            "akadēmiskajā gadā, 2. sadaļa (LU rīkojums Nr. 1-4/411, 30.11.2026.)"
+        ),
+        valid_from=date(2026, 11, 30),  # дата rīkojums
+        protocol_number="1-4/411",
+        protocol_date=date(2026, 11, 30),
+        fetched_on=date(2026, 12, 2),
+    ),
+}
+
+
+def seed(programmes: list[ParsedProgramme], apply: bool, edition: Edition = EDITIONS[2026]) -> None:
     """Черновики формул ЛУ в базу (см. formula_drafts.py). Без --apply —
     только показывает, что было бы записано."""
     ready = [p for p in programmes if p.ce_formula and p.ce_formula.ok and p.slugs and not p.deleted]
@@ -437,13 +488,18 @@ def seed(programmes: list[ParsedProgramme], apply: bool) -> None:
         from seed_formulas import source_protocol
 
         protocol = source_protocol(
-            number="1-4/506 (grozījumi: 1-4/22, 1-4/105, 1-4/167, 1-4/195, 1-4/250)",
-            doc_date=date(2026, 7, 3),
-            copy_path=COPY_PATH,
-            fetched_on=date(2026, 9, 20),
+            number=edition.protocol_number,
+            doc_date=edition.protocol_date,
+            copy_path=edition.copy_path,
+            fetched_on=edition.fetched_on,
         )
-    meta = DocumentMeta("lu", SOURCE_URL, SOURCE_DOC, VALID_FROM, protocol or {})
-    write_drafts(meta, drafts, apply)
+    meta = DocumentMeta("lu", edition.source_url, edition.source_doc, edition.valid_from, protocol or {})
+    if edition is EDITIONS[2026]:
+        write_drafts(meta, drafts, apply)
+    else:
+        # Формулы прошлого года остаются действующими до подтверждения новых
+        # (confirm_new_edition.py закрывает их при подтверждении).
+        write_drafts(meta, drafts, apply, supersede_older=False)
 
 
 # --- самотест: живые куски документа ------------------------------------
@@ -466,6 +522,22 @@ def selftest() -> None:
         ("ce", "mathematics", 6.5, False),
         ("ce_average", None, 1.0, False),
     ]
+
+    # 2027/28: языки перечнем через запятую, разрыв «procen tos»; замены английского
+    # выписываются вместе со слагаемым (решение владельца 2026-11-30)
+    listed = parse_formula(
+        "CE latviešu valodā kopvērtējums procentos (0,8 x 100 = 80) + CE angļu, franču vai vācu valodā "
+        "kopvērtējums procentos (0,2 x 100 = 20) + CE matemātikā kopvērtējums procen tos (0,8 x 100 = 80) "
+        "+ CE kopvērtējumu vidējais vērtējums procentos (0,2 x 100 = 20) + iestājpārbaudījums PBSP "
+        "Arodveselība un drošība darbā ((0,8 x 1000 = 800), ja iestājpārbaudījums netiek kārtots, tad 0);"
+    )
+    assert listed.ok, listed.problems
+    assert [(t.subject, t.alternatives) for t in listed.terms if t.kind == "ce"] == [
+        ("latvian", []),
+        ("english", ["french", "german"]),
+        ("mathematics", []),
+    ]
+    assert listed.terms[-1].kind == "entrance_exam" and listed.terms[-1].optional
 
     # необязательное CE: максимум 1100, без него ровно 1000
     optional = terms(
@@ -510,6 +582,10 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv:
         selftest()
     else:
-        parsed = parse_document(load_text())
+        # --year 2027 — правила 2027/28; без флага — 2026/27, как раньше.
+        year = int(sys.argv[sys.argv.index("--year") + 1]) if "--year" in sys.argv else 2026
+        edition = EDITIONS[year]
+        print(f"редакция {year}/{year + 1 - 2000}: {edition.copy_path}")
+        parsed = parse_document(load_text(REPO_ROOT / edition.copy_path))
         report(parsed)
-        seed(parsed, apply="--apply" in sys.argv)
+        seed(parsed, apply="--apply" in sys.argv, edition=edition)
