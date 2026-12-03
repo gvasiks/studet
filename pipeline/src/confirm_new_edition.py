@@ -205,6 +205,12 @@ CLOSE_WITHOUT_PAIR: list[tuple[str, date, tuple[str, ...], str]] = [
         ),
         "решение владельца 2026-11-30 в чате: «Да, закрыть» — вопрос 2 docs/checks/RULES-2027-28-REVIEW.md",
     ),
+    (
+        "lu",
+        date(2026, 11, 30),
+        ("industrial-engineering-and-management-en",),
+        "решение владельца 2026-12-03 в чате: «Да, закрыть» — вопрос 1 раздела LU docs/checks/RULES-2027-28-REVIEW.md",
+    ),
 ]
 
 
@@ -285,7 +291,10 @@ def main(apply: bool) -> None:
             if len(new) != 1:
                 print(f"{university} {slug}: черновиков редакции {valid_from} {len(new)}, нужен один — пропуск")
                 continue
-            if expected is UNCHANGED:
+            if expected is UNCHANGED and new[0]["verified_at"] and not old:
+                # уже подтверждена, прошлогодняя закрыта — сверять не с чем и незачем
+                pass
+            elif expected is UNCHANGED:
                 verified_old = [f for f in old if f["verified_at"]]
                 if len(verified_old) != 1 or not same_terms(verified_old[0]["formula_term"], new[0]["formula_term"]):
                     print(f"{university} {slug}: не совпадает с подтверждённой формулой прошлого года — пропуск")
