@@ -236,6 +236,24 @@ JVLMA_ROUNDS = [
     },
 ]
 
+# VPK: Uzņemšanas noteikumi Valsts policijas koledžā 2027./2028. studiju (mācību) gadam —
+# iekšējie noteikumi 19.11.2026 Nr. 1.4-19 (dome 19.11.2026, prot. Nr. 3); копия —
+# docs/source-documents/vpk/uznemsanas-noteikumi-2027-28.pdf. П. 43: регистрация с 17.05.2027,
+# конкурс до 31.07.2027. В документе согласование с Valsts policija ещё с «XX. XXXXXXXX».
+VPK_SOURCE_URL = "https://www.policijas.koledza.gov.lv/lv/media/6830/download?attachment"
+VPK_ROUNDS = [
+    {
+        "label": "Reģistrācija 2027",
+        "opens_on": date(2027, 5, 17),
+        "closes_on": date(2027, 7, 31),
+        "note": (
+            "Uzņemšanas noteikumi Valsts policijas koledžā 2027./2028. studiju (mācību) gadam, 43. punkts: "
+            "reflektantu reģistrāciju un pieteikumu pieņemšanu Koledža uzsāk 2027. gada 17. maijā, konkursa "
+            "noslēguma termiņš – 2027. gada 31. jūlijs."
+        ),
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
@@ -244,6 +262,7 @@ SOURCES = {
     "psmk": (PSMK_ROUNDS, PSMK_SOURCE_URL),
     "lu": (LU_ROUNDS, LU_SOURCE_URL),
     "jvlma": (JVLMA_ROUNDS, JVLMA_SOURCE_URL),
+    "vpk": (VPK_ROUNDS, VPK_SOURCE_URL),
 }
 
 
@@ -355,6 +374,7 @@ def selftest() -> None:
     # окно PSMK не перевёрнуто
     assert all(r["opens_on"] < r["closes_on"] for r in PSMK_ROUNDS)
     assert all(r["opens_on"] < r["closes_on"] for r in JVLMA_ROUNDS)
+    assert all(r["opens_on"] < r["closes_on"] for r in VPK_ROUNDS)
     # LU: по записи на уровень, метки разные (upsert по university_id,label)
     assert {r["degree_level"] for r in LU_ROUNDS} == {"bachelor", "college"}
     # ранний приём — только бакалавриат, и пометка об этом в названии

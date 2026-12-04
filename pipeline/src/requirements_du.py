@@ -56,16 +56,20 @@ from datetime import date
 
 from formula_drafts import FOREIGN_LANGUAGE_CHOICE, DocumentMeta, RequirementDraft, write_requirement_drafts
 
+# 2026-12-04: источник — «Studiju iespējas» на 2027 год (Senāts 30.11.2026, протокол
+# Nr. 14). Сверено с редакцией 2026 года (Senāts 21.10.2025 Nr. 15, grozījumi līdz
+# 05.08.2026 Nr. 10, копия studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf): те же
+# программы, те же обязательные CE и коэффициенты, поменялись только годы.
 SOURCE_URL = (
-    "https://du.lv/wp-content/uploads/2026/08/"
-    "Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf"
+    "https://du.lv/wp-content/uploads/2026/12/"
+    "2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf"
 )
 SOURCE_DOC = (
-    "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta "
-    "21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)"
+    "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā "
+    "(DU Senāta 30.11.2026. protokols Nr. 14)"
 )
-VALID_FROM = date(2025, 10, 21)
-COPY_PATH = "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf"
+VALID_FROM = date(2026, 11, 30)
+COPY_PATH = "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf"
 
 # «svešvaloda» в документе — любой иностранный (formula_drafts.FOREIGN_LANGUAGE_CHOICE)
 BASE_GROUPS: list[list[str]] = [["latvian"], list(FOREIGN_LANGUAGE_CHOICE), ["mathematics"]]
@@ -233,10 +237,10 @@ def seed(apply: bool) -> None:
         from seed_formulas import source_protocol
 
         protocol = source_protocol(
-            number="15 (grozījumi: protokols Nr. 10)",
-            doc_date=date(2026, 8, 5),
+            number="14",
+            doc_date=date(2026, 11, 30),
             copy_path=COPY_PATH,
-            fetched_on=date(2026, 9, 20),
+            fetched_on=date(2026, 12, 4),
         )
     write_requirement_drafts(DocumentMeta("du", SOURCE_URL, SOURCE_DOC, VALID_FROM, protocol), drafts, apply)
 

@@ -223,11 +223,13 @@ INSTITUTIONS: list[Institution] = [
     Institution(
         slug="vpk",
         source_url="https://www.policijas.koledza.gov.lv/lv/media/6830/download?attachment",
-        source_doc="Uzņemšanas noteikumi Valsts policijas koledžā 2026./2027. studiju (mācību) gadam (iekšējie noteikumi Nr. 1.4-19)",
-        doc_number="1.4-19 (grozījumi: 1.4-4, 02.06.2026)",
-        doc_date=date(2026, 6, 2),
-        valid_from=date(2025, 11, 28),
-        copy_path="docs/source-documents/vpk/uznemsanas-noteikumi-2026-27.docx",
+        source_doc="Uzņemšanas noteikumi Valsts policijas koledžā 2027./2028. studiju (mācību) gadam (iekšējie noteikumi Nr. 1.4-19)",
+        doc_number="1.4-19",
+        doc_date=date(2026, 11, 19),
+        valid_from=date(2026, 11, 19),
+        copy_path="docs/source-documents/vpk/uznemsanas-noteikumi-2027-28.pdf",
+        # 2026-12-04: документ 2027/28 (dome 19.11.2026, prot. Nr. 3). П. 7 дословно
+        # тот же, что в 2026/27. Согласование с Valsts policija в документе ещё «XX».
         # математику правила не называют; конкурс — ЦЭ латышский и
         # иностранный + проверка физподготовки (+ тест памяти и латышского)
         excerpt=(
@@ -236,7 +238,7 @@ INSTITUTIONS: list[Institution] = [
         ),
         anchor="centralizētajos eksāmenos latviešu valodā un svešvalodā vērtējums ir zemāks",
         groups=[["latvian"], list(FOREIGN_LANGUAGE_CHOICE)],
-        fetched_on=date(2026, 10, 25),
+        fetched_on=date(2026, 12, 4),
     ),
     Institution(
         slug="jvlma",
