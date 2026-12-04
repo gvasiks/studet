@@ -54,6 +54,9 @@ PSMK (добавлено 2026-12-02): правила приёма 2027./2028. (p
 prot. Nr. 5; копия — docs/source-documents/psmk/uznemsanas-noteikumi-2027-28.pdf):
 подача 6–22.07.2027 (п. 3.1), конкурс 23.07.2027 (п. 4.15).
 
+JVLMA (добавлено 2026-12-04): правила 2027./2028. (Senāts 04.11.2026, prot. Nr. 8) —
+регистрация 31.05–22.06.2027, одна на оба направления и все уровни.
+
 LU (добавлено 2026-12-03): правила 2027./2028. (rīkojums Nr. 1-4/411, 30.11.2026),
 п. 1.1.4 — летний приём 07.07–19.07.2027; ранний 01.03–10.03.2027 — с пометкой (см. LU_ROUNDS).
 
@@ -212,6 +215,27 @@ LU_ROUNDS = [
     },
 ]
 
+# JVLMA: Uzņemšanas noteikumi 2027./2028. — два документа (направления «Mākslas» и
+# «Izglītība un pedagoģija»), оба Senāts 04.11.2026, prot. Nr. 8; копии —
+# docs/source-documents/jvlma/uznemsanas-noteikumi-{makslas,izglitiba}-2027-28.docx.
+# Регистрация в обоих одна и та же, на всех уровнях — одна запись без уровня.
+JVLMA_SOURCE_URL = (
+    "https://www.jvlma.lv/data/doc_uznemsanas_process/muzikas-un-makslas-uznemsanas-noteikumi-28052026-8.docx"
+)
+JVLMA_ROUNDS = [
+    {
+        "label": "Reģistrācija 2027",
+        "opens_on": date(2027, 5, 31),
+        "closes_on": date(2027, 6, 22),
+        "note": (
+            "JVLMA uzņemšanas noteikumi 2027./2028. akadēmiskajam gadam (studiju virzieni «Mākslas» un «Izglītība un "
+            "pedagoģija»): reflektantu reģistrācija elektroniski no 2027. gada 31. maija līdz 22. jūnijam, klātienē "
+            "2027. gada 19., 21. un 22. jūnijā. Iestājpārbaudījumi (Izglītība un pedagoģija) – no 29. jūnija līdz "
+            "3. jūlijam."
+        ),
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
@@ -219,6 +243,7 @@ SOURCES = {
     "r1mk": (R1MK_ROUNDS, R1MK_SOURCE_URL),
     "psmk": (PSMK_ROUNDS, PSMK_SOURCE_URL),
     "lu": (LU_ROUNDS, LU_SOURCE_URL),
+    "jvlma": (JVLMA_ROUNDS, JVLMA_SOURCE_URL),
 }
 
 
@@ -329,6 +354,7 @@ def selftest() -> None:
         assert earlier["closes_on"] < later["opens_on"], (earlier["label"], later["label"])
     # окно PSMK не перевёрнуто
     assert all(r["opens_on"] < r["closes_on"] for r in PSMK_ROUNDS)
+    assert all(r["opens_on"] < r["closes_on"] for r in JVLMA_ROUNDS)
     # LU: по записи на уровень, метки разные (upsert по university_id,label)
     assert {r["degree_level"] for r in LU_ROUNDS} == {"bachelor", "college"}
     # ранний приём — только бакалавриат, и пометка об этом в названии

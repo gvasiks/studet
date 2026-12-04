@@ -240,15 +240,15 @@ INSTITUTIONS: list[Institution] = [
     ),
     Institution(
         slug="jvlma",
-        source_url="https://www.jvlma.lv/data/doc_uznemsanas_process/muzikas-un-makslas-uznemsanas-noteikumi-28052026.docx",
+        source_url="https://www.jvlma.lv/data/doc_uznemsanas_process/muzikas-un-makslas-uznemsanas-noteikumi-28052026-8.docx",
         source_doc=(
-            "JVLMA Uzņemšanas noteikumi studiju virziena «Mākslas» studiju programmās 2026./2027., II daļa "
+            "JVLMA Uzņemšanas noteikumi studiju virziena «Mākslas» studiju programmās 2027./2028., II daļa "
             "(iepriekš iegūtā izglītība)"
         ),
-        doc_number="8 (grozījumi: 9, 17.06.2026)",
-        doc_date=date(2026, 6, 17),
-        valid_from=date(2025, 11, 5),
-        copy_path="docs/source-documents/jvlma/uznemsanas-noteikumi-makslas-2026-27.docx",
+        doc_number="8",
+        doc_date=date(2026, 11, 4),
+        valid_from=date(2026, 11, 4),  # Senāts 04.11.2026, prot. Nr. 8 — правила 2027/28
+        copy_path="docs/source-documents/jvlma/uznemsanas-noteikumi-makslas-2027-28.docx",
         # конкурс — по вступительным испытаниям (тип отбора entrance_exam),
         # но сданные ЦЭ — условие допуска
         excerpt=(
@@ -257,27 +257,27 @@ INSTITUTIONS: list[Institution] = [
             "un Svešvaloda."
         ),
         anchor="nokārtoti centralizētie eksāmeni mācību priekšmetos Latviešu valoda, Matemātika un Svešvaloda",
-        fetched_on=date(2026, 10, 25),
+        fetched_on=date(2026, 12, 4),
         only=["music-and-performing-arts-bachelor"],
     ),
     Institution(
         slug="jvlma",
-        source_url="https://www.jvlma.lv/data/doc_uznemsanas_process/izglitibas-virziens-uznemsana-noteikumi-28052026.docx",
+        source_url="https://www.jvlma.lv/data/doc_uznemsanas_process/izglitibas-virziens-uznemsana-noteikumi-15102026-8.docx",
         source_doc=(
             "JVLMA Uzņemšanas noteikumi studiju virziena «Izglītība un pedagoģija» īsā cikla un profesionālajā bakalaura "
-            "studiju programmā 2026./2027. (iepriekš iegūtā izglītība)"
+            "studiju programmā 2027./2028. (iepriekš iegūtā izglītība)"
         ),
-        doc_number="8 (grozījumi: 9, 17.06.2026)",
-        doc_date=date(2026, 6, 17),
-        valid_from=date(2025, 11, 5),
-        copy_path="docs/source-documents/jvlma/uznemsanas-noteikumi-izglitiba-2026-27.docx",
+        doc_number="8",
+        doc_date=date(2026, 11, 4),
+        valid_from=date(2026, 11, 4),  # Senāts 04.11.2026, prot. Nr. 8 — правила 2027/28
+        copy_path="docs/source-documents/jvlma/uznemsanas-noteikumi-izglitiba-2027-28.docx",
         excerpt=(
             "Uzņemšanai īsā cikla profesionālās augstākās izglītības studiju programmā un profesionālajā bakalaura "
             "studiju programmā ir nepieciešama vispārējā vidējā vai profesionālā vidējā izglītība, tostarp nokārtoti "
             "centralizētie eksāmeni mācību priekšmetos Latviešu valoda, Matemātika un Svešvaloda."
         ),
         anchor="nokārtoti centralizētie eksāmeni mācību priekšmetos Latviešu valoda, Matemātika un Svešvaloda",
-        fetched_on=date(2026, 10, 25),
+        fetched_on=date(2026, 12, 4),
         only=[
             "music-dance-arts-vocationally-oriented-and-interest-related-education-teacher-college",
             "music-theatre-arts-dance-visual-arts-teacher-bachelor",
