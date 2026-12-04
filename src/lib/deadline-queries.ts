@@ -9,31 +9,27 @@ import { remember } from "@/lib/server-memo";
 // 20260917202425_application_rounds.sql), которая и есть настоящая
 // граница: anon key публичный, без неё прямой запрос к REST API в обход
 // этого файла всё равно вернул бы неподтверждённые даты.
-const COLUMNS = "university_id, degree_level, language_of_instruction, label, opens_on, closes_on, note, source_url, verified_at";
-
 export const getApplicationRounds = cache(async (): Promise<ApplicationRound[]> => {
-  const query = (columns: string) => supabase.from("application_round").select(columns).not("verified_at", "is", null);
+  const { data, error } = await supabase
+    .from("application_round")
+    .select(
+      "university_id, degree_level, language_of_instruction, programme_slugs, label, opens_on, closes_on, note, source_url, verified_at",
+    )
+    .not("verified_at", "is", null);
 
-  // programme_slugs появляется миграцией 20261203120000, её запускают руками в
-  // Studio. Пока её нет, база отвечает «колонки нет» (42703) — тогда читаем без
-  // неё: сроки, как раньше, относятся ко всем программам вуза. Убрать, когда
-  // миграция применена.
-  let { data, error } = await query(`${COLUMNS}, programme_slugs`);
-  if (error?.code === "42703") ({ data, error } = await query(COLUMNS));
   if (error) throw error;
 
-  const rows = (data ?? []) as unknown as Array<Record<string, string | null> & { programme_slugs?: string[] | null }>;
-  return rows.map((row) => ({
-    universityId: row.university_id as string,
+  return (data ?? []).map((row) => ({
+    universityId: row.university_id,
     degreeLevel: row.degree_level,
     languageOfInstruction: row.language_of_instruction,
-    programmeSlugs: row.programme_slugs ?? null,
-    label: row.label as string,
+    programmeSlugs: row.programme_slugs,
+    label: row.label,
     opensOn: row.opens_on,
     closesOn: row.closes_on,
     note: row.note,
     sourceUrl: row.source_url,
-    verifiedAt: row.verified_at as string,
+    verifiedAt: row.verified_at,
   }));
 });
 

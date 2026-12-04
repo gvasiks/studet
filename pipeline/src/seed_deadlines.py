@@ -252,10 +252,8 @@ def seed(client, university_slug: str, rounds: list[dict], source_url: str) -> N
             "note": entry.get("note"),
             "source_url": source_url,
         }
-        # programme_slugs — только у сроков части программ: пока миграция
-        # 20261203120000 не применена, остальные записи пишутся как раньше
-        if "programme_slugs" in entry:
-            row["programme_slugs"] = entry["programme_slugs"]
+        # programme_slugs — срок только для части программ вуза; нет — для всех
+        row["programme_slugs"] = entry.get("programme_slugs")
         # upsert, не insert: повторный запуск не должен плодить дубли.
         # verified_at/verified_by в row нет вовсе — их ставит только человек.
         client.table("application_round").upsert(row, on_conflict="university_id,label").execute()
