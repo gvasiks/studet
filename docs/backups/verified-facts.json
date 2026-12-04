@@ -124,6 +124,18 @@
       "verified_at": "2026-11-22T09:55:29.580984+00:00"
     },
     {
+      "closes_on": "2027-06-22",
+      "degree_level": null,
+      "label": "Reģistrācija 2027",
+      "language_of_instruction": null,
+      "note": "JVLMA uzņemšanas noteikumi 2027./2028. akadēmiskajam gadam (studiju virzieni «Mākslas» un «Izglītība un pedagoģija»): reflektantu reģistrācija elektroniski no 2027. gada 31. maija līdz 22. jūnijam, klātienē 2027. gada 19., 21. un 22. jūnijā. Iestājpārbaudījumi (Izglītība un pedagoģija) – no 29. jūnija līdz 3. jūlijam.",
+      "opens_on": "2027-05-31",
+      "programme_slugs": null,
+      "source_url": "https://www.jvlma.lv/data/doc_uznemsanas_process/muzikas-un-makslas-uznemsanas-noteikumi-28052026-8.docx",
+      "university_slug": "jvlma",
+      "verified_at": "2026-12-04T17:48:11.701371+00:00"
+    },
+    {
       "closes_on": "2027-03-10",
       "degree_level": "bachelor",
       "label": "Agrā uzņemšana 2027",
@@ -24610,16 +24622,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-25",
-      "source_copy_path": "docs/source-documents/jvlma/uznemsanas-noteikumi-makslas-2026-27.docx",
-      "source_copy_sha256": "819f471e9e257b3a200dec6600ccef43df37cbb721cbec41e201569d73951037",
-      "source_doc": "JVLMA Uzņemšanas noteikumi studiju virziena «Mākslas» studiju programmās 2026./2027., II daļa (iepriekš iegūtā izglītība)",
-      "source_doc_date": "2026-06-17",
-      "source_doc_number": "8 (grozījumi: 9, 17.06.2026)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/jvlma/uznemsanas-noteikumi-makslas-2027-28.docx",
+      "source_copy_sha256": "1dcd586ea544557c0f8430ef87ca45afdfa80038d0439a638f0c0b64ad94cd2f",
+      "source_doc": "JVLMA Uzņemšanas noteikumi studiju virziena «Mākslas» studiju programmās 2027./2028., II daļa (iepriekš iegūtā izglītība)",
+      "source_doc_date": "2026-11-04",
+      "source_doc_number": "8",
       "source_excerpt": "Uzņemšanai profesionālajā bakalaura studiju programmā ir nepieciešama vispārējā vidējā vai profesionālā vidējā izglītība, tostarp nokārtoti centralizētie eksāmeni mācību priekšmetos Latviešu valoda, Matemātika un Svešvaloda.",
-      "source_url": "https://www.jvlma.lv/data/doc_uznemsanas_process/muzikas-un-makslas-uznemsanas-noteikumi-28052026.docx",
+      "source_url": "https://www.jvlma.lv/data/doc_uznemsanas_process/muzikas-un-makslas-uznemsanas-noteikumi-28052026-8.docx",
       "university_slug": "jvlma",
-      "verified_at": "2026-10-25T07:51:28.044656+00:00"
+      "verified_at": "2026-12-04T17:48:11.701371+00:00"
     },
     {
       "programme_name": null,
@@ -24650,16 +24662,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-25",
-      "source_copy_path": "docs/source-documents/jvlma/uznemsanas-noteikumi-izglitiba-2026-27.docx",
-      "source_copy_sha256": "daa05d1d593d31521a9ef1040a07230717035528f3f28c638fa870a488ac2a13",
-      "source_doc": "JVLMA Uzņemšanas noteikumi studiju virziena «Izglītība un pedagoģija» īsā cikla un profesionālajā bakalaura studiju programmā 2026./2027. (iepriekš iegūtā izglītība)",
-      "source_doc_date": "2026-06-17",
-      "source_doc_number": "8 (grozījumi: 9, 17.06.2026)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/jvlma/uznemsanas-noteikumi-izglitiba-2027-28.docx",
+      "source_copy_sha256": "4209937e599de212f3dab4b063dda28ae3c5ca52e016833c97c12a7eb345c991",
+      "source_doc": "JVLMA Uzņemšanas noteikumi studiju virziena «Izglītība un pedagoģija» īsā cikla un profesionālajā bakalaura studiju programmā 2027./2028. (iepriekš iegūtā izglītība)",
+      "source_doc_date": "2026-11-04",
+      "source_doc_number": "8",
       "source_excerpt": "Uzņemšanai īsā cikla profesionālās augstākās izglītības studiju programmā un profesionālajā bakalaura studiju programmā ir nepieciešama vispārējā vidējā vai profesionālā vidējā izglītība, tostarp nokārtoti centralizētie eksāmeni mācību priekšmetos Latviešu valoda, Matemātika un Svešvaloda.",
-      "source_url": "https://www.jvlma.lv/data/doc_uznemsanas_process/izglitibas-virziens-uznemsana-noteikumi-28052026.docx",
+      "source_url": "https://www.jvlma.lv/data/doc_uznemsanas_process/izglitibas-virziens-uznemsana-noteikumi-15102026-8.docx",
       "university_slug": "jvlma",
-      "verified_at": "2026-10-25T07:51:28.044656+00:00"
+      "verified_at": "2026-12-04T17:48:11.701371+00:00"
     },
     {
       "programme_name": null,
@@ -24690,16 +24702,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-25",
-      "source_copy_path": "docs/source-documents/jvlma/uznemsanas-noteikumi-izglitiba-2026-27.docx",
-      "source_copy_sha256": "daa05d1d593d31521a9ef1040a07230717035528f3f28c638fa870a488ac2a13",
-      "source_doc": "JVLMA Uzņemšanas noteikumi studiju virziena «Izglītība un pedagoģija» īsā cikla un profesionālajā bakalaura studiju programmā 2026./2027. (iepriekš iegūtā izglītība)",
-      "source_doc_date": "2026-06-17",
-      "source_doc_number": "8 (grozījumi: 9, 17.06.2026)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/jvlma/uznemsanas-noteikumi-izglitiba-2027-28.docx",
+      "source_copy_sha256": "4209937e599de212f3dab4b063dda28ae3c5ca52e016833c97c12a7eb345c991",
+      "source_doc": "JVLMA Uzņemšanas noteikumi studiju virziena «Izglītība un pedagoģija» īsā cikla un profesionālajā bakalaura studiju programmā 2027./2028. (iepriekš iegūtā izglītība)",
+      "source_doc_date": "2026-11-04",
+      "source_doc_number": "8",
       "source_excerpt": "Uzņemšanai īsā cikla profesionālās augstākās izglītības studiju programmā un profesionālajā bakalaura studiju programmā ir nepieciešama vispārējā vidējā vai profesionālā vidējā izglītība, tostarp nokārtoti centralizētie eksāmeni mācību priekšmetos Latviešu valoda, Matemātika un Svešvaloda.",
-      "source_url": "https://www.jvlma.lv/data/doc_uznemsanas_process/izglitibas-virziens-uznemsana-noteikumi-28052026.docx",
+      "source_url": "https://www.jvlma.lv/data/doc_uznemsanas_process/izglitibas-virziens-uznemsana-noteikumi-15102026-8.docx",
       "university_slug": "jvlma",
-      "verified_at": "2026-10-25T07:51:28.044656+00:00"
+      "verified_at": "2026-12-04T17:48:11.701371+00:00"
     },
     {
       "programme_name": null,
