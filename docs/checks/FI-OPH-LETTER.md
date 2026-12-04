@@ -22,6 +22,12 @@
   [oph.fi, «Yhteystiedot»](https://www.oph.fi/fi/tietoa-meista/yhteystiedot)].
 - Копия — `yhteisetpalvelut@opintopolku.fi`, адрес общих служб Opintopolku
   [поиск 2026-12-03: [oph.fi, «Opintopolun palvelukokonaisuus»](https://www.oph.fi/fi/palvelut/opintopolun-palvelukokonaisuus)].
+- Повторный поиск 2026-12-04 подтверждает `kirjaamo@oph.fi`. Заодно: OPH
+  объявил о слиянии с Kotimaisten kielten keskus (институт языков) и о
+  перерывах в обслуживании на рубеже года
+  ([oph.fi, новость 2025](https://www.oph.fi/fi/uutiset/2025/opetushallitus-ja-kotimaisten-kielten-keskus-yhdistyvat-asiakaspalvelussa-katkoksia));
+  адреса почты, по той же новости, не меняются. Ответ в январе может
+  задержаться — это ещё одна причина не ставить письмо на критический путь.
 
 Оба адреса я знаю только из выдачи поиска, страницы сам не читал. Перед
 отправкой сверить на сайте. Прежний черновой `opintopolku@oph.fi` из

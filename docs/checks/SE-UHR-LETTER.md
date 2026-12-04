@@ -10,8 +10,11 @@
 `docs/checks/NORDIC-QUESTIONS-2026-11-30.md`).
 
 **Кому.** Отдельного адреса для статистики приёма поиск 2026-12-03 не нашёл.
-- Общий адрес UHR — **перед отправкой найти на `uhr.se/om-uhr/kontakta-oss`** (я его
-  не читал и не угадываю).
+- Общий адрес UHR — **`registrator@uhr.se`** [поиск 2026-12-04: указан на
+  английской странице контактов
+  [uhr.se/en/start/about-the-council/contact](https://www.uhr.se/en/start/about-the-council/contact/);
+  коммутатор +46 10 470 03 00]. Предлагаю: кому — этот адрес. Перед
+  отправкой открыть страницу и сверить.
 - `press@uhr.se` указан контактом в объявлении UHR о выходе статистики приёма
   ([uhr.se, календарь 2023](https://www.uhr.se/om-uhr/kalender/2023-kalender/antagningsbesked-ik-vt-2024/)).
   Это адрес для прессы — годится только в копию.
@@ -61,6 +64,13 @@ would like to ask:
    by one? If not, may we retrieve the search results automatically about
    once a year, after the final selection, with pauses between requests?
 3. Is there a licence that applies, or a preferred way to credit UHR?
+4. Appendix 3 of UHRFS 2024:7 converts grade averages from Latvia,
+   Lithuania and Estonia to a preliminary merit rating. Which grades make up
+   the average for these countries — only the final grades in the school
+   leaving certificate, or also the results of the state/centralised exams?
+   We would like to show applicants a clearly marked *estimate* of their
+   merit rating, with a link to the regulation and a note that UHR makes
+   the official assessment. Is that acceptable to you?
 
 We would not change the data or sell it, and we do not collect applicants'
 data from your systems.

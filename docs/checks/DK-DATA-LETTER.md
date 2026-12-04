@@ -12,7 +12,17 @@
   [viden.stil.dk](https://viden.stil.dk/download/attachments/17171427/UFS%20Behandling%20af%20personoplysninger.pdf?api=v2)).
 
 Агентство, похоже, переезжает с `ufm.dk` на `ufsn.dk` — перед отправкой
-сверить адреса на сайте. Предлагаю: кому — `kot@ufm.dk`, копия — `ufs@ufm.dk`.
+сверить адреса на сайте. Проверено 2026-12-04: `ufm.dk` теперь переадресует на
+`fudm.dk` (министерство), у агентства — `ufsn.dk`. Значит, почту искать на
+странице контактов `ufsn.dk`. Адреса `@ufm.dk` могут уже не работать.
+
+Поиск 2026-12-04 [поиск, не прочитано мной — сам `ufsn.dk` в этот вечер не
+отвечал]: на странице агентства на `ufsn.dk` общая почта по-прежнему
+указана как **`ufs@ufm.dk`**, телефон 7231 7800, адрес Haraldsgade 53,
+2100 København Ø. Сотрудники пишут уже с `@ufsn.dk`, общего адреса на
+`ufsn.dk` поиск не нашёл. Предлагаю: кому — **`ufs@ufm.dk`** (общий адрес
+сам переадресуют в нужный отдел), копия — `kot@ufm.dk`. Перед отправкой
+открыть страницу контактов `ufsn.dk` и сверить.
 
 **Когда.** Сайт до 5 января закрыт (`SITE_CLOSED=1`), агентство по ссылке
 увидит только вход по паролю (замечание владельца 2026-11-30: «чтобы показать,
@@ -46,9 +56,12 @@ does not state terms of use, so I would like to ask before we use it:
    only in June–July), with one request each time?
 3. Is there a licence that applies (for example a Danish open-data licence),
    or a preferred way to credit the source?
-4. Are the annual "KOT hovedtal" tables with admission quotients available in
-   a machine-readable format (CSV or similar), and may we show the quotients
-   per programme with a link to the Agency?
+4. May we show the admission quotients per programme from the annual
+   "KOT hovedtal" Excel file on ufsn.dk, with a link to the Agency?
+5. May we use the grade conversion tables for Latvia, Lithuania and Estonia
+   from the Eksamenshåndbogen to show applicants an *estimate* of their
+   quota 1 grade average, clearly marked as an estimate, with a link to the
+   handbook and a note that the institution makes the official conversion?
 
 We would not change the data, we would not sell it, and every value on our
 pages is shown with its source and the date it was checked. We do not collect
