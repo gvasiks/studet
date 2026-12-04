@@ -106,6 +106,7 @@
       "language_of_instruction": null,
       "note": "JK 2027./2028. studiju gada uzņemšanas noteikumi: dokumentus pieņem no 2027. gada 1. jūlija; beigu datums nav norādīts.",
       "opens_on": "2027-07-01",
+      "programme_slugs": null,
       "source_url": "https://jk.lv/uznemsana/uznemsana/uznemsanas-noteikumi/",
       "university_slug": "juridiska-koledza",
       "verified_at": "2026-11-22T09:55:29.580984+00:00"
@@ -117,6 +118,7 @@
       "language_of_instruction": null,
       "note": "JK 2027./2028. studiju gada uzņemšanas noteikumi: dokumentus pieņem no 2027. gada 5. janvāra līdz 5. februārim.",
       "opens_on": "2027-01-05",
+      "programme_slugs": null,
       "source_url": "https://jk.lv/uznemsana/uznemsana/uznemsanas-noteikumi/",
       "university_slug": "juridiska-koledza",
       "verified_at": "2026-11-22T09:55:29.580984+00:00"
@@ -124,10 +126,19 @@
     {
       "closes_on": "2027-03-10",
       "degree_level": "bachelor",
-      "label": "Agrā uzņemšana 2027 (tikai dažās programmās)",
+      "label": "Agrā uzņemšana 2027",
       "language_of_instruction": null,
       "note": "LU uzņemšanas prasības un kritēriji pamatstudiju programmās 2027./2028. akadēmiskajā gadā: agrajā uzņemšanā pieteikšanās no 01.03.2027. līdz 10.03.2027. (1.1.4. p.). Agrā uzņemšana notiek tikai programmās, kurām noteikta formula agrajā uzņemšanā (LU iestājpārbaudījums): Industriālā inženierija un vadība, Ģeoinformātika, Biznesa procesu vadība (latviešu un angļu valodā), Finanses, Starptautiskās finanses, Arodveselība un drošība darbā. Pārējās programmās – tikai vasaras uzņemšana.",
       "opens_on": "2027-03-01",
+      "programme_slugs": [
+        "industrial-engineering-and-management-lv",
+        "geoinformatics",
+        "business-process-management-lv",
+        "business-process-management-en",
+        "finance-lv",
+        "international-finance-en",
+        "occupational-health-and-safety-at-work"
+      ],
       "source_url": "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/Gribu_studet/Uznemsanas_dokumenti/uzn_pras_pamata_27_28.pdf",
       "university_slug": "lu",
       "verified_at": "2026-12-03T17:53:39.344378+00:00"
@@ -139,6 +150,7 @@
       "language_of_instruction": null,
       "note": "LU uzņemšanas prasības un kritēriji pamatstudiju programmās 2027./2028. akadēmiskajā gadā: vasaras uzņemšanā pieteikšanās no 07.07.2027. līdz 19.07.2027. (1.1.4. p.).",
       "opens_on": "2027-07-07",
+      "programme_slugs": null,
       "source_url": "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/Gribu_studet/Uznemsanas_dokumenti/uzn_pras_pamata_27_28.pdf",
       "university_slug": "lu",
       "verified_at": "2026-12-03T17:31:46.982177+00:00"
@@ -150,6 +162,7 @@
       "language_of_instruction": null,
       "note": "LU uzņemšanas prasības un kritēriji pamatstudiju programmās 2027./2028. akadēmiskajā gadā: vasaras uzņemšanā pieteikšanās no 07.07.2027. līdz 19.07.2027. (1.1.4. p.).",
       "opens_on": "2027-07-07",
+      "programme_slugs": null,
       "source_url": "https://www.lu.lv/fileadmin/user_upload/LU.LV/www.lu.lv/Gribu_studet/Uznemsanas_dokumenti/uzn_pras_pamata_27_28.pdf",
       "university_slug": "lu",
       "verified_at": "2026-12-03T17:31:46.982177+00:00"
@@ -161,6 +174,7 @@
       "language_of_instruction": null,
       "note": "LU P. Stradiņa medicīnas koledžas uzņemšanas noteikumi 2027./2028.: pieteikšanās studijām no 2027. gada 6. jūlija līdz 22. jūlijam (3.1. p.); konkurss – 2027. gada 23. jūlijā (4.15. p.).",
       "opens_on": "2027-07-06",
+      "programme_slugs": null,
       "source_url": "https://psk.lu.lv/_files/ugd/4cfd02_38d7dc7495274cc7a5906b8479e8133e.pdf",
       "university_slug": "psmk",
       "verified_at": "2026-12-02T20:51:07.029891+00:00"
@@ -172,6 +186,7 @@
       "language_of_instruction": null,
       "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: pirmā kārta – pieteikšanās uz valsts budžeta finansētajām un maksas studiju vietām no 2027. gada 28. jūnija līdz 16. jūlijam. Dokumentus elektroniski pieņem no 28. jūnija, klātienē – no 5. jūlija.",
       "opens_on": "2027-06-28",
+      "programme_slugs": null,
       "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
       "university_slug": "r1mk",
       "verified_at": "2026-11-28T21:36:36.35714+00:00"
@@ -183,6 +198,7 @@
       "language_of_instruction": null,
       "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: otrā kārta – uz pirmajā kārtā neaizpildītajām vietām, no 2027. gada 17. jūlija līdz 30. jūlijam.",
       "opens_on": "2027-07-17",
+      "programme_slugs": null,
       "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
       "university_slug": "r1mk",
       "verified_at": "2026-11-28T21:36:36.35714+00:00"
@@ -194,6 +210,7 @@
       "language_of_instruction": null,
       "note": "LU R1MK uzņemšanas noteikumi 2027./2028.: trešā kārta – uz otrajā kārtā neaizpildītajām vietām, no 2027. gada 2. augusta līdz 20. augustam.",
       "opens_on": "2027-08-02",
+      "programme_slugs": null,
       "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
       "university_slug": "r1mk",
       "verified_at": "2026-11-28T21:36:36.35714+00:00"
