@@ -64,7 +64,7 @@ Engineering 19025 и 19114) — в феврале проверить, что н�
 | 38 | SDU | 19112 | Bachelor of Engineering in Electronics, Sønderborg | 32 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/electronics) |  |
 | 39 | SDU | 19114 | Bachelor of Engineering in Mechanical Engineering, Sønderborg | 85 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/mechanical-engineering) |  |
 | 40 | SDU | 19120 | Bachelor of Engineering in Mechatronics, Sønderborg | 98 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/mechatronics) |  |
-| 41 | SDU | 19215 | Economics and Business Administration, Sønderborg | 103 / 8,3 | — | английскую страницу не нашёл |
+| 41 | SDU | 19215 | Economics and Business Administration, Sønderborg | 103 / 8,3 | [страница](https://www.sdu.dk/en/uddannelse/bachelor/ha) | английский вариант в Сённерборге на общей странице HA (вкладка «Sønderborg»); 15 000 € в год; срок 15 марта |
 | 42 | SDU | 19225 | European Studies, Sønderborg | 76 / 8,2 | [страница](https://www.sdu.dk/en/uddannelse/bachelor/european-studies) |  |
 | 43 | SDU | 20600 | Artificial Intelligence, Vejle | 66 / 7,6 | [страница](https://www.sdu.dk/en/uddannelse/bachelor/artificial-intelligence) |  |
 | 44 | SDU | 20620 | Computer Science, Vejle | 88 / 7,8 | [страница](https://www.sdu.dk/en/uddannelse/bachelor/computer-science) |  |
@@ -80,6 +80,7 @@ Engineering 19025 и 19114) — в феврале проверить, что н�
 | 49 | UCN | 41212 | Architectural Technology and Construction Management, Aalborg | [страница](https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/architectural-technology-and-construction-management/) | новая на английском |
 | 50 | UCN | — | Cybersecurity | [страница](https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/cybersecurity/) | новая; кода в каталоге министерства нет — взять из каталога в феврале |
 | 51 | Dania | — | Cyber Security | [страница](https://eadania.com/programmes/our-english-taught-programmes/cyber-security/) | новая, старт сентябрь 2027; кода в каталоге нет |
+| 52 | Absalon | — | Bachelor of Engineering in Robot Systems, Kalundborg | [страница](https://en.phabsalon.dk/full-degree/bachelor-engineering-robot-systems) | новая, старт сентябрь 2027, подача через `optagelse.dk`; плата — как у Biotechnology (раздел 3а) |
 
 ## 3. Вне общей подачи (заявление прямо в учреждение)
 
@@ -88,22 +89,15 @@ Engineering 19025 и 19114) — в феврале проверить, что н�
 
 | № | Учреждение | Программа | Страница | Заметка |
 |---|---|---|---|---|
-| 52 | IBA | BSc in International Business Management (диплом Coventry University) | [страница](https://iba.dk/international/bachelor/bsc-in-international-business-management/) | старт 06.09.2027; срок вне ЕС 01.03.2027, ЕС 01.07.2027; 225 000 DKK за курс для всех |
-| 53 | IBA | Top-up BA (Hons) in International Business | [страница](https://iba.dk/international/bachelor/international-business-full-time/) | на странице сроки 2026 — перечитать в феврале; 75 000 DKK |
-| 54 | IBA | Business Management across Europe (двойной диплом) | [страница](https://iba.dk/international/bachelor/business-management-across-europe-double-degree-programme/) | зачисление — на BSc IBM; сроки 2026 — перечитать |
+| 53 | IBA | BSc in International Business Management (диплом Coventry University) | [страница](https://iba.dk/international/bachelor/bsc-in-international-business-management/) | старт 06.09.2027; срок вне ЕС 01.03.2027, ЕС 01.07.2027; 225 000 DKK за курс для всех |
+| 54 | IBA | Top-up BA (Hons) in International Business | [страница](https://iba.dk/international/bachelor/international-business-full-time/) | на странице сроки 2026 — перечитать в феврале; 75 000 DKK |
+| 55 | IBA | Business Management across Europe (двойной диплом) | [страница](https://iba.dk/international/bachelor/business-management-across-europe-double-degree-programme/) | зачисление — на BSc IBM; сроки 2026 — перечитать |
+| 56 | EAAA | Digital Concept Development (top-up, 1½ года) | [страница](https://www.baaa.dk/programmes/digital-concept-development/) | подача через nemStudie, не `optagelse.dk`; **последний набор — август 2027**; нужна степень AP или сопоставимая; 6 200 € за семестр (раздел 3а) |
 
-## 4. Проверить в феврале (статус неясен)
+## 4. Проверить при сборке
 
-- **AAU, 25455 Language and International Studies, English** — страница на
-  английском есть ([en.aau.dk](https://www.en.aau.dk/education/bachelor/language-international-studies-english)),
-  строки нет; название в каталоге с датским «Studiestart» — возможно,
-  это датская программа английской филологии.
-- **SDU, 19215 Economics and Business Administration, Сённерборг** — строка
-  есть (в разделе 1), английскую страницу не нашёл.
-- **Absalon, Robot Systems** — есть в таблице платы Absalon, в каталоге
-  министерства нет; кода и страницы не искал.
-- **EAAA, Digital Concept Development (top-up)** — английская, последний
-  набор август 2027 (раздел 3в), в каталоге министерства не нашёл.
+Четыре из пяти вопросов закрыты 2026-12-05 (раздел 6). Остался один:
+
 - **VIA, Software Cybersecurity и Software XR** — специализации Software
   Technology Engineering со своими страницами; в каталоге своих кодов нет.
   Показывать как одну программу (49320) или отдельно — решить при сборке.
@@ -115,12 +109,29 @@ EK, UCL, Zealand (все коды), KP (закрыта в 2018), Dania и IBA (�
 (GMM и Product Development — теперь датские), DTU (BEng — только датские),
 AAU (Robotics, Medialogy и др. — страниц нет), VIA (семь кодов без страниц),
 AU (Cognitive Science, Marketing and Management Communication, Global
-Management and Manufacturing). Подробности — разделы 3в–3з
+Management and Manufacturing), AAU 25455 Language and International Studies,
+English (язык на странице — «Danish», нужен датский уровня A). Подробности — разделы 3в–3з
 `DK-UNIVERSITY-PAGES.md`.
+
+## 6. Закрытые вопросы (2026-12-05)
+
+- **AAU 25455 Language and International Studies, English** — исключена:
+  на [странице](https://www.en.aau.dk/education/bachelor/language-international-studies-english)
+  язык «Danish», требование — Danish A; преподавание почти целиком на
+  английском, но иностранцу без датского не подходит. В 2026: 50 мест,
+  взяли всех.
+- **SDU 19215** — английская версия есть на общей странице HA
+  (`/en/uddannelse/bachelor/ha`): в данных страницы город Сённерборг,
+  язык «English», 15 000 € в год, срок 15 марта. Номер в данных страницы —
+  19205, в каталоге — 19215: сверить в феврале.
+- **Absalon Robot Systems** — новая, старт сентябрь 2027, через
+  `optagelse.dk` (№ 52).
+- **EAAA Digital Concept Development** — top-up вне `optagelse.dk` (подача
+  в nemStudie), последний набор август 2027 (№ 56).
 
 ## Итог
 
-46 программ со строкой 2026 + 5 с набором, подтверждённым страницей,
-+ 3 вне общей подачи = **54**, ещё 5 — проверить. Оценка «45–55» из
+46 программ со строкой 2026 + 6 с набором, подтверждённым страницей,
++ 4 вне общей подачи = **56**; открыт один вопрос (специализации VIA). Оценка «45–55» из
 раздела 3г держится; февральская сверка с потолком 2027 года может
 сократить список.
