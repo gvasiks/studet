@@ -248,26 +248,36 @@ Ar cieņu,
 [du.lv/gribu-studet/uznemsana](https://du.lv/gribu-studet/uznemsana/)
 (проверено 2026-10-25; телефон приёмной комиссии 65421198 — запасной канал).
 
-**Источник:** «Uzņemšanas noteikumi pilna un nepilna laika pamatstudijām
-2026. gadā» (DU Senāta protokols Nr. 15, 21.10.2025, grozījumi 11.06.2026,
-`docs/source-documents/du/uznemsanas-noteikumi-pamatstudijas-2026-27.pdf`)
-и «Studiju iespējas» (коэффициенты по программам,
-`docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf`).
+**Источник (с 2026-12-05 — правила 2027 года):** «Uzņemšanas noteikumi pilna un
+nepilna laika pamatstudijām 2027. gadā» (DU Senāta 30.11.2026, protokols Nr. 14,
+`docs/source-documents/du/uznemsanas-noteikumi-pamatstudijas-2027.pdf`) и «Studiju
+iespējas» 2027 (коэффициенты по программам,
+`docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf`). Оба вопроса
+проверены по тексту 2027 года: в документе 2027 года они так же не решены, как и в
+2026-м. Ответ открывает формулы DU (правило 4.3: «papildus noteiktajā mācību
+priekšmetā CE … /eksāmena atzīme vidējās izglītības dokumentā × koeficients»).
 
 ```
 Kam: uznemsana@du.lv
-Tēma: Jautājums par konkursa punktu aprēķinu vairākās programmās
+Tēma: Jautājums par konkursa punktu aprēķinu (papildu punkti)
 
 Labdien!
 
 Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
-uzņemšanu augstskolās. Strādājam pēc DU uzņemšanas noteikumu un "Studiju
-iespējas" dokumenta 2026. gadam teksta, taču vairākās programmās (piemēram,
-Informācijas tehnoloģijas, Māszinības) papildu punktu ailē ir norādīts gan
-CE priekšmetā, gan "eksāmens/ieskaite atestātā" tajā pašā priekšmetā.
+uzņemšanu augstskolās. Strādājam pēc DU "Uzņemšanas noteikumi pilna un
+nepilna laika pamatstudijām 2027. gadā" (4.3. punkts) un "Studiju iespējas"
+2027. gadam teksta, un vēlamies precizēt divas lietas par papildu punktiem.
 
-Ja reflektantam ir gan CE rezultāts, gan atzīme atestātā šajā priekšmetā, —
-konkursa punktu summā izmanto CE, atestāta atzīmi, vai labāko no tiem?
+1. Vairākās programmās (piemēram, Informācijas tehnoloģijas, Māszinības)
+   papildu punktu ailē ir norādīts gan CE priekšmetā, gan "eksāmens/ieskaite
+   atestātā" tajā pašā vai radniecīgā priekšmetā. Ja reflektantam ir gan CE
+   rezultāts, gan atzīme atestātā, — konkursa punktu summā izmanto CE,
+   atestāta atzīmi vai labāko no tiem?
+
+2. Ja papildu punktu ailē ir vairāki priekšmeti ar koeficientu (piemēram,
+   Bioloģija un Ķīmija: CE bioloģijā 0,59 un CE ķīmijā 0,59), un reflektants
+   ir kārtojis abus, — summā tiek ieskaitīti abi priekšmeti vai tikai viens
+   (labākais)?
 
 Būsim pateicīgi par precizējumu.
 
