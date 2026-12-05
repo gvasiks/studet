@@ -270,6 +270,20 @@
       "verified_at": "2026-11-15T08:13:51.730316+00:00"
     },
     {
+      "amount": 820.0,
+      "applies_to": "non_eu",
+      "code": "means_per_month",
+      "country": "LV",
+      "currency": "EUR",
+      "period": "month",
+      "source_excerpt": "MK Nr. 225, 11.7.: finanšu līdzekļi atbilstoši minimālajai mēneša darba algai […]. MK Nr. 656, 2. (MK 01.12.2026. noteikumu Nr. 705 redakcijā, no 01.01.2027.): Minimālā mēneša darba alga normālā darba laika ietvaros ir 820 euro.",
+      "source_title": "MK noteikumi Nr. 225, 11.7. apakšpunkts; MK noteikumi Nr. 656, 2. punkts",
+      "source_url": "https://likumi.lv/ta/id/290808",
+      "valid_from": "2027-01-01",
+      "valid_to": null,
+      "verified_at": "2026-12-05T09:50:04.604108+00:00"
+    },
+    {
       "amount": 75.0,
       "applies_to": "non_eu",
       "code": "residence_permit_registration",
