@@ -87,28 +87,29 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 
 ## 3а. Источник платы по учреждениям (поиск 2026-12-05)
 
-Только выдача поиска — страницы сам не открывал; цифры ниже не для карточки,
-а чтобы понять формат. Цифры — на набор 2026 года.
+Сначала заполнено по выдаче поиска; где стоит «прочитано 2026-12-05» —
+сумма переписана со страницы учреждения. Цифры — на набор 2026 года
+(ставки 2027/28 ещё не опубликованы): для карточки их перечитать в феврале.
 
 | Учреждение | Англ. | Где плата | Формат | Что видно в выдаче |
 |---|---|---|---|---|
-| SDU | 19 | [tuition-fees](https://www.sdu.dk/en/uddannelse/bachelor/bachelor-admission/tuition-fees) + страница программы | на странице каждой программы | сбор 200 € |
+| SDU | 19 | [tuition-fees](https://www.sdu.dk/en/uddannelse/bachelor/bachelor-admission/tuition-fees) + страница программы (прочитано 2026-12-05) | на странице каждой программы | общая страница сумм не даёт: «exact tuition fee listed on the individual bachelor programme page»; первый год платится целиком до начала; сбор 200 € (по поиску) |
 | EK (KEA + Cphbusiness) | 19 | [For ikke-EU-ansøgere](https://www.ek.dk/videregaaende-uddannelser/ansoegere/for-ikke-eu-ansoegere) | общая страница (дат.) | — |
-| VIA | 17 | [Admissions – Non-EU](https://en.via.dk/programmes/bachelor/admissions-non-eu), [PDF 2026/27](https://en.via.dk/-/media/VIA-EN/programmes/bachelor/admissions/Documents/tuition-fees-2026-2027.pdf) | PDF-таблица | сбор 1 125 DKK |
+| VIA | 17 | [Tuition](https://en.via.dk/programmes/bachelor/tuition) (прочитано 2026-12-05), [PDF 2026/27](https://en.via.dk/-/media/VIA-EN/programmes/bachelor/admissions/Documents/tuition-fees-2026-2027.pdf) | PDF-таблица (не скачивал — нужно согласие) | страница: сумма «listed on the programme’s own web page», но на страницах GBE и Mechanical Engineering её нет — остаётся PDF; сбор 1 125 DKK (по поиску) |
 | Zealand | 15 | [брошюра PDF](https://www.zealand.dk/wp-content/uploads/2026/09/International-brochure_DONE.pdf) | брошюра; отдельной страницы платы поиск не нашёл | «большинство вне ЕС платят» |
-| AAU | 13 | [Finance and fees](https://www.en.aau.dk/education/apply/bachelor/finance-and-fees) | общая страница | освобождений и стипендий нет |
+| AAU | 13 | [Finance and fees](https://www.en.aau.dk/education/apply/bachelor/finance-and-fees) (прочитано 2026-12-05) | общая страница, по программам | за учебный год 2026: Applied Industrial Electronics, Chemical Engineering and Biotechnology, Energy Engineering — 115 700 DKK; Economics and Business Administration — 55 600 DKK; первые два семестра — сразу, примерно за три месяца до начала; сбор 200 € |
 | UCN | 13 | [Everything you need to know about admission](https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/everything-you-need-to-know-about-admission/) (прочитано 2026-12-05) | общая страница, по программам | Architectural Technology: 6 921 € за семестр (1–5 и 7), 783 € за 6-й; Cybersecurity: 6 858 € (1–4 и 6), 783 € за 5-й, 3 429 € за 7-й; сбор 150 € |
-| CBS | 11 | [International applicants](https://cbs.dk/en/study/bachelor/admission/how-to-apply/international-applicants) | общая страница, одна ставка | 6 500 € за семестр; сбор 200 € |
+| CBS | 11 | [Application and admission](https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission) (старый адрес перенаправляет сюда; прочитано 2026-12-05) | общая страница, одна ставка | 6 500 € за семестр (13 000 € в год); или 49 000 DKK за семестр; сбор 1 500 DKK (200 €) |
 | UCL | 9 | [Full degree students](https://www.ucl.dk/international/practical-information/full-degree-students) | общая страница | — |
-| Erhvervsakademi Aarhus | 9 | [Non-EU ansøgere](https://www.eaaa.dk/videregaende-uddannelser/ansog-om-optagelse/non-eu-ansogere/) | общая страница (дат.) | — |
-| Syddansk Erhvervsakademi | 9 | [s-e-a.dk/international](https://www.s-e-a.dk/international) | не ясно | сайт теперь `s-e-a.dk` — `robots.txt` проверить |
+| Erhvervsakademi Aarhus | 9 | [Tuition fees](https://www.baaa.dk/student-experience/practical-matters/tuition-fees/) на `baaa.dk` (ссылка со страницы [Non-EU ansøgere](https://www.eaaa.dk/videregaende-uddannelser/ansog-om-optagelse/non-eu-ansogere/); прочитано 2026-12-05) | общая страница, по программам | Multimedia Design (AP, 2 года) — 6 000 € за семестр, 24 000 € всего; Digital Concept Development (top-up, 1½ года) — 6 200 €, 18 600 € всего; курс 7,50 DKK за €; сбор 150 €, возвращается, если студент учится на 1 октября |
+| Syddansk Erhvervsakademi | 9 | [s-e-a.dk/international](https://www.s-e-a.dk/international), [Computer Science](https://www.s-e-a.dk/uddannelser/computer-science) (прочитано 2026-12-05; `robots.txt` закрывает только `/wp/wp-admin/`) | не найдено | ни на общей странице, ни на странице программы суммы нет — искать в январе (или письмом) |
 | Aarhus Universitet | 8 | [PDF 2026-2027](https://bachelor.au.dk/fileadmin/ingen_mappe_valgt/_default/Tuition_Fee_Bachelor_2026-2027.pdf) | PDF-таблица на все программы | 13 000–17 300 € в год; сбор 150 € |
 | Dania | 6 | [Cyber Security](https://eadania.com/programmes/our-english-taught-programmes/cyber-security/) (прочитано 2026-12-05) | страница программы | 7 500 € за семестр (1–5), 1 000 € и 4 000 € за 6-й и 7-й, всего 42 500 €; предоплата 15 000 €; сбор 150 € |
 | IBA Kolding | 6 | на странице каждой программы | страница программы | **часть программ платная и для ЕС**: двойной диплом — 75 000 DKK за 1-й год вне ЕС / 48 100 DKK для ЕС; BSc International Business Management — 225 000 DKK за курс для всех |
-| DTU | 5 | [General Engineering: fees](https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits) | страница программы | 15 000 € в год; сбор 100 € |
-| Absalon | 3 | [Information about fee](https://en.phabsalon.dk/full-degree/information-about-fee) | общая страница | — |
-| RUC | 3 | [Step 4: fees](https://ruc.dk/en/step-4-application-fee-and-tuition-fees) | общая страница, по программам | — |
-| ITU | 2 | [Non-European applicant](https://en.itu.dk/Programmes/BSc-Programmes/Applying-to-a-BSc-programme/Non-European-applicant) | общая страница, одна ставка | 8 250 € за семестр; сбор 150 € |
+| DTU | 5 | [General Engineering: fees](https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits) (прочитано 2026-12-05) | страница программы | 15 000 € в год, платится по семестрам (7 500 €); сбор 100 € до 15 марта, при зачислении вычитается из первой оплаты |
+| Absalon | 3 | [Information about fee](https://en.phabsalon.dk/full-degree/admission-and-fee/information-about-fee) (прочитано 2026-12-05) | общая страница, по программам | английские: BEng Biotechnology и BEng Robot Systems — 81 578,14 DKK (≈10 877 €) за семестры 1–5 и 7, 10 833,75 DKK за 6-й, всего 500 302,58 DKK; с набора сентября 2026 первый год — вперёд; залог при заявлении 3 750 DKK |
+| RUC | 3 | [Step 4](https://ruc.dk/en/step-4-application-fee-and-tuition-fees) (прочитано 2026-12-05) | общая страница, по программам | набор с сентября 2026: Global Humanities и International Bachelor in Social Sciences — 5 000 € за семестр (30 000 € за курс); International Bachelor in Natural Sciences — 8 000 € (48 000 €); год вперёд; сбор 200 € (1 490 DKK) |
+| ITU | 2 | [Non-European applicant](https://en.itu.dk/Programmes/BSc-Programmes/Applying-to-a-BSc-programme/Non-European-applicant) (прочитано 2026-12-05) | общая страница, одна ставка | для набора 2026: 8 250 € за семестр, 49 500 € за три года; сбор 150 €, при зачислении вычитается |
 | Kgl. Akademi | 2 | [Tuition fee and scholarships](https://royaldanishacademy.com/en/tuitionfee) и [Tuition and Material Fee](https://royaldanishacademy.com/en/crafts-tuition-fee) (прочитано 2026-12-05) | общая страница, по направлениям | 2026/27: архитектура и дизайн 9 000 € за семестр, Crafts in Glass and Ceramics 11 000 € + плата за материалы для всех (осень 2026: 2 678 DKK керамика, 3 346 DKK стекло; суммы 2027 — в марте 2027); сбора за заявление нет; первый семестр — в течение 10 дней после предложения места |
 | KP | 1 | о плате — через страницу [вида на жительство](https://www.kp.dk/optagelse/udenlandsk-eksamen/opholdstilladelse/) | не ясно | — |
 
@@ -313,9 +314,10 @@ global ledelse…», «Civilingeniør i produktudvikling og innovation»), сл�
 
 **Итог по Дании после 3в–3д:** страница с платой известна у 15 из 16
 учреждений; у KP источник неясен (одна программа, язык тоже неясен). Суммы
-прочитаны со страниц у UCN, Dania и Kgl. Akademi; у AU, DTU, ITU, CBS и IBA —
-только по выдаче поиска; всё, кроме первых трёх, выписать со страниц в январе
-(раздел 3а). Число реальных английских программ —
+прочитаны со страниц у UCN, Dania и Kgl. Akademi; у DTU, ITU, CBS, AAU, RUC,
+Absalon и EAAA — дописаны в тот же день (раздел 3а). Не прочитаны: AU и VIA
+(в PDF — скачать с согласия владельца), SDU и IBA (на страницах программ —
+январь), SEA (суммы на сайте не нашёл), KP. Число реальных английских программ —
 по-прежнему 45–55; окончательно — в феврале.
 
 ## 4. Что не проверено
