@@ -167,31 +167,19 @@ async function getMatchRequirements(
   country: Country,
   excludeProgrammeIds: Set<string>,
 ): Promise<MatchRequirement[]> {
-  const readSets = (columns: string) =>
-    readAllRows((from, to) =>
-      supabase
-        .from("programme_requirement_set")
-        .select(
-          columns +
-            "programme!inner(slug, name_lv, name_en, university!inner(slug, name_lv, name_en)), " +
-            "programme_requirement(subject, alternative_group)",
-        )
-        .eq("programme.university.country", country)
-        .not("verified_at", "is", null)
-        .order("id")
-        .range(from, to),
-    );
-  // Запасной путь до миграции 20261205120000_entrance_tests.sql: пока колонки
-  // entrance_test нет (42703) или на неё не выдано право (42501), /match
-  // работает без строки об испытании. Убрать после применения миграции.
-  let sets: unknown[];
-  try {
-    sets = await readSets("id, programme_id, source_url, verified_at, entrance_test, ");
-  } catch (error) {
-    const code = (error as { code?: string }).code;
-    if (code !== "42703" && code !== "42501") throw error;
-    sets = await readSets("id, programme_id, source_url, verified_at, ");
-  }
+  const sets = await readAllRows((from, to) =>
+    supabase
+      .from("programme_requirement_set")
+      .select(
+        "id, programme_id, source_url, verified_at, entrance_test, " +
+          "programme!inner(slug, name_lv, name_en, university!inner(slug, name_lv, name_en)), " +
+          "programme_requirement(subject, alternative_group)",
+      )
+      .eq("programme.university.country", country)
+      .not("verified_at", "is", null)
+      .order("id")
+      .range(from, to),
+  );
   // Через unknown: два вложенных !inner плюс отдельный эмбед — supabase-js
   // не выводит форму строки из такой строки select (см. тот же приём в
   // listProgrammes, src/lib/catalog.ts).
@@ -207,7 +195,7 @@ async function getMatchRequirements(
       university: { slug: string; name_lv: string; name_en: string | null };
     };
     programme_requirement: { subject: string; alternative_group: string | null }[];
-    entrance_test?: string | null;
+    entrance_test: string | null;
   };
   const rows = (sets as unknown as RequirementSetRow[]).filter(
     (row) => !excludeProgrammeIds.has(row.programme_id),
