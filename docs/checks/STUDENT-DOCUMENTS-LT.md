@@ -26,13 +26,15 @@
 | VIKO (vk) | колледж | en.viko.lt/for-students/how-to-apply/, …/admission-requirements/ |
 | Vilniaus verslo kolegija (vvk) | колледж | kolegija.lt/en/application-steps-for-international-students/ |
 | LTVK | колледж | ltvk.lt/en/…/recognition-of-education-…/ и правила приёма 2026 (PDF) |
+| VU (с 2026-12-05) | бакалавр | vu.lt/en/admissions/admissions-to-bachelor-studies — приём осени 2027 |
+| EHU (с 2026-12-05) | бакалавр | en.ehuniversity.lt/admissions/bachelors-admission/ — **приём 2026 года**, перечитать, когда выйдет 2027 |
+| ILK (с 2026-12-05) | колледж | ilk.lt/en/admission-procedure/ — **приём 2026 года**; иностранцев сейчас берут только на Hospitality Management (строки — на все четыре английские программы ILK: строка уровня не знает программы) |
 
 ## Что не вошло и почему
 
-- **VU** — английской страницы приёма нет (адреса дают 404); PDF со списком документов описывает общий приём
-  LAMA BPO, а не английские программы.
-- **EHU** — страница приёма отвечает 404.
-- **ILK** — сайт отдаёт текст только с JavaScript.
+- ~~VU, EHU, ILK~~ — добавлены 2026-12-05 (24 строки, все цитаты найдены на страницах скриптом): у VU появилась
+  английская страница приёма, EHU переехал на `en.ehuniversity.lt`, ILK отдаёт текст без JavaScript. `robots.txt`
+  всех трёх обход не запрещает. В ноябре: у VU английской страницы не было, у EHU — 404, у ILK — только JavaScript.
 - **KSU** — `robots.txt` запрещает обход агентам Anthropic (ClaudeBot, anthropic-ai, Claude-Web).
 - **KTU, легализация и справка о несудимости** — названы только на страницах программ `apply.ktu.edu`, а там
   `robots.txt` тоже запрещает обход агентам Anthropic.

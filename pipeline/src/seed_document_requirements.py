@@ -177,9 +177,11 @@ ROWS: list[tuple] = [
 # --- Литва (решение владельца 2026-11-19): строки выписаны 2026-11-20 со страниц
 # вузов для английских программ. Факты Литвы показываются без подтверждения
 # человеком, с пометкой «извлечено автоматически» (миграция 20261120120000).
-# Не вошли: VU (английской страницы нет, PDF — общий приём LAMA BPO), EHU
-# (страница приёма — 404), ILK (сайт отдаёт текст только с JavaScript), KSU
-# (robots.txt запрещает обход агентам Anthropic) — их списки вручную. У KTU нет
+# VU, EHU и ILK добавлены 2026-12-05: у VU появилась английская страница приёма
+# (осень 2027), EHU переехал на en.ehuniversity.lt (страница приёма 2026 года), ILK
+# стал отдавать текст без JavaScript (страница приёма 2026 года; иностранцев сейчас
+# берут только на Hospitality Management). Не вошёл KSU (robots.txt запрещает обход
+# агентам Anthropic) — его список вручную. У KTU нет
 # легализации и справки о несудимости: они названы только на страницах программ
 # apply.ktu.edu, а там robots.txt тоже запрещает обход агентам Anthropic.
 VDU_DEGREE = "https://www.vdu.lt/en/studies/degree-studies/"
@@ -197,6 +199,9 @@ VIKO_REQUIREMENTS = "https://en.viko.lt/for-students/admission-requirements/"
 VVK_STEPS = "https://www.kolegija.lt/en/application-steps-for-international-students/"
 LTVK_RECOGNITION = "https://ltvk.lt/en/for-applicants/enrolment/recognition-of-education-and-qualifications-acquired-abroad/"
 LTVK_RULES = "https://ltvk.lt/wp-content/uploads/2026/01/Enrolment-Rules-for-International-Students-2026.pdf"
+VU_BACHELOR = "https://www.vu.lt/en/admissions/admissions-to-bachelor-studies"
+EHU_BACHELOR = "https://en.ehuniversity.lt/admissions/bachelors-admission/"
+ILK_PROCEDURE = "https://www.ilk.lt/en/admission-procedure/"
 
 B = ["bachelor"]
 C = ["college"]
@@ -370,6 +375,67 @@ ROWS += [
      LTVK_RULES, "confirmation of paid document Registration fee"),
     ("ltvk", C, "recognition", "all", "by_university", "Done by the college after the first-year payment.",
      LTVK_RECOGNITION, "the College carries out the academic recognition of foreign qualifications in a centralized manner"),
+
+    # --- Vilniaus universitetas (VU) — добавлено 2026-12-05 ---
+    ("vu", B, "secondary_diploma", "all", "application",
+     "Secondary education that gives access to higher education in the home country; certified true copy.",
+     VU_BACHELOR, "you must have completed secondary education (or an equivalent qualification) that grants access to higher education in your home country."),
+    ("vu", B, "enrolment_letter", "final_year", "application",
+     "If still at school: the latest transcript and a certificate with the expected graduation date.",
+     VU_BACHELOR, "submit your most recent academic transcript together with a certificate confirming the expected date of graduation."),
+    ("vu", B, "transcript", "all", "application",
+     "VU may ask the school to send it directly, in a sealed and stamped envelope.",
+     VU_BACHELOR, "You may be asked to request your secondary school, university, or testing board to send official academic transcripts in a sealed and stamped envelope directly to Vilnius University"),
+    ("vu", B, "passport", "all", "application", "Or an ID card; plus a name-change document if the name differs.",
+     VU_BACHELOR, "You need to submit the copy of your passport or ID card."),
+    ("vu", B, "english_certificate", "all", "application", "Only the methods on the VU list are accepted.",
+     VU_BACHELOR, "Please note that Vilnius University uses a clearly defined list of acceptable methods approved by the University."),
+    ("vu", B, "motivation_letter", "all", "application", "1200–4000 characters.",
+     VU_BACHELOR, "The applicant is required to submit a motivation letter (1200-4000 characters)."),
+    ("vu", B, "english_translation", "all", "application",
+     "For documents not in English or Lithuanian: an official translation bound with a certified true copy.",
+     VU_BACHELOR, "All documents issued in a language other than English or Lithuanian should be supplemented with an official translation."),
+    ("vu", B, "application_fee_receipt", "all", "application", "Per application, paid through Flywire; not refundable.",
+     VU_BACHELOR, "The application fee is 100 EUR per application."),
+
+    # --- European Humanities University (EHU) — добавлено 2026-12-05, страница приёма 2026 года ---
+    ("ehu", B, "photo", "all", "application", "Colour, 4×6 cm, taken in the last 3 months.",
+     EHU_BACHELOR, "Color photo 4×6 cm (passport-style) no older than 3 months."),
+    ("ehu", B, "passport", "all", "application", "Pages with the photo and the name in Latin letters.",
+     EHU_BACHELOR, "National passport (pages with a photo, name, and surname in Latin script)."),
+    ("ehu", B, "secondary_diploma", "all", "application", "Average grade at least 7.0.",
+     EHU_BACHELOR, "The average grade of the certificate (or other secondary education document) must be at least 7.0."),
+    ("ehu", B, "enrolment_letter", "final_year", "application",
+     "If the certificate is issued after the deadline: an official letter from the school with the grades.",
+     EHU_BACHELOR, "If the certificate/diploma is issued after the application deadline, an official letter from the school confirming successful completion of studies and grades must be submitted."),
+    ("ehu", B, "english_certificate", "all", "application",
+     "A2 or higher; without it, an English course must be completed by the 3rd semester.",
+     EHU_BACHELOR, "If the applicant cannot confirm A2 level, they must complete an English language course by the 3rd semester."),
+    ("ehu", B, "recognition", "all", "by_university", "Done by EHU, free of charge, together with the application.",
+     EHU_BACHELOR, "If you received your education outside of Lithuania, EHU will handle its recognition. This is a mandatory and free process that takes place together with the document submission."),
+
+    # --- Šv. Ignaco Lojolos kolegija (ILK) — добавлено 2026-12-05, страница приёма 2026 года ---
+    ("ilk", C, "secondary_diploma", "all", "application",
+     "Diploma and supplement, legalised; average of the school-leaving exams at least 46%.",
+     ILK_PROCEDURE, "Legalized graduation documents (Diploma and supplement, academic transcript)"),
+    ("ilk", C, "transcript", "all", "application", None,
+     ILK_PROCEDURE, "Legalized graduation documents (Diploma and supplement, academic transcript)"),
+    ("ilk", C, "legalisation", "all", "application", None,
+     ILK_PROCEDURE, "Legalized graduation documents (Diploma and supplement, academic transcript)"),
+    ("ilk", C, "english_translation", "non_eu_citizens", "application",
+     "For documents not in English or Lithuanian: an official translation bound with a certified true copy.",
+     ILK_PROCEDURE, "All documents issued in a language other than English or Lithuanian should be supplemented with an official translation."),
+    ("ilk", C, "passport", "all", "application", "EU and EEA citizens may send an ID card.",
+     ILK_PROCEDURE, "Scanned passport (for non-EU citizens) or scanned ID card (only for EU and EEA citizens)"),
+    ("ilk", C, "recognition", "all", "application",
+     "From the competent Lithuanian authority; ILK does not do the recognition itself. Write to admissions@ilk.lt after registering.",
+     ILK_PROCEDURE, "The College does not perform the recognition of applicants’ educational qualifications."),
+    ("ilk", C, "cv", "all", "application", None, ILK_PROCEDURE, "CV (resume)"),
+    ("ilk", C, "criminal_record", "all", "application", "Legalised.", ILK_PROCEDURE, "Legalized police clearance certificate"),
+    ("ilk", C, "english_certificate", "all", "application", "B2: CEFR, IELTS, TOEFL iBT, EnglishScore or EFSET.",
+     ILK_PROCEDURE, "B2 English level certificate (CEFR, IELTS, TOEFL iBT, EnglishScore, EFSET)."),
+    ("ilk", C, "proof_of_funds", "all", "application", "Bank statement of the applicant or the guardians.",
+     ILK_PROCEDURE, "Bank statement of the applicant and/or their guardians"),
 ]
 
 # --- Эстония (решение владельца 2026-11-19): строки выписаны 2026-11-21 со страниц
