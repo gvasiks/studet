@@ -109,7 +109,7 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 | Absalon | 3 | [Information about fee](https://en.phabsalon.dk/full-degree/information-about-fee) | общая страница | — |
 | RUC | 3 | [Step 4: fees](https://ruc.dk/en/step-4-application-fee-and-tuition-fees) | общая страница, по программам | — |
 | ITU | 2 | [Non-European applicant](https://en.itu.dk/Programmes/BSc-Programmes/Applying-to-a-BSc-programme/Non-European-applicant) | общая страница, одна ставка | 8 250 € за семестр; сбор 150 € |
-| Kgl. Akademi | 2 | не найдено поиском | — | — |
+| Kgl. Akademi | 2 | [Tuition fee and scholarships](https://royaldanishacademy.com/en/tuitionfee) и [Tuition and Material Fee](https://royaldanishacademy.com/en/crafts-tuition-fee) (прочитано 2026-12-05) | общая страница, по направлениям | 2026/27: архитектура и дизайн 9 000 € за семестр, Crafts in Glass and Ceramics 11 000 € + плата за материалы для всех (осень 2026: 2 678 DKK керамика, 3 346 DKK стекло; суммы 2027 — в марте 2027); сбора за заявление нет; первый семестр — в течение 10 дней после предложения места |
 | KP | 1 | о плате — через страницу [вида на жительство](https://www.kp.dk/optagelse/udenlandsk-eksamen/opholdstilladelse/) | не ясно | — |
 
 **Главное.**
@@ -120,8 +120,8 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 - Сбор за заявление для вне-ЕС есть почти у всех: 100–200 €.
 - Форматы: PDF-таблица (AU, VIA) — проще всего; одна ставка на вуз (CBS,
   ITU) — тоже просто; плата на странице каждой программы (SDU, IBA, DTU) —
-  дольше всего. У UCN и Dania источник найден 2026-12-05 (раздел 3г);
-  у Kgl. Akademi — искать в январе на сайте вручную.
+  дольше всего. У UCN, Dania и Kgl. Akademi источник найден 2026-12-05
+  (разделы 3г и 3д).
 - У английских программ встречаются отдельные сроки для вне-ЕС (например,
   30 сентября у одной программы EK) — проверять на странице программы.
 
@@ -259,7 +259,63 @@ part». Потолок общий для датских университето
 всех.
 
 **Плата у UCN и Dania найдена** (таблица раздела 3а): у обоих — по
-семестрам, для граждан ЕС бесплатно. У Kgl. Akademi — ещё не искал.
+семестрам, для граждан ЕС бесплатно. У Kgl. Akademi — раздел 3д.
+
+## 3д. Королевская академия, VIA, CBS и SDU — что осталось (2026-12-05)
+
+**Kgl. Akademi — плата найдена** (таблица раздела 3а). `robots.txt` у
+`royaldanishacademy.com` нет (404). Ставка выросла: 2025/26 — 8 000 € за
+семестр, 2026/27 — 9 000 € (архитектура, дизайн); у Crafts in Glass and
+Ceramics — 10 000 € → 11 000 € и плата за материалы, которую платят все,
+включая граждан ЕС. Значит, у этой программы «бесплатно для ЕС» писать
+нельзя — только «обучение бесплатно, материалы — N DKK за семестр».
+
+**VIA — у каких программ нет строки и почему.** Список английских программ
+на `en.via.dk/programmes/bachelor` подгружается скриптом; полный перечень взят
+из карты `en.via.dk/sitemap.xml` (`robots.txt` закрывает только служебные
+папки и PDF в `/-/media/VIA/…`). Английских страниц бакалавриата — 16
+(вместе с top-up и специализациями). Сверка с каталогом:
+
+| Код | Программа | Строка 2026 | Страница |
+|---|---|---|---|
+| 49315, 49317 | Global Business Engineering (Хорсенс, Орхус) | нет | [есть](https://en.via.dk/programmes/bachelor/global-business-engineering): только Хорсенс, старт в августе, срок для иностранного аттестата 15 марта |
+| 49425 | Mechanical Engineering, Хорсенс | нет | [есть](https://en.via.dk/programmes/bachelor/mechanical-engineering): старт в августе, срок 15 марта |
+| 47650 | Graphic Storytelling, Виборг | нет | адрес в карте есть, страница пустая (только меню) |
+| 41175 | Architectural Technology, Орхус | нет | общая страница программы; кампус Орхус не назван — вероятно, только Хорсенс (строка есть у 41165) |
+| 45215, 44310, 44315, 49205, 49410, 49707, 79465 | Global Nutrition, Value Chain ×2, Materials Science, Civil Eng., Supply Eng. Water, Marketing Mgmt | нет | страниц нет — набора, по-видимому, нет |
+| — | Software Cybersecurity, Software XR (Виборг) | — | страницы есть, в каталоге своих кодов нет (специализации Software Technology; у Cybersecurity старт в феврале 2028) |
+
+Почему у живых GBE и Mechanical нет строки, не выяснено: в итогах 2026 нет
+даже строки «Ikke oprettet» (так помечены программы, которые не открылись
+из-за малого числа заявлений; у VIA их несколько, например датская
+«maskinteknologi» в Хорсенсе). Похоже, в 2026 году эти коды не
+участвовали в подаче. Правило сборщика (раздел 3в) их покрывает: набор
+подтверждён страницей — программа выводится. В феврале — проверить, есть
+ли они в подаче 2027 на `optagelse.dk`.
+
+**CBS — пять программ без строки закрыты.** Страница CBS «Previously offered
+programmes» ([cbs.dk](https://www.cbs.dk/en/about-cbs/organisation/alumni/previously-offered-programmes),
+прочитано 2026-12-05) называет последний год набора: Business, Language and
+Culture — 2024; Interkulturel markedskommunikation — 2018; Information
+Management — 2017; Business, Asian Language and Culture — 2017. Два кода
+«International Business in Asia» (японский, китайский): строки нет, старый
+адрес страницы программы ведёт на чужую страницу — считать закрытыми.
+У CBS в 2027 — шесть английских программ (все со строкой), если их не
+затронет потолок.
+
+**SDU — две из четырёх программ без строки теперь датские.** По карте сайта
+адреса `global-ledelse-og-design-af-produktionsnetvaerk` (GMM) и
+`produktudvikling-og-innovation` ведут на датские страницы («Diplomingeniør i
+global ledelse…», «Civilingeniør i produktudvikling og innovation»), слова
+«engelsk» на них нет. Economics and Business Administration, Odense
+(Business management) и Economics and IT, Slagelse — страниц не нашёл.
+Считать все четыре без английского набора; в феврале проверить по подаче.
+
+**Итог по Дании после 3в–3д:** страница с платой известна у 15 из 16
+учреждений; у KP источник неясен (одна программа, язык тоже неясен). Суммы
+прочитаны со страниц у UCN, Dania, Kgl. Akademi, AU, DTU, ITU, CBS; у
+остальных выписать в январе (раздел 3а). Число реальных английских программ —
+по-прежнему 45–55; окончательно — в феврале.
 
 ## 4. Что не проверено
 
