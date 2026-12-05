@@ -95,7 +95,7 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 |---|---|---|---|---|
 | SDU | 19 | страница каждой программы, поле «Tuition fee (non-EU/EAA)» (прочитано 2026-12-05) | страница программы | 17 300 € в год — Artificial Intelligence, Computer Science, Electronics, Engineering Innovation and Business, Interactive Technology Engineering, Mechanical Engineering, Mechatronics, Software Engineering; 15 000 € в год — European Studies, Market and Management Anthropology; первый год вперёд; сбор 200 € (по поиску) |
 | EK (KEA + Cphbusiness) | 19 | [For ikke-EU-ansøgere](https://www.ek.dk/videregaaende-uddannelser/ansoegere/for-ikke-eu-ansoegere) | общая страница (дат.) | — |
-| VIA | 17 | [Tuition](https://en.via.dk/programmes/bachelor/tuition) (прочитано 2026-12-05), [PDF 2026/27](https://en.via.dk/-/media/VIA-EN/programmes/bachelor/admissions/Documents/tuition-fees-2026-2027.pdf) | PDF-таблица (не скачивал — нужно согласие) | страница: сумма «listed on the programme’s own web page», но на страницах GBE и Mechanical Engineering её нет — остаётся PDF; сбор 1 125 DKK (по поиску) |
+| VIA | 17 | [PDF 2026/27](https://en.via.dk/-/media/VIA-EN/programmes/bachelor/admissions/Documents/tuition-fees-2026-2027.pdf) (скачан с согласия владельца, прочитано 2026-12-05) | PDF-таблица по семестрам | в DKK, евро — справочно: Software Technology Eng., Climate and Supply Eng., Architectural Technology — 61 500 DKK за семестр, в семестр практики 12 500, всего 381 500 DKK; AP Construction Technology — 221 500 DKK; AP Design, Technology and Business — 225 500 DKK, top-up Design and Business — 163 000 DKK; Character Animation и Computer Graphic Arts — 372 500 DKK, Graphic Storytelling — 432 500 DKK; первый семестр — до 15 мая (инженерия, строительство) или 1 июня (дизайн, анимация); сбор 1 125 DKK (по поиску) |
 | Zealand | 15 | [брошюра PDF](https://www.zealand.dk/wp-content/uploads/2026/09/International-brochure_DONE.pdf) | брошюра; отдельной страницы платы поиск не нашёл | «большинство вне ЕС платят» |
 | AAU | 13 | [Finance and fees](https://www.en.aau.dk/education/apply/bachelor/finance-and-fees) (прочитано 2026-12-05) | общая страница, по программам | за учебный год 2026: Applied Industrial Electronics, Chemical Engineering and Biotechnology, Energy Engineering — 115 700 DKK; Economics and Business Administration — 55 600 DKK; первые два семестра — сразу, примерно за три месяца до начала; сбор 200 € |
 | UCN | 13 | [Everything you need to know about admission](https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/everything-you-need-to-know-about-admission/) (прочитано 2026-12-05) | общая страница, по программам | Architectural Technology: 6 921 € за семестр (1–5 и 7), 783 € за 6-й; Cybersecurity: 6 858 € (1–4 и 6), 783 € за 5-й, 3 429 € за 7-й; сбор 150 € |
@@ -103,7 +103,7 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 | UCL | 9 | [Full degree students](https://www.ucl.dk/international/practical-information/full-degree-students) | общая страница | — |
 | Erhvervsakademi Aarhus | 9 | [Tuition fees](https://www.baaa.dk/student-experience/practical-matters/tuition-fees/) на `baaa.dk` (ссылка со страницы [Non-EU ansøgere](https://www.eaaa.dk/videregaende-uddannelser/ansog-om-optagelse/non-eu-ansogere/); прочитано 2026-12-05) | общая страница, по программам | Multimedia Design (AP, 2 года) — 6 000 € за семестр, 24 000 € всего; Digital Concept Development (top-up, 1½ года) — 6 200 €, 18 600 € всего; курс 7,50 DKK за €; сбор 150 €, возвращается, если студент учится на 1 октября |
 | Syddansk Erhvervsakademi | 9 | [s-e-a.dk/international](https://www.s-e-a.dk/international), [Computer Science](https://www.s-e-a.dk/uddannelser/computer-science) (прочитано 2026-12-05; `robots.txt` закрывает только `/wp/wp-admin/`) | не найдено | ни на общей странице, ни на странице программы суммы нет — искать в январе (или письмом) |
-| Aarhus Universitet | 8 | [PDF 2026-2027](https://bachelor.au.dk/fileadmin/ingen_mappe_valgt/_default/Tuition_Fee_Bachelor_2026-2027.pdf) | PDF-таблица на все программы | 13 000–17 300 € в год; сбор 150 € |
+| Aarhus Universitet | 8 | [PDF 2026-2027](https://bachelor.au.dk/fileadmin/ingen_mappe_valgt/_default/Tuition_Fee_Bachelor_2026-2027.pdf) (скачан с согласия владельца, прочитано 2026-12-05) | PDF-таблица на все программы, сумма в год | английские: Computer Science, Data Science, IT Product Development — 17 300 € в год; Economics and Business Administration (Орхус и Хернинг) — 13 000 €; Cognitive Science — 13 000 € (с 2027 переходит на датский); сбор 150 € (по поиску) |
 | Dania | 6 | [Cyber Security](https://eadania.com/programmes/our-english-taught-programmes/cyber-security/) (прочитано 2026-12-05) | страница программы | 7 500 € за семестр (1–5), 1 000 € и 4 000 € за 6-й и 7-й, всего 42 500 €; предоплата 15 000 €; сбор 150 € |
 | IBA Kolding | 6 | [BSc in International Business Management](https://iba.dk/international/bachelor/bsc-in-international-business-management/) (прочитано 2026-12-05) | страница программы | **платно для всех**, вне подачи `optagelse.dk` (диплом Coventry University): BSc IBM — 225 000 DKK за курс, старт 06.09.2027, срок вне ЕС 01.03.2027, ЕС — 01.07.2027; top-up BA International Business — 75 000 DKK (набор 2026); BSc Informatics — «will not be offered from 2026»; сбор за заявление — у всех |
 | DTU | 5 | [General Engineering: fees](https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits) (прочитано 2026-12-05) | страница программы | 15 000 € в год, платится по семестрам (7 500 €); сбор 100 € до 15 марта, при зачислении вычитается из первой оплаты |
@@ -286,7 +286,8 @@ Ceramics — 10 000 € → 11 000 € и плата за материалы, к
 | 45215, 44310, 44315, 49205, 49410, 49707, 79465 | Global Nutrition, Value Chain ×2, Materials Science, Civil Eng., Supply Eng. Water, Marketing Mgmt | нет | страниц нет — набора, по-видимому, нет |
 | — | Software Cybersecurity, Software XR (Виборг) | — | страницы есть, в каталоге своих кодов нет (специализации Software Technology; у Cybersecurity старт в феврале 2028) |
 
-Почему у живых GBE и Mechanical нет строки, не выяснено: в итогах 2026 нет
+Почему у живых GBE и Mechanical нет строки, не выяснено (в таблице платы
+2026/27 их тоже нет — раздел 3ж): в итогах 2026 нет
 даже строки «Ikke oprettet» (так помечены программы, которые не открылись
 из-за малого числа заявлений; у VIA их несколько, например датская
 «maskinteknologi» в Хорсенсе). Похоже, в 2026 году эти коды не
@@ -316,8 +317,8 @@ global ledelse…», «Civilingeniør i produktudvikling og innovation»), сл�
 учреждений; у KP источник неясен (одна программа, язык тоже неясен). Суммы
 прочитаны со страниц у UCN, Dania и Kgl. Akademi; у DTU, ITU, CBS, AAU, RUC,
 Absalon и EAAA — дописаны в тот же день (раздел 3а). SDU и IBA — тоже
-(раздел 3е). Не прочитаны: AU и VIA (в PDF — скачать с согласия владельца),
-SEA (суммы на сайте не нашёл), KP. Число реальных английских программ —
+(раздел 3е). AU и VIA — из PDF
+(раздел 3ж). Не прочитаны: SEA (суммы на сайте не нашёл) и KP. Число реальных английских программ —
 по-прежнему 45–55; окончательно — в феврале.
 
 ## 3е. SDU и IBA: плата со страниц программ (2026-12-05)
@@ -347,6 +348,24 @@ Coventry University, заявление подаётся прямо в IBA, а �
 феврале перечитать). BSc Informatics: «will not be offered from 2026».
 У остальных 15 учреждений программ вне общей подачи пока не встречал —
 не искал специально; в январе при сверке страниц отмечать.
+
+## 3ж. PDF платы AU и VIA (2026-12-05, скачаны с согласия владельца)
+
+Оба файла — таблицы на 2026/27; суммы перенесены в таблицу раздела 3а.
+
+- **AU.** Ставка зависит от факультета: гуманитарные и экономические (ARTS,
+  BSS) — 13 000 € в год, естественные, технические и медицинские (NAT,
+  TECH, HEALTH) — 17 300 €. **Ловушка для сборщика:** `pdftotext -layout`
+  на первой странице сдвигает колонку суммы на строку вниз (у Antropologi
+  выходит пусто, у Computer Science — 13 000 вместо 17 300); режим `-raw`
+  даёт верные строки — они сходятся с правилом по факультетам. Суммы из
+  этой таблицы сверять с правилом или со страницей программы.
+- **VIA.** Плата по семестрам в DKK (евро в скобках — справочно, по курсу
+  VIA). В семестр практики плата меньше (12 500 DKK вместо 61 500). **Global
+  Business Engineering и Mechanical Engineering в таблице 2026/27 нет** —
+  это сходится с отсутствием их строк в итогах приёма 2026 (раздел 3д): в
+  2026 году набора не было, а страницы программ уже ведут набор 2027. Их
+  плату на 2027/28 искать, когда VIA выпустит новую таблицу.
 
 ## 4. Что не проверено
 
