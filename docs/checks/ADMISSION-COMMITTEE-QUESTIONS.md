@@ -73,8 +73,9 @@ Ar cieņu,
 [lu.lv/gribustudet/uznemsanas-kartiba/pamatstudijas](https://www.lu.lv/gribustudet/uznemsanas-kartiba/pamatstudijas/)
 (проверено 2026-10-25; там же `studijas@lu.lv` для общих вопросов).
 
-**Источник:** «Uzņemšanas prasības un kritēriji pamatstudiju programmās
-2026./2027. akadēmiskajā gadā» (LU rīkojums Nr. 1-4/506, `docs/source-documents/lu/uzn-prasibas-pamat-2026-27.pdf`).
+**Источник (с 2026-12-05 — 2027/28):** «Uzņemšanas prasības un kritēriji pamatstudiju programmās
+2027./2028. akadēmiskajā gadā» (LU 30.11.2026. rīkojums Nr. 1-4/411, `docs/source-documents/lu/uzn-prasibas-pamat-2027-28.pdf`).
+Все три вопроса сверены с текстом 2027/28 — там так же не решены; «Fizika» теперь п. 2.2.3 (было 2.2.4).
 
 ```
 Kam: uznemsana@lu.lv
@@ -84,7 +85,7 @@ Labdien!
 
 Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
 uzņemšanu augstskolās. Strādājam pēc LU uzņemšanas prasību un kritēriju
-2026./2027. akadēmiskajam gadam teksta (rīkojums Nr. 1-4/506), taču vairākos
+2027./2028. akadēmiskajam gadam teksta (rīkojums Nr. 1-4/411), taču vairākos
 punktos mums nav skaidrs, kā aprēķina konkursa vērtējumu:
 
 1. Programmās, kur formulā ir "CE fizikā vai CE ķīmijā, vai CE bioloģijā"
@@ -92,7 +93,7 @@ punktos mums nav skaidrs, kā aprēķina konkursa vērtējumu:
    šiem eksāmeniem, konkursa vērtējumā ņem vērā tikai vienu (labāko?) vai
    summē visus?
 
-2. Programmās "Fizika" (2.2.4.) un "Ķīmija" (2.7.8.) doti divi varianti
+2. Programmās "Fizika" (2.2.3.) un "Ķīmija" (2.7.8.) doti divi varianti
    ("1.a" un "1.b") ar atšķirīgiem svariem vienam un tam pašam CE komplektam.
    Pēc kāda kritērija nosaka, kurš variants attiecas uz konkrētu reflektantu?
 
@@ -111,9 +112,11 @@ Ar cieņu,
 
 **Адрес:** `uk@rsu.lv` (Uzņemšanas komisija — указан в документе правил).
 
-**Источник:** «Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla
-studiju programmās 2026./2027. akadēmiskajam gadam» (RSU 1-PB-9/36/2025,
-`docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2026-27-rev1.pdf`).
+**Источник (с 2026-12-05 — 2027/28):** «Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla
+studiju programmās 2027./2028. akadēmiskajam gadam» (RSU 13.11.2026. Nr. 1-PB-9/85/2026,
+`docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf`).
+«CE ķīmijā vai bioloģijā» уже считается как «лучший из двух» — решение владельца 2026-11-30, не ответ вуза;
+ответ RSU его подтвердит или поправит. «Gala atzīme bioloģijā vai dabaszinībās» в 2027/28 осталась и не разобрана.
 
 ```
 Kam: uk@rsu.lv
@@ -122,8 +125,8 @@ Tēma: Jautājums par konkursa vērtēšanas kritērijiem vairākās programmās
 Labdien!
 
 Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
-uzņemšanu augstskolās. Strādājam pēc RSU uzņemšanas noteikumu 2026./2027.
-akadēmiskajam gadam teksta (konsolidētā redakcija, 1-PB-9/36/2025), taču
+uzņemšanu augstskolās. Strādājam pēc RSU uzņemšanas noteikumu 2027./2028.
+akadēmiskajam gadam teksta (Nr. 1-PB-9/85/2026), taču
 vairāku programmu (piemēram, Audiologopēdija, Ergoterapija, Māszinības,
 Farmācija, Medicīna, Uzturs) konkursa vērtēšanas kritērijos ir formulējums
 "gala atzīme bioloģijā vai dabaszinībās" vai "CE ķīmijā vai bioloģijā".
@@ -149,6 +152,9 @@ Ar cieņu,
 **Источник:** «Uzņemšanas noteikumi īsā cikla un pirmā cikla studiju
 programmās 2026./2027. akadēmiskajā gadā», 31.1. punkts (RTU Senāta
 24.11.2025. protokollēmums Nr. 697, `docs/source-documents/rtu/uznemsanas-noteikumi-pamatstudijas-2026-27.html`).
+
+**2026-12-05:** правил РТУ на 2027/28 ещё нет (`rules_watch.py`, 5 декабря). Когда выйдут — сверить пункт и
+номер (31.1.) и год в тексте письма, потом отправлять.
 
 Четыре вопроса: первый — по формуле, остальные — по данным каталога; можно
 отправить одним письмом или двумя, если у РТУ разные адреса для методических
@@ -210,9 +216,11 @@ Ar cieņu,
 если для методических вопросов есть отдельный адрес приёмной комиссии,
 замените).
 
-**Источник:** «Uzņemšanas noteikumi pamatstudijās, ņemot vērā centralizēto
-eksāmenu rezultātus 2026./2027. studiju gadam» (LBTU Senāta 12.11.2025.
-lēmums Nr. 12-62, `docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2026-27-arce-12052026.pdf`).
+**Источник (с 2026-12-05 — 2027/28):** «Uzņemšanas noteikumi pamatstudijās 2027./2028. studiju gadam»
+(LBTU Senāta 11.11.2026. lēmums Nr. 12-112,
+`docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2027-28-stg-11112026.pdf`). Фраза про
+коэффициент 1,25 в 2027/28 дословно та же; сама формула в PDF нарисована, текстом не извлекается — перед
+отправкой сверить второй вопрос глазами со страницей 6.
 
 ```
 Kam: edokuments@lbtu.lv
@@ -221,8 +229,8 @@ Tēma: Jautājumi par konkursa balles aprēķina formulu
 Labdien!
 
 Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
-uzņemšanu augstskolās. Strādājam pēc LBTU uzņemšanas noteikumu (ņemot vērā
-CE rezultātus) 2026./2027. studiju gadam teksta, taču divi jautājumi mums
+uzņemšanu augstskolās. Strādājam pēc LBTU uzņemšanas noteikumu pamatstudijās
+2027./2028. studiju gadam teksta (lēmums Nr. 12-112), taču divi jautājumi mums
 nav skaidri:
 
 1. Punktā par konkursa balles aprēķina formulu teikts: "Ja centralizētie
@@ -289,10 +297,10 @@ Ar cieņu,
 
 **Адрес:** `studijas@venta.lv`.
 
-**Источник:** «Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils
-Augstskolā 2026./2027. akadēmiskajā gadā», 1. pielikums (VeA Senāta lēmums
-Nr. 25-39, ar grozījumiem Nr. 26-3 un Nr. 26-28,
-`docs/source-documents/venta/uznemsanas-noteikumi-2026-27-pielikums-2-grozits-06-2026.pdf`).
+**Источник (с 2026-12-05 — 2027/28):** «Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils
+Augstskolā 2027./2028. akadēmiskajā gadā» (VeA Senāta 30.11.2026. lēmums Nr. 26-45,
+`docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf`). Формула «Elektronikas inženierija» с «P4 – CE
+fizikā (ja ir kārtots)» × 0,1 в 2027/28 та же.
 
 ```
 Kam: studijas@venta.lv
@@ -301,8 +309,8 @@ Tēma: Jautājums par konkursa rezultāta aprēķinu programmā "Elektronikas in
 Labdien!
 
 Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
-uzņemšanu augstskolās. Strādājam pēc VeA uzņemšanas noteikumu 1. pielikuma
-teksta, taču programmā "Elektronikas inženierija" mums nav skaidrs
+uzņemšanu augstskolās. Strādājam pēc VeA uzņemšanas noteikumu 2027./2028.
+akadēmiskajam gadam teksta (lēmums Nr. 26-45), taču programmā "Elektronikas inženierija" mums nav skaidrs
 formulas pēdējais loceklis.
 
 Pārējiem locekļiem summa dod tieši 100 punktus (P1×0,6 + P2×0,2 + P3×0,1 +
