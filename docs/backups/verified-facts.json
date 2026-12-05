@@ -226,6 +226,18 @@
       "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
       "university_slug": "r1mk",
       "verified_at": "2026-11-28T21:36:36.35714+00:00"
+    },
+    {
+      "closes_on": "2027-07-31",
+      "degree_level": null,
+      "label": "Reģistrācija 2027",
+      "language_of_instruction": null,
+      "note": "Uzņemšanas noteikumi Valsts policijas koledžā 2027./2028. studiju (mācību) gadam, 43. punkts: reflektantu reģistrāciju un pieteikumu pieņemšanu Koledža uzsāk 2027. gada 17. maijā, konkursa noslēguma termiņš – 2027. gada 31. jūlijs.",
+      "opens_on": "2027-05-17",
+      "programme_slugs": null,
+      "source_url": "https://www.policijas.koledza.gov.lv/lv/media/6830/download?attachment",
+      "university_slug": "vpk",
+      "verified_at": "2026-12-05T06:36:40.052196+00:00"
     }
   ],
   "country_costs": [
@@ -22822,16 +22834,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE bioloģijā, CE ķīmijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -22862,16 +22874,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE bioloģijā, CE ķīmijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -22902,16 +22914,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE vēsturē, eksāmens atestātā kultūras vēsturē vai kulturoloģijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -22942,16 +22954,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE bioloģijā, CE ķīmijā, eksāmens atestātā ģeogrāfijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -22982,16 +22994,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE bioloģijā, CE ķīmijā, eksāmens atestātā ģeogrāfijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -23022,16 +23034,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE vēsturē, eksāmens atestātā ģeogrāfijā/politikā un tiesībās/filosofijā/kultūras vēsturē.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -23062,16 +23074,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. (skat. DU Uzņemšanas noteikumi, punkts 4.8., 4.9. — nesatur papildu obligātus CE-priekšmetus.)",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Grafikas dizains",
@@ -23102,16 +23114,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE programmēšanā, atestāta atzīme (kvalifikācijas darbs, informātika, kultūras vēsture).",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Informācijas tehnoloģijas",
@@ -23142,16 +23154,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE fizikā, CE programmēšanā, eksāmens/ieskaite atestātā informātikā/lietišķajā informātikā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Biznesa un finanšu procesi",
@@ -23182,16 +23194,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: eksāmens/ieskaite atestātā ekonomikā vai biznesa ekonomiskajos pamatos.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Biznesa un finanšu procesi",
@@ -23222,16 +23234,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: eksāmens/ieskaite atestātā ekonomikā vai biznesa ekonomiskajos pamatos.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Māszinības",
@@ -23262,16 +23274,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE bioloģijā, eksāmens/ieskaite atestātā vai atestāta atzīme bioloģijā/dabaszinībās.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Mūzika",
@@ -23302,16 +23314,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Iestājpārbaudījumi: eksāmens specialitātē, kolokvijs specialitātē. Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Kopējais vērtējums (100%) veidojas no iestājpārbaudījuma specialitātē (30%) un kolokvijā (30%), vērtējumiem centralizētajos eksāmenos latviešu valodā (10%), svešvalodā (10%) un matemātikā (10%), visu CE kopvērtējumu vidējā vērtība (10%).",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Mūzika",
@@ -23342,16 +23354,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Iestājpārbaudījumi: eksāmens specialitātē, kolokvijs specialitātē. Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Kopējais vērtējums (100%) veidojas no iestājpārbaudījuma specialitātē (30%) un kolokvijā (30%), vērtējumiem centralizētajos eksāmenos latviešu valodā (10%), svešvalodā (10%) un matemātikā (10%), visu CE kopvērtējumu vidējā vērtība (10%).",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Elektronika",
@@ -23382,16 +23394,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE fizikā, CE programmēšanā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Civilā drošība un aizsardzība",
@@ -23422,16 +23434,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Fizioterapija",
@@ -23462,16 +23474,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE bioloģijā, CE ķīmijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Informācijas tehnoloģijas",
@@ -23502,16 +23514,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE programmēšanā, eksāmens/ieskaite atestātā informātikā/lietišķajā informātikā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Mākslas menedžments",
@@ -23542,16 +23554,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: atestāta atzīme kultūras vēsturē vai kulturoloģijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -23582,16 +23594,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE bioloģijā.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -23622,16 +23634,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība. Papildu punkti: CE vēsturē.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": null,
@@ -23662,16 +23674,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2026-27-08-2026.pdf",
-      "source_copy_sha256": "e11bce463449ee97e7863d20cda97b5d494b9a16d1c64930876facb23ea79753",
-      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām (DU Senāta 21.10.2025. protokols Nr. 15, grozījumi līdz 05.08.2026. protokols Nr. 10)",
-      "source_doc_date": "2026-08-05",
-      "source_doc_number": "15 (grozījumi: protokols Nr. 10)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/du/studiju-iespejas-pamatstudijas-2027.pdf",
+      "source_copy_sha256": "7af84ea5ac3e3adf98fcad896683cd4fd8281c9c8a2e3eec9bad9805bae10275",
+      "source_doc": "DU «Studiju iespējas» pilna un nepilna laika pamatstudijām 2027. gadā (DU Senāta 30.11.2026. protokols Nr. 14)",
+      "source_doc_date": "2026-11-30",
+      "source_doc_number": "14",
       "source_excerpt": "Centralizētais eksāmens: latviešu valodā, pirmajā svešvalodā, matemātikā, visu CE kopvērtējumu vidējā vērtība.",
-      "source_url": "https://du.lv/wp-content/uploads/2026/08/Stud_iesp_pil_nep_laika_pamatstudijam_08_2026.pdf",
+      "source_url": "https://du.lv/wp-content/uploads/2026/12/2027_Stud_iesp_pil_nep_laika_pamatstudijam.pdf",
       "university_slug": "du",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
+      "verified_at": "2026-12-05T06:36:37.369002+00:00"
     },
     {
       "programme_name": "Tiesību zinātnes",
@@ -35640,16 +35652,16 @@
           "subject": "german"
         }
       ],
-      "source_copy_fetched_on": "2026-10-25",
-      "source_copy_path": "docs/source-documents/vpk/uznemsanas-noteikumi-2026-27.docx",
-      "source_copy_sha256": "d628629c8fcadf185e5b3ea581b807a73d0d0b46d9fa0c7532ce4dd888aa866b",
-      "source_doc": "Uzņemšanas noteikumi Valsts policijas koledžā 2026./2027. studiju (mācību) gadam (iekšējie noteikumi Nr. 1.4-19)",
-      "source_doc_date": "2026-06-02",
-      "source_doc_number": "1.4-19 (grozījumi: 1.4-4, 02.06.2026)",
+      "source_copy_fetched_on": "2026-12-04",
+      "source_copy_path": "docs/source-documents/vpk/uznemsanas-noteikumi-2027-28.pdf",
+      "source_copy_sha256": "ebbf7c7a04854573fd16f28974003437ef808198511f8225330bdab8f6ef969f",
+      "source_doc": "Uzņemšanas noteikumi Valsts policijas koledžā 2027./2028. studiju (mācību) gadam (iekšējie noteikumi Nr. 1.4-19)",
+      "source_doc_date": "2026-11-19",
+      "source_doc_number": "1.4-19",
       "source_excerpt": "Koledžā neuzņem reflektantu, kuram centralizētajos eksāmenos latviešu valodā un svešvalodā vērtējums ir zemāks par šo iekšējo noteikumu 27. punktā norādītajiem vērtējumiem atbilstoši absolvēšanas gadam.",
       "source_url": "https://www.policijas.koledza.gov.lv/lv/media/6830/download?attachment",
       "university_slug": "vpk",
-      "verified_at": "2026-10-25T07:51:28.044656+00:00"
+      "verified_at": "2026-12-05T06:36:39.805095+00:00"
     }
   ]
 }
