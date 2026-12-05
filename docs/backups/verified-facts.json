@@ -1330,6 +1330,18 @@
     },
     {
       "applies_to": "all",
+      "degree_level": "bachelor",
+      "document": "entrance_test",
+      "note": "The RISEBA entrance test, for applicants whose previous education is from abroad (from 2027/28 also within the EU): 60 multiple-choice questions, 1.5 hours, one attempt; pass mark 60%.",
+      "sort_order": 32,
+      "source_excerpt": "*Iestājpārbaudījums - RISEBA tests (ir jākārto tikai reflektantiem, kuriem iepriekšējā izglītība ir iegūta ārvalstīs). […] 19. pielikums RISEBA Uzņemšanas testa specifikācija […] Potenciālais students, kurš pretendē uz bakalaura studijām augstskolā RISEBA un ieguvis iepriekšējo izglītību ārvalstīs. […] 4. Uzdevumu skaits testā 60. 5. Testa ilgums 1,5h. […] Minimālais pozitīvais vērtējums – 60%. 10. Testa pieejamība Testu drīkst kārtot vienu reizi.",
+      "source_url": "https://riseba.lv/wp-content/uploads/2026/11/nt0002-43_-uznemsanas-noteikumi_2027_2028.pdf",
+      "stage": "application",
+      "university_slug": "riseba",
+      "verified_at": "2026-12-05T18:53:17.775506+00:00"
+    },
+    {
+      "applies_to": "all",
       "degree_level": "master",
       "document": "bachelor_diploma",
       "note": "A copy; show the original when signing the study agreement.",
@@ -25578,6 +25590,47 @@
       "source_url": "https://www.lbtu.lv/sites/default/files/2026-11/Uznemsanas_noteikumi_pamatstudijas_2027_2028_stg_11112026.pdf",
       "university_slug": "lbtu",
       "verified_at": "2026-11-29T12:50:26.68152+00:00"
+    },
+    {
+      "entrance_test": "drawing",
+      "programme_name": "Ainavu arhitektūra un plānošana",
+      "programme_slug": "niid-24576",
+      "requirements": [
+        {
+          "alternative_group": null,
+          "min_level": null,
+          "note": null,
+          "subject": "latvian"
+        },
+        {
+          "alternative_group": null,
+          "min_level": null,
+          "note": null,
+          "subject": "mathematics"
+        },
+        {
+          "alternative_group": "foreign_language",
+          "min_level": null,
+          "note": null,
+          "subject": "english"
+        },
+        {
+          "alternative_group": "foreign_language",
+          "min_level": null,
+          "note": null,
+          "subject": "german"
+        }
+      ],
+      "source_copy_fetched_on": "2026-11-22",
+      "source_copy_path": "docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2027-28-stg-11112026.pdf",
+      "source_copy_sha256": "b24bf7dfef771122d8413d1d9497e00ca953ebf3258421d0ba67861b43bc6a0c",
+      "source_doc": "Uzņemšanas noteikumi pamatstudijās 2027./2028. studiju gadam (LBTU Senāta 11.11.2026. lēmums Nr. 12-112)",
+      "source_doc_date": "2026-11-11",
+      "source_doc_number": "12-112",
+      "source_excerpt": "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā, Sekmīgi nokārtots LBTU zīmēšanas iestājpārbaudījums*. *Zīmēšanas iestājpārbaudījumu veido 2 daļas – klasiskais zīmējums un telpiskā skice.",
+      "source_url": "https://www.lbtu.lv/sites/default/files/2026-11/Uznemsanas_noteikumi_pamatstudijas_2027_2028_stg_11112026.pdf",
+      "university_slug": "lbtu",
+      "verified_at": "2026-12-05T18:53:17.775506+00:00"
     },
     {
       "programme_name": "Kokapstrāde",

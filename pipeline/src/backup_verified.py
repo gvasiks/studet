@@ -209,7 +209,7 @@ def _requirement_sets(client) -> list[dict]:  # type: ignore[no-untyped-def]
     rows = fetch_all(
         lambda: client.table("programme_requirement_set")
         .select(
-            "id, " + ", ".join(_PROTOCOL_COLUMNS) + ", verified_at, "
+            "id, " + ", ".join(_PROTOCOL_COLUMNS) + ", verified_at, entrance_test, "
             "programme!inner(slug, name_lv, university!inner(slug))"
         )
         .not_.is_("verified_at", "null")
@@ -243,6 +243,9 @@ def _requirement_sets(client) -> list[dict]:  # type: ignore[no-untyped-def]
                 "programme_name": programme.get("name_lv"),
                 **{column: row[column] for column in _PROTOCOL_COLUMNS},
                 "verified_at": row["verified_at"],
+                # испытание вуза (миграция 20261205120000) — ключ только там, где
+                # оно есть: restore_verified.py передаёт его в базу как есть
+                **({"entrance_test": row["entrance_test"]} if row["entrance_test"] else {}),
                 "requirements": sorted(
                     requirements.get(row["id"], []), key=lambda r: (r["alternative_group"] or "", r["subject"])
                 ),
