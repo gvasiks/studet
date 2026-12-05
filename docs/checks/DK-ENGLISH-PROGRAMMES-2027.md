@@ -25,7 +25,7 @@ Engineering 19025 и 19114) — в феврале проверить, что н�
 |---|---|---|---|---|---|---|
 | 1 | AAU | 25712 | Economics and Business Administration, Aalborg Øst | 82 / 7,5 | [страница](https://www.en.aau.dk/education/bachelor/economics-and-business-administration) |  |
 | 2 | AAU | 26512 | Bachelor of Science (BSc) in Engineering (Applied Industrial Electronics), Esbjerg | 32 / Alle optaget, ledige pladser | [страница](https://www.en.aau.dk/education/bachelor/applied-industrial-electronics) |  |
-| 3 | AAU | 26525 | Bachelor of Science (BSc) in Engineering (Chemical Engineering and Biotechnology), Esbjerg, Stu | 48 / 3,3 | [страница](https://www.en.aau.dk/education/bachelor/chemicalengineering-biotechnology) |  |
+| 3 | AAU | 26525 | Bachelor of Science (BSc) in Engineering (Chemical Engineering and Biotechnology), Esbjerg | 48 / 3,3 | [страница](https://www.en.aau.dk/education/bachelor/chemicalengineering-biotechnology) |  |
 | 4 | AAU | 26526 | Bachelor of Science (BSc) in Engineering (Energy Engineering), Esbjerg | 19 / Alle optaget, ledige pladser | [страница](https://www.en.aau.dk/education/bachelor/energy-engineering) |  |
 | 5 | AU | 22112 | Computer Science, Aarhus C | 27 / 11,4 | [страница](https://bachelor.au.dk/en/computer-science) |  |
 | 6 | AU | 22118 | Data Science, Aarhus C | 22 / 11,2 | [страница](https://bachelor.au.dk/en/data-science) |  |
@@ -56,7 +56,7 @@ Engineering 19025 и 19114) — в феврале проверить, что н�
 | 30 | SEA | 71515 | AP Graduate in Computer Science, Esbjerg | 28 / 2,3 | [страница](https://www.s-e-a.dk/uddannelser/computer-science) |  |
 | 31 | SEA | 81412 | AP Graduate in Multimedia Design, Esbjerg | 20 / 5,8 | [страница](https://www.s-e-a.dk/uddannelser/multimedia-design) |  |
 | 32 | SDU | 17430 | Market and Management Anthropology, Odense M | 48 / 8,7 | [страница](https://www.sdu.dk/en/uddannelse/bachelor/market-management-anthropology) |  |
-| 33 | SDU | 19010 | Bachelor of Science (BSc) in Engineering (Engineering, Innovation and Business), Sønderborg, St | 58 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/innovation-and-business) |  |
+| 33 | SDU | 19010 | Bachelor of Science (BSc) in Engineering (Engineering, Innovation and Business), Sønderborg | 58 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/innovation-and-business) |  |
 | 34 | SDU | 19020 | Bachelor of Science (BSc) in Engineering (Mechatronics), Sønderborg | 47 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/mechatronics) |  |
 | 35 | SDU | 19025 | Bachelor of Science (BSc) in Engineering (Mechanical Engineering), Sønderborg | 50 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/mechanical-engineering) |  |
 | 36 | SDU | 19030 | Bachelor of Science (BSc) in Engineering (Electronics), Sønderborg | 24 / Alle optaget | [страница](https://www.sdu.dk/en/uddannelse/bachelor/electronics) |  |
