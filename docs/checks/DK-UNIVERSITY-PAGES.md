@@ -102,7 +102,7 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 | CBS | 11 | [Application and admission](https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission) (старый адрес перенаправляет сюда; прочитано 2026-12-05) | общая страница, одна ставка | 6 500 € за семестр (13 000 € в год); или 49 000 DKK за семестр; сбор 1 500 DKK (200 €) |
 | UCL | 9 | [Full degree students](https://www.ucl.dk/international/practical-information/full-degree-students) | общая страница | — |
 | Erhvervsakademi Aarhus | 9 | [Tuition fees](https://www.baaa.dk/student-experience/practical-matters/tuition-fees/) на `baaa.dk` (ссылка со страницы [Non-EU ansøgere](https://www.eaaa.dk/videregaende-uddannelser/ansog-om-optagelse/non-eu-ansogere/); прочитано 2026-12-05) | общая страница, по программам | Multimedia Design (AP, 2 года) — 6 000 € за семестр, 24 000 € всего; Digital Concept Development (top-up, 1½ года) — 6 200 €, 18 600 € всего; курс 7,50 DKK за €; сбор 150 €, возвращается, если студент учится на 1 октября |
-| Syddansk Erhvervsakademi | 9 | [s-e-a.dk/international](https://www.s-e-a.dk/international), [Computer Science](https://www.s-e-a.dk/uddannelser/computer-science) (прочитано 2026-12-05; `robots.txt` закрывает только `/wp/wp-admin/`) | не найдено | ни на общей странице, ни на странице программы суммы нет — искать в январе (или письмом) |
+| Syddansk Erhvervsakademi | 9 | [Incoming full degree students](https://www.s-e-a.dk/international/incoming-full-degree-students) → PDF [«Tuition fees 2024-2027»](https://www.easv.dk/app/uploads/2023/12/Tuition-fees-2024-2027.pdf) (страница прочитана 2026-12-05; PDF не скачивал — согласие владельца было только на AU и VIA) | PDF-таблица | на портале министерства Study in Denmark у Computer Science (Эсбьерг) — 3 900 € за семестр ([страница](https://studyindenmark.dk/portal/business-academy-southwest/esbjerg/computer-science-esbjerg)), но она ссылается на таблицу 2017–2021 — считать устаревшим; сумму брать из PDF 2024–2027 |
 | Aarhus Universitet | 8 | [PDF 2026-2027](https://bachelor.au.dk/fileadmin/ingen_mappe_valgt/_default/Tuition_Fee_Bachelor_2026-2027.pdf) (скачан с согласия владельца, прочитано 2026-12-05) | PDF-таблица на все программы, сумма в год | английские: Computer Science, Data Science, IT Product Development — 17 300 € в год; Economics and Business Administration (Орхус и Хернинг) — 13 000 €; Cognitive Science — 13 000 € (с 2027 переходит на датский); сбор 150 € (по поиску) |
 | Dania | 6 | [Cyber Security](https://eadania.com/programmes/our-english-taught-programmes/cyber-security/) (прочитано 2026-12-05) | страница программы | 7 500 € за семестр (1–5), 1 000 € и 4 000 € за 6-й и 7-й, всего 42 500 €; предоплата 15 000 €; сбор 150 € |
 | IBA Kolding | 6 | [BSc in International Business Management](https://iba.dk/international/bachelor/bsc-in-international-business-management/) (прочитано 2026-12-05) | страница программы | **платно для всех**, вне подачи `optagelse.dk` (диплом Coventry University): BSc IBM — 225 000 DKK за курс, старт 06.09.2027, срок вне ЕС 01.03.2027, ЕС — 01.07.2027; top-up BA International Business — 75 000 DKK (набор 2026); BSc Informatics — «will not be offered from 2026»; сбор за заявление — у всех |
@@ -111,7 +111,7 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 | RUC | 3 | [Step 4](https://ruc.dk/en/step-4-application-fee-and-tuition-fees) (прочитано 2026-12-05) | общая страница, по программам | набор с сентября 2026: Global Humanities и International Bachelor in Social Sciences — 5 000 € за семестр (30 000 € за курс); International Bachelor in Natural Sciences — 8 000 € (48 000 €); год вперёд; сбор 200 € (1 490 DKK) |
 | ITU | 2 | [Non-European applicant](https://en.itu.dk/Programmes/BSc-Programmes/Applying-to-a-BSc-programme/Non-European-applicant) (прочитано 2026-12-05) | общая страница, одна ставка | для набора 2026: 8 250 € за семестр, 49 500 € за три года; сбор 150 €, при зачислении вычитается |
 | Kgl. Akademi | 2 | [Tuition fee and scholarships](https://royaldanishacademy.com/en/tuitionfee) и [Tuition and Material Fee](https://royaldanishacademy.com/en/crafts-tuition-fee) (прочитано 2026-12-05) | общая страница, по направлениям | 2026/27: архитектура и дизайн 9 000 € за семестр, Crafts in Glass and Ceramics 11 000 € + плата за материалы для всех (осень 2026: 2 678 DKK керамика, 3 346 DKK стекло; суммы 2027 — в марте 2027); сбора за заявление нет; первый семестр — в течение 10 дней после предложения места |
-| KP | 1 | о плате — через страницу [вида на жительство](https://www.kp.dk/optagelse/udenlandsk-eksamen/opholdstilladelse/) | не ясно | — |
+| KP | 1 | [легаси-страница программы](https://www.kp.dk/en/study-at-kp/global-nutrition-and-health-legacy/) (прочитано 2026-12-05) | — | **набора нет**: Global Nutrition and Health — «The education has been closed down», последний набор осенью 2018; датская Nutrition and Health — «taught in Danish». Плату не собирать |
 
 **Главное.**
 - **«Бесплатно для ЕС» — не везде.** У IBA часть английских программ платная
@@ -318,7 +318,8 @@ global ledelse…», «Civilingeniør i produktudvikling og innovation»), сл�
 прочитаны со страниц у UCN, Dania и Kgl. Akademi; у DTU, ITU, CBS, AAU, RUC,
 Absalon и EAAA — дописаны в тот же день (раздел 3а). SDU и IBA — тоже
 (раздел 3е). AU и VIA — из PDF
-(раздел 3ж). Не прочитаны: SEA (суммы на сайте не нашёл) и KP. Число реальных английских программ —
+(раздел 3ж). SEA — сумма в PDF 2024–2027 (не скачан),
+KP — набора нет (раздел 3з). Число реальных английских программ —
 по-прежнему 45–55; окончательно — в феврале.
 
 ## 3е. SDU и IBA: плата со страниц программ (2026-12-05)
@@ -366,6 +367,21 @@ Coventry University, заявление подаётся прямо в IBA, а �
   это сходится с отсутствием их строк в итогах приёма 2026 (раздел 3д): в
   2026 году набора не было, а страницы программ уже ведут набор 2027. Их
   плату на 2027/28 искать, когда VIA выпустит новую таблицу.
+
+## 3з. SEA и KP (2026-12-05)
+
+- **SEA** (бывш. EASV, сайт `easv.dk` переехал на `s-e-a.dk`; `robots.txt`
+  закрывает только `/wp/wp-admin/`). Плата — в PDF «Tuition fees 2024-2027»
+  на странице для иностранцев. Набор на английском — две программы в
+  Эсбьерге (раздел 3в). PDF не скачан: согласие владельца касалось только
+  AU и VIA.
+- **KP — английского набора нет.** Единственная «английская» программа
+  каталога, Global Nutrition and Health (код 45012, строки 2026 нет),
+  закрыта: последний набор — осень 2018 (легаси-страница KP). Датская
+  Nutrition and Health ведётся только по-датски. **Плату собирать у 15
+  учреждений, а не у 16** — KP выпадает по тому же правилу, что EK, UCL и
+  Zealand (решение владельца: плата там, где английский набор подтверждён).
+  IBA остаётся (программы вне общей подачи, раздел 3е).
 
 ## 4. Что не проверено
 
