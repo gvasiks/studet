@@ -11,7 +11,7 @@
 //
 // Названия помечены "[TEST]", чтобы их не спутать с настоящими программами.
 import type { ExamLevel } from "./formula";
-import type { MatchFormula, MatchRequirement } from "./match";
+import type { EntranceTest, MatchFormula, MatchRequirement } from "./match";
 
 export const FIXTURE_LEVEL_COEFFICIENTS: Record<ExamLevel, number> = {
   augstakais: 1,
@@ -86,6 +86,7 @@ function requirementFixture(
   university: string,
   programme: string,
   subjectGroups: string[][],
+  entranceTest: EntranceTest | null = null,
 ): MatchRequirement {
   return {
     requirementId: `fixture-req-${university}-${programme}`,
@@ -96,11 +97,13 @@ function requirementFixture(
     verifiedAt: VERIFIED,
     sourceUrl: null,
     subjectGroups,
+    entranceTest,
   };
 }
 
 export const FIXTURE_REQUIREMENTS: MatchRequirement[] = [
-  requirementFixture("Universitāte C", "Sociology", [["mathematics"], ["english"]]),
+  // испытание вуза сверх ЦЭ — LBTU «Ainavu arhitektūra» (рисунок)
+  requirementFixture("Universitāte C", "Sociology", [["mathematics"], ["english"]], "drawing"),
   // альтернатива — LU "CE fizikā vai CE ķīmijā, vai CE bioloģijā"
   requirementFixture("Universitāte C", "Nursing", [["mathematics"], ["physics", "chemistry", "biology"]]),
 ];

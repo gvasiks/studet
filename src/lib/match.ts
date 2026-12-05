@@ -165,7 +165,18 @@ export type MatchRequirement = {
   // ķīmijā, vai CE bioloģijā" → одна группа из трёх). Группа из одного
   // предмета = предмет обязателен сам по себе.
   subjectGroups: string[][];
+  // Испытание вуза сверх ЦЭ (миграция 20261205120000_entrance_tests.sql):
+  // в /match не проверяется — под программой строка «нужно ещё испытание».
+  entranceTest: EntranceTest | null;
 };
+
+// Совпадает с check в 20261205120000_entrance_tests.sql.
+export const ENTRANCE_TESTS = ["drawing"] as const;
+export type EntranceTest = (typeof ENTRANCE_TESTS)[number];
+
+export function asEntranceTest(value: unknown): EntranceTest | null {
+  return (ENTRANCE_TESTS as readonly unknown[]).includes(value) ? (value as EntranceTest) : null;
+}
 
 export type RequirementMatchItem = {
   requirement: MatchRequirement;

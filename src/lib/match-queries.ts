@@ -7,7 +7,7 @@ import { getLevelCoefficients } from "@/lib/formula-queries";
 import { getVuppYears } from "@/lib/vupp-stat-queries";
 import { academicYearOf, type ExamLevel, type FormulaGate, type FormulaTerm } from "@/lib/formula";
 import { FIXTURE_FORMULAS, FIXTURE_LEVEL_COEFFICIENTS, FIXTURE_REQUIREMENTS } from "@/lib/match-fixture";
-import type { MatchFormula, MatchRequirement } from "@/lib/match";
+import { asEntranceTest, type MatchFormula, type MatchRequirement } from "@/lib/match";
 import { remember } from "@/lib/server-memo";
 import { readAllRows, readAllRowsFor } from "@/lib/paging";
 
@@ -167,19 +167,31 @@ async function getMatchRequirements(
   country: Country,
   excludeProgrammeIds: Set<string>,
 ): Promise<MatchRequirement[]> {
-  const sets = await readAllRows((from, to) =>
-    supabase
-      .from("programme_requirement_set")
-      .select(
-        "id, programme_id, source_url, verified_at, " +
-          "programme!inner(slug, name_lv, name_en, university!inner(slug, name_lv, name_en)), " +
-          "programme_requirement(subject, alternative_group)",
-      )
-      .eq("programme.university.country", country)
-      .not("verified_at", "is", null)
-      .order("id")
-      .range(from, to),
-  );
+  const readSets = (columns: string) =>
+    readAllRows((from, to) =>
+      supabase
+        .from("programme_requirement_set")
+        .select(
+          columns +
+            "programme!inner(slug, name_lv, name_en, university!inner(slug, name_lv, name_en)), " +
+            "programme_requirement(subject, alternative_group)",
+        )
+        .eq("programme.university.country", country)
+        .not("verified_at", "is", null)
+        .order("id")
+        .range(from, to),
+    );
+  // Запасной путь до миграции 20261205120000_entrance_tests.sql: пока колонки
+  // entrance_test нет (42703) или на неё не выдано право (42501), /match
+  // работает без строки об испытании. Убрать после применения миграции.
+  let sets: unknown[];
+  try {
+    sets = await readSets("id, programme_id, source_url, verified_at, entrance_test, ");
+  } catch (error) {
+    const code = (error as { code?: string }).code;
+    if (code !== "42703" && code !== "42501") throw error;
+    sets = await readSets("id, programme_id, source_url, verified_at, ");
+  }
   // Через unknown: два вложенных !inner плюс отдельный эмбед — supabase-js
   // не выводит форму строки из такой строки select (см. тот же приём в
   // listProgrammes, src/lib/catalog.ts).
@@ -195,6 +207,7 @@ async function getMatchRequirements(
       university: { slug: string; name_lv: string; name_en: string | null };
     };
     programme_requirement: { subject: string; alternative_group: string | null }[];
+    entrance_test?: string | null;
   };
   const rows = (sets as unknown as RequirementSetRow[]).filter(
     (row) => !excludeProgrammeIds.has(row.programme_id),
@@ -225,6 +238,7 @@ async function getMatchRequirements(
       verifiedAt: row.verified_at as string,
       sourceUrl: httpUrl(row.source_url),
       subjectGroups: [...groups.values()],
+      entranceTest: asEntranceTest(row.entrance_test),
     };
   });
 }

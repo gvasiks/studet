@@ -23,9 +23,13 @@ https://www.lbtu.lv/sites/default/files/2026-11/Uznemsanas_noteikumi_pamatstudij
 
 Чего нет в BLOCKS:
 - "Lauksaimniecības inženierzinātne" (niid-208): в документе 2027/28 программы
-  нет. Её набор в базе остаётся по документу 2026/27 — вопрос к LBTU;
-- "Ainavu arhitektūra un plānošana" (niid-24576): новая строка, кроме ЦЭ нужен
-  экзамен по рисунку, модель требований его не выражает — решение за владельцем.
+  нет. Решение владельца 2026-12-05: набор 2026/27 переведён в спорные (снят с
+  /match), вопрос — в письме LBTU.
+
+"Ainavu arhitektūra un plānošana" (niid-24576) — новая строка 2027/28: кроме ЦЭ
+нужен экзамен по рисунку. Решение владельца 2026-12-05: набор из ЦЭ и ключ
+entrance_test="drawing" (миграция 20261205120000_entrance_tests.sql; до неё
+набор этой программы не записывается — колонки нет).
 
 Что взято: только "Obligātās" (обязательные) предметы из столбца
 "Personām, kuras vidējo izglītību ieguvušas, sākot no 2004. gada" (п. 2.6.1:
@@ -86,6 +90,8 @@ class LbtuBlock:
     # выражается моделью (CE-или-аттестат) — не попадает в groups, но
     # фиксируется тут для report()/аудита
     not_resolved: str | None = None
+    # испытание вуза сверх ЦЭ — ключ ENTRANCE_TESTS (formula_drafts.py)
+    entrance_test: str | None = None
 
 
 BLOCKS: list[LbtuBlock] = [
@@ -151,6 +157,17 @@ BLOCKS: list[LbtuBlock] = [
         "Papildus, ja ir: CE bioloģijā.",
         not_resolved="обязательное «CE ķīmijā vai GA ķīmijā vai CE/GA dabaszinībās» — часть вариантов не CE",
     ),
+    # Новая строка правил 2027/28 (стр. 5). Решение владельца 2026-12-05
+    # («ЦЭ + строка о рисунке»): набор из трёх ЦЭ, испытание по рисунку —
+    # отдельным ключом, в /match под программой строка об испытании.
+    LbtuBlock(
+        "MVZF: Ainavu arhitektūra un plānošana, a(b)",
+        ["niid-24576"],
+        "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā, "
+        "Sekmīgi nokārtots LBTU zīmēšanas iestājpārbaudījums*. "
+        "*Zīmēšanas iestājpārbaudījumu veido 2 daļas – klasiskais zīmējums un telpiskā skice.",
+        entrance_test="drawing",
+    ),
     LbtuBlock(
         "MVZF: Būvniecība, p(b), īsā cikla p.",
         ["niid-230", "niid-20868"],
@@ -198,7 +215,10 @@ def report() -> None:
 
 
 def seed(apply: bool) -> None:
-    drafts = [RequirementDraft(block=b.name, slugs=b.slugs, groups=BASE_GROUPS, excerpt=b.excerpt) for b in BLOCKS]
+    drafts = [
+        RequirementDraft(block=b.name, slugs=b.slugs, groups=BASE_GROUPS, excerpt=b.excerpt, entrance_test=b.entrance_test)
+        for b in BLOCKS
+    ]
     protocol = {}
     if apply:
         from seed_formulas import source_protocol
@@ -216,8 +236,12 @@ def selftest() -> None:
     all_slugs = [slug for b in BLOCKS for slug in b.slugs]
     assert len(all_slugs) == len(set(all_slugs)), "один слаг попал в два разных блока — ошибка сопоставления"
     assert all(b.slugs for b in BLOCKS), "у блока нет ни одной программы"
-    assert len(BLOCKS) == 16, len(BLOCKS)
-    assert sum(len(b.slugs) for b in BLOCKS) == 26, sum(len(b.slugs) for b in BLOCKS)
+    assert len(BLOCKS) == 17, len(BLOCKS)
+    assert sum(len(b.slugs) for b in BLOCKS) == 27, sum(len(b.slugs) for b in BLOCKS)
+    from formula_drafts import ENTRANCE_TESTS
+
+    assert all(b.entrance_test is None or b.entrance_test in ENTRANCE_TESTS for b in BLOCKS)
+    assert [b.slugs for b in BLOCKS if b.entrance_test] == [["niid-24576"]]
     assert sum(1 for b in BLOCKS if b.not_resolved) == 2
     assert "niid-208" not in all_slugs, "в правилах 2027/28 этой программы нет"
     print("самотест пройден")

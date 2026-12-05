@@ -12,7 +12,8 @@ verified_at проставляет владелец в Studio. Уже подтв
   «Immigration regulations» (что подготовить до приезда) и apply.rtu.lv
   (справка для выпускников, страница от 26.03.2026);
 - ЛУ: lu.lv/en/admissions/degree-studies/;
-- RISEBA: правила приёма 2026/2027 (riseba.lv/en/come-study/terms-of-enrolment/),
+- RISEBA: правила приёма 2026/2027 (riseba.lv/en/come-study/terms-of-enrolment/); тест RISEBA —
+  по правилам 2027/28 (NT0002-43, решение владельца 2026-12-05),
   список общий для всех поступающих; справку AIC о признании образования
   абитуриент прикладывает сам (у ЛУ и RSU её запрашивает вуз);
 - RSU: правила приёма на английские программы 2026/2027 (PDF, глава V).
@@ -43,6 +44,7 @@ DOCUMENTS = {
     "minor_documents", "proof_of_funds", "application_fee_receipt",
     "recognition",  # миграция 20261120120000
     "test_score",  # миграция 20261123120000
+    "entrance_test",  # миграция 20261205120000
 }
 APPLIES_TO = {"all", "docs_issued_outside_eu", "non_eu_citizens", "visa_required", "under_18", "final_year"}
 STAGES = {"application", "before_arrival", "by_university"}  # by_university — миграция 20261114140000
@@ -55,6 +57,7 @@ RTU_EU = "https://www.rtu.lv/en/studies/immigration-regulations/eu-member-states
 RTU_BACHELOR_DOCS = "https://apply.rtu.lv/news/new/35-required-education-documents-bachelors-students"
 LU_ADMISSION = "https://www.lu.lv/en/admissions/degree-studies/"
 RISEBA_TERMS = "https://riseba.lv/en/come-study/terms-of-enrolment/"
+RISEBA_RULES_2027 = "https://riseba.lv/wp-content/uploads/2026/11/nt0002-43_-uznemsanas-noteikumi_2027_2028.pdf"
 RSU_PROCEDURE = "https://www.rsu.lv/sites/default/files/imce/SSD/admissions_procedure_2026_2027_eng.pdf"
 
 BM = ["bachelor", "master"]
@@ -133,6 +136,14 @@ ROWS: list[tuple] = [
      RISEBA_TERMS, "a copy of your passport or ID card (original)."),
     ("riseba", BM, "application_fee_receipt", "all", "application", "A payment order from the online bank.",
      RISEBA_TERMS, "registration fee (payment order from the online bank):"),
+    # Тест RISEBA — правила 2027/28 (NT0002-43), приложения бакалавриата и прил. 19.
+    # Решение владельца 2026-12-05 («Добавить»): испытание, а не документ, но шаг подачи.
+    ("riseba", ["bachelor"], "entrance_test", "all", "application",
+     "The RISEBA entrance test, for applicants whose previous education is from abroad (from 2027/28 also within the EU): "
+     "60 multiple-choice questions, 1.5 hours, one attempt; pass mark 60%.",
+     RISEBA_RULES_2027, "*Iestājpārbaudījums - RISEBA tests (ir jākārto tikai reflektantiem, kuriem iepriekšējā izglītība ir iegūta ārvalstīs). "
+     "[…] 19. pielikums RISEBA Uzņemšanas testa specifikācija […] Potenciālais students, kurš pretendē uz bakalaura studijām "
+     "augstskolā RISEBA un ieguvis iepriekšējo izglītību ārvalstīs. […] 4. Uzdevumu skaits testā 60. 5. Testa ilgums 1,5h. […] Minimālais pozitīvais vērtējums – 60%. 10. Testa pieejamība Testu drīkst kārtot vienu reizi."),
     # --- RSU: правила приёма 2026/2027, глава V ---
     ("rsu", ["bachelor"], "secondary_diploma", "all", "application", "Original language and English.",
      RSU_PROCEDURE, "educational documents (Secondary school leaving diploma and the official transcript, Bachelor's diploma and the official transcript, Master’s diploma and the official transcript, etc.) both in original language and in English"),

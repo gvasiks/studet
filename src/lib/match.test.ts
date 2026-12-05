@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { ExamLevel, ExamResult } from "./formula";
 import { calculateScore } from "./formula";
-import { matchFormula, matchProgrammes, matchRequirement, matchRequirements, type MatchFormula, type MatchRequirement } from "./match";
+import { asEntranceTest, matchFormula, matchProgrammes, matchRequirement, matchRequirements, type MatchFormula, type MatchRequirement } from "./match";
 
 const LEVELS: Record<ExamLevel, number> = { augstakais: 1, optimalais: 0.75, vispaarigais: 0.5 };
 
@@ -167,6 +167,7 @@ function requirement(overrides: Partial<MatchRequirement> & Pick<MatchRequiremen
     verifiedAt: "2026-12-10T10:00:00Z",
     sourceUrl: null,
     subjectGroups: [["mathematics"], ["english"]],
+    entranceTest: null,
     ...overrides,
   };
 }
@@ -263,5 +264,18 @@ describe("обратный поиск: замена английского (form
   it("ни одного языка группы — недостаёт вся группа", () => {
     const item = matchFormula(withAlternatives, [MATH_GERMAN[0]], LEVELS);
     expect(item.missingSubjects).toEqual([["english", "french", "german"]]);
+  });
+});
+
+describe("испытание вуза сверх ЦЭ", () => {
+  it("известный ключ проходит, неизвестный и пустой — нет", () => {
+    expect(asEntranceTest("drawing")).toBe("drawing");
+    expect(asEntranceTest("singing")).toBeNull();
+    expect(asEntranceTest(null)).toBeNull();
+  });
+
+  it("на подбор по экзаменам не влияет", () => {
+    const r = requirement({ programmeName: "Landscape", entranceTest: "drawing" });
+    expect(matchRequirement(r, MATH_ENGLISH).eligible).toBe(true);
   });
 });

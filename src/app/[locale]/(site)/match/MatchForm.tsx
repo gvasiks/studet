@@ -649,6 +649,9 @@ function RequirementRow({
           </Link>
         )}
       </div>
+      {requirement.entranceTest === "drawing" && (
+        <p className="mt-2 text-sm leading-relaxed text-amber-800">{dict.match.groups.entranceTestDrawing}</p>
+      )}
       <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-zinc-600">
         <CheckIcon size={13} className="shrink-0 text-emerald-600" />
         <span>

@@ -148,6 +148,10 @@ def write_drafts(meta: DocumentMeta, drafts: list[Draft], apply: bool, supersede
     print(f"закрыто формул прошлых лет: {len(old)}")
 
 
+# Совпадает с check в 20261205120000_entrance_tests.sql и ENTRANCE_TESTS в src/lib/match.ts.
+ENTRANCE_TESTS = {"drawing"}
+
+
 @dataclass
 class RequirementDraft:
     """Один комплект требований к записи: блок документа, программы каталога
@@ -158,6 +162,9 @@ class RequirementDraft:
     slugs: list[str]
     groups: list[list[str]]
     excerpt: str
+    # испытание вуза сверх ЦЭ (миграция 20261205120000_entrance_tests.sql) —
+    # ключ из ENTRANCE_TESTS; None — испытания нет
+    entrance_test: str | None = None
 
 
 _SCIENCE_GROUP_CODES = {"physics", "chemistry", "biology"}
@@ -228,6 +235,10 @@ def write_requirement_drafts(meta: DocumentMeta, drafts: list[RequirementDraft],
                 "source_excerpt": draft.excerpt,
                 **meta.protocol,
             }
+            if draft.entrance_test is not None:
+                # ключ только когда испытание есть: остальные вузы пишутся и до миграции
+                assert draft.entrance_test in ENTRANCE_TESTS, draft.entrance_test
+                row["entrance_test"] = draft.entrance_test
             set_id = (
                 client.table("programme_requirement_set")
                 .upsert(row, on_conflict="programme_id")

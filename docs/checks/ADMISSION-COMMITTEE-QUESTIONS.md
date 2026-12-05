@@ -219,8 +219,9 @@ Ar cieņu,
 **Источник (с 2026-12-05 — 2027/28):** «Uzņemšanas noteikumi pamatstudijās 2027./2028. studiju gadam»
 (LBTU Senāta 11.11.2026. lēmums Nr. 12-112,
 `docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2027-28-stg-11112026.pdf`). Фраза про
-коэффициент 1,25 в 2027/28 дословно та же; сама формула в PDF нарисована, текстом не извлекается — перед
-отправкой сверить второй вопрос глазами со страницей 6.
+коэффициент 1,25 в 2027/28 дословно та же. Формула извлекается текстом в режиме `layout` (стр. 6): цитата второго
+вопроса сверена 2026-12-05 и поправлена — в 2027/28 у аттестата множитель «8 × GA» (в черновике стояло «10 × GA»).
+Третий вопрос (программа «Lauksaimniecības inženierzinātne» пропала из правил) добавлен 2026-12-05 по решению владельца.
 
 ```
 Kam: edokuments@lbtu.lv
@@ -230,7 +231,7 @@ Labdien!
 
 Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
 uzņemšanu augstskolās. Strādājam pēc LBTU uzņemšanas noteikumu pamatstudijās
-2027./2028. studiju gadam teksta (lēmums Nr. 12-112), taču divi jautājumi mums
+2027./2028. studiju gadam teksta (lēmums Nr. 12-112), taču trīs jautājumi mums
 nav skaidri:
 
 1. Punktā par konkursa balles aprēķina formulu teikts: "Ja centralizētie
@@ -239,10 +240,16 @@ nav skaidri:
    attiecas — uz visu iegūto balli summā, vai tikai uz to CE, kas kārtots
    augstākajā līmenī?
 
-2. Formulā ir loceklis "2 × (CE fakultātes obligāti noteiktajā mācību
-   priekšmetā vai 10 × GA obligāti noteiktajā mācību priekšmetā)". Ja
+2. Formulā ir loceklis "2 × (CE līmeņa koeficients × CE fakultātes
+   obligāti noteiktajā mācību priekšmetā vai 8 × GA obligāti noteiktajā
+   mācību priekšmetā)". Ja
    reflektantam ir gan attiecīgā CE rezultāts, gan gada atzīme šajā
    priekšmetā, — vērtējumā izmanto CE, vai to, kas dod augstāku rezultātu?
+
+3. 2026./2027. studiju gada noteikumos bija akadēmiskā bakalaura programma
+   "Lauksaimniecības inženierzinātne", bet 2027./2028. studiju gada
+   noteikumos tās vairs nav — ne prasību tabulā, ne programmu sarakstā.
+   Vai 2027. gadā uzņemšana šajā programmā nenotiks?
 
 Būsim pateicīgi par precizējumu.
 

@@ -6,7 +6,7 @@
 
 // Совпадает с check в миграциях 20261114120000_foreign_document_requirement.sql,
 // 20261114130000_foreign_document_aic_statement.sql, 20261120120000_foreign_documents_lt_ee.sql
-// и 20261123120000_foreign_document_test_score.sql.
+// 20261123120000_foreign_document_test_score.sql и 20261205120000_entrance_tests.sql.
 export const DOCUMENT_KEYS = [
   "passport",
   "photo",
@@ -23,6 +23,8 @@ export const DOCUMENT_KEYS = [
   "english_certificate",
   // результат вступительного теста (GRE у магистратур TalTech)
   "test_score",
+  // испытание, которое проводит сам вуз (тест RISEBA с 2027/28)
+  "entrance_test",
   "motivation_letter",
   "cv",
   "recommendation_letters",

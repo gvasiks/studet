@@ -25060,46 +25060,6 @@
       "verified_at": "2026-11-29T12:50:26.68152+00:00"
     },
     {
-      "programme_name": "Lauksaimniecības inženierzinātne",
-      "programme_slug": "niid-208",
-      "requirements": [
-        {
-          "alternative_group": null,
-          "min_level": null,
-          "note": null,
-          "subject": "latvian"
-        },
-        {
-          "alternative_group": null,
-          "min_level": null,
-          "note": null,
-          "subject": "mathematics"
-        },
-        {
-          "alternative_group": "foreign_language",
-          "min_level": null,
-          "note": null,
-          "subject": "english"
-        },
-        {
-          "alternative_group": "foreign_language",
-          "min_level": null,
-          "note": null,
-          "subject": "german"
-        }
-      ],
-      "source_copy_fetched_on": "2026-09-20",
-      "source_copy_path": "docs/source-documents/lbtu/uznemsanas-noteikumi-pamatstudijas-2026-27-arce-12052026.pdf",
-      "source_copy_sha256": "ca4cb7341263bb13f69875791b05e148b5ccac89bdb7ed085b52d62675a0fc25",
-      "source_doc": "Uzņemšanas noteikumi pamatstudijās, ņemot vērā centralizēto eksāmenu rezultātus 2026./2027. studiju gadam (LBTU Senāta 12.11.2025. lēmums Nr. 12-62, redakcija 12.05.2026.)",
-      "source_doc_date": "2026-05-12",
-      "source_doc_number": "12-62",
-      "source_excerpt": "Obligātās: CE latviešu valodā, CE svešvalodā, CE matemātikā. Papildus, ja ir: CE fizikā.",
-      "source_url": "https://www.lbtu.lv/sites/default/files/2026-05/Uznemsanas_noteikumi_pamatstudijas_2026_2027_arCE_12052026.pdf",
-      "university_slug": "lbtu",
-      "verified_at": "2026-10-21T17:48:52.396419+00:00"
-    },
-    {
       "programme_name": "Būvniecība",
       "programme_slug": "niid-20868",
       "requirements": [
