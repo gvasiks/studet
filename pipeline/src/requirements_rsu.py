@@ -25,16 +25,14 @@ from __future__ import annotations
 import re
 import sys
 from dataclasses import dataclass, field
-from datetime import date
 
 from formula_drafts import FOREIGN_LANGUAGE_CHOICE, DocumentMeta, RequirementDraft, write_requirement_drafts
 from formulas_rsu import (
     BULLET_LINE_RE,
     CE_SUBJECTS,
-    COPY_PATH,
-    SOURCE_DOC,
-    SOURCE_URL,
-    VALID_FROM,
+    EDITIONS,
+    REPO_ROOT,
+    Edition,
     load_text,
     parse_document,
 )
@@ -107,8 +105,8 @@ def extract_requirements(criteria_text: str) -> tuple[list[list[str]] | None, st
     return groups, None
 
 
-def parse_all(text: str) -> list[ParsedRequirement]:
-    appendices = parse_document(text)
+def parse_all(text: str, edition: Edition = EDITIONS[2026]) -> list[ParsedRequirement]:
+    appendices = parse_document(text, edition)
     out = []
     for a in appendices:
         if not a.slugs or not a.criteria_text:
@@ -126,7 +124,10 @@ def report(items: list[ParsedRequirement]) -> None:
             print(f"  [{item.number}] {item.name[:60]}: {item.note}")
 
 
-def seed(items: list[ParsedRequirement], apply: bool) -> None:
+def seed(items: list[ParsedRequirement], apply: bool, edition: Edition = EDITIONS[2026]) -> None:
+    """Реквизиты документа — те же, что у формул (formulas_rsu.EDITIONS).
+    Подтверждённые наборы write_requirement_drafts не трогает: перевод на
+    документ нового года — только по решению владельца (как у ЛУ, DU)."""
     ready = [item for item in items if item.note is None]
     drafts = [
         RequirementDraft(block=f"Nr. {item.number}", slugs=item.slugs, groups=item.groups, excerpt=item.excerpt)
@@ -137,12 +138,13 @@ def seed(items: list[ParsedRequirement], apply: bool) -> None:
         from seed_formulas import source_protocol
 
         protocol = source_protocol(
-            number="1-PB-9/36/2025 (grozījumi: 1-PB-9/14/2026, 1-PB-9/29/2026)",
-            doc_date=date(2026, 5, 14),
-            copy_path=COPY_PATH,
-            fetched_on=date(2026, 9, 20),
+            number=edition.protocol_number,
+            doc_date=edition.protocol_date,
+            copy_path=edition.copy_path,
+            fetched_on=edition.fetched_on,
         )
-    write_requirement_drafts(DocumentMeta("rsu", SOURCE_URL, SOURCE_DOC, VALID_FROM, protocol), drafts, apply)
+    meta = DocumentMeta("rsu", edition.source_url, edition.source_doc, edition.valid_from, protocol)
+    write_requirement_drafts(meta, drafts, apply)
 
 
 def selftest() -> None:
@@ -204,6 +206,10 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv:
         selftest()
     else:
-        parsed = parse_all(load_text())
+        # --year 2027 — правила 2027/28; без флага — 2026/27, как раньше.
+        year = int(sys.argv[sys.argv.index("--year") + 1]) if "--year" in sys.argv else 2026
+        edition = EDITIONS[year]
+        print(f"редакция {year}/{year + 1 - 2000}: {edition.copy_path}")
+        parsed = parse_all(load_text(REPO_ROOT / edition.copy_path), edition)
         report(parsed)
-        seed(parsed, apply="--apply" in sys.argv)
+        seed(parsed, apply="--apply" in sys.argv, edition=edition)
