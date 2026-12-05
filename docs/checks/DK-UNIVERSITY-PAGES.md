@@ -93,7 +93,7 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 
 | Учреждение | Англ. | Где плата | Формат | Что видно в выдаче |
 |---|---|---|---|---|
-| SDU | 19 | [tuition-fees](https://www.sdu.dk/en/uddannelse/bachelor/bachelor-admission/tuition-fees) + страница программы (прочитано 2026-12-05) | на странице каждой программы | общая страница сумм не даёт: «exact tuition fee listed on the individual bachelor programme page»; первый год платится целиком до начала; сбор 200 € (по поиску) |
+| SDU | 19 | страница каждой программы, поле «Tuition fee (non-EU/EAA)» (прочитано 2026-12-05) | страница программы | 17 300 € в год — Artificial Intelligence, Computer Science, Electronics, Engineering Innovation and Business, Interactive Technology Engineering, Mechanical Engineering, Mechatronics, Software Engineering; 15 000 € в год — European Studies, Market and Management Anthropology; первый год вперёд; сбор 200 € (по поиску) |
 | EK (KEA + Cphbusiness) | 19 | [For ikke-EU-ansøgere](https://www.ek.dk/videregaaende-uddannelser/ansoegere/for-ikke-eu-ansoegere) | общая страница (дат.) | — |
 | VIA | 17 | [Tuition](https://en.via.dk/programmes/bachelor/tuition) (прочитано 2026-12-05), [PDF 2026/27](https://en.via.dk/-/media/VIA-EN/programmes/bachelor/admissions/Documents/tuition-fees-2026-2027.pdf) | PDF-таблица (не скачивал — нужно согласие) | страница: сумма «listed on the programme’s own web page», но на страницах GBE и Mechanical Engineering её нет — остаётся PDF; сбор 1 125 DKK (по поиску) |
 | Zealand | 15 | [брошюра PDF](https://www.zealand.dk/wp-content/uploads/2026/09/International-brochure_DONE.pdf) | брошюра; отдельной страницы платы поиск не нашёл | «большинство вне ЕС платят» |
@@ -105,7 +105,7 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 | Syddansk Erhvervsakademi | 9 | [s-e-a.dk/international](https://www.s-e-a.dk/international), [Computer Science](https://www.s-e-a.dk/uddannelser/computer-science) (прочитано 2026-12-05; `robots.txt` закрывает только `/wp/wp-admin/`) | не найдено | ни на общей странице, ни на странице программы суммы нет — искать в январе (или письмом) |
 | Aarhus Universitet | 8 | [PDF 2026-2027](https://bachelor.au.dk/fileadmin/ingen_mappe_valgt/_default/Tuition_Fee_Bachelor_2026-2027.pdf) | PDF-таблица на все программы | 13 000–17 300 € в год; сбор 150 € |
 | Dania | 6 | [Cyber Security](https://eadania.com/programmes/our-english-taught-programmes/cyber-security/) (прочитано 2026-12-05) | страница программы | 7 500 € за семестр (1–5), 1 000 € и 4 000 € за 6-й и 7-й, всего 42 500 €; предоплата 15 000 €; сбор 150 € |
-| IBA Kolding | 6 | на странице каждой программы | страница программы | **часть программ платная и для ЕС**: двойной диплом — 75 000 DKK за 1-й год вне ЕС / 48 100 DKK для ЕС; BSc International Business Management — 225 000 DKK за курс для всех |
+| IBA Kolding | 6 | [BSc in International Business Management](https://iba.dk/international/bachelor/bsc-in-international-business-management/) (прочитано 2026-12-05) | страница программы | **платно для всех**, вне подачи `optagelse.dk` (диплом Coventry University): BSc IBM — 225 000 DKK за курс, старт 06.09.2027, срок вне ЕС 01.03.2027, ЕС — 01.07.2027; top-up BA International Business — 75 000 DKK (набор 2026); BSc Informatics — «will not be offered from 2026»; сбор за заявление — у всех |
 | DTU | 5 | [General Engineering: fees](https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits) (прочитано 2026-12-05) | страница программы | 15 000 € в год, платится по семестрам (7 500 €); сбор 100 € до 15 марта, при зачислении вычитается из первой оплаты |
 | Absalon | 3 | [Information about fee](https://en.phabsalon.dk/full-degree/admission-and-fee/information-about-fee) (прочитано 2026-12-05) | общая страница, по программам | английские: BEng Biotechnology и BEng Robot Systems — 81 578,14 DKK (≈10 877 €) за семестры 1–5 и 7, 10 833,75 DKK за 6-й, всего 500 302,58 DKK; с набора сентября 2026 первый год — вперёд; залог при заявлении 3 750 DKK |
 | RUC | 3 | [Step 4](https://ruc.dk/en/step-4-application-fee-and-tuition-fees) (прочитано 2026-12-05) | общая страница, по программам | набор с сентября 2026: Global Humanities и International Bachelor in Social Sciences — 5 000 € за семестр (30 000 € за курс); International Bachelor in Natural Sciences — 8 000 € (48 000 €); год вперёд; сбор 200 € (1 490 DKK) |
@@ -315,10 +315,30 @@ global ledelse…», «Civilingeniør i produktudvikling og innovation»), сл�
 **Итог по Дании после 3в–3д:** страница с платой известна у 15 из 16
 учреждений; у KP источник неясен (одна программа, язык тоже неясен). Суммы
 прочитаны со страниц у UCN, Dania и Kgl. Akademi; у DTU, ITU, CBS, AAU, RUC,
-Absalon и EAAA — дописаны в тот же день (раздел 3а). Не прочитаны: AU и VIA
-(в PDF — скачать с согласия владельца), SDU и IBA (на страницах программ —
-январь), SEA (суммы на сайте не нашёл), KP. Число реальных английских программ —
+Absalon и EAAA — дописаны в тот же день (раздел 3а). SDU и IBA — тоже
+(раздел 3е). Не прочитаны: AU и VIA (в PDF — скачать с согласия владельца),
+SEA (суммы на сайте не нашёл), KP. Число реальных английских программ —
 по-прежнему 45–55; окончательно — в феврале.
+
+## 3е. SDU и IBA: плата со страниц программ (2026-12-05)
+
+**SDU.** У каждой английской программы на странице `sdu.dk/en/uddannelse/bachelor/…`
+есть поле «Tuition fee (non-EU/EAA)» (в данных страницы — `TuitionFee`), так
+что сборщику не нужно разбирать текст: 17 300 € в год у восьми инженерных и
+IT-программ, 15 000 € у European Studies и Market and Management
+Anthropology. Прочитано 10 страниц; у Economics and Business Administration
+(Сённерборг, Global business relationships — строка 2026 есть) английскую
+страницу не нашёл — в январе.
+
+**IBA — английский бакалавриат вне общей подачи.** Все английские программы
+IBA (BSc in International Business Management, top-up BA International
+Business, двойной диплом Business Management across Europe) — дипломы
+Coventry University, заявление подаётся прямо в IBA, а не через
+`optagelse.dk`, и платят все, включая граждан ЕС. В каталоге министерства
+их нет — шесть «английских» AP-кодов IBA в каталоге набора не имеют
+(раздел 3в). Значит, **у IBA в нашем каталоге английских программ не будет**,
+если не решить отдельно показывать программы вне общей подачи. BSc
+Informatics: «will not be offered from 2026».
 
 ## 4. Что не проверено
 
