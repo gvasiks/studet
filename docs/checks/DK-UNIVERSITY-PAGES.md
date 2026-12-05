@@ -97,13 +97,13 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 | VIA | 17 | [Admissions – Non-EU](https://en.via.dk/programmes/bachelor/admissions-non-eu), [PDF 2026/27](https://en.via.dk/-/media/VIA-EN/programmes/bachelor/admissions/Documents/tuition-fees-2026-2027.pdf) | PDF-таблица | сбор 1 125 DKK |
 | Zealand | 15 | [брошюра PDF](https://www.zealand.dk/wp-content/uploads/2026/09/International-brochure_DONE.pdf) | брошюра; отдельной страницы платы поиск не нашёл | «большинство вне ЕС платят» |
 | AAU | 13 | [Finance and fees](https://www.en.aau.dk/education/apply/bachelor/finance-and-fees) | общая страница | освобождений и стипендий нет |
-| UCN | 13 | не найдено поиском | — | — |
+| UCN | 13 | [Everything you need to know about admission](https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/everything-you-need-to-know-about-admission/) (прочитано 2026-12-05) | общая страница, по программам | Architectural Technology: 6 921 € за семестр (1–5 и 7), 783 € за 6-й; Cybersecurity: 6 858 € (1–4 и 6), 783 € за 5-й, 3 429 € за 7-й; сбор 150 € |
 | CBS | 11 | [International applicants](https://cbs.dk/en/study/bachelor/admission/how-to-apply/international-applicants) | общая страница, одна ставка | 6 500 € за семестр; сбор 200 € |
 | UCL | 9 | [Full degree students](https://www.ucl.dk/international/practical-information/full-degree-students) | общая страница | — |
 | Erhvervsakademi Aarhus | 9 | [Non-EU ansøgere](https://www.eaaa.dk/videregaende-uddannelser/ansog-om-optagelse/non-eu-ansogere/) | общая страница (дат.) | — |
 | Syddansk Erhvervsakademi | 9 | [s-e-a.dk/international](https://www.s-e-a.dk/international) | не ясно | сайт теперь `s-e-a.dk` — `robots.txt` проверить |
 | Aarhus Universitet | 8 | [PDF 2026-2027](https://bachelor.au.dk/fileadmin/ingen_mappe_valgt/_default/Tuition_Fee_Bachelor_2026-2027.pdf) | PDF-таблица на все программы | 13 000–17 300 € в год; сбор 150 € |
-| Dania | 6 | не найдено поиском | — | — |
+| Dania | 6 | [Cyber Security](https://eadania.com/programmes/our-english-taught-programmes/cyber-security/) (прочитано 2026-12-05) | страница программы | 7 500 € за семестр (1–5), 1 000 € и 4 000 € за 6-й и 7-й, всего 42 500 €; предоплата 15 000 €; сбор 150 € |
 | IBA Kolding | 6 | на странице каждой программы | страница программы | **часть программ платная и для ЕС**: двойной диплом — 75 000 DKK за 1-й год вне ЕС / 48 100 DKK для ЕС; BSc International Business Management — 225 000 DKK за курс для всех |
 | DTU | 5 | [General Engineering: fees](https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits) | страница программы | 15 000 € в год; сбор 100 € |
 | Absalon | 3 | [Information about fee](https://en.phabsalon.dk/full-degree/information-about-fee) | общая страница | — |
@@ -120,8 +120,8 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 - Сбор за заявление для вне-ЕС есть почти у всех: 100–200 €.
 - Форматы: PDF-таблица (AU, VIA) — проще всего; одна ставка на вуз (CBS,
   ITU) — тоже просто; плата на странице каждой программы (SDU, IBA, DTU) —
-  дольше всего. У UCN, Dania и Kgl. Akademi источник в январе искать на
-  сайте вручную.
+  дольше всего. У UCN и Dania источник найден 2026-12-05 (раздел 3г);
+  у Kgl. Akademi — искать в январе на сайте вручную.
 - У английских программ встречаются отдельные сроки для вне-ЕС (например,
   30 сентября у одной программы EK) — проверять на странице программы.
 
@@ -232,6 +232,34 @@ Absalon 1/3. Страницы:
 4. В английской подаче 2027 года число программ, вероятно, ещё сократится:
    EAAA объявляет последний набор (реформа бизнес-академий). Каталог читать
    заново в феврале, перед выпуском Дании.
+
+## 3г. Университеты: английский сайт против каталога, и потолок 2027 года (2026-12-05)
+
+**Потолок на английские места с приёма 2027.** Объявление руководства
+Орхуса от 7 июля 2026
+([medarbejdere.au.dk](https://medarbejdere.au.dk/en/news-articles/news/artikel/au-maa-skrue-ned-for-det-engelsksprogede-studieoptag),
+прочитано мной): из-за потолка на места для иностранцев при реформе
+сектора AU сокращает английские места в бакалавриате с 436 до 272 «effective
+from the 2027 summer admissions round»; Cognitive Science переводится на
+датский, Economics and Business Administration в Орхусе — «a substantial
+part». Потолок общий для датских университетов, поэтому **строка в итогах
+приёма 2026 не гарантирует английский набор в 2027** — каждую английскую
+программу сверять со страницей учреждения в феврале, когда откроется
+подача (1 февраля).
+
+| Вуз | «Англ.» в каталоге | Строка 2026 | Английский сайт (прочитано 2026-12-05) |
+|---|---|---|---|
+| AU | 8 | 6 | На `bachelor.au.dk/en/` — пять программ: Computer Science, Data Science, IT Product Development, Economics and Business Administration (Орхус и Хернинг); у всех строка есть. Cognitive Science (строка есть) — страница отвечает 404, переводится на датский. Marketing and Management Communication и Global Management and Manufacturing — страниц нет, строк нет. `robots.txt` у `bachelor.au.dk` нет |
+| DTU | 5 | 1 | «DTU currently offers one English-taught full degree BSc programme in General Engineering»; все BEng — «taught exclusively in Danish» ([dtu.dk](https://www.dtu.dk/english/education/undergraduate)). Строка — ровно у General Engineering |
+| AAU | 13 | 4 | В карте `en.aau.dk` пять бакалаврских страниц: четыре программы со строкой (Applied Industrial Electronics, Chemical Engineering and Biotechnology, Energy Engineering — Эсбьерг; Economics and Business Administration) и Language and International Studies, English (строки нет). Robotics, Medialogy, Art and Technology и др. — страниц нет |
+
+**Сколько остаётся.** Сложив разделы 3б–3г: из 170 «английских» программ
+каталога на английском реально набирают порядка **45–55** (точное число —
+после февральской сверки). Страница для этих программ уже найдена почти у
+всех.
+
+**Плата у UCN и Dania найдена** (таблица раздела 3а): у обоих — по
+семестрам, для граждан ЕС бесплатно. У Kgl. Akademi — ещё не искал.
 
 ## 4. Что не проверено
 
