@@ -8,7 +8,9 @@
 
 Головные учреждения у открытых программ каталога `Kot_Opslagsark_v2` (подсчёт
 моим скриптом по ответу интерфейса от 2026-11-30): **33**. Из них
-программы на английском есть у 25. Восемь крупнейших дают 80 % программ.
+программы на английском есть у **19** (170 программ). Восемь крупнейших дают
+80 % всех программ. *Исправлено 2026-12-05: в первой версии здесь стояло
+«25» — ошибка подсчёта; та же ошибка была в опроснике и в `CLAUDE.md`.*
 
 ## 2. robots.txt (прочитано мной 2026-12-05)
 
@@ -78,10 +80,50 @@ ClaudeBot / anthropic-ai.** Закрыты только служебные па�
 
 **Вывод.** Для балтийского абитуриента блок стоимости в Дании простой:
 «обучение бесплатное для граждан ЕС» плюс жильё и жизнь (а это уже
-отдельная задача). Плата для иностранцев вне ЕС — 25 вузов, у каждого свой
-формат (PDF-таблица, страница программы, общая страница); собирать её —
-только руками, раз в год. Предлагаю в январе начать с восьми крупнейших и
-не обещать плату у остальных.
+отдельная задача). Плата для иностранцев вне ЕС — 19 учреждений, у каждого
+свой формат (PDF-таблица, страница программы, общая страница); собирать её —
+только руками, раз в год. Решение владельца 2026-12-05 — **все 19**
+(`NORDIC-QUESTIONS-2026-12-05.md`, вопрос 4).
+
+## 3а. Источник платы по учреждениям (поиск 2026-12-05)
+
+Только выдача поиска — страницы сам не открывал; цифры ниже не для карточки,
+а чтобы понять формат. Цифры — на набор 2026 года.
+
+| Учреждение | Англ. | Где плата | Формат | Что видно в выдаче |
+|---|---|---|---|---|
+| SDU | 19 | [tuition-fees](https://www.sdu.dk/en/uddannelse/bachelor/bachelor-admission/tuition-fees) + страница программы | на странице каждой программы | сбор 200 € |
+| EK (KEA + Cphbusiness) | 19 | [For ikke-EU-ansøgere](https://www.ek.dk/videregaaende-uddannelser/ansoegere/for-ikke-eu-ansoegere) | общая страница (дат.) | — |
+| VIA | 17 | [Admissions – Non-EU](https://en.via.dk/programmes/bachelor/admissions-non-eu), [PDF 2026/27](https://en.via.dk/-/media/VIA-EN/programmes/bachelor/admissions/Documents/tuition-fees-2026-2027.pdf) | PDF-таблица | сбор 1 125 DKK |
+| Zealand | 15 | [брошюра PDF](https://www.zealand.dk/wp-content/uploads/2026/09/International-brochure_DONE.pdf) | брошюра; отдельной страницы платы поиск не нашёл | «большинство вне ЕС платят» |
+| AAU | 13 | [Finance and fees](https://www.en.aau.dk/education/apply/bachelor/finance-and-fees) | общая страница | освобождений и стипендий нет |
+| UCN | 13 | не найдено поиском | — | — |
+| CBS | 11 | [International applicants](https://cbs.dk/en/study/bachelor/admission/how-to-apply/international-applicants) | общая страница, одна ставка | 6 500 € за семестр; сбор 200 € |
+| UCL | 9 | [Full degree students](https://www.ucl.dk/international/practical-information/full-degree-students) | общая страница | — |
+| Erhvervsakademi Aarhus | 9 | [Non-EU ansøgere](https://www.eaaa.dk/videregaende-uddannelser/ansog-om-optagelse/non-eu-ansogere/) | общая страница (дат.) | — |
+| Syddansk Erhvervsakademi | 9 | [s-e-a.dk/international](https://www.s-e-a.dk/international) | не ясно | сайт теперь `s-e-a.dk` — `robots.txt` проверить |
+| Aarhus Universitet | 8 | [PDF 2026-2027](https://bachelor.au.dk/fileadmin/ingen_mappe_valgt/_default/Tuition_Fee_Bachelor_2026-2027.pdf) | PDF-таблица на все программы | 13 000–17 300 € в год; сбор 150 € |
+| Dania | 6 | не найдено поиском | — | — |
+| IBA Kolding | 6 | на странице каждой программы | страница программы | **часть программ платная и для ЕС**: двойной диплом — 75 000 DKK за 1-й год вне ЕС / 48 100 DKK для ЕС; BSc International Business Management — 225 000 DKK за курс для всех |
+| DTU | 5 | [General Engineering: fees](https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits) | страница программы | 15 000 € в год; сбор 100 € |
+| Absalon | 3 | [Information about fee](https://en.phabsalon.dk/full-degree/information-about-fee) | общая страница | — |
+| RUC | 3 | [Step 4: fees](https://ruc.dk/en/step-4-application-fee-and-tuition-fees) | общая страница, по программам | — |
+| ITU | 2 | [Non-European applicant](https://en.itu.dk/Programmes/BSc-Programmes/Applying-to-a-BSc-programme/Non-European-applicant) | общая страница, одна ставка | 8 250 € за семестр; сбор 150 € |
+| Kgl. Akademi | 2 | не найдено поиском | — | — |
+| KP | 1 | о плате — через страницу [вида на жительство](https://www.kp.dk/optagelse/udenlandsk-eksamen/opholdstilladelse/) | не ясно | — |
+
+**Главное.**
+- **«Бесплатно для ЕС» — не везде.** У IBA часть английских программ платная
+  для всех (это программы вне госфинансирования). Значит, блок стоимости
+  не может по умолчанию писать «бесплатно для граждан ЕС»: у каждой
+  программы — своё значение, проверенное по странице.
+- Сбор за заявление для вне-ЕС есть почти у всех: 100–200 €.
+- Форматы: PDF-таблица (AU, VIA) — проще всего; одна ставка на вуз (CBS,
+  ITU) — тоже просто; плата на странице каждой программы (SDU, IBA, DTU) —
+  дольше всего. У UCN, Dania и Kgl. Akademi источник в январе искать на
+  сайте вручную.
+- У английских программ встречаются отдельные сроки для вне-ЕС (например,
+  30 сентября у одной программы EK) — проверять на странице программы.
 
 ## 4. Что не проверено
 
