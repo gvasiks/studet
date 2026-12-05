@@ -13,11 +13,13 @@
   «atbilstoši minimālajai mēneša darba algai»; для студента отдельной суммы нет
   (13.5. — только чем подтверждать: заявлением родителя);
 - MK noteikumi Nr. 656, 2. punkts (редакция MK Nr. 680 от 19.11.2025, с
-  01.01.2026) — минимальная зарплата 780 евро.
+  01.01.2026) — минимальная зарплата 780 евро; с 01.01.2027 — 820 евро
+  (редакция MK Nr. 705 от 01.12.2026, прочитана 2026-12-05).
 
-Что проверить в декабре (годовая сверка):
-- минимальная зарплата 2027 года: изменится — новая строка means_per_month с
-  valid_from 2027-01-01, у старой проставить valid_to;
+Что проверять в декабре (годовая сверка):
+- минимальная зарплата следующего года: изменится — новая строка
+  means_per_month с valid_from 1 января; старую закрывать не нужно (сайт берёт
+  строку с самым поздним наступившим valid_from);
 - MK Nr. 731: iFinanses 03.11.2026 сообщил о проекте новых правил с тем же
   названием, которые заменят Nr. 731. Примут — пошлины переписать.
 
@@ -90,6 +92,23 @@ ROWS: list[dict] = [
             "MK Nr. 225, 11.7.: finanšu līdzekļi atbilstoši minimālajai mēneša darba algai […]. "
             "MK Nr. 656, 2. (MK 19.11.2025. noteikumu Nr. 680 redakcijā, no 01.01.2026.): Minimālā mēneša darba "
             "alga normālā darba laika ietvaros ir 780 euro."
+        ),
+    },
+    # Минимальная зарплата 2027: MK noteikumi Nr. 705 от 01.12.2026, «Latvijas
+    # Vēstnesis» 03.12.2026 Nr. 233 (2026/233.7), в силе с 01.01.2027 — текст
+    # прочитан 2026-12-05. Старую строку закрывать не нужно: сайт берёт строку
+    # с самым поздним наступившим valid_from (currentCountryCosts).
+    {
+        "code": "means_per_month",
+        "amount": 820,
+        "period": "month",
+        "valid_from": "2027-01-01",
+        "source_title": "MK noteikumi Nr. 225, 11.7. apakšpunkts; MK noteikumi Nr. 656, 2. punkts",
+        "source_url": MK_225,
+        "source_excerpt": (
+            "MK Nr. 225, 11.7.: finanšu līdzekļi atbilstoši minimālajai mēneša darba algai […]. "
+            "MK Nr. 656, 2. (MK 01.12.2026. noteikumu Nr. 705 redakcijā, no 01.01.2027.): Minimālā mēneša darba "
+            "alga normālā darba laika ietvaros ir 820 euro."
         ),
     },
 ]
