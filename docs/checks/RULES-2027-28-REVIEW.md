@@ -223,3 +223,29 @@ Psiholoģija — только летний.
 **Вопрос 1 решён 2026-12-03** (владелец: «Да, закрыть»): формула 2026/27 у `industrial-engineering-and-management-en`
 закрыта (`valid_to` 2026-11-29, `CLOSE_WITHOUT_PAIR`). Карточки на сайте и так нет: сборщик не находит программу на
 сайте LU четыре прогона подряд (`missed_runs` = 4, скрывается с 2) — что согласуется с её отсутствием в правилах.
+
+## Требования ViA (2026-12-06)
+
+Документ прислал владелец (сайт `va.lv` закрыт для ИИ-агентов, дело Б3): «Uzņemšanas noteikumi Vidzemes
+Augstskolā bakalaura un maģistra studiju programmās 2027./2028. akadēmiskajā gadā», Senāta lēmums
+Nr. 2026/11/1.1. от 25.11.2026, копия — `docs/source-documents/via/uznemsanas-noteikumi-2027-28.pdf`.
+
+**Требования к экзаменам — без изменений.** В 1. pielikums у всех семи программ бакалавриата из каталога
+(Biznesa vadība, Ilgtspējīgu ēku būvniecība, Informācijas tehnoloģijas, Komunikācija un sabiedriskās
+attiecības, Mediju studijas un žurnālistika, Robotika un automatizācija, Tūrisma organizācija un vadība)
+колонка «Centralizētie eksāmeni» та же: «LATVIEŠU VALODA** MATEMĀTIKA SVEŠVALODA*^ (vienā no mācību satura
+apguves līmeņiem (AL, OP, VL), kā arī pārējie reflektanta kārtotie CE)», обязательное условие — среднее всех
+сданных ЦЭ. Семь наборов требований в базе (подтверждены по 2026/27) по составу совпадают.
+
+**Что изменилось (в базе этого нет, только для сведения):**
+- надбавка за профильный ЦЭ (Papildpunkti (1)) — **20 %** от результата ЦЭ, до 20 баллов (в 2026/27 — 10 %,
+  до 10 баллов), у всех шести программ, где она есть; формул ViA в базе нет;
+- в таблицу добавлена колонка «Studiju programmas veids»;
+- график приёма: «Informācija par uzņemšanas grafiku tiks publiskota ViA mājas lapā 2027. gada jūnijā»
+  (сноски 1–4, 9–12). Со страницы ViA владелец прислал: регистрация на программы — с 4 января 2027 года,
+  заключение договоров — с 5 июля 2027 года (на странице стоит «2026./2027. studiju gadā» — похоже,
+  опечатка ViA). Сроков подачи ViA в базе нет; окно подачи бакалавриата — общее (VUPP) и объявляется в июне.
+
+**Предложение:** перевести семь наборов на редакцию 2027/28 (источник, номер, дата) и подтвердить заново —
+как у RSU. Для записи нужна ссылка на PDF на `va.lv` (я её открыть не могу).
+
