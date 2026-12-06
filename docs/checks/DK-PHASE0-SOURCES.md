@@ -153,6 +153,47 @@
   на `viden.stil.dk` — по названию, перечень предложений высшего образования
   [поиск]. Не открывал, `robots.txt` не проверял.
 
+## 4а. Отбор датских выпускников — kvote 1 (2026-12-06, неполно)
+
+Проверены `robots.txt`: `optagelse.dk` закрыт для всех роботов, `ug.dk` стоит за
+защитой от ботов (не обходим), министерская страница kvote 1 переехала с `ufm.dk`
+на `fudm.dk` — её чтение в этой сессии не разрешено настройками доступа. Поэтому
+ниже — страницы вузов и поиск; текст adgangsbekendtgørelse не читан.
+
+**Прочитано на страницах вузов:**
+- в kvote 1 оценивают **только средний балл** аттестата (7-балльная шкала), места
+  получают лучшие по среднему, пока места не кончатся; проходной (adgangskvotient)
+  известен 28 июля ([KU — Kvote 1](https://www.ku.dk/studier/optagelse/bachelor/kvote-1-standby-adgangskrav),
+  без даты; [DTU — Kvote 1](https://dtu.dk/uddannelse/ansoegning-og-optagelse/diplomingenioer-bachelor-optagelse/saadan-soeger-du-optagelse/kvote-1),
+  без даты);
+- нижний порог среднего: KU — **6,0** (кроме музыковедения), ниже 6,0 — только
+  kvote 2; у всех программ SDU есть свой «karakterkrav» в kvote 1
+  ([SDU — Kvote 1 og kvote 2](https://www.sdu.dk/da/uddannelse/ansoegning-optagelse/bachelor-diplomingenioer/kvote1-og-kvote2),
+  обновлена 2026-03-11), у некоторых программ SDU с 2027 года — 7,0 (раздел
+  «adgangskrav» программы, поиск);
+- сроки: подача с 1 февраля, kvote 1 — до **5 июля 12:00**, kvote 2 — до 15 марта
+  12:00; заявление в kvote 2 автоматически рассматривается и в kvote 1 (SDU, DTU).
+- Доля мест kvote 1 / kvote 2 на этих страницах не названа — у каждой программы
+  своя (в KOT hovedtal, раздел 3).
+
+**Только по поиску (не прочитано, сверить):**
+- бонус ×1,08 за быстрый старт (hurtig studiestart) **отменён**; после этого AU
+  ввела общий порог 6,0 в kvote 1 ([AU — новость](https://nat.medarbejdere.au.dk/en/news-and-events/news/show/artikel/faelles-au-adgangskrav-aendrer-karakterkravet-i-kvote-1-til-60-1));
+- бонус за дополнительные предметы уровня A — средний × **1,03** за один, × **1,06**
+  за два — по найденным источникам **действует**, но было предложение его отменить
+  ([altinget — Bred enighed om at afskaffe karakterbonus](https://www.altinget.dk/artikel/bred-enighed-om-at-afskaffe-karakterbonus)).
+  Действует ли в 2027 году — не подтверждено;
+- приказ о приёме 2026 года (adgangsbekendtgørelse) действует для летнего приёма
+  2026 и зимнего 2027 ([сопроводительное письмо, PDF](https://ufsn.dk/media/0kqphrmo/foelgebrev-til-adgangsbekendtgoerelsen-2026.pdf) —
+  не скачан); правила летнего приёма 2027 выйдут новым приказом, обычно в феврале.
+
+**Для калькулятора:** балл kvote 1 — средний аттестата (× бонус за A, если он
+сохранится), сравнение — с adgangskvotient прошлого года как факт (решение
+2026-11-30). Балтийский аттестат пересчитывается отдельно — `NORDIC-BALTIC-CERTIFICATE.md`.
+**Открыто:** прочитать приказ 2027 года на `retsinformation.dk` (HTML, `robots.txt`
+разрешает) — в феврале, вместе с остальными февральскими перепроверками; либо
+владелец разрешает чтение `fudm.dk`.
+
 ## 5. Что предлагаю дальше
 
 1. ~~Прочитать документацию~~ — сделано 2026-11-30: поля подходят, условий нет.
