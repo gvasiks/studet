@@ -89,14 +89,80 @@
 - **Сроки 2027** — пока не опубликованы (страница сроков на 30.11.2026 — про
   2026 год) [пересказ]. В 2026: 1 марта (ранний), **15 апреля** (основной),
   1 июля — смена приоритетов, 24 июля — ответ.
-- **Правила баллов меняются** с 2027 (жребий при равенстве, нет «особой
-  оценки») и сильнее с 2028 [пересказ: samordnaopptak.no, 02.11.2026].
+- **Правила баллов меняются** с 2027 и сильнее с 2028 — разобрано в разделе 4а.
 - **Возраст цифрового согласия — 13 лет** (personopplysningsloven § 5);
   в 2025 году шло обсуждение повышения до 15 [поиск]. На 2026-12-03 принятого
   закона поиск не нашёл; `lovdata.no` закрыт для роботов — политику писать
   сразу с 15 (`docs/checks/NORDIC-CONSENT-AGE.md`).
 - `utdanning.no` публикует как NLOD описания ~350 *направлений* (не программ
   вузов) [поиск: data.norge.no] — годится разве что для словаря.
+
+## 4а. Расчёт балла для норвежских выпускников (прочитано 2026-12-06)
+
+Источник — страницы Samordna opptak (`robots.txt` разрешает; закрыты только
+`/vrtx`, `/info-arkiv/`, `/info2`). Норма — opptaksforskrifta на `lovdata.no`,
+но этот сайт закрыт для роботов в `robots.txt`, поэтому текст нормы не читан.
+Правила ниже — для приёма **2026/27**; что меняется в 2027 и 2028 — в конце.
+
+**Формула** ([Poengberegning](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/);
+[Ordinær kvote](https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/ordiner-kvote.html), изм. 2026-01-30):
+- skolepoeng = karakterpoeng + realfagspoeng + språkpoeng + kjønnspoeng +
+  баллы вступительного испытания;
+- konkurransepoeng = skolepoeng + alderspoeng + tilleggspoeng.
+
+**Karakterpoeng** — средняя оценка аттестата × 10; средняя 4,5 даёт 45
+([Karakterpoeng](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/karakterpoeng/), дата на странице не указана).
+Правило округления на странице не названо.
+
+**Realfagspoeng и språkpoeng — вместе не больше 4**
+([Realfagspoeng](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/realfagspoeng.html),
+[Språkpoeng](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/sprakpoeng.html), обе изм. 2026-03-23):
+- естественные науки: Matematikk R2 и Fysikk 2 — по 1, большинство других
+  курсов в списке — по 0,5; за одинаковые или пересекающиеся предметы не больше 1,5;
+- иностранный язык уровня III как programfag — 1,0, уровни I и II — по 0,5; за
+  один язык не больше 1,5; за английский, скандинавские языки и язык как
+  fellesfag баллов нет.
+
+**Kjønnspoeng** — баллы за пол на перечисленных программах 2026/27
+([Kjønnspoeng](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/kjonnspoeng.html), изм. 2026-03-23): мужчинам
+2 балла (например, сестринское дело в UiA и LDH, ветеринария NMBU, bioingeniør UiT
+и NTNU) или 1 балл (психология-профессия NTNU, UiB, UiO, UiT); женщинам 2 балла на
+ряде инженерных программ NTNU. Список — на странице, у калькулятора он нужен
+таблицей «программа → пол → баллы».
+
+**Вступительные испытания** ([Poeng for opptaksprøver](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/poeng-for-opptaksprover.html),
+изм. 2026-02-02): на части программ баллы испытания прибавляются, на части отбор
+только по испытанию (сколько баллов и какой максимум — на странице нет).
+
+**Alderspoeng** ([Alderspoeng](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/alderspoeng.html), изм. 2026-03-23):
+2 балла за каждый год с года, когда исполняется 20, не больше 8. Для старта осенью
+2026 / весной 2027: 2006 г. р. — 2, 2005 — 4, 2004 — 6, 2003 и раньше — 8.
+
+**Tilleggspoeng** ([Tilleggspoeng](https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/tilleggspoeng.html), изм. 2026-03-23):
+в обычной квоте до 2 баллов за народную высшую школу, военную или гражданскую
+службу, fagskole или высшее образование, всего не больше 2.
+
+**Квоты** ([Kvote for førstegangsvitnemål](https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/kvote-for-forstegangsvitnemal.html),
+изм. 2026-04-17): **50 %** мест — в квоте первого аттестата (кому в год подачи
+исполняется не больше 21 года), конкурс по skolepoeng без alderspoeng и
+tilleggspoeng. В обычной квоте конкурируют все, по konkurransepoeng; её долю
+страница не называет (вывод «вторая половина» — мой).
+
+**Изменения** ([Nye regler for opptak](https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html),
+изм. 2026-11-02; KD и текст новой forskrift не читаны):
+- **приём 2027:** правило 23/5 становится 23/6; «særskilt vurdering» отменяется;
+  при равных баллах — жребий, а не возраст; вузы могут ранжировать по своим
+  испытаниям без разрешения KD и просить квоты по полу;
+- **приём 2028:** нет alderspoeng и kjønnspoeng; språkpoeng и часть realfagspoeng
+  меняются; tilleggspoeng за службу 1 вместо 2, за народную школу, fagskole и
+  вуз — нет; квота первого аттестата — до 23 лет и 65 % мест; двойного
+  ранжирования нет; новый балл за саамский как первый язык.
+
+**Для калькулятора** (вывод): на 2027 год формула выше без изменений в баллах —
+нужны оценки, предметы для realfag/språk, год рождения, служба/народная школа и
+программа (kjønnspoeng, испытание). В 2028 году формула меняется — калькулятор
+писать так, чтобы правила года были данными (как правило 2 проекта). Рядом с
+баллом — проходной прошлого года по квоте как факт (раздел 3, решение 2026-11-30).
 
 ## 5. Что предлагаю дальше
 
