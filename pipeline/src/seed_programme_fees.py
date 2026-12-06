@@ -144,6 +144,21 @@ def lu_fee_text(page: str) -> str | None:
     return _parse_facts(html.unescape(re.sub(r"<[^>]+>", "", text))).get("fee")
 
 
+_LU_YEAR_RE = re.compile(r"Tuition fee per academic year\s*\((\d{4})\s*/\s*(\d{4})\)", re.I)
+
+
+def lu_fee_year(page: str) -> str | None:
+    """Учебный год из подписи поля: «Tuition fee per academic year (2027/2028)» → «2027/28».
+
+    С декабря 2026 ЛУ пишет год в подписи; раньше подпись была просто
+    «Tuition fee» — тогда None, и год берётся по дате чтения, как прежде.
+    """
+    match = _LU_YEAR_RE.search(html.unescape(re.sub(r"<[^>]+>", " ", page)))
+    if not match or int(match.group(2)) != int(match.group(1)) + 1:
+        return None
+    return f"{match.group(1)}/{match.group(2)[2:]}"
+
+
 def parse_lu_fee(fee_text: str) -> tuple[float, float] | str:
     """(цена eu, цена non_eu) или причина пропуска.
 
@@ -162,9 +177,10 @@ def parse_lu_fee(fee_text: str) -> tuple[float, float] | str:
     return parse_amount(eu[0]), parse_amount(other[0])
 
 
-def lu_excerpt(fee_text: str) -> str:
+def lu_excerpt(fee_text: str, year: str | None = None) -> str:
     # Хвост «Place of study: …» прилипает к полю у части страниц докторантуры.
-    return "Tuition fee: " + re.split(r"\s*Place of study:", fee_text)[0].strip()
+    label = f"Tuition fee per academic year ({year[:4]}/{int(year[:4]) + 1})" if year else "Tuition fee"
+    return f"{label}: " + re.split(r"\s*Place of study:", fee_text)[0].strip()
 
 
 RISEBA_EU_HEADER = "citizens and permanent residents of latvia"
@@ -300,6 +316,10 @@ def selftest() -> None:
         assert fee["eu_scope"] == "eu_efta_candidates" and fee["source_url"] == RTU_REGISTRY_URL
 
     # ЛУ: формулировки, встреченные на страницах 2026-11-09
+    dated = LU_SAMPLE.replace("Tuition fee:", "Tuition fee per academic year (2027/2028):")
+    assert lu_fee_year(dated) == "2027/28" and lu_fee_year(LU_SAMPLE) is None
+    assert lu_fee_text(dated) == lu_fee_text(LU_SAMPLE)
+    assert lu_excerpt("4000 EUR", "2027/28") == "Tuition fee per academic year (2027/2028): 4000 EUR"
     fee_text = lu_fee_text(LU_SAMPLE)
     assert fee_text and parse_lu_fee(fee_text) == (2800.0, 3200.0), fee_text
     assert parse_lu_fee(
@@ -358,7 +378,9 @@ def lu_prices(fetch, programmes: list[dict]) -> tuple[list[tuple[dict, dict]], l
         if not url.startswith("https://www.lu.lv/en/"):
             continue
         try:
-            fee_text = lu_fee_text(fetch(url))
+            page = fetch(url)
+            fee_text = lu_fee_text(page)
+            year = lu_fee_year(page)
         except Exception as exc:  # noqa: BLE001 — страница пропала: в журнал, не падаем
             skipped.append(f"{programme['slug']}: страница не открылась ({type(exc).__name__}) — {url}")
             continue
@@ -373,9 +395,10 @@ def lu_prices(fetch, programmes: list[dict]) -> tuple[list[tuple[dict, dict]], l
                 {
                     "eu": eu,
                     "non_eu": non_eu,
-                    "excerpt": lu_excerpt(fee_text or ""),
+                    "excerpt": lu_excerpt(fee_text or "", year),
                     "fee_source_url": url,
                     "eu_scope": "eu_long_term_residents",
+                    **({"academic_year": year} if year else {}),
                 },
             )
         )
