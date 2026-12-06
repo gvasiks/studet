@@ -104,7 +104,68 @@ REST-интерфейсе** [пересказ: [Skolverket, «API för utbildnin
   barnet är minst 13 år») [поиск: riksdagen.se, lagen.nu]. Действует для детей,
   живущих в Швеции, где бы ни был оператор. Текст закона сверен 2026-12-03 —
   `docs/checks/NORDIC-CONSENT-AGE.md`.
-- **Расчёт балла** (meritvärde, группы BI/BII/HP) — разбор к марту по плану.
+- **Расчёт балла** (meritvärde, группы BI/BII/HP) — разобран 2026-12-06, раздел 3а.
+
+## 3а. Расчёт балла для шведских выпускников (прочитано 2026-12-06)
+
+Источник — страницы UHR на `antagning.se` и `studera.nu` (в `robots.txt` обоих
+нет запрета для ClaudeBot и anthropic-ai, разделы `/search` не читались). Текст
+нормы (UHRFS 2013:1, högskoleförordningen) не читан — к сборщику сверить.
+
+**Группы отбора** ([studera.nu — Urval](https://www.studera.nu/sa-kommer-du-in/anmalan-och-antagning/urval/),
+обновлена 2026-07-15):
+- по аттестату — три группы: BI (прямо после школы), BII (с дополненными
+  оценками), BF (народная высшая школа); отсюда не меньше трети мест;
+- по högskoleprovet (HP) — не меньше трети мест;
+- альтернативный отбор — по правилам вуза.
+Равные баллы решаются тестом, собеседованием или жребием; в группе HP — жребием.
+
+**Jämförelsetal — средний взвешенный балл аттестата** (Gy11, «gymnasieexamen 2014
+och framåt»; [antagning.se — Räkna ut ditt meritvärde](https://www.antagning.se/sv/betyg-och-behorighet/gymnasieskolan/gymnasieexamen-2014-och-framat/rakna-ut-ditt-meritvarde/),
+обновлена 2026-03-26; [Så här räknas betygen](https://www.antagning.se/sv/betyg-och-behorighet/gymnasieskolan/gymnasieexamen-2014-och-framat/sa-har-raknas-betygen/),
+2024-01-11):
+- значения оценок: A 20 · B 17,5 · C 15 · D 12,5 · E 10 · F 0;
+- балл = Σ (значение × gymnasiepoäng курса) / Σ gymnasiepoäng, два знака после
+  запятой, максимум 20,00. У полной программы знаменатель 2400 (gymnasiearbete,
+  100 пунктов, не считается). Пример с сайта: 34 000 / 2400 = 14,17;
+- расширенные курсы (utökade) входят, только если нужны для допуска или дают
+  meritpoäng; оценку можно заменить более высокой по тому же курсу.
+
+**Meritpoäng — до 2,5** ([antagning.se — Meritpoäng](https://www.antagning.se/sv/betyg-och-behorighet/gymnasieskolan/gymnasieexamen-2014-och-framat/meritpoang/),
+обновлена 2026-08-24). Курс, нужный для допуска на программу, баллов не даёт —
+поэтому meritvärde у одного человека **разный для разных программ**.
+- современные языки, до 1,5: Moderna språk 3 — 0,5; 4 — 1; 5 — 0,5;
+- английский, до 1,0: Engelska 7 — 1,0;
+- математика, до 1,5: Matematik 2, 3, 4 — по 0,5; 5 — 1,0; specialisering — 0,5;
+  считаются только курсы выше уровня допуска программы.
+
+**Meritvärde = jämförelsetal + meritpoäng, максимум 22,5**
+([studera.nu — Meritvärde](https://www.studera.nu/sa-kommer-du-in/anmalan-och-antagning/meritvarde/), 2026-07-15).
+
+**Ämnesbetyg (Gy25).** С осени 2025 в школе оценка ставится по предмету, а не по
+курсу. Шкала и формула те же (оценка предмета действует на все его пункты),
+максимум тоже 22,5; meritpoäng свои: математика до 1,5, языки до 1,5, английский
+до 1,0 ([Räkna ut i Gy25](https://www.antagning.se/sv/betyg-och-behorighet/amnesbetyg-pa-gymnasieniva-gy25/rakna-ut-ditt-meritvarde-i-gy25/), 2026-05-29;
+[Meritpoäng i Gy25](https://www.antagning.se/sv/betyg-och-behorighet/amnesbetyg-pa-gymnasieniva-gy25/meritpoang-i-gy25/), 2025-12-01).
+Первые выпускники Gy25 — летом 2028 года; приём 2027 года — почти целиком Gy11.
+
+**Högskoleprovet** ([studera.nu — Så räknas resultatet](https://www.studera.nu/hogskoleprov/resultat/resultat/rakna/),
+2026-04-21): шкала 0,00–2,00 шагом 0,05; две части (количественная и словесная)
+нормируются отдельно, итог — среднее; результат действует 8 лет. Сколько
+результатов засчитывается при отборе — не прочитано.
+
+**Реформа — не подтверждена.** По поиску (тексты не читаны): законопроект
+prop. 2025/26:197 «Ett likvärdigt betygssystem» (17 марта 2026) и отчёт комиссии
+UbU26 предлагают снять с риксдага привязку отбора к оценкам; UHR поддерживает
+отмену meritpoäng; новая система оценок по пересказу прессы — с осени 2027.
+Принятое решение и дата вступления не проверены. Для приёма 2027 года действуют
+правила выше; **перед выпуском калькулятора перечитать** — вероятное изменение к
+2028 году.
+
+**Для калькулятора** (вывод из прочитанного): нужны оценки по курсам и их пункты,
+программа (от неё зависят meritpoäng) и, отдельно, результат HP. Сравнение с
+прошлогодним проходным — по группе BI и HP, как факт прошлого года (решение
+2026-11-30). Иностранный и балтийский аттестат — `NORDIC-BALTIC-CERTIFICATE.md`.
 
 ## 4. Что предлагаю дальше
 
