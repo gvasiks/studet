@@ -23,6 +23,7 @@ docs/source-documents/<учреждение>/.
   python src/requirements_private.py --selftest
   python src/requirements_private.py            # сухой прогон (читает каталог)
   python src/requirements_private.py --apply
+  python src/requirements_private.py --only via   # одно учреждение
 """
 
 from __future__ import annotations
@@ -117,20 +118,21 @@ INSTITUTIONS: list[Institution] = [
     ),
     # ViA — государственный вуз, но правило того же вида: в приложении 1 у
     # каждой из 7 программ бакалавриата в колонке «Centralizētie eksāmeni» одно
-    # и то же (прочитано 2026-10-23; у «Mediju studijas» и «Tūrisma
-    # organizācija» текст в PDF разбит по колонкам, но тот же). Конкурс —
-    # среднее всех сданных ЦЭ плюс надбавки.
+    # и то же. С 2026-12-06 — правила 2027/28 (копию прислал владелец: сайт
+    # va.lv закрыт для ИИ-агентов); колонка та же, что в 2026/27 (прочитано
+    # 2026-10-23). Конкурс — среднее всех сданных ЦЭ плюс надбавки.
     Institution(
         slug="via",
-        source_url=(
-            "https://va.lv/images/2024/Studiju%20grupa/Uznemsana%202026/"
-            "A1UznemNot1LPamST2026-2027-APST27112025-pedgroz30042026.pdf"
+        # страница правил на va.lv: на ней ссылка на PDF 2027./2028. (сам PDF прислал владелец)
+        source_url="https://va.lv/uznemsana-2026/uznemsanas-noteikumi",
+        source_doc=(
+            "Uzņemšanas noteikumi Vidzemes Augstskolā bakalaura un maģistra studiju programmās "
+            "2027./2028. akadēmiskajā gadā, 1. pielikums"
         ),
-        source_doc="Uzņemšanas noteikumi Vidzemes Augstskolā bakalaura un maģistra studiju programmās 2026./2027., 1. pielikums",
-        doc_number="2025/8/1.1. (grozījumi 2026/2/1.1., 2026/3/1.1., 2026/5/1.1.)",
-        doc_date=date(2026, 4, 30),
-        valid_from=date(2025, 11, 27),
-        copy_path="docs/source-documents/via/uznemsanas-noteikumi-pamatstudijas-2026-27.pdf",
+        doc_number="2026/11/1.1.",
+        doc_date=date(2026, 11, 25),
+        valid_from=date(2026, 11, 25),
+        copy_path="docs/source-documents/via/uznemsanas-noteikumi-2027-28.pdf",
         excerpt=(
             "1. pielikums «Uzņemšanas prasības bakalaura studiju programmās», kolonna «Centralizētie eksāmeni» "
             "(vienāda visām programmām): LATVIEŠU VALODA, MATEMĀTIKA, SVEŠVALODA (vienā no mācību satura apguves "
@@ -138,7 +140,7 @@ INSTITUTIONS: list[Institution] = [
             "kārtoto CE rezultātu kopvērtējumu vidējā vērtība."
         ),
         anchor="LATVIEŠU VALODA** MATEMĀTIKA SVEŠVALODA*^",
-        fetched_on=date(2026, 10, 23),
+        fetched_on=date(2026, 12, 6),
     ),
     Institution(
         slug="riseba",
@@ -320,7 +322,7 @@ def catalog_slugs(client, university_slug: str) -> list[str]:  # type: ignore[no
     return sorted(row["slug"] for row in rows)
 
 
-def seed(apply: bool) -> None:
+def seed(apply: bool, only: str | None = None) -> None:
     from dotenv import load_dotenv
 
     from db import get_service_client
@@ -329,6 +331,8 @@ def seed(apply: bool) -> None:
     load_dotenv()
     client = get_service_client()
     for institution in INSTITUTIONS:
+        if only and institution.slug != only:
+            continue
         slugs = catalog_slugs(client, institution.slug)
         if institution.only is not None:
             absent = sorted(set(institution.only) - set(slugs))
@@ -383,4 +387,5 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv:
         selftest()
     else:
-        seed(apply="--apply" in sys.argv)
+        only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
+        seed(apply="--apply" in sys.argv, only=only)
