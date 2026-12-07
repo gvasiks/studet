@@ -43,9 +43,11 @@ funding_type остаётся осторожным 'paid'.
 from __future__ import annotations
 
 import re
+import time
 from dataclasses import dataclass, field
 from urllib.parse import quote, urljoin
 
+from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import Page, sync_playwright
 
 from models import ProgrammeDraft, UniversityDraft
@@ -186,11 +188,29 @@ def _fee_and_funding(fee_text: str) -> tuple[float | None, str]:
     return fee, "paid"
 
 
+# niid.lv в декабре 2026 обрывает соединение посреди обхода (прогоны 5–7
+# декабря падали на разных страницах после 8–37 удачных). Обрыв — не повод
+# бросать весь источник: ждём и пробуем ту же страницу ещё раз.
+RETRY_PAUSES_S = (30, 90)
+
+
+def _goto_patiently(page: Page, url: str, pauses: tuple[int, ...] = RETRY_PAUSES_S, sleep=time.sleep) -> None:  # type: ignore[no-untyped-def]
+    for pause in (*pauses, None):
+        try:
+            page.goto(url, wait_until="domcontentloaded")
+            return
+        except PlaywrightError as exc:
+            if pause is None or "TIMED_OUT" not in str(exc):
+                raise
+            print(f"niid.lv не ответил ({str(exc).split(' at ')[0]}), повтор через {pause} с: {url}")
+            sleep(pause)
+
+
 def _scrape_provider(page: Page, name: str, level: str = "7") -> tuple[list[dict], str | None]:
     entries: dict[str, dict] = {}
     website: str | None = None
     for number in range(1, MAX_PAGES + 1):
-        page.goto(LISTING.format(name=quote(name), level=level, page=number), wait_until="domcontentloaded")
+        _goto_patiently(page, LISTING.format(name=quote(name), level=level, page=number))
         if website is None:
             website = page.evaluate(_WEBSITE_JS)
         found = page.evaluate(_EXTRACT_JS)
