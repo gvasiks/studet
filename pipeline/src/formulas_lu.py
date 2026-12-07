@@ -139,6 +139,11 @@ CE_SUBJECTS = {
     "krievu valodā": "russian",
 }
 LANGUAGE_SLOT = {"angļu valodā", "franču valodā", "vācu valodā", "krievu valodā"}
+# «CE fizikā vai CE ķīmijā, vai CE bioloģijā» (Ārstniecība, Zobārstniecība,
+# Biotehnoloģija): первый предмет — слагаемое, остальные — замены, засчитывается
+# лучший результат. Так владелец решил для того же случая у RSU (2026-11-30,
+# «Да, лучший»); у ЛУ — черновики до его подтверждения (правило 6).
+SCIENCE_SLOT = {"fizikā", "ķīmijā", "bioloģijā"}
 LANGUAGE_NAMES = r"angļu|franču|vācu|krievu"
 LANGUAGE_LIST_RE = re.compile(rf"^(?:(?:{LANGUAGE_NAMES})(?:, | vai ))+(?:{LANGUAGE_NAMES}) valodā$")
 
@@ -261,6 +266,8 @@ def _classify(description: str) -> tuple[str, str | None, list[str]] | str:
         # остальные языки фразы, засчитывается лучший результат.
         if set(parts) <= LANGUAGE_SLOT and "angļu valodā" in parts:
             return ("ce", "english", sorted(CE_SUBJECTS[p] for p in parts if p != "angļu valodā"))
+        if set(parts) <= SCIENCE_SLOT:
+            return ("ce", CE_SUBJECTS[parts[0]], sorted(CE_SUBJECTS[p] for p in parts[1:]))
         phrase = " vai CE ".join(parts)
         return f"альтернатива между экзаменами (сколько брать, если сданы несколько, документ не говорит): «{phrase}»"
 
@@ -569,9 +576,16 @@ def selftest() -> None:
     assert not parse_formula("CE matemātikā kopvērtējums procentos (2 x 100 = 200);").ok
     assert not parse_formula("CE matemātikā kopvērtējums procentos (2 x 100 = 300);").ok
 
-    # альтернатива между предметами не берётся молча
-    alternative = parse_formula(
+    # естественные науки: первый предмет — слагаемое, остальные — замены
+    science = parse_formula(
         "CE fizikā vai CE ķīmijā, vai CE bioloģijā kopvērtējums procentos (10 x 100 = 1000);"
+    )
+    assert science.ok, science.problems
+    assert [(t.subject, t.alternatives) for t in science.terms] == [("physics", ["biology", "chemistry"])]
+
+    # прочая альтернатива между предметами не берётся молча
+    alternative = parse_formula(
+        "CE matemātikā vai CE fizikā kopvērtējums procentos (10 x 100 = 1000);"
     )
     assert not alternative.ok and "альтернатива" in alternative.problems[0]
     print("самотест пройден")

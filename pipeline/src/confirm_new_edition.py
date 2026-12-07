@@ -158,6 +158,29 @@ LU_2027_UNCHANGED = (
 )
 LU_2027: dict[str, set[Term]] = {**{slug: UNCHANGED for slug in LU_2027_UNCHANGED}, **LU_2027_CHANGED}
 
+# ЛУ 2027/28, «CE fizikā vai CE ķīmijā, vai CE bioloģijā» — физика с заменами химией и
+# биологией, лучший результат (как у RSU). Прошлогодней формулы у этих программ нет.
+# Таблица — раздел «LU: естественные науки» docs/checks/RULES-2027-28-REVIEW.md.
+# В DECISIONS — только после подтверждения владельца.
+_SCI = ("biology", "chemistry")
+_LU_MEDICAL_EN = {
+    ("ce", "latvian", 1.0, ()), ("ce", "english", 1.0, ()), ("ce", "mathematics", 1.0, ()),
+    ("ce", "physics", 6.0, _SCI), ("ce_average", None, 1.0, ()),
+}
+LU_2027_SCIENCE: dict[str, set[Term]] = {
+    "medicine-lv": {
+        ("ce", "latvian", 1.0, ()), ("ce", "english", 1.0, _FR_DE), ("ce", "mathematics", 1.0, ()),
+        ("ce", "physics", 6.0, _SCI), ("ce_average", None, 1.0, ()),
+    },
+    "medicine-en": _LU_MEDICAL_EN,
+    "dentistry-lv": _LU_MEDICAL_EN,
+    "dentistry-en": _LU_MEDICAL_EN,
+    "biotechnology-and-bioengineering": {
+        ("ce", "latvian", 1.0, ()), ("ce", "english", 2.0, ()), ("ce", "mathematics", 3.0, ()),
+        ("ce", "physics", 3.0, _SCI), ("ce_average", None, 1.0, ()),
+    },
+}
+
 DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [
     (
         "rsu",
