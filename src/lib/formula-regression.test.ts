@@ -343,3 +343,30 @@ describe("calculateScore — ЛУ 2027/28: изменившиеся формул
     expect(calculateScore(terms, [], examResults, LEVEL_COEFFICIENTS, extras).total).toBeCloseTo(expected, 2);
   });
 });
+
+// ЛУ 2027/28, «CE fizikā vai CE ķīmijā, vai CE bioloģijā» (Ārstniecība, решение
+// владельца 2026-12-08 «Подтверждаю науки ЛУ»): физика с заменами химией и
+// биологией, засчитывается лучший результат с учётом уровня.
+describe("calculateScore — ЛУ 2027/28: физика, химия или биология", () => {
+  const medicine: FormulaTerm[] = [
+    ce("latvian", 1), ce("english", 1), ce("mathematics", 1),
+    { kind: "ce", subject: "physics", coefficient: 6, alternatives: ["biology", "chemistry"] },
+    { kind: "ce_average", subject: null, coefficient: 1 },
+  ];
+  const base: ExamResult[] = ["latvian", "english", "mathematics"].map((subject) => ({ subject, percent: 100, level: "augstakais" }));
+
+  it("максимум — 1000", () => {
+    const exams = [...base, { subject: "biology", percent: 100, level: "augstakais" } as ExamResult];
+    expect(calculateScore(medicine, [], exams, LEVEL_COEFFICIENTS, {}).total).toBeCloseTo(1000, 2);
+  });
+
+  it("сдано несколько — берётся лучший с учётом уровня", () => {
+    const exams: ExamResult[] = [
+      ...base,
+      { subject: "chemistry", percent: 90, level: "optimalais" }, // 67,5
+      { subject: "biology", percent: 80, level: "augstakais" }, // 80
+    ];
+    // 100 + 100 + 100 + 6 × 80 (биология 80 > химия 90 × 0,75) + среднее CE у ЛУ по сырым процентам (100+100+100+90+80)/5 = 94
+    expect(calculateScore(medicine, [], exams, LEVEL_COEFFICIENTS, {}).total).toBeCloseTo(300 + 480 + 94, 2);
+  });
+});
