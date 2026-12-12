@@ -453,7 +453,9 @@
       "entrance_exam_art_test": "Praktiskais pārbaudījums vizuālajā mākslā",
       "entrance_exam_osppp": "Profesionālās piemērotības pārbaudījums OSPPP (0–10)",
       "certificate_physics": "Atestāta gada atzīme fizikā (1–10)",
-      "certificate_geography": "Atestāta gada atzīme ģeogrāfijā (1–10)"
+      "certificate_geography": "Atestāta gada atzīme ģeogrāfijā (1–10)",
+      "certificate_average": "Atestāta vidējā atzīme (1–10)",
+      "entrance_exam_grade10": "Iestājpārbaudījuma atzīme (1–10)"
     },
     "chooseLevel": "Jāizvēlas eksāmena līmenis: {list}.",
     "levelPlaceholder": "Līmenis…",

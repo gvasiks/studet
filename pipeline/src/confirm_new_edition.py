@@ -181,6 +181,39 @@ LU_2027_SCIENCE: dict[str, set[Term]] = {
     },
 }
 
+# РТУ 2027/28 (Senāta 23.11.2026. protokollēmums Nr. 707), таблица — раздел RTU
+# docs/checks/RULES-2027-28-REVIEW.md. Прошлогодние формулы есть только у двух программ
+# Rīgas Biznesa skola. В DECISIONS — только после подтверждения владельца.
+def _rtu(weight: float, average: float, *extra: Term) -> set[Term]:
+    return {
+        ("ce", "mathematics", weight, ()), ("ce", "latvian", weight, ()), ("ce", "english", weight, FL),
+        ("ce_average", None, average, ()), *extra,
+    }
+
+
+_RTU_TEACHER = _rtu(
+    0.75, 0.05, ("certificate", "average", 7.5, ()), ("entrance_exam", "grade10", 15.0, ()),
+)
+_RTU_SOCIAL = _rtu(0.75, 0.5, ("entrance_exam", "grade10", 5.5, ()))
+RTU_2027: dict[str, set[Term]] = {
+    "wcu-0r000": _rtu(1.0, 0.5), "pkr-0r000": _rtu(1.0, 0.5), "lbt-0r000": _rtu(1.0, 0.5),
+    "hbe": {
+        ("ce", "mathematics", 1.0, ()), ("ce", "latvian", 2.0, ()), ("ce", "english", 2.0, FL),
+        ("ce_average", None, 0.05, ()),
+    },
+    "hbm": _rtu(0.75, 0.05, ("entrance_exam", "grade10", 100.0, ())),
+    "gcl": _rtu(0.75, 0.05, ("ce", "biology", 0.75, ()), ("entrance_exam", "grade10", 7.5, ())),
+    **{
+        slug: _RTU_TEACHER
+        for slug in (
+            "gkp-0l000-liepaja", "gct-0r000-liepaja", "gcs-0l000-liepaja", "gss-0l000-liepaja",
+            "gkp-0l000-rezekne", "gct-0r000-rezekne", "gcs-0l000-rezekne", "gcu-0r000",
+        )
+    },
+    "scd-0l000-liepaja": _RTU_SOCIAL, "scd-0l000-rezekne": _RTU_SOCIAL,
+    "ibx-02c60": UNCHANGED, "dbt-02c60": UNCHANGED,
+}
+
 DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [
     (
         "rsu",
@@ -282,6 +315,7 @@ def _selftest() -> None:
     assert same_terms(terms, [dict(t) for t in terms])
     assert not same_terms(terms, [dict(t, optional=True) for t in terms])
     assert len(LU_2027) == 46 and not set(LU_2027_UNCHANGED) & set(LU_2027_CHANGED)
+    assert len(RTU_2027) == 18
     print("selftest ok")
 
 

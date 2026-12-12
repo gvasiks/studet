@@ -458,7 +458,9 @@
       "entrance_exam_art_test": "Praktiline katse kujutavas kunstis",
       "entrance_exam_osppp": "Kutsesobivuse katse OSPPP (0–10)",
       "certificate_physics": "Lõputunnistuse aastahinne füüsikas (1–10)",
-      "certificate_geography": "Lõputunnistuse aastahinne geograafias (1–10)"
+      "certificate_geography": "Lõputunnistuse aastahinne geograafias (1–10)",
+      "certificate_average": "Lõputunnistuse keskmine hinne (1–10)",
+      "entrance_exam_grade10": "Sisseastumiskatse hinne (1–10)"
     },
     "chooseLevel": "Tuleb valida eksami tase: {list}.",
     "levelPlaceholder": "Tase…",

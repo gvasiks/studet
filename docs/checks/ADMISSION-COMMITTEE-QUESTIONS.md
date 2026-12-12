@@ -152,62 +152,40 @@ Ar cieņu,
 передать письмо приёмной комиссии — или чат на
 [rtu.lv/lv/tools/chat_page](https://www.rtu.lv/lv/tools/chat_page).
 
-**Источник:** «Uzņemšanas noteikumi īsā cikla un pirmā cikla studiju
-programmās 2026./2027. akadēmiskajā gadā», 31.1. punkts (RTU Senāta
-24.11.2025. protokollēmums Nr. 697, `docs/source-documents/rtu/uznemsanas-noteikumi-pamatstudijas-2026-27.html`).
+**Источник:** правила 2027./2028. (Senāta 23.11.2026. protokollēmums Nr. 707),
+`docs/source-documents/rtu/uznemsanas-noteikumi-pamatstudijas-2027-28.html`.
 
-**2026-12-12:** правила РТУ на 2027/28 вышли (Senāts 23.11.2026, protokollēmums Nr. 707). Письмо пока не
-отправлять. По первому просмотру: вопрос 2 снят — раздел 31 теперь называет программы поимённо под каждой
-формулой; вопрос 1 остаётся — «fizikā un/vai ķīmijā reizina ar koeficientu 1,00» стоит без пояснения. После разбора
-правил переписать письмо: год, пункт, без вопроса 2.
-
-Четыре вопроса: первый — по формуле, остальные — по данным каталога; можно
-отправить одним письмом или двумя, если у РТУ разные адреса для методических
-и технических вопросов.
-
-Вопросы 3 и 4 добавлены 2026-10-10. При сборе каталога выяснилось, что два
-официальных реестра РТУ расходятся: на латышской карточке язык у 78 программ
-из 150 стоит «Latviešu, Angļu», а в английском реестре для поступающих
-программ всего 55. Сейчас каталог берёт латышские программы из латышского
-реестра, английские — из английского (`pipeline/src/rtu_languages.py`), и
-несколько программ стоят в нём дважды. Цены и названия в вопросе 4 сверены с
-обоими реестрами 2026-10-10 — перед отправкой проверьте, что они не изменились.
+**Переписано 2026-12-12** под новые правила. От ответа на вопрос 1 зависят формулы 50
+программ RTU. Прежние вопросы сняты: список программ теперь есть в самих правилах; про
+язык и два реестра решения приняты (CLAUDE.md, «Язык обучения у РТУ»).
 
 ```
-Kam: info@rtu.lv (lūgums pārsūtīt Uzņemšanas komisijai)
-Tēma: Jautājumi par konkursa vērtējuma aprēķinu, studiju virzieniem un studiju valodu
+Kam: info@rtu.lv (lūgums pārsūtīt Uzņemšanas un servisa nodaļai)
+Tēma: Jautājumi par konkursa ranga aprēķinu 2027./2028. studiju gadā
 
 Labdien!
 
 Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
-uzņemšanu augstskolās. Strādājam pēc RTU uzņemšanas noteikumu 2026./2027.
-akadēmiskajam gadam teksta, 31.1. punkta, taču mums nav skaidrs:
+uzņemšanu augstskolās. Strādājam pēc RTU uzņemšanas noteikumiem 2027./2028.
+studiju gadam (Senāta 23.11.2026. protokollēmums Nr. 707), taču mums nav
+skaidrs:
 
 1. Formulā "CE procentu kopvērtējumu fizikā un/vai ķīmijā reizina ar
-   koeficientu 1,00" (31.1. punkts) — ja reflektants kārtojis abus CE
-   (fizikā un ķīmijā), vērtējumā ņem vērā labāko no tiem, vai abus summē?
+   koeficientu 1,00" (piemēram, 31.2.1. punkts) — ja reflektants kārtojis
+   abus CE, vai rangā ņem vērā labāko rezultātu vai abu rezultātu summu?
 
-2. Vai ir publiski pieejams saraksts, kas katru pamatstudiju programmu
-   piesaista kādam no 31.1.–31.9. punktā minētajiem studiju virzieniem
-   (piemēram, "Informācijas tehnoloģija, datortehnika, elektronika,
-   telekomunikācijas, datorvadība un datorzinātne")? Reģistrā
-   (rtu.lv/lv/studijas/visas-studiju-programmas) šī piesaiste nav norādīta.
+2. "Visu nokārtoto CE procentu kopvērtējuma vidējo vērtējumu reizina ar
+   koeficientu 0,50" — vai vidējo vērtējumu aprēķina no sertifikātā
+   norādītajiem procentiem, vai no procentiem, kas jau reizināti ar
+   eksāmena līmeņa koeficientu (1,00 / 0,75 / 0,50)?
 
-3. Programmas kartītē laukā "Īstenošanas valoda" daudzām programmām norādīts
-   "Latviešu, Angļu" — piemēram, bakalaura programmai "Ķīmija un ķīmijas
-   tehnoloģija" (KBM). Taču angļu valodas reģistrā
-   (rtu.lv/en/studies/all-study-programmes) šādas bakalaura programmas nav.
-   Vai "Angļu" šajā laukā nozīmē, ka programmā šobrīd notiek uzņemšana
-   studijām angļu valodā, vai tikai to, ka programmu ir atļauts īstenot arī
-   angļu valodā? Vai par uzņemšanu studijām angļu valodā var paļauties uz
-   angļu valodas reģistru?
+3. Programmai "Jauno mediju māksla un dizains" (31.6.2. punkts) norādīts,
+   ka iestājpārbaudījuma atzīmes koeficients ir 100. Vai tas ir pareizi?
+   Citām programmām šis koeficients ir no 5,5 līdz 15.
 
-4. Vai latviešu reģistra programma "Būvniecība (angļu valodā)" (BBB, maksa
-   gadā € 3 500) un angļu reģistra programma "Civil Engineering" (bakalaura
-   studijas, € 4 030 gadā ES valstu pilsoņiem) ir viena un tā pati programma?
-   Tāds pats jautājums par "Finanšu pārvaldības informācijas sistēmas" (DCP,
-   € 3 480) un "Finance management information systems" (€ 3 500). Ja
-   programmas ir vienas un tās pašas — no kā atkarīga maksas atšķirība?
+4. Pēc kādas formulas rangu aprēķina programmām, kuras 31. un 32. punktā
+   nav nosauktas: "Biotehnoloģija un bioinženierija", "Starpdisciplinārās
+   dabaszinātnes un tehnoloģijas", "Siltumenerģētika un siltumtehnika"?
 
 Būsim pateicīgi par precizējumu.
 

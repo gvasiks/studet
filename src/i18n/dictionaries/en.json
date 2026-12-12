@@ -453,7 +453,9 @@
       "entrance_exam_art_test": "Visual arts practical exam",
       "entrance_exam_osppp": "Professional aptitude test OSPPP (0–10)",
       "certificate_physics": "School certificate annual mark in physics (1–10)",
-      "certificate_geography": "School certificate annual mark in geography (1–10)"
+      "certificate_geography": "School certificate annual mark in geography (1–10)",
+      "certificate_average": "School certificate average mark (1–10)",
+      "entrance_exam_grade10": "Entrance test mark (1–10)"
     },
     "chooseLevel": "Choose the exam level: {list}.",
     "levelPlaceholder": "Level…",

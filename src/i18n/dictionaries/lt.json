@@ -458,7 +458,9 @@
       "entrance_exam_art_test": "Vizualiųjų menų praktinis egzaminas",
       "entrance_exam_osppp": "Profesinio tinkamumo testas OSPPP (0–10)",
       "certificate_physics": "Fizikos metinis pažymys atestate (1–10)",
-      "certificate_geography": "Geografijos metinis pažymys atestate (1–10)"
+      "certificate_geography": "Geografijos metinis pažymys atestate (1–10)",
+      "certificate_average": "Atestato pažymių vidurkis (1–10)",
+      "entrance_exam_grade10": "Stojamojo egzamino pažymys (1–10)"
     },
     "chooseLevel": "Pasirinkite egzamino lygį: {list}.",
     "levelPlaceholder": "Lygis…",
