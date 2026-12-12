@@ -103,7 +103,7 @@
 
 ## 4б. Английские бакалавриаты — подача прямо в вуз (прочитано 2026-12-09)
 
-[прочитано мной; `robots.txt` у uio.no, ntnu.edu, samordnaopptak.no и studyinnorway.no эти страницы не закрывает]
+[страницы прочитаны через инструмент чтения; `robots.txt` у uio.no, ntnu.edu, samordnaopptak.no и studyinnorway.no эти страницы не закрывает]
 - **Английских бакалавриатов мало**: ~350–369 английских программ в Норвегии, «most are on Masters level»
   ([Study in Norway](https://www.studyinnorway.no/study-opportunities)); у UiO — **один**
   ([UiO admission](https://www.uio.no/english/studies/admission/)): Technology Systems: Science and Engineering.
@@ -122,9 +122,36 @@
   новая шкала «3,5» (непонятно, сверить).
 - **NTNU**: на страницах приёма для ЕС/ЕЭЗ — только магистратура (ЕС/ЕЭЗ — 1 марта, вне ЕС — 1 декабря).
   UiB — страница приёма 404, не прочитано.
-- **Для нас**: у норвежского английского бакалавриата свои сроки у каждого вуза, часто 1 декабря — для приёма
-  2027 мы их уже не успеваем показать до срока; карточке нужны поля «подача прямо в вуз» и срок вуза, как у
-  Дании вне optagelse.dk. Список английских бакалавриатов (фильтр Study in Norway) не прочитан.
+- ~~Для нас: срок часто 1 декабря, для приёма 2027 уже не успеваем~~ — **исправлено 2026-12-12**: вывод стоял
+  на одном UiO. У других вузов срок для ЕС — 1 марта и 15 апреля, см. ниже.
+
+### Список и сроки для ЕС/ЕЭЗ (прочитано 2026-12-12)
+
+[страницы прочитаны через инструмент чтения, дословные цитаты сверять при вводе данных; `robots.txt` проверен у
+каждого сайта]
+
+[Фильтр Bachelor на Study in Norway](https://www.studyinnorway.no/study-opportunities?f[0]=level:Bachelor) —
+**34 программы**: Nord 7, Noroff 6, Agder (UiA) 5, BI 3, по 2 — Inland (INN), Kristiania, Fjellhaug, Norwegian School
+of Leadership and Theology, Norges musikkhøgskole (NMH), по 1 — UiO, NMBU, Stavanger (UiS). Полнота списка не
+проверена; сроков и платы в самом списке нет.
+
+| Вуз, программа | Срок для ЕС/ЕЭЗ | Год на странице | Куда подавать |
+|---|---|---|---|
+| [UiA, Global Development Studies](https://www.uia.no/english/studies/programmes/global-development-studies-bachelor/index.html) | 1 февраля – **1 марта** | приём «Autumn 2027», у срока года нет | для ЕС не сказано |
+| [INN, Animation / Game Art](https://www.inn.no/english/study-opportunities/our-studies/animation-and-digital-art/index.html) | **15 апреля 2027** | указан | Samordna opptak — для стран Севера и тех, у кого есть норвежский; для остальных не сказано |
+| [Nord, Biology](https://www.studyinnorway.no/study-opportunities/biology-bachelor-science) (только Study in Norway) | **15 апреля** | нет | не сказано |
+| NMBU, International Environment and Development Studies | **расхождение**: [английская страница](https://www.nmbu.no/en/studies/bachelor/international-environment-and-development-studies) — 1 декабря, [норвежская](https://www.nmbu.no/studier/bachelor/internasjonale-miljo-og-utviklingsstudier) — 15 апреля | нет | норвежская ведёт на Samordna opptak |
+| [UiS, Dance](https://www.studyinnorway.no/study-opportunities/dance) (только Study in Norway) | 15 декабря, видео до 15 января | нет, текст может быть про приём 2026 | не сказано |
+| [NMH, классическое исполнительство](https://nmh.no/opptak/opptak-nmh) | **15 декабря 2026**, 23:59 | указан | Søknadsweb и анкета вуза; язык «NO/EN» |
+| UiO, Technology Systems | 1 декабря | нет | Søknadsweb |
+
+- Норвежский не нужен: прямо сказано у UiO, INN и UiS; у UiA, Nord и NMBU на английских страницах назван только английский.
+- Плата: у Nord граждане ЕС/ЕЭЗ не платят (прямо); UiA и INN берут плату только с граждан других стран; у INN —
+  семестровый сбор около 1000 NOK. Частные вузы (Noroff, BI, Kristiania и другие) не читаны: правило «ЕС бесплатно»
+  относится к государственным.
+- **Закрыто**: `nord.no` запрещает ClaudeBot и anthropic-ai — не читать; страница UiS ответила 403 — не обходить.
+- **Для нас**: единого срока и единого пути нет — оба поля хранить на программу, с годом. Без года на странице
+  вуза срок не показывать как срок 2027 года. NMBU до выяснения — без срока.
 
 ## 4а. Расчёт балла для норвежских выпускников (прочитано 2026-12-06)
 
