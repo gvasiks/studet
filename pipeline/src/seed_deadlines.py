@@ -254,6 +254,25 @@ VPK_ROUNDS = [
     },
 ]
 
+# RBK (добавлено 2026-12-12): страница приёма, «Ziemas uzņemšana … BŪVNIECĪBA … 2026./2027. studiju
+# gadā»; копия — docs/source-documents/rbk/uznemsana-ziema-2026-27.html. Набор только на одну программу,
+# вечерняя форма. Год учебный ещё прежний, а начало учёбы — 1 февраля 2027.
+RBK_SOURCE_URL = "https://www.rck.lv/augstaka-izglitiba/uznemsana/"
+RBK_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027",
+        "degree_level": "college",
+        "programme_slugs": ["527"],
+        "opens_on": date(2026, 12, 15),
+        "closes_on": date(2027, 1, 15),
+        "note": (
+            "RBK ziemas uzņemšana programmā «Būvniecība» 2026./2027. studiju gadā, pilna laika vakara studijas: "
+            "dokumentus elektroniski pieņem no 2026. gada 15. decembra līdz 2027. gada 15. janvārim, rezultāti – "
+            "20. janvārī, līgumu slēgšana – 27. un 28. janvārī, studiju sākums – 2027. gada 1. februārī."
+        ),
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
@@ -263,6 +282,7 @@ SOURCES = {
     "lu": (LU_ROUNDS, LU_SOURCE_URL),
     "jvlma": (JVLMA_ROUNDS, JVLMA_SOURCE_URL),
     "vpk": (VPK_ROUNDS, VPK_SOURCE_URL),
+    "rbk": (RBK_ROUNDS, RBK_SOURCE_URL),
 }
 
 
@@ -375,6 +395,8 @@ def selftest() -> None:
     assert all(r["opens_on"] < r["closes_on"] for r in PSMK_ROUNDS)
     assert all(r["opens_on"] < r["closes_on"] for r in JVLMA_ROUNDS)
     assert all(r["opens_on"] < r["closes_on"] for r in VPK_ROUNDS)
+    # RBK: зимний набор только на Būvniecība
+    assert [r["programme_slugs"] for r in RBK_ROUNDS] == [["527"]]
     # LU: по записи на уровень, метки разные (upsert по university_id,label)
     assert {r["degree_level"] for r in LU_ROUNDS} == {"bachelor", "college"}
     # ранний приём — только бакалавриат, и пометка об этом в названии
