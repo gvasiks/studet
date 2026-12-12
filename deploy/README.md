@@ -401,11 +401,15 @@ bash /srv/studypick/app/deploy/update.sh
    `NEXT_PUBLIC_POSTHOG_KEY=…` (счётчик посещений). **Убрать и строку
    `NEXT_PUBLIC_PREVIEW_COUNTRIES=1`, если она есть:** в день латвийского
    запуска Литва ещё не запущена. Забудете — сборка остановится и скажет об этом.
+   Проверить, что заданы `PRIVACY_CONTROLLER_NAME`, `PRIVACY_CONTACT_EMAIL` и
+   `PRIVACY_ENFORCE=1`: без первых двух в политике видны заглушки.
 2. В `/etc/caddy/Caddyfile`: вернуть решётки перед блоком `basicauth`,
    затем `systemctl reload caddy`.
 3. Запустить `bash /srv/studypick/app/deploy/update.sh`.
 4. Проверить: `curl -s https://studypick.eu/robots.txt` показывает
    `Allow: /` и строку `Sitemap:`.
+   `https://studypick.eu/lv` открывается без пароля, `https://studypick.eu/lt` —
+   «не найдено», в `/lv/privacy` стоит имя оператора.
 
 Остальные шаги публикации (ссылка на политику в подвале и другое) —
 `docs/PRIVACY-CHECKLIST.md`, раздел 4.

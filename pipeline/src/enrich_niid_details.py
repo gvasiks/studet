@@ -105,6 +105,23 @@ def parse_accreditation(text: str | None) -> date | None:
         return None
 
 
+# Первой строкой описания NIID ставит объявление о приёме: «Ziemas uzņemšana
+# (Liepājā): 05.01.2027. - 25.01.2027.». Срок подачи без подтверждения человеком
+# на сайт не выходит (правило 6 CLAUDE.md), а в описании он ещё и устаревает
+# молча — поэтому строка отбрасывается. Сроки живут в application_round.
+_INTAKE_DATE = r"\d{1,2}\.\s?\d{1,2}\.\s?\d{4}\.?"
+_INTAKE_LINE_RE = re.compile(
+    rf"\s*[^\n.:]*uzņemšana[^\n:]*:\s*(?:no\s+)?{_INTAKE_DATE}\s*(?:[-–—]|līdz)\s*{_INTAKE_DATE}[ \t]*(?:\n|$)", re.I
+)
+
+
+def without_intake_dates(text: str) -> str:
+    """Описание без строк о сроках приёма в его начале."""
+    while match := _INTAKE_LINE_RE.match(text):
+        text = text[match.end() :]
+    return text.lstrip()
+
+
 def excerpt(text: str | None, limit: int = DESCRIPTION_LIMIT) -> str | None:
     """Начало описания: не длиннее limit, по возможности до конца предложения."""
     if not text:
@@ -135,7 +152,7 @@ def details_from_fields(fields: dict[str, dict[str, str]]) -> dict[str, object]:
         "degree_awarded_lv": clean_line(text("Grāds")),
         "qualification_lv": clean_line(text("Profesionālā kvalifikācija", "withoutLinks")),
         "diploma_document_lv": clean_line(text("Izglītības dokuments")),
-        "description_lv": excerpt(text("Programmas apraksts")),
+        "description_lv": excerpt(without_intake_dates(text("Programmas apraksts") or "")),
         "accreditation_valid_until": accreditation.isoformat() if accreditation else None,
     }
 
@@ -266,6 +283,17 @@ def selftest() -> None:
     assert excerpt("vārds " * 200, 50).endswith("…"), "без точки — обрезка по слову с многоточием"
     assert excerpt("A.\n\n\n  B   C.") == "A.\n\nB C.", "абзацы сохраняются, пробелы схлопываются"
     assert excerpt("   ") is None
+
+    for line in (
+        "Ziemas uzņemšana: 5.10.2026. - 26.01.2027.",
+        "Ziemas uzņemšana (pilna/ nepilna laika studijās): 01.11.2026. - 30.11.2026.",
+        "Ziemas uzņemšana (pilna laika studijās; ir budžeta vietas): 05.01.2027. - 25.01.2027.",
+        "Ziemas uzņemšana (Liepājā): 05.01.2027. - 25.01.2027.\nVasaras uzņemšana: 01.06.2027. - 30.06.2027.",
+    ):
+        assert without_intake_dates(f"{line}\n\nPar programmu.") == "Par programmu.", line
+        assert without_intake_dates(line) == ""
+    for kept in ("Uzņemšana notiek vasarā.", "Programma licencēta 05.01.2027.", "Uzņemšanas noteikumi 2027: skatīt lapā"):
+        assert without_intake_dates(kept) == kept
 
     fields = {
         "Grāds": {"text": "Profesionālais bakalaurs mehatronikā", "withoutLinks": "Profesionālais bakalaurs mehatronikā"},
