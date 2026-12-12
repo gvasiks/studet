@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseNonNegative, parsePercent } from "./exam-input";
+import { isGradeTerm, parseGrade, parseNonNegative, parsePercent } from "./exam-input";
 
 describe("parsePercent", () => {
   it("пустое поле — не ошибка и не ноль", () => {
@@ -43,5 +43,22 @@ describe("parseNonNegative", () => {
     expect(parseNonNegative("-1")).toEqual({ state: "invalid" });
     expect(parseNonNegative("x")).toEqual({ state: "invalid" });
     expect(parseNonNegative("")).toEqual({ state: "empty" });
+  });
+});
+
+describe("parseGrade", () => {
+  it("принимает оценку 1–10, с запятой тоже", () => {
+    expect(parseGrade("8,4")).toEqual({ state: "ok", value: 8.4 });
+    expect(parseGrade("10")).toEqual({ state: "ok", value: 10 });
+    expect(parseGrade("")).toEqual({ state: "empty" });
+  });
+  it("проценты вместо оценки — ошибка", () => {
+    expect(parseGrade("85")).toEqual({ state: "invalid" });
+    expect(parseGrade("0")).toEqual({ state: "invalid" });
+  });
+  it("относится только к оценкам RTU", () => {
+    expect(isGradeTerm({ subject: "grade10" })).toBe(true);
+    expect(isGradeTerm({ subject: "osppp" })).toBe(false);
+    expect(isGradeTerm({ subject: null })).toBe(false);
   });
 });

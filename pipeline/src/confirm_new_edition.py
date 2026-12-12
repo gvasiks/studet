@@ -250,6 +250,14 @@ DECISIONS: list[tuple[str, date, dict[str, set[Term]], str]] = [
         "Gvasiks (решение владельца 2026-12-08 в чате: «Подтверждаю науки ЛУ» — раздел «LU: естественные науки» "
         "docs/checks/RULES-2027-28-REVIEW.md, 5 формул, лучший результат из физики, химии и биологии)",
     ),
+    (
+        "rtu",
+        date(2026, 11, 23),
+        # hbm ждёт ответа RTU: коэффициент испытания 100 похож на опечатку
+        {slug: terms for slug, terms in RTU_2027.items() if slug != "hbm"},
+        "Gvasiks (решение владельца 2026-12-12 в чате: «Подтверждаю RTU» — раздел RTU "
+        "docs/checks/RULES-2027-28-REVIEW.md, 17 формул без Jauno mediju māksla un dizains)",
+    ),
 ]
 
 

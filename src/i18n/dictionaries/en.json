@@ -433,6 +433,7 @@
     "otherExamsTitle": "Other state exams taken",
     "otherExamsHint": "The formula uses the average across all state exams, so add the other exams you took. Empty fields are not counted.",
     "invalidNumber": "Enter a number that is 0 or higher.",
+    "invalidGrade": "Enter a mark from 1 to 10.",
     "incomplete": "Still to enter: {list}.",
     "fixInvalid": "Fix the marked fields to see the score.",
     "gateWarning": "The minimum threshold wasn't met in one or more subjects — under the admission rules you may not be eligible for this programme.",

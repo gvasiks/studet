@@ -433,6 +433,7 @@
     "otherExamsTitle": "Pārējie kārtotie CE",
     "otherExamsHint": "Formulā tiek ņemts vērā vidējais procents visos CE, tāpēc jānorāda arī pārējie kārtotie eksāmeni. Neaizpildīti lauki netiek ieskaitīti.",
     "invalidNumber": "Jāievada skaitlis, kas nav mazāks par 0.",
+    "invalidGrade": "Jāievada atzīme no 1 līdz 10.",
     "incomplete": "Vēl jāievada: {list}.",
     "fixInvalid": "Lai redzētu punktus, jāizlabo atzīmētie lauki.",
     "gateWarning": "Nav sasniegts minimālais slieksnis vienā vai vairākos priekšmetos — pēc uzņemšanas noteikumiem uz šo programmu var nepretendēt.",

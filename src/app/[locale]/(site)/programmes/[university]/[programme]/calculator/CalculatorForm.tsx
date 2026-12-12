@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { Input, Radio, RadioGroup } from "@heroui/react";
 import { countryOf, languageOf, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { parseNonNegative, parsePercent } from "@/lib/exam-input";
+import { isGradeTerm, parseGrade, parseNonNegative, parsePercent } from "@/lib/exam-input";
 import {
   calculateScore,
   extraKey,
@@ -100,7 +100,7 @@ function CalculatorFormForm({
   const parsedSubjects = subjects.map((subject) => ({ subject, parsed: parsePercent(inputs[subject].percent) }));
   const parsedExtras = extraTerms.map((term) => {
     const key = extraKey(term);
-    return { term, key, parsed: parseNonNegative(extraInputs[key]) };
+    return { term, key, parsed: (isGradeTerm(term) ? parseGrade : parseNonNegative)(extraInputs[key]) };
   });
 
   const examResults: ExamResult[] = parsedSubjects.flatMap(({ subject, parsed }) =>
@@ -216,7 +216,8 @@ function CalculatorFormForm({
               <span className="w-40 shrink-0 text-sm font-medium text-zinc-700">{termLabel(dict, term)}</span>
               {/* Без верхней границы: у разных вузов эти слагаемые на разных
                   сырых шкалах — ЛУ где-то (5×100=500) даёт вход 0–100, а где-то
-                  (0,4×1000=400) — 0–1000. Единого ограничения нет. */}
+                  (0,4×1000=400) — 0–1000. Единого ограничения нет;
+                  исключение — оценки 1–10 (isGradeTerm). */}
               <Input
                 type="text"
                 inputMode="decimal"
@@ -232,7 +233,7 @@ function CalculatorFormForm({
               />
               {invalid && (
                 <p id={errorId} className="basis-full text-sm text-red-700">
-                  {dict.calculator.invalidNumber}
+                  {isGradeTerm(term) ? dict.calculator.invalidGrade : dict.calculator.invalidNumber}
                 </p>
               )}
             </div>

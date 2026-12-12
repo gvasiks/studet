@@ -32,3 +32,19 @@ export function parsePercent(raw: string): ParsedNumber {
   if (parsed.state === "ok" && parsed.value > 100) return { state: "invalid" };
   return parsed;
 }
+
+// Слагаемые, где правила берут оценку по десятибалльной шкале (RTU 2027/28:
+// iestājpārbaudījuma atzīme, atestāta vidējā atzīme).
+const GRADE_SUBJECTS = new Set(["grade10", "average"]);
+
+/** Поле слагаемого — оценка 1–10, а не число без единой шкалы. */
+export function isGradeTerm(term: { subject: string | null }): boolean {
+  return term.subject !== null && GRADE_SUBJECTS.has(term.subject);
+}
+
+/** Оценка от 1 до 10: «85» здесь — перепутанная шкала, балл вырос бы в разы. */
+export function parseGrade(raw: string): ParsedNumber {
+  const parsed = parseNonNegative(raw);
+  if (parsed.state === "ok" && (parsed.value < 1 || parsed.value > 10)) return { state: "invalid" };
+  return parsed;
+}

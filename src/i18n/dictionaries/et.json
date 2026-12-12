@@ -438,6 +438,7 @@
     "otherExamsTitle": "Muud sooritatud riigieksamid",
     "otherExamsHint": "Valemis arvestatakse kõigi riigieksamite keskmist protsenti, seetõttu tuleb märkida ka muud sooritatud eksamid. Tühje välju ei arvestata.",
     "invalidNumber": "Sisestada tuleb arv, mis ei ole väiksem kui 0.",
+    "invalidGrade": "Sisestada tuleb hinne vahemikus 1–10.",
     "incomplete": "Veel tuleb sisestada: {list}.",
     "fixInvalid": "Punktide nägemiseks tuleb märgitud väljad parandada.",
     "gateWarning": "Ühes või mitmes õppeaines ei ole saavutatud miinimumlävendit — vastuvõtueeskirjade järgi ei pruugi sellele õppekavale kandideerimine olla võimalik.",

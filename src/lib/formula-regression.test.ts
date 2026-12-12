@@ -370,3 +370,31 @@ describe("calculateScore — ЛУ 2027/28: физика, химия или би�
     expect(calculateScore(medicine, [], exams, LEVEL_COEFFICIENTS, {}).total).toBeCloseTo(300 + 480 + 94, 2);
   });
 });
+
+// RTU 2027/28 (Senāta 23.11.2026. Nr. 707; решение владельца 2026-12-12
+// «Подтверждаю RTU»). Ввод: 100 % на высшем уровне, оценки 10.
+const grade = (coefficient: number): FormulaTerm => ({ kind: "entrance_exam", subject: "grade10", coefficient });
+const certificateAverage: FormulaTerm = { kind: "certificate", subject: "average", coefficient: 7.5 };
+const average = (coefficient: number): FormulaTerm => ({ kind: "ce_average", subject: null, coefficient });
+const core = (math: number, latvian: number, language: number): FormulaTerm[] => [
+  ce("mathematics", math),
+  ce("latvian", latvian),
+  { ...ce("english", language), alternatives: ["french", "german", "russian"] },
+];
+const rtu2027: [string, FormulaTerm[], number][] = [
+  ["Tiesību zinātne, Dizaina tehnoloģijas, Pārtikas produktu pārstrāde", [...core(1, 1, 1), average(0.5)], 350],
+  ["Eiropas valodu un kultūras studijas", [...core(1, 2, 2), average(0.05)], 505],
+  ["Logopēdija", [...core(0.75, 0.75, 0.75), ce("biology", 0.75, true), grade(7.5), average(0.05)], 380],
+  ["педагогические программы", [...core(0.75, 0.75, 0.75), certificateAverage, grade(15), average(0.05)], 455],
+  ["Sociālais darbinieks", [...core(0.75, 0.75, 0.75), grade(5.5), average(0.5)], 330],
+];
+
+describe("calculateScore — RTU 2027/28 при максимальном вводе", () => {
+  it.each(rtu2027)("%s", (_label, terms, expected) => {
+    const exams: ExamResult[] = terms
+      .filter((t) => t.kind === "ce" && t.subject)
+      .map((t) => ({ subject: t.subject as string, percent: 100, level: "augstakais" }));
+    const extras = { "entrance_exam:grade10": 10, "certificate:average": 10 };
+    expect(calculateScore(terms, [], exams, LEVEL_COEFFICIENTS, extras).total).toBeCloseTo(expected, 2);
+  });
+});

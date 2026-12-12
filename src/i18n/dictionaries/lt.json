@@ -438,6 +438,7 @@
     "otherExamsTitle": "Kiti laikyti CE egzaminai",
     "otherExamsHint": "Formulėje naudojamas visų CE egzaminų procentų vidurkis, todėl nurodykite ir kitus laikytus egzaminus. Tušti laukai neįskaičiuojami.",
     "invalidNumber": "Įveskite skaičių, ne mažesnį už 0.",
+    "invalidGrade": "Įveskite pažymį nuo 1 iki 10.",
     "incomplete": "Dar reikia įvesti: {list}.",
     "fixInvalid": "Pataisykite pažymėtus laukus, kad pamatytumėte balą.",
     "gateWarning": "Vieno ar kelių dalykų mažiausias slenkstis nepasiektas — pagal priėmimo taisykles į šią programą galite nebūti priimami.",
