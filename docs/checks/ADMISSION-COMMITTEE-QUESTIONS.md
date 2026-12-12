@@ -26,7 +26,10 @@ CLAUDE.md: «автоматика ничего не додумывает») уп
 | LBTU | — | — | — | — | — |
 | DU | — | — | — | — | — |
 | Ventspils | — | — | — | — | — |
-| RNU (язык обучения) | — | — | — | — | — |
+| RNU (язык обучения, правила 2027/28) | — | — | — | — | — |
+| BSA (правила 2027/28) | — | — | — | — | — |
+| BVK (правила 2027/28) | — | — | — | — | — |
+| RBK (правила 2027/28) | — | — | — | — | — |
 | TSI (язык обучения) | — | — | — | — | — |
 | Turība (как отбирают местных) | — | — | — | — | — |
 | RAI, TSI, LMA, EKA, LKA, DMK, RTK, UCAK, LJK, RSU SKMK, SSE Riga, RGSL, LNAA, LU RMK (отбор и ЦЭ) | — | — | — | — | — |
@@ -153,8 +156,10 @@ Ar cieņu,
 programmās 2026./2027. akadēmiskajā gadā», 31.1. punkts (RTU Senāta
 24.11.2025. protokollēmums Nr. 697, `docs/source-documents/rtu/uznemsanas-noteikumi-pamatstudijas-2026-27.html`).
 
-**2026-12-05:** правил РТУ на 2027/28 ещё нет (`rules_watch.py`, 5 декабря). Когда выйдут — сверить пункт и
-номер (31.1.) и год в тексте письма, потом отправлять.
+**2026-12-12:** правила РТУ на 2027/28 вышли (Senāts 23.11.2026, protokollēmums Nr. 707). Письмо пока не
+отправлять. По первому просмотру: вопрос 2 снят — раздел 31 теперь называет программы поимённо под каждой
+формулой; вопрос 1 остаётся — «fizikā un/vai ķīmijā reizina ar koeficientu 1,00» стоит без пояснения. После разбора
+правил переписать письмо: год, пункт, без вопроса 2.
 
 Четыре вопроса: первый — по формуле, остальные — по данным каталога; можно
 отправить одним письмом или двумя, если у РТУ разные адреса для методических
@@ -335,7 +340,7 @@ Ar cieņu,
 <vārds, uzvārds>
 ```
 
-### RNU — язык обучения
+### RNU — язык обучения и срок публикации правил
 
 Не про формулу, а про каталог. Добавлено 2026-10-10 после сверки с NIID
 (`docs/checks/NIID-LANGUAGE-REVIEW.md`).
@@ -352,7 +357,7 @@ Ar cieņu,
 
 ```
 Kam: rnu@rnu.lv
-Tēma: Jautājums par studiju valodu sešās studiju programmās
+Tēma: Jautājumi par studiju valodu un uzņemšanas noteikumiem 2027./2028. gadam
 
 Labdien!
 
@@ -372,6 +377,10 @@ studiju valoda nav norādīta, savukārt NIID.lv tām norādīts "latviešu/ang�
    gan studijām latviešu valodā, gan studijām angļu valodā?
 
 2. Ja kādā programmā uzņemšana notiek tikai vienā valodā — kurā?
+
+3. Jūsu mājaslapā šobrīd pieejami uzņemšanas noteikumi 2026./2027. akadēmiskajam
+   gadam. Kad plānojat publicēt noteikumus 2027./2028. akadēmiskajam gadam, un
+   no kura datuma varēs reģistrēties studijām?
 
 Būsim pateicīgi par precizējumu — tas ļaus mums pareizi parādīt studiju
 valodu Jūsu programmām.
@@ -506,6 +515,86 @@ Ja uzņemšanas noteikumi ir publicēti, pietiks ar saiti uz tiem.
 
 Ar cieņu,
 <vārds, uzvārds>
+```
+
+### BSA, BVK, RBK — срок публикации правил 2027/28
+
+Добавлено 2026-12-12 (решение владельца: «Да, допиши»). Проверено в тот же день: на
+страницах приёма стоят только правила 2026/27. RNU задан тот же вопрос третьим пунктом его
+письма. РТУ не спрашиваем — правила 2027/28 вышли (Senāts 23.11.2026, Nr. 707).
+
+Адреса: BVK — `bvk@bvk.lv`, RBK — `rck@rck.lv` (страницы приёма). У BSA адрес приёмной
+комиссии на странице [Kontakti](https://bsa.edu.lv/index.php/lv/par-bsa/kontakti-bsa.html)
+скрыт от автоматических программ — скопировать вручную; телефон +371 67100610.
+
+**BSA**
+
+```
+Kam: <adrese no bsa.edu.lv lapas “Kontakti”, sadaļa “Uzņemšanas komisija”>
+Tēma: Uzņemšanas noteikumi 2027./2028. studiju gadam
+
+Labdien!
+
+Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
+uzņemšanu augstskolās un koledžās. Jūsu mājaslapā šobrīd atrodam
+uzņemšanas noteikumus 2026./2027. mācību gadam.
+
+1. Kad plānojat publicēt uzņemšanas noteikumus 2027./2028. studiju gadam?
+
+2. No kura datuma varēs reģistrēties studijām 2027./2028. studiju gadā?
+
+Ja noteikumi jau ir publicēti, būsim pateicīgi par saiti uz tiem.
+
+Ar cieņu,
+StudyPick (studypick.eu)
+studypickeu@gmail.com
+```
+
+**BVK**
+
+```
+Kam: bvk@bvk.lv
+Tēma: Uzņemšanas noteikumi 2027./2028. studiju gadam
+
+Labdien!
+
+Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
+uzņemšanu augstskolās un koledžās. Jūsu mājaslapā šobrīd atrodam
+uzņemšanas noteikumus 2026./2027. studiju gadam (apstiprināti 2026. gada
+11. maijā).
+
+1. Kad plānojat publicēt uzņemšanas noteikumus 2027./2028. studiju gadam?
+
+2. No kura datuma varēs reģistrēties studijām 2027./2028. studiju gadā?
+
+Ja noteikumi jau ir publicēti, būsim pateicīgi par saiti uz tiem.
+
+Ar cieņu,
+StudyPick (studypick.eu)
+studypickeu@gmail.com
+```
+
+**RBK**
+
+```
+Kam: rck@rck.lv
+Tēma: Uzņemšanas noteikumi 2027./2028. studiju gadam
+
+Labdien!
+
+Veidojam bezmaksas informatīvu portālu Latvijas skolu absolventiem par
+uzņemšanu augstskolās un koledžās. Jūsu mājaslapā šobrīd atrodam
+informāciju par ziemas uzņemšanu 2026./2027. studiju gadā.
+
+1. Kad plānojat publicēt uzņemšanas noteikumus 2027./2028. studiju gadam?
+
+2. No kura datuma varēs reģistrēties studijām 2027./2028. studiju gadā?
+
+Ja noteikumi jau ir publicēti, būsim pateicīgi par saiti uz tiem.
+
+Ar cieņu,
+StudyPick (studypick.eu)
+studypickeu@gmail.com
 ```
 
 ## После ответа
