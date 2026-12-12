@@ -144,7 +144,39 @@ def lu_fee_text(page: str) -> str | None:
     return _parse_facts(html.unescape(re.sub(r"<[^>]+>", "", text))).get("fee")
 
 
-_LU_YEAR_RE = re.compile(r"Tuition fee per academic year\s*\((\d{4})\s*/\s*(\d{4})\)", re.I)
+_LU_YEAR_RE = re.compile(r"Tuition fee per (?:academic )?year\s*\((?:ac\. year\s*)?(\d{4})\s*/\s*(\d{4})\)", re.I)
+
+# Страницы ЛУ, где цена названа обеим группам, но общий разбор её не берёт.
+# Цифры выписаны человеком; в черновик они попадают, только пока эта цитата
+# дословно стоит на странице (lu_quoted). Решение о показе — за владельцем,
+# docs/checks/LU-FEES-2027-28-REVIEW.md, раздел 5.
+LU_QUOTED = {
+    # очная и заочная цены в одном поле; программа в каталоге — очная
+    "english-european-languages-and-business-studies": {
+        "eu": 2900.0, "non_eu": 3500.0, "academic_year": "2027/28", "eu_scope": "eu_long_term_residents",
+        "excerpt": (
+            "Tuition fee per academic year (2027/2028): full-time studies - 2900 EUR for EU/EEA/Swiss citizens, "
+            "EU Long-term resident permit holders and their family members. 3500 EUR for citizens of other countries."
+        ),
+    },
+    # одна цена, но обе группы названы прямо
+    "sustainable-management-and-business-analytics-en-2-years-master": {
+        "eu": 4500.0, "non_eu": 4500.0, "academic_year": "2027/28", "eu_scope": None,
+        "excerpt": (
+            "Tuition fee per academic year (2027/2028): EUR 4,500 for EU/EEA/Swiss citizens and citizens of other "
+            "countries (2027/2028 academic year)"
+        ),
+    },
+}
+
+
+def lu_quoted(slug: str, page: str) -> dict | None:
+    """Цена из LU_QUOTED, если её цитата по-прежнему стоит на странице."""
+    quoted = LU_QUOTED.get(slug)
+    text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", page)).split())
+    if not quoted or re.sub(r"\s", "", quoted["excerpt"]) not in re.sub(r"\s", "", text):
+        return None
+    return quoted
 
 
 def lu_fee_year(page: str) -> str | None:
@@ -320,6 +352,11 @@ def selftest() -> None:
     assert lu_fee_year(dated) == "2027/28" and lu_fee_year(LU_SAMPLE) is None
     assert lu_fee_text(dated) == lu_fee_text(LU_SAMPLE)
     assert lu_excerpt("4000 EUR", "2027/28") == "Tuition fee per academic year (2027/2028): 4000 EUR"
+    for label in ("per year (2027/2028):", "per year (ac. year 2027/2028):"):
+        assert lu_fee_year(LU_SAMPLE.replace("Tuition fee:", f"Tuition fee {label}")) == "2027/28", label
+    for slug, quoted in LU_QUOTED.items():
+        assert lu_quoted(slug, f"<p>{quoted['excerpt']}</p>") == quoted
+        assert lu_quoted(slug, f"<p>{quoted['excerpt'].replace('00', '50')}</p>") is None, "цена изменилась — не берём"
     fee_text = lu_fee_text(LU_SAMPLE)
     assert fee_text and parse_lu_fee(fee_text) == (2800.0, 3200.0), fee_text
     assert parse_lu_fee(
@@ -381,8 +418,12 @@ def lu_prices(fetch, programmes: list[dict]) -> tuple[list[tuple[dict, dict]], l
             page = fetch(url)
             fee_text = lu_fee_text(page)
             year = lu_fee_year(page)
+            quoted = lu_quoted(programme["slug"], page)
         except Exception as exc:  # noqa: BLE001 — страница пропала: в журнал, не падаем
             skipped.append(f"{programme['slug']}: страница не открылась ({type(exc).__name__}) — {url}")
+            continue
+        if quoted:
+            pairs.append((programme, {**quoted, "fee_source_url": url}))
             continue
         parsed = parse_lu_fee(fee_text) if fee_text else "нет поля Tuition fee"
         if isinstance(parsed, str):
