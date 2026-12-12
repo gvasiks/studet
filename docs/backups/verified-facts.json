@@ -228,6 +228,20 @@
       "verified_at": "2026-11-28T21:36:36.35714+00:00"
     },
     {
+      "closes_on": "2027-01-15",
+      "degree_level": "college",
+      "label": "Ziemas uzņemšana 2027 (vakara studijas)",
+      "language_of_instruction": null,
+      "note": "RBK ziemas uzņemšana programmā «Būvniecība» 2026./2027. studiju gadā, pilna laika vakara studijas: dokumentus elektroniski pieņem no 2026. gada 15. decembra līdz 2027. gada 15. janvārim, rezultāti – 20. janvārī, līgumu slēgšana – 27. un 28. janvārī, studiju sākums – 2027. gada 1. februārī.",
+      "opens_on": "2026-12-15",
+      "programme_slugs": [
+        "527"
+      ],
+      "source_url": "https://www.rck.lv/augstaka-izglitiba/uznemsana/",
+      "university_slug": "rbk",
+      "verified_at": "2026-12-12T17:37:45.462376+00:00"
+    },
+    {
       "closes_on": "2027-07-31",
       "degree_level": null,
       "label": "Reģistrācija 2027",

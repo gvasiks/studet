@@ -260,7 +260,7 @@ VPK_ROUNDS = [
 RBK_SOURCE_URL = "https://www.rck.lv/augstaka-izglitiba/uznemsana/"
 RBK_ROUNDS = [
     {
-        "label": "Ziemas uzņemšana 2027",
+        "label": "Ziemas uzņemšana 2027 (vakara studijas)",
         "degree_level": "college",
         "programme_slugs": ["527"],
         "opens_on": date(2026, 12, 15),
