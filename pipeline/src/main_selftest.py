@@ -4,7 +4,8 @@
 1. временный сбой базы (502) лечится повтором, и вуз записывается;
 2. постоянный сбой при записи одного вуза не роняет прогон: остальные вузы
    собираются, а запись о прогоне получает итог 'failed' — не остаётся «идёт»;
-3. источник, упавший при сборе, тоже не мешает остальным;
+3. источник, упавший при сборе, тоже не мешает остальным; ему даётся вторая
+   попытка в конце прогона, а уже записанное во второй раз не пишется;
 4. поле, которое сборщик нашёл не у всех программ вуза, не обнуляется у
    остальных: в базу уходят строки с одним набором ключей;
 5. служебное поле, которое сборщик ставит не всем строкам (Эстония:
@@ -140,7 +141,8 @@ def run(client: FakeClient, sources: list[SimpleNamespace]) -> int:
     """Запустить main.main() на подставной базе; вернуть код выхода."""
     main.get_service_client = lambda: client  # type: ignore[assignment]
     main.load_dotenv = lambda: None  # type: ignore[assignment]
-    main.polite = SimpleNamespace(install=lambda: None, report_and_reset=lambda: "")  # type: ignore[assignment]
+    main.polite = SimpleNamespace(install=lambda: None, report_and_reset=lambda: "", forget_unavailable_robots=lambda: None)  # type: ignore[assignment]
+    main.RETRY_PAUSE_SECONDS = 0  # type: ignore[assignment]
     main.SOURCES = sources  # type: ignore[assignment]
     main.execute = lambda query: db_retry.execute(query, sleep=lambda _: None)  # type: ignore[assignment]
     sys.argv = ["main.py"]
@@ -174,6 +176,39 @@ def selftest() -> None:
     assert run(client, [fake_source("a", broken=True), fake_source("c")]) == 1
     assert client.saved_universities == ["c"], client.saved_universities
     assert client.run_updates[-1]["status"] == "failed"
+
+    # 3б) сайт не ответил один раз — вторая попытка в конце прогона удалась,
+    #     прогон успешный
+    client = FakeClient({})
+    flaky = fake_source("a")
+    working, calls = flaky.scrape, []
+
+    def once_broken():  # type: ignore[no-untyped-def]
+        calls.append(1)
+        if len(calls) == 1:
+            raise TimeoutError("страница не ответила")
+        return working()
+
+    flaky.scrape = once_broken
+    assert run(client, [flaky, fake_source("c")]) == 0
+    assert client.saved_universities == ["c", "a"], client.saved_universities
+    assert client.run_updates[-1]["status"] == "success" and client.run_updates[-1]["error_count"] == 0
+
+    #     долгий прогон (Литва) вторую попытку не начинает: сбой остаётся сбоем
+    calls.clear()
+    client, window = FakeClient({}), main.RETRY_WITHIN_MINUTES
+    main.RETRY_WITHIN_MINUTES = 0
+    assert run(client, [flaky]) == 1 and len(calls) == 1
+    assert client.run_updates[-1]["status"] == "failed" and client.run_updates[-1]["error_count"] == 1
+    main.RETRY_WITHIN_MINUTES = window
+
+    # 3в) источник из многих учреждений: сбой при записи одного — во второй
+    #     попытке пишется только оно, записанное в первой не трогается
+    client = FakeClient({"n": 3})  # три ответа 502 подряд исчерпывают повторы db_retry
+    parts = [fake_source("m").scrape(), fake_source("n").scrape()]
+    many = SimpleNamespace(__name__="sources.many", scrape_all=lambda: parts)
+    assert run(client, [many]) == 0, client.run_updates[-1]
+    assert client.saved_universities == ["m", "n"], client.saved_universities
 
     # 4) сборщик нашёл срок аккредитации только у первой программы; у второй
     #    он уже лежит в базе (дописан другим скриптом) и подтверждение стоит.

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -182,6 +183,13 @@ MIN_PROGRAMME_COUNT = {
 HIDE_AFTER_MISSED_RUNS = 2
 
 
+# Пауза перед второй попыткой упавших источников (см. main()).
+RETRY_PAUSE_SECONDS = 60
+# Позже этого вторая попытка не начинается: литовский сбор идёт больше часа, и
+# два подряд не уложились бы в два часа, которые даёт ему GitHub.
+RETRY_WITHIN_MINUTES = 45
+
+
 class CatalogCompletenessError(RuntimeError):
     pass
 
@@ -228,6 +236,7 @@ def main() -> None:
     # расписание. Прогон с --skip-local — полный: это всё, что расписание
     # GitHub вообще может собрать; за остальным следит
     # check_local_sources.py.
+    started = time.monotonic()
     _close_stale_runs(client)
     run_id = execute(client.table("pipeline_run").insert({"started_at": now, "full_run": not only})).data[0]["id"]
 
@@ -236,11 +245,14 @@ def main() -> None:
     # печатаются в конце, код возврата ненулевой — GitHub Actions покажет
     # прогон красным. Запись в базу для источника, не прошедшего проверку
     # полноты, не происходит: проверка стоит до неё.
-    errors: list[str] = []
     programme_count = 0
     reports: list[SourceReport] = []
+    saved: set[str] = set()  # что уже записано: вторая попытка это не трогает
 
-    for source in sources:
+    def _run_source(source) -> list[str]:  # type: ignore[no-untyped-def]
+        """Собрать и записать один источник; вернуть его сбои (пусто — всё хорошо)."""
+        nonlocal programme_count
+        errors: list[str] = []
         multi = hasattr(source, "scrape_all")  # колледжи из NIID — много учреждений сразу
         try:
             results = source.scrape_all() if multi else [source.scrape()]
@@ -248,20 +260,28 @@ def main() -> None:
             errors.append(f"{source.__name__}: {type(exc).__name__}: {exc}")
             print(f"ОШИБКА {errors[-1]}")
             print(polite.report_and_reset())
-            continue
+            return errors
 
         # учреждение, у которого есть порог, но которого нет в результате
         # (колледж пропал целиком), — тоже сбой, а не "ноль программ"
         if multi:
             got = {f"{source.__name__}:{university.slug}" for university, _ in results}
             for lost in (k for k in MIN_PROGRAMME_COUNT if k.startswith(f"{source.__name__}:") and k not in got):
+                if lost in saved:
+                    continue
                 errors.append(f"{lost}: учреждение не вернуло ни одной программы — проверьте вручную.")
                 print(f"ОШИБКА {errors[-1]}")
 
         for university, programmes in results:
             key = f"{source.__name__}:{university.slug}" if multi else source.__name__
+            # Записанное в первой попытке повторно не пишется: иначе программа,
+            # которой нет на сайте, получила бы два пропуска за один прогон и
+            # сразу скрылась бы (HIDE_AFTER_MISSED_RUNS).
+            if key in saved:
+                continue
             try:
                 programme_count += _check_and_save(client, now, key, university, programmes, reports)
+                saved.add(key)
             except CatalogCompletenessError as exc:
                 errors.append(str(exc))
                 print(f"ОШИБКА {exc}")
@@ -274,6 +294,23 @@ def main() -> None:
                 print(f"ОШИБКА {errors[-1][:300]}")
 
         print(polite.report_and_reset())
+        return errors
+
+    errors_by_source = [(source, _run_source(source)) for source in sources]
+    failed = [source for source, found in errors_by_source if found]
+
+    # Вторая попытка упавшим — в конце, когда остальные уже собраны. С октября
+    # по декабрь 2026 красными были 6 из 8 недельных прогонов, часто из-за
+    # одного сайта, который в эту минуту не ответил (разбор 2026-12-12). Если
+    # вторая попытка тоже не удалась, прогон, как и раньше, неудачный.
+    errors = [error for _, found in errors_by_source for error in found]
+    if failed and time.monotonic() - started < RETRY_WITHIN_MINUTES * 60:
+        errors = []
+        print(f"\nВторая попытка: {', '.join(map(_name, failed))}")
+        time.sleep(RETRY_PAUSE_SECONDS)
+        polite.forget_unavailable_robots()
+        for source in failed:
+            errors += _run_source(source)
 
     finished_at = datetime.now(timezone.utc).isoformat()
     note = "; ".join(error[:200] for error in errors[:5]) or None

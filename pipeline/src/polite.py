@@ -249,6 +249,13 @@ def _route_handler(route: Route) -> None:
     route.continue_()
 
 
+def forget_unavailable_robots() -> None:
+    """Перед второй попыткой источника: robots.txt, который не удалось
+    получить, запрашивается заново. Полученные правила остаются."""
+    for origin in [o for o, known in _robots.items() if isinstance(known, RobotsUnavailable)]:
+        del _robots[origin]
+
+
 def install() -> None:
     """Подмена Browser.new_page и Page.goto. Вызывать один раз, после load_dotenv()."""
     global _installed

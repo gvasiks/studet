@@ -21,6 +21,7 @@
 from __future__ import annotations
 
 import re
+import sys
 
 from playwright.sync_api import Page, sync_playwright
 
@@ -53,7 +54,8 @@ def _facts(body_text: str) -> dict[str, str]:
     for line in body_text.split("\n"):
         if ":" in line:
             key, _, value = line.partition(":")
-            key = key.strip()
+            # у части страниц строки — список с тире: «– Duration of studies: …» (2026-12)
+            key = key.strip(" \t\xa0–—-•")
             if key and len(key) < 60 and key not in facts:
                 facts[key] = value.strip()
     return facts
@@ -117,6 +119,7 @@ def _scrape_programme(page: Page, level: str, url: str) -> list[ProgrammeDraft]:
 
     duration_text = facts.get("Duration of studies", "")
     if not duration_text:
+        print(f"lka: на странице нет «Duration of studies» — программа пропущена: {url}")
         return []
 
     h1 = page.locator("h1").first
@@ -146,6 +149,14 @@ def _scrape_programme(page: Page, level: str, url: str) -> list[ProgrammeDraft]:
     ]
 
 
+def selftest() -> None:
+    plain = _facts("Language of Tuition: Latvian\nDuration of studies:\xa02 years (4 semesters)")
+    dashed = _facts("– Language of study: Latvian, English\n\n–\xa0Duration of studies:\xa02 years (4 semesters)")
+    assert _parse_years(plain["Duration of studies"]) == _parse_years(dashed["Duration of studies"]) == 2.0
+    assert languages_from(dashed["Language of study"]) == ["en", "lv"]
+    print("самотест пройден")
+
+
 def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
     programmes: list[ProgrammeDraft] = []
     with sync_playwright() as p:
@@ -158,3 +169,8 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
         browser.close()
 
     return UNIVERSITY, programmes
+
+
+if __name__ == "__main__" and "--selftest" in sys.argv:
+    sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
+    selftest()
