@@ -523,7 +523,7 @@
     "missing": "Trūkst:",
     "showAll": "Rādīt visas ({count})",
     "showLess": "Rādīt mazāk",
-    "minimum": "Papildus konkursa punktiem ir minimālās prasības: triju valsts brieduma eksāmenu (lietuviešu valoda un literatūra, matemātika un viens pēc izvēles) vidējam vērtējumam jābūt vismaz 50, stājoties universitātēs, un 41 — koledžās (mākslas studijām ir izņēmumi). Katra augstskola nosaka arī savus mazākos konkursa punktus.",
+    "minimum": "Papildus konkursa punktiem ir minimālās prasības: triju valsts brieduma eksāmenu (lietuviešu valoda un literatūra, matemātika un viens pēc izvēles) vidējam vērtējumam jābūt vismaz 50, stājoties universitātēs, un 41 — koledžās (mākslas studijām ir izņēmumi). Katra augstskola nosaka arī savus mazākos konkursa punktus. Eksāmenu prasība neattiecas uz personām, kas vidējo izglītību Lietuvā ieguvušas līdz 2023. gada 31. decembrim.",
     "minimumSource": "LAMA BPO paziņojums",
     "withoutCalculator": "Vēl {count} programmu šeit nav: to punktus nosaka iestājpārbaudījums vai sporta sasniegumi, vai arī to specializācijām ir atšķirīgas formulas."
   },

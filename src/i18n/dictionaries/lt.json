@@ -528,7 +528,7 @@
     "missing": "Trūksta:",
     "showAll": "Rodyti visas ({count})",
     "showLess": "Rodyti mažiau",
-    "minimum": "Be konkursinio balo, taikomi minimalūs reikalavimai: trijų valstybinių brandos egzaminų (lietuvių kalbos ir literatūros, matematikos ir vieno pasirinkto) įvertinimų vidurkis turi būti ne mažesnis kaip 50 stojant į universitetus ir 41 — į kolegijas (menų studijoms taikomos išimtys). Kiekviena aukštoji mokykla nustato ir savo mažiausią konkursinį balą.",
+    "minimum": "Be konkursinio balo, taikomi minimalūs reikalavimai: trijų valstybinių brandos egzaminų (lietuvių kalbos ir literatūros, matematikos ir vieno pasirinkto) įvertinimų vidurkis turi būti ne mažesnis kaip 50 stojant į universitetus ir 41 — į kolegijas (menų studijoms taikomos išimtys). Kiekviena aukštoji mokykla nustato ir savo mažiausią konkursinį balą. Egzaminų reikalavimas netaikomas vidurinį išsilavinimą Lietuvoje įgijusiems iki 2023 m. gruodžio 31 d.",
     "minimumSource": "LAMA BPO pranešimas",
     "withoutCalculator": "Dar {count} programų čia nėra: jų balą lemia stojamasis egzaminas ar sporto pasiekimai arba jų specializacijoms taikomos skirtingos formulės."
   },
@@ -847,7 +847,7 @@
   "rights": {
     "title": "Jūsų teisės stojant į aukštąją mokyklą",
     "intro": "Ką Lietuvos įstatymai ir bendrojo priėmimo tvarka numato stojančiajam: kada skelbiami reikalavimai, kaip teikti ir keisti prašymą, kaip užginčyti klaidą, kada sudaroma sutartis ir kas nutinka su valstybės finansavimu.",
-    "checkedNote": "Parengta automatiškai pagal teisės aktų tekstus, kuriuos skaitėme 2026 m. spalio 8 d.: Mokslo ir studijų įstatymo suvestinę redakciją, galiojančią nuo 2026 m. gegužės 22 d., ir LAMA BPO bendrojo priėmimo 2026 m. tvarkos aprašą, patvirtintą 2026 m. balandžio 17 d. Teisininkas šio teksto netikrino. 2027 m. priėmimo tvarka dar nepaskelbta, todėl skaičiai ir terminai iš 2026 m. tvarkos gali pasikeisti. Tai nėra teisinė konsultacija: lemia teisės aktų tekstai ir kiekvienos aukštosios mokyklos priėmimo taisyklės.",
+    "checkedNote": "Parengta automatiškai pagal teisės aktų tekstus, kuriuos skaitėme 2026 m. gruodžio 13 d.: Mokslo ir studijų įstatymo suvestinę redakciją, galiojančią nuo 2027 m. sausio 1 d., ir LAMA BPO bendrojo priėmimo 2026 m. tvarkos aprašą, patvirtintą 2026 m. balandžio 17 d. Teisininkas šio teksto netikrino. 2027 m. priėmimo tvarka dar nepaskelbta, todėl skaičiai ir terminai iš 2026 m. tvarkos gali pasikeisti. Tai nėra teisinė konsultacija: lemia teisės aktų tekstai ir kiekvienos aukštosios mokyklos priėmimo taisyklės.",
     "sourceLabel": "Šaltinis",
     "sourcesTitle": "Šaltiniai",
     "glossaryLink": "Nežinomi žodžiai? Žiūrėkite žodynėlį",
@@ -855,19 +855,19 @@
       {
         "id": "principles-published",
         "title": "Balo sudarymo principai skelbiami iki gruodžio 1 d.",
-        "text": "Konkursinio balo sudarymo principus ir kitus kriterijus aukštosios mokyklos skelbia kiekvienais metais iki gruodžio 1 d., likus ne mažiau kaip 6 mėnesiams iki priėmimo pradžios. Mažiausią stojamąjį konkursinį balą jos skelbia ne vėliau kaip iki birželio 1 d.",
-        "source": "Mokslo ir studijų įstatymas, 59 str. 4 d."
+        "text": "Konkursinio balo sudarymo principus ir kitus kriterijus aukštosios mokyklos tvirtina ir skelbia kiekvienais metais iki gruodžio 1 d., bet ne vėliau kaip likus 6 mėnesiams iki priėmimo pradžios. Mažiausią konkursinį balą jos skelbia ne vėliau kaip iki birželio 1 d. Jis netaikomas tiems, kurie nutrauktas studijas atnaujina toje pačioje aukštojoje mokykloje toje pačioje studijų krypčių grupėje.",
+        "source": "Mokslo ir studijų įstatymas, 59 str. 5 d."
       },
       {
         "id": "subjects-three-years",
         "title": "Konkursiniai dalykai žinomi prieš trejus metus",
         "text": "Konkursinių mokomųjų dalykų sąrašą pagal studijų kryptis aukštosios mokyklos, suderinusios su ministerija, paskelbia ne vėliau kaip prieš 3 metus iki atitinkamų metų rugsėjo 1 d. 2027 metų sąrašai jau paskelbti LAMA BPO svetainėje.",
-        "source": "Mokslo ir studijų įstatymas, 59 str. 2 d."
+        "source": "Mokslo ir studijų įstatymas, 59 str. 3 d."
       },
       {
         "id": "who-can-apply",
         "title": "Kas gali dalyvauti konkurse",
-        "text": "Į pirmosios pakopos ir vientisąsias studijas konkurso būdu priimami asmenys, turintys ne žemesnį kaip vidurinį išsilavinimą ir išlaikę ne mažiau kaip tris valstybinius brandos egzaminus, kurių įvertinimų vidurkis siekia nustatytą lygį. Šie reikalavimai netaikomi, be kita ko, asmenims, įgijusiems išsilavinimą pagal užsienio valstybių ar tarptautinių organizacijų programas, ir asmenims, atleistiems nuo brandos egzaminų.",
+        "text": "Į pirmosios pakopos ir vientisąsias studijas konkurso būdu priimami asmenys, turintys ne žemesnį kaip vidurinį išsilavinimą ir išlaikę ne mažiau kaip tris valstybinius brandos egzaminus, kurių įvertinimų vidurkis siekia nustatytą lygį. Egzaminų reikalavimas netaikomas asmenims, įgijusiems išsilavinimą pagal užsienio valstybių ar tarptautinių organizacijų programas, vidurinį išsilavinimą Lietuvoje įgijusiems iki 2023 m. gruodžio 31 d. ir dėl ligos atleistiems nuo vieno ar daugiau egzaminų.",
         "source": "Mokslo ir studijų įstatymas, 59 str. 1 ir 2 d."
       },
       {
@@ -909,8 +909,8 @@
       {
         "id": "results-published",
         "title": "Priėmimo rezultatai skelbiami viešai",
-        "text": "Kiekvienais metais iki rugpjūčio 30 d. aukštosios mokyklos savo svetainėse skelbia priėmimo į valstybės finansuojamas vietas rezultatus pagal studijų programas, o iki spalio 1 d. — priėmimo į valstybės nefinansuojamas vietas rezultatus. Tokią pat informaciją pagal aukštąsias mokyklas ir programas skelbia ministerija.",
-        "source": "Mokslo ir studijų įstatymas, 59 str. 7 d."
+        "text": "Kiekvienais metais iki spalio 1 d. aukštosios mokyklos savo svetainėse skelbia, kiek asmenų priimta į kiekvieną studijų programą. Iki tos pačios dienos ministerija skelbia priėmimo skaičius pagal aukštąsias mokyklas, studijų kryptis, programas ir finansavimo pobūdį.",
+        "source": "Mokslo ir studijų įstatymas, 59 str. 8 d."
       },
       {
         "id": "contract-and-price",
@@ -970,7 +970,7 @@
         "id": "general-admission",
         "term": "Bendrasis priėmimas",
         "definition": "Centralizuotas priėmimas į Lietuvos universitetų ir kolegijų trumposios pakopos, pirmosios pakopos ir vientisąsias studijas. Vykdomas per tam skirtą valstybės informacinę sistemą; organizuoja LAMA BPO.",
-        "source": "Mokslo ir studijų įstatymas, 59 str. 7 d.; LAMA BPO 2026 m. bendrojo priėmimo tvarkos aprašas, 2 ir 4 p."
+        "source": "Mokslo ir studijų įstatymas, 59 str. 8 d.; LAMA BPO 2026 m. bendrojo priėmimo tvarkos aprašas, 2 ir 4 p."
       },
       {
         "id": "lama-bpo",
@@ -1012,7 +1012,7 @@
         "id": "competition-score",
         "term": "Konkursinis balas",
         "definition": "Balas, pagal kurį stojantieji rikiuojami konkurse. Jis skaičiuojamas iš brandos egzaminų, mokymosi ir kitų specialiųjų gebėjimų įvertinimo rezultatų. Konkursinio balo sudarymo principus aukštosios mokyklos skelbia kiekvienais metais iki gruodžio 1 d.",
-        "source": "Mokslo ir studijų įstatymas, 77 str. 1 d., 59 str. 4 d."
+        "source": "Mokslo ir studijų įstatymas, 77 str. 1 d., 59 str. 5 d."
       },
       {
         "id": "extra-points",
@@ -1024,7 +1024,7 @@
         "id": "minimum-score",
         "term": "Mažiausias stojamasis konkursinis balas",
         "definition": "Žemiausias konkursinis balas, su kuriuo galima pretenduoti į studijas konkrečioje aukštojoje mokykloje. Jį kiekviena aukštoji mokykla nustato pati ir skelbia ne vėliau kaip iki birželio 1 d.; skirtingose mokyklose jis gali būti skirtingas.",
-        "source": "Mokslo ir studijų įstatymas, 59 str. 4 d.; LAMA BPO 2026 m. bendrojo priėmimo tvarkos aprašas, 54 p."
+        "source": "Mokslo ir studijų įstatymas, 59 str. 5 d.; LAMA BPO 2026 m. bendrojo priėmimo tvarkos aprašas, 54 p."
       },
       {
         "id": "competition-queue",
@@ -1053,7 +1053,7 @@
       {
         "id": "normative-price",
         "term": "Norminė studijų kaina",
-        "definition": "Vyriausybės nustatyta tvarka apskaičiuojama studijų krypties arba studijų programų grupės studijų kaina. Kiekvienais metais iki sausio 31 d. ją tvirtina švietimo, mokslo ir sporto ministras. Jei aukštosios mokyklos nustatyta kaina didesnė, valstybė apmoka tik norminę kainą.",
+        "definition": "Vyriausybės nustatyta tvarka apskaičiuojama studijų krypties, krypčių grupės arba studijų programos studijų kaina. Kiekvienais metais iki sausio 31 d. ją tvirtina švietimo, mokslo ir sporto ministras. Jei aukštosios mokyklos nustatyta kaina didesnė, valstybė apmoka tik norminę kainą.",
         "source": "Mokslo ir studijų įstatymas, 83 str. 4 d."
       },
       {
@@ -1114,7 +1114,7 @@
         "id": "study-field",
         "term": "Studijų kryptis",
         "definition": "Akademinis, profesinis ir tyrimų laukas, kurį vienija bendra samprata, studijų rezultatai ir jų pasiekimo būdai. Kryptys jungiamos į krypčių grupes; pagal jas skirstomos valstybės finansuojamos vietos ir nustatomi konkursiniai dalykai.",
-        "source": "Mokslo ir studijų įstatymas, 4 str. 24 d., 59 str. 2 d., 77 str. 3 d."
+        "source": "Mokslo ir studijų įstatymas, 4 str. 24 d., 59 str. 3 d., 77 str. 3 d."
       }
     ]
   },

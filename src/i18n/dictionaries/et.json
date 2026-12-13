@@ -528,7 +528,7 @@
     "missing": "Puudub:",
     "showAll": "Näita kõiki ({count})",
     "showLess": "Näita vähem",
-    "minimum": "Lisaks konkursipunktidele kehtivad miinimumnõuded: kolme riikliku küpsuseksami (leedu keel ja kirjandus, matemaatika ja üks valikeksam) keskmine tulemus peab olema vähemalt 50 ülikoolidesse ja 41 kolledžitesse kandideerimisel (kunstiõppes on erandid). Iga kõrgkool määrab ka oma madalaimad konkursipunktid.",
+    "minimum": "Lisaks konkursipunktidele kehtivad miinimumnõuded: kolme riikliku küpsuseksami (leedu keel ja kirjandus, matemaatika ja üks valikeksam) keskmine tulemus peab olema vähemalt 50 ülikoolidesse ja 41 kolledžitesse kandideerimisel (kunstiõppes on erandid). Iga kõrgkool määrab ka oma madalaimad konkursipunktid. Eksamite nõue ei kehti isikutele, kes on omandanud keskhariduse Leedus hiljemalt 31. detsembril 2023.",
     "minimumSource": "LAMA BPO teade",
     "withoutCalculator": "Veel {count} õppekava siin ei ole: nende punktid sõltuvad sisseastumiskatsest või spordisaavutustest või on nende spetsialiseerumistel erinevad valemid."
   },
@@ -736,7 +736,7 @@
   "studentPermit": {
     "title": "Elamisluba õppimiseks Eestis",
     "intro": "Mida on vaja teise riigi üliõpilasel, et õpingute ajal Eestis elada: kes vajab elamisluba, kes saadab kutse ja kus taotlus esitatakse ning millised reeglid kehtivad pärast õppima asumist. Iga punkti juures on õigusnorm, millel see põhineb.",
-    "checkedNote": "Iga punkti on võrreldud Riigi Teatajas avaldatud kehtiva tekstiga 19. novembril 2026 (välismaalaste seaduse redaktsioon, mis kehtib kuni 31. detsembrini 2026). Sanktsioonide punkte on kontrollitud 27. novembril 2026: Venemaa ja Valgevene — Riigi Teatajas avaldatud määruse nr 42 järgi, Iraan — TalTechi vastuvõtutingimuste järgi. Iga taotluse üle otsustab Politsei- ja Piirivalveamet (PPA); see lehekülg ei asenda tema juhiseid.",
+    "checkedNote": "Iga punkti on võrreldud Riigi Teatajas avaldatud kehtiva tekstiga 19. novembril 2026 ning uuesti 13. detsembril 2026 välismaalaste seaduse ja Euroopa Liidu kodaniku seaduse redaktsioonidega, mis kehtivad alates 1. jaanuarist 2027. Sanktsioonide punkte on kontrollitud 27. novembril 2026: Venemaa ja Valgevene — Riigi Teatajas avaldatud määruse nr 42 järgi, Iraan — TalTechi vastuvõtutingimuste järgi. Iga taotluse üle otsustab Politsei- ja Piirivalveamet (PPA); see lehekülg ei asenda tema juhiseid.",
     "sourceLabel": "Õiguslik alus",
     "sourcesTitle": "Õigusaktid",
     "items": [
@@ -891,7 +891,7 @@
   "rights": {
     "title": "Kandidaadi õigused kõrgkooli astumisel",
     "intro": "Mida Eesti kõrgharidusseadus kandidaadile ja üliõpilasele ette näeb: kes võib kandideerida, kes kehtestab vastuvõtutingimused, millal on õpe tasuta ja kuidas otsust vaidlustada.",
-    "checkedNote": "Koostatud automaatselt kõrgharidusseaduse teksti põhjal, mida lugesime Riigi Teatajas 13. oktoobril 2026: redaktsioon, mis kehtib 19. juulist kuni 31. detsembrini 2026 (RT I, 09.07.2026, 49). Jurist ei ole seda teksti kontrollinud. Alates 1. jaanuarist 2027 kehtib järgmine redaktsioon. See ei ole õigusnõu: määravad on seaduse tekst ja iga kõrgkooli vastuvõtutingimused.",
+    "checkedNote": "Koostatud automaatselt kõrgharidusseaduse teksti põhjal, mida lugesime Riigi Teatajas 13. detsembril 2026: redaktsioon, mis kehtib alates 1. jaanuarist 2027 (RT I, 09.07.2026, 50). Jurist ei ole seda teksti kontrollinud. See ei ole õigusnõu: määravad on seaduse tekst ja iga kõrgkooli vastuvõtutingimused.",
     "sourceLabel": "Allikas",
     "sourcesTitle": "Allikad",
     "glossaryLink": "Mõistete selgitused — sõnastikus",
@@ -901,6 +901,12 @@
         "title": "Kes võib kandideerida",
         "text": "Bakalaureuseõppesse ja rakenduskõrgharidusõppesse on õigus kandideerida isikul, kellel on keskharidus või sellele vastav kvalifikatsioon. Magistriõppesse kandideerimiseks on vaja bakalaureusekraadi, doktoriõppesse — magistrikraadi või neile vastavat kvalifikatsiooni.",
         "source": "Kõrgharidusseadus, § 12"
+      },
+      {
+        "id": "apply-in-state-system",
+        "title": "Kandideerimine toimub riiklikus süsteemis",
+        "text": "Alates 1. jaanuarist 2027 toimub seaduse järgi avalik-õiguslikesse ülikoolidesse ja riigi rakenduskõrgkoolidesse kandideerimine Eesti hariduse infosüsteemi elektroonilises keskkonnas. Välisüliõpilaste vastuvõtuks võivad kõrgkoolid kasutada ka muid elektroonilisi kanaleid.",
+        "source": "Kõrgharidusseadus, § 12 lõige 4"
       },
       {
         "id": "conditions-published",
@@ -1027,8 +1033,8 @@
       {
         "id": "integrated",
         "term": "Integreeritud bakalaureuse- ja magistriõpe",
-        "definition": "Õpe, mis ühendab kaks esimest astet: nii korraldatakse arsti-, loomaarsti-, proviisori-, hambaarsti-, arhitekti-, ehitusinseneri- ja klassiõpetaja õpe. Maht on 300 ainepunkti ja viis õppeaastat, arsti- ja loomaarstiõppes 360 ainepunkti ja kuus õppeaastat; lõpetanule antakse magistrikraad.",
-        "source": "Kõrgharidusseadus, § 7 lõiked 1, 2 ja 5"
+        "definition": "Õpe, mis ühendab kaks esimest astet: nii korraldatakse arsti-, loomaarsti-, hambaarsti-, arhitekti-, ehitusinseneri- ja klassiõpetaja õpe. Maht on 300 ainepunkti ja viis õppeaastat, arsti- ja loomaarstiõppes 360 ainepunkti ja kuus õppeaastat; lõpetanule antakse magistrikraad. Alates 1. jaanuarist 2027 korraldatakse proviisoriõpe eraldi esimese ja teise astme õpetena.",
+        "source": "Kõrgharidusseadus, § 7 lõiked 1, 2 ja 5; § 6 lõige 4"
       },
       {
         "id": "doctoral",

@@ -523,7 +523,7 @@
     "missing": "Missing:",
     "showAll": "Show all ({count})",
     "showLess": "Show fewer",
-    "minimum": "Besides the competition score, minimum requirements apply: the average of three state matura exams (Lithuanian language and literature, mathematics and one of your choice) must be at least 50 for universities and 41 for colleges (arts programmes have exceptions). Each institution also sets its own minimum competition score.",
+    "minimum": "Besides the competition score, minimum requirements apply: the average of three state matura exams (Lithuanian language and literature, mathematics and one of your choice) must be at least 50 for universities and 41 for colleges (arts programmes have exceptions). Each institution also sets its own minimum competition score. The exam requirement does not apply to people who completed secondary education in Lithuania by 31 December 2023.",
     "minimumSource": "LAMA BPO announcement",
     "withoutCalculator": "{count} more programmes are not listed here: their score depends on an entrance exam or sport achievements, or their specialisations use different formulas."
   },

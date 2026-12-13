@@ -18,13 +18,19 @@
   },
   "rights": {
     "intro": "Ko Igaunijas Augstākās izglītības likums paredz reflektantam un studentam: kas var pretendēt, kas nosaka uzņemšanas nosacījumus, kad studijas ir bez maksas un kā apstrīdēt lēmumu.",
-    "checkedNote": "Sagatavots automātiski pēc Igaunijas Augstākās izglītības likuma (Kõrgharidusseadus) teksta, ko lasījām Riigi Teataja 2026. gada 13. oktobrī: redakcija, kas ir spēkā no 2026. gada 19. jūlija līdz 31. decembrim (RT I, 09.07.2026, 49). Jurists šo tekstu nav pārbaudījis. No 2027. gada 1. janvāra ir spēkā nākamā redakcija. Tas nav juridisks padoms: noteicošie ir likuma teksts igauņu valodā un katras augstskolas uzņemšanas nosacījumi.",
+    "checkedNote": "Sagatavots automātiski pēc Igaunijas Augstākās izglītības likuma (Kõrgharidusseadus) teksta, ko lasījām Riigi Teataja 2026. gada 13. decembrī: redakcija, kas ir spēkā no 2027. gada 1. janvāra (RT I, 09.07.2026, 50). Jurists šo tekstu nav pārbaudījis. Tas nav juridisks padoms: noteicošie ir likuma teksts igauņu valodā un katras augstskolas uzņemšanas nosacījumi.",
     "items": [
       {
         "id": "who-can-apply",
         "title": "Kas var pretendēt",
         "text": "Bakalaura un profesionālās augstākās izglītības studijām var pretendēt persona, kurai ir vidējā izglītība vai tai atbilstoša kvalifikācija. Maģistra studijām vajadzīgs bakalaura grāds, doktora studijām — maģistra grāds vai tiem atbilstoša kvalifikācija.",
         "source": "Augstākās izglītības likums, 12. pants"
+      },
+      {
+        "id": "apply-in-state-system",
+        "title": "Pieteikums jāiesniedz valsts sistēmā",
+        "text": "No 2027. gada 1. janvāra likums nosaka, ka pieteikšanās publiskajām universitātēm un valsts profesionālajām augstskolām notiek Igaunijas Izglītības informācijas sistēmas elektroniskajā vidē. Ārvalstu studentu uzņemšanai augstskolas var izmantot arī citus elektroniskos kanālus.",
+        "source": "Augstākās izglītības likums, 12. panta 4. daļa"
       },
       {
         "id": "conditions-published",
@@ -148,8 +154,8 @@
       {
         "id": "integrated",
         "term": "Integrētās bakalaura un maģistra studijas (integreeritud õpe)",
-        "definition": "Studijas, kas apvieno pirmos divus līmeņus: tā organizē ārsta, veterinārārsta, farmaceita, zobārsta, arhitekta, būvinženiera un sākumskolas skolotāja studijas. Apjoms ir 300 kredītpunkti un pieci akadēmiskie gadi, ārsta un veterinārārsta studijās — 360 kredītpunkti un seši akadēmiskie gadi; absolventam piešķir maģistra grādu.",
-        "source": "Augstākās izglītības likums, 7. panta 1., 2. un 5. daļa"
+        "definition": "Studijas, kas apvieno pirmos divus līmeņus: tā organizē ārsta, veterinārārsta, zobārsta, arhitekta, būvinženiera un sākumskolas skolotāja studijas. Apjoms ir 300 kredītpunkti un pieci akadēmiskie gadi, ārsta un veterinārārsta studijās — 360 kredītpunkti un seši akadēmiskie gadi; absolventam piešķir maģistra grādu. No 2027. gada 1. janvāra farmaceita studijas organizē kā atsevišķas pirmā un otrā līmeņa studijas.",
+        "source": "Augstākās izglītības likums, 7. panta 1., 2. un 5. daļa; 6. panta 4. daļa"
       },
       {
         "id": "doctoral",
@@ -356,7 +362,7 @@
   "studentPermit": {
     "title": "Uzturēšanās atļauja studijām Igaunijā",
     "intro": "Kas vajadzīgs citas valsts studentam, lai studiju laikā dzīvotu Igaunijā: kam vajadzīga uzturēšanās atļauja, kas nosūta uzaicinājumu un kur iesniedz pieteikumu, kā arī kādi noteikumi piemērojami pēc studiju sākšanas. Pie katra punkta norādīta tiesību norma, uz kuru tas balstās.",
-    "checkedNote": "Katrs punkts salīdzināts ar spēkā esošo tekstu Riigi Teataja 2026. gada 19. novembrī (Ārzemnieku likuma redakcija, kas ir spēkā līdz 2026. gada 31. decembrim). Punkti par sankcijām pārbaudīti 2026. gada 27. novembrī: Krievija un Baltkrievija — pēc noteikumiem Nr. 42 Riigi Teataja, Irāna — pēc TalTech uzņemšanas nosacījumiem. Par katru pieteikumu lemj Igaunijas Policijas un robežsardzes pārvalde (PPA); šī lapa neaizstāj tās norādījumus.",
+    "checkedNote": "Katrs punkts salīdzināts ar spēkā esošo tekstu Riigi Teataja 2026. gada 19. novembrī un 2026. gada 13. decembrī vēlreiz salīdzināts ar Ārzemnieku likuma un Eiropas Savienības pilsoņa likuma redakcijām, kas ir spēkā no 2027. gada 1. janvāra. Punkti par sankcijām pārbaudīti 2026. gada 27. novembrī: Krievija un Baltkrievija — pēc noteikumiem Nr. 42 Riigi Teataja, Irāna — pēc TalTech uzņemšanas nosacījumiem. Par katru pieteikumu lemj Igaunijas Policijas un robežsardzes pārvalde (PPA); šī lapa neaizstāj tās norādījumus.",
     "sources": [
       {
         "label": "Ārzemnieku likums (Välismaalaste seadus)",

@@ -42,7 +42,7 @@
   "rights": {
     "title": "Kandidaadi õigused kõrgkooli astumisel",
     "intro": "Mida Leedu seadused ja ühise vastuvõtu kord kandidaadile ette näevad: millal nõuded teatavaks tehakse, kuidas avaldust esitada ja muuta, kuidas viga vaidlustada, millal sõlmitakse leping ja mis saab riigi rahastusest.",
-    "checkedNote": "Koostatud automaatselt õigusaktide tekstide põhjal, mida lugesime 8. oktoobril 2026: teaduse ja õppe seaduse konsolideeritud redaktsioon, mis kehtib alates 22. maist 2026, ja LAMA BPO 2026. aasta ühise vastuvõtu kord, kinnitatud 17. aprillil 2026. Jurist ei ole seda teksti kontrollinud. 2027. aasta vastuvõtu kord ei ole veel avaldatud, seetõttu võivad 2026. aasta korra arvud ja tähtajad muutuda. See ei ole õigusnõu: määravad on õigusaktide tekstid ja iga kõrgkooli vastuvõtueeskirjad. See tekst on tõlge; lahknevuse korral kehtib leedukeelne tekst.",
+    "checkedNote": "Koostatud automaatselt õigusaktide tekstide põhjal, mida lugesime 13. detsembril 2026: teaduse ja õppe seaduse konsolideeritud redaktsioon, mis kehtib alates 1. jaanuarist 2027, ja LAMA BPO 2026. aasta ühise vastuvõtu kord, kinnitatud 17. aprillil 2026. Jurist ei ole seda teksti kontrollinud. 2027. aasta vastuvõtu kord ei ole veel avaldatud, seetõttu võivad 2026. aasta korra arvud ja tähtajad muutuda. See ei ole õigusnõu: määravad on õigusaktide tekstid ja iga kõrgkooli vastuvõtueeskirjad. See tekst on tõlge; lahknevuse korral kehtib leedukeelne tekst.",
     "sourceLabel": "Allikas",
     "sourcesTitle": "Allikad",
     "glossaryLink": "Mõistete selgitused — sõnastikus",
@@ -50,19 +50,19 @@
       {
         "id": "principles-published",
         "title": "Punktide kujunemise põhimõtted tehakse teatavaks 1. detsembriks",
-        "text": "Konkursipunktide kujunemise põhimõtted ja muud kriteeriumid teevad kõrgkoolid teatavaks igal aastal 1. detsembriks, hiljemalt 6 kuud enne vastuvõtu algust. Madalaimad konkursipunktid teevad nad teatavaks hiljemalt 1. juuniks.",
-        "source": "Teaduse ja õppe seadus, § 59 lõige 4"
+        "text": "Konkursipunktide kujunemise põhimõtted ja muud kriteeriumid kinnitavad ja teevad kõrgkoolid teatavaks igal aastal 1. detsembriks, kuid hiljemalt 6 kuud enne vastuvõtu algust. Madalaimad konkursipunktid teevad nad teatavaks hiljemalt 1. juuniks. Need ei kehti isikutele, kes jätkavad katkestatud õpinguid samas kõrgkoolis samas õppesuundade rühmas.",
+        "source": "Teaduse ja õppe seadus, § 59 lõige 5"
       },
       {
         "id": "subjects-three-years",
         "title": "Konkursiained on teada kolm aastat ette",
         "text": "Konkursi õppeainete loendi õppesuundade kaupa teevad kõrgkoolid ministeeriumiga kooskõlastatult teatavaks hiljemalt 3 aastat enne vastava aasta 1. septembrit. 2027. aasta loendid on juba avaldatud LAMA BPO veebilehel.",
-        "source": "Teaduse ja õppe seadus, § 59 lõige 2"
+        "source": "Teaduse ja õppe seadus, § 59 lõige 3"
       },
       {
         "id": "who-can-apply",
         "title": "Kes saab konkursil osaleda",
-        "text": "Esimese astme ja integreeritud õppesse võetakse konkursi korras vastu isikud, kellel on vähemalt keskharidus ja sooritatud vähemalt kolm riiklikku küpsuseksamit, mille keskmine tulemus saavutab kehtestatud taseme. Need nõuded ei kehti muu hulgas isikute kohta, kes on omandanud hariduse välisriikide või rahvusvaheliste organisatsioonide programmide järgi, ega isikute kohta, kes on küpsuseksamitest vabastatud.",
+        "text": "Esimese astme ja integreeritud õppesse võetakse konkursi korras vastu isikud, kellel on vähemalt keskharidus ja sooritatud vähemalt kolm riiklikku küpsuseksamit, mille keskmine tulemus saavutab kehtestatud taseme. Eksamite nõue ei kehti isikute kohta, kes on omandanud hariduse välisriikide või rahvusvaheliste organisatsioonide programmide järgi, omandanud keskhariduse Leedus hiljemalt 31. detsembril 2023 või vabastatud haiguse tõttu ühest või mitmest eksamist.",
         "source": "Teaduse ja õppe seadus, § 59 lõiked 1 ja 2"
       },
       {
@@ -104,8 +104,8 @@
       {
         "id": "results-published",
         "title": "Vastuvõtu tulemused avalikustatakse",
-        "text": "Igal aastal 30. augustiks avaldavad kõrgkoolid oma veebilehtedel vastuvõtu tulemused riigi rahastatud kohtadele õppekavade kaupa ning 1. oktoobriks — riigi rahastamata kohtadele. Sama teabe kõrgkoolide ja õppekavade kaupa avaldab ministeerium.",
-        "source": "Teaduse ja õppe seadus, § 59 lõige 7"
+        "text": "Igal aastal 1. oktoobriks avaldavad kõrgkoolid oma veebilehtedel, kui palju isikuid on igale õppekavale vastu võetud. Samaks ajaks avaldab ministeerium vastuvõtuarvud kõrgkoolide, õppesuundade, õppekavade ja rahastamise liigi kaupa.",
+        "source": "Teaduse ja õppe seadus, § 59 lõige 8"
       },
       {
         "id": "contract-and-price",
@@ -165,7 +165,7 @@
         "id": "general-admission",
         "term": "Ühine vastuvõtt (bendrasis priėmimas)",
         "definition": "Tsentraliseeritud vastuvõtt Leedu ülikoolide ja kolledžite lühikese tsükli, esimese astme ja integreeritud õppesse. See toimub selleks ette nähtud riiklikus infosüsteemis; seda korraldab LAMA BPO.",
-        "source": "Teaduse ja õppe seadus, § 59 lõige 7; LAMA BPO 2026. aasta ühise vastuvõtu kord, punktid 2 ja 4"
+        "source": "Teaduse ja õppe seadus, § 59 lõige 8; LAMA BPO 2026. aasta ühise vastuvõtu kord, punktid 2 ja 4"
       },
       {
         "id": "lama-bpo",
@@ -207,7 +207,7 @@
         "id": "competition-score",
         "term": "Konkursipunktid (konkursinis balas)",
         "definition": "Punktid, mille järgi kandidaadid konkursil reastatakse. Need arvutatakse küpsuseksamite, õppetöö ja muude erivõimete hindamise tulemustest. Konkursipunktide kujunemise põhimõtted teevad kõrgkoolid teatavaks igal aastal 1. detsembriks.",
-        "source": "Teaduse ja õppe seadus, § 77 lõige 1, § 59 lõige 4"
+        "source": "Teaduse ja õppe seadus, § 77 lõige 1, § 59 lõige 5"
       },
       {
         "id": "extra-points",
@@ -219,7 +219,7 @@
         "id": "minimum-score",
         "term": "Madalaimad konkursipunktid (mažiausias stojamasis konkursinis balas)",
         "definition": "Madalaimad konkursipunktid, millega saab konkreetsesse kõrgkooli kandideerida. Iga kõrgkool määrab need ise ja teeb teatavaks hiljemalt 1. juuniks; eri kõrgkoolides võivad need erineda.",
-        "source": "Teaduse ja õppe seadus, § 59 lõige 4; LAMA BPO 2026. aasta ühise vastuvõtu kord, punkt 54"
+        "source": "Teaduse ja õppe seadus, § 59 lõige 5; LAMA BPO 2026. aasta ühise vastuvõtu kord, punkt 54"
       },
       {
         "id": "competition-queue",
@@ -248,7 +248,7 @@
       {
         "id": "normative-price",
         "term": "Normatiivne õppemaks (norminė studijų kaina)",
-        "definition": "Valitsuse kehtestatud korras arvutatud õppesuuna või õppekavarühma õppemaks. Igal aastal 31. jaanuariks kinnitab selle haridus-, teadus- ja spordiminister. Kui kõrgkooli kehtestatud õppemaks on suurem, tasub riik ainult normatiivse õppemaksu.",
+        "definition": "Valitsuse kehtestatud korras arvutatud õppesuuna, õppesuundade rühma või õppekava õppemaks. Igal aastal 31. jaanuariks kinnitab selle haridus-, teadus- ja spordiminister. Kui kõrgkooli kehtestatud õppemaks on suurem, tasub riik ainult normatiivse õppemaksu.",
         "source": "Teaduse ja õppe seadus, § 83 lõige 4"
       },
       {
@@ -309,7 +309,7 @@
         "id": "study-field",
         "term": "Õppesuund (studijų kryptis)",
         "definition": "Akadeemiline, kutsealane ja teadusvaldkond, mida ühendavad ühine arusaam, õpitulemused ja nende saavutamise viisid. Õppesuunad koondatakse õppesuundade rühmadesse; nende järgi jaotatakse riigi rahastatud kohad ja määratakse konkursi õppeained.",
-        "source": "Teaduse ja õppe seadus, § 4 lõige 24, § 59 lõige 2, § 77 lõige 3"
+        "source": "Teaduse ja õppe seadus, § 4 lõige 24, § 59 lõige 3, § 77 lõige 3"
       }
     ]
   },

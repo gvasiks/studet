@@ -27,24 +27,24 @@
   },
   "rights": {
     "intro": "What Lithuanian law and the general admission procedure provide for an applicant: when requirements are published, how to submit and change an application, how to contest a mistake, when the contract is signed and what happens to state funding.",
-    "checkedNote": "Prepared automatically from the legal texts we read on 8 October 2026: the consolidated version of the Law on Science and Studies in force since 22 May 2026, and the LAMA BPO general admission procedure for 2026, approved on 17 April 2026. No lawyer has checked this text. The procedure for the 2027 admission has not been published yet, so numbers and deadlines taken from the 2026 procedure may change. This is not legal advice: the legal texts and each institution's admission rules are what count.",
+    "checkedNote": "Prepared automatically from the legal texts we read on 13 December 2026: the consolidated version of the Law on Science and Studies in force from 1 January 2027, and the LAMA BPO general admission procedure for 2026, approved on 17 April 2026. No lawyer has checked this text. The procedure for the 2027 admission has not been published yet, so numbers and deadlines taken from the 2026 procedure may change. This is not legal advice: the legal texts and each institution's admission rules are what count.",
     "items": [
       {
         "id": "principles-published",
         "title": "Score principles are published by 1 December",
-        "text": "Institutions publish the principles for building the competition score and other criteria every year by 1 December, at least 6 months before admission starts. They publish the minimum competition score by 1 June at the latest.",
-        "source": "Law on Science and Studies, Article 59(4)"
+        "text": "Institutions approve and publish the principles for building the competition score and other criteria every year by 1 December, and no later than 6 months before admission starts. They publish the minimum competition score by 1 June at the latest. It does not apply to people who resume interrupted studies at the same institution in the same group of study fields.",
+        "source": "Law on Science and Studies, Article 59(5)"
       },
       {
         "id": "subjects-three-years",
         "title": "Competition subjects are known three years ahead",
         "text": "Institutions, having agreed it with the ministry, publish the list of competition subjects by study field no later than 3 years before 1 September of the year in question. The lists for 2027 are already on the LAMA BPO website.",
-        "source": "Law on Science and Studies, Article 59(2)"
+        "source": "Law on Science and Studies, Article 59(3)"
       },
       {
         "id": "who-can-apply",
         "title": "Who can take part in the competition",
-        "text": "People with at least upper secondary education who have passed at least three state matura exams, with an average reaching the set level, are admitted to first-cycle and integrated studies by competition. These requirements do not apply, among others, to people educated under foreign or international programmes and to people exempted from matura exams.",
+        "text": "People with at least upper secondary education who have passed at least three state matura exams, with an average reaching the set level, are admitted to first-cycle and integrated studies by competition. The exam requirement does not apply to people educated under foreign or international programmes, to people who completed secondary education in Lithuania by 31 December 2023, or to people exempted from one or more exams because of illness.",
         "source": "Law on Science and Studies, Article 59(1) and (2)"
       },
       {
@@ -86,8 +86,8 @@
       {
         "id": "results-published",
         "title": "Admission results are made public",
-        "text": "Every year by 30 August institutions publish on their websites the results of admission to state-funded places by study programme, and by 1 October the results of admission to non-state-funded places. The ministry publishes the same information by institution and programme.",
-        "source": "Law on Science and Studies, Article 59(7)"
+        "text": "Every year by 1 October institutions publish on their websites how many people were admitted to each study programme. By the same date the ministry publishes admission numbers by institution, field of study, programme and type of funding.",
+        "source": "Law on Science and Studies, Article 59(8)"
       },
       {
         "id": "contract-and-price",
@@ -144,7 +144,7 @@
         "id": "general-admission",
         "term": "General admission (bendrasis priėmimas)",
         "definition": "Centralised admission to short-cycle, first-cycle and integrated studies at Lithuanian universities and colleges. It runs through a dedicated state information system and is organised by LAMA BPO.",
-        "source": "Law on Science and Studies, Article 59(7); LAMA BPO general admission procedure for 2026, points 2 and 4"
+        "source": "Law on Science and Studies, Article 59(8); LAMA BPO general admission procedure for 2026, points 2 and 4"
       },
       {
         "id": "lama-bpo",
@@ -186,7 +186,7 @@
         "id": "competition-score",
         "term": "Competition score (konkursinis balas)",
         "definition": "The score by which applicants are ranked in the competition. It is calculated from matura exam results, school results and assessments of other special abilities. Institutions publish the principles for building the score every year by 1 December.",
-        "source": "Law on Science and Studies, Article 77(1), Article 59(4)"
+        "source": "Law on Science and Studies, Article 77(1), Article 59(5)"
       },
       {
         "id": "extra-points",
@@ -198,7 +198,7 @@
         "id": "minimum-score",
         "term": "Minimum competition score (mažiausias stojamasis konkursinis balas)",
         "definition": "The lowest competition score with which you can compete for a place at a particular institution. Each institution sets it itself and publishes it by 1 June at the latest; it may differ between institutions.",
-        "source": "Law on Science and Studies, Article 59(4); LAMA BPO general admission procedure for 2026, point 54"
+        "source": "Law on Science and Studies, Article 59(5); LAMA BPO general admission procedure for 2026, point 54"
       },
       {
         "id": "competition-queue",
@@ -227,7 +227,7 @@
       {
         "id": "normative-price",
         "term": "Normative tuition price (norminė studijų kaina)",
-        "definition": "The tuition price of a study field or group of programmes calculated under a procedure set by the Government. The Minister of Education, Science and Sport approves it every year by 31 January. If the institution's own price is higher, the state pays only the normative price.",
+        "definition": "The tuition price of a study field, a group of fields or a programme calculated under a procedure set by the Government. The Minister of Education, Science and Sport approves it every year by 31 January. If the institution's own price is higher, the state pays only the normative price.",
         "source": "Law on Science and Studies, Article 83(4)"
       },
       {
@@ -288,7 +288,7 @@
         "id": "study-field",
         "term": "Study field (studijų kryptis)",
         "definition": "An academic, professional and research area united by a common concept, learning outcomes and ways of achieving them. Fields are joined into groups of fields; state-funded places are allocated and competition subjects are set by them.",
-        "source": "Law on Science and Studies, Article 4(24), Article 59(2), Article 77(3)"
+        "source": "Law on Science and Studies, Article 4(24), Article 59(3), Article 77(3)"
       }
     ]
   },

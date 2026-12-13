@@ -15,9 +15,9 @@
 | Акт | Ссылка | Редакция на 2026-11-19 |
 |---|---|---|
 | Välismaalaste seadus (VMS) | https://www.riigiteataja.ee/akt/VMS | 01.10.2026 – 31.12.2026 (RT I, 30.06.2026, 103) |
-| Euroopa Liidu kodaniku seadus (ELKS) | https://www.riigiteataja.ee/akt/ELKS | 01.10.2026 – 31.12.2027 |
+| Euroopa Liidu kodaniku seadus (ELKS) | https://www.riigiteataja.ee/akt/ELKS | 01.10.2026 – 31.12.2026 (RT I, 30.06.2026, 48) |
 
-**С 1 января 2027 года действует следующая редакция VMS** — в январе перечитать пункты ниже (ссылка
+**С 1 января 2027 года действует следующая редакция VMS и ELKS** — сверена построчно 2026-12-13, пункты ниже не затронуты (ссылка
 `/akt/VMS` всегда ведёт на действующую редакцию, поэтому меняется только дата в `checkedNote`).
 
 ## Пункты

@@ -41,24 +41,24 @@
   },
   "rights": {
     "intro": "Ko Lietuvas likumi un kopējās uzņemšanas kārtība paredz reflektantam: kad izziņo prasības, kā iesniegt un mainīt pieteikumu, kā apstrīdēt kļūdu, kad slēdz līgumu un kas notiek ar valsts finansējumu.",
-    "checkedNote": "Sagatavots automātiski pēc tiesību aktu tekstiem, ko lasījām 2026. gada 8. oktobrī: Zinātnes un studiju likuma konsolidētā redakcija, kas ir spēkā no 2026. gada 22. maija, un LAMA BPO 2026. gada kopējās uzņemšanas kārtība, apstiprināta 2026. gada 17. aprīlī. Jurists šo tekstu nav pārbaudījis. 2027. gada uzņemšanas kārtība vēl nav publicēta, tāpēc skaitļi un termiņi no 2026. gada kārtības var mainīties. Tas nav juridisks padoms: noteicošie ir tiesību aktu teksti un katras augstskolas uzņemšanas noteikumi.",
+    "checkedNote": "Sagatavots automātiski pēc tiesību aktu tekstiem, ko lasījām 2026. gada 13. decembrī: Zinātnes un studiju likuma konsolidētā redakcija, kas ir spēkā no 2027. gada 1. janvāra, un LAMA BPO 2026. gada kopējās uzņemšanas kārtība, apstiprināta 2026. gada 17. aprīlī. Jurists šo tekstu nav pārbaudījis. 2027. gada uzņemšanas kārtība vēl nav publicēta, tāpēc skaitļi un termiņi no 2026. gada kārtības var mainīties. Tas nav juridisks padoms: noteicošie ir tiesību aktu teksti un katras augstskolas uzņemšanas noteikumi.",
     "items": [
       {
         "id": "principles-published",
         "title": "Punktu veidošanas principus izziņo līdz 1. decembrim",
-        "text": "Konkursa punktu veidošanas principus un citus kritērijus augstskolas izziņo katru gadu līdz 1. decembrim, ne vēlāk kā 6 mēnešus pirms uzņemšanas sākuma. Zemākos konkursa punktus tās izziņo ne vēlāk kā līdz 1. jūnijam.",
-        "source": "Zinātnes un studiju likums, 59. panta 4. daļa"
+        "text": "Konkursa punktu veidošanas principus un citus kritērijus augstskolas apstiprina un izziņo katru gadu līdz 1. decembrim, bet ne vēlāk kā 6 mēnešus pirms uzņemšanas sākuma. Zemākos konkursa punktus tās izziņo ne vēlāk kā līdz 1. jūnijam. Tie neattiecas uz personām, kas pārtrauktas studijas atsāk tajā pašā augstskolā tajā pašā studiju virzienu grupā.",
+        "source": "Zinātnes un studiju likums, 59. panta 5. daļa"
       },
       {
         "id": "subjects-three-years",
         "title": "Konkursa priekšmeti zināmi trīs gadus iepriekš",
         "text": "Konkursa mācību priekšmetu sarakstu pa studiju virzieniem augstskolas, saskaņojot ar ministriju, izziņo ne vēlāk kā 3 gadus pirms attiecīgā gada 1. septembra. 2027. gada saraksti jau ir publicēti LAMA BPO vietnē.",
-        "source": "Zinātnes un studiju likums, 59. panta 2. daļa"
+        "source": "Zinātnes un studiju likums, 59. panta 3. daļa"
       },
       {
         "id": "who-can-apply",
         "title": "Kas var piedalīties konkursā",
-        "text": "Pirmā cikla un integrētajās studijās konkursa kārtībā uzņem personas, kurām ir vismaz vidējā izglītība un nokārtoti vismaz trīs valsts brieduma eksāmeni, kuru vidējais vērtējums sasniedz noteikto līmeni. Šīs prasības cita starpā neattiecas uz personām, kas izglītību ieguvušas pēc ārvalstu vai starptautisku organizāciju programmām, un uz personām, kas atbrīvotas no brieduma eksāmeniem.",
+        "text": "Pirmā cikla un integrētajās studijās konkursa kārtībā uzņem personas, kurām ir vismaz vidējā izglītība un nokārtoti vismaz trīs valsts brieduma eksāmeni, kuru vidējais vērtējums sasniedz noteikto līmeni. Eksāmenu prasība neattiecas uz personām, kas izglītību ieguvušas pēc ārvalstu vai starptautisku organizāciju programmām, kas vidējo izglītību Lietuvā ieguvušas līdz 2023. gada 31. decembrim vai kas slimības dēļ atbrīvotas no viena vai vairākiem eksāmeniem.",
         "source": "Zinātnes un studiju likums, 59. panta 1. un 2. daļa"
       },
       {
@@ -100,8 +100,8 @@
       {
         "id": "results-published",
         "title": "Uzņemšanas rezultātus publisko",
-        "text": "Katru gadu līdz 30. augustam augstskolas savās vietnēs publicē uzņemšanas rezultātus valsts finansētās vietās pa studiju programmām, bet līdz 1. oktobrim — valsts nefinansētās vietās. Tādu pašu informāciju pa augstskolām un programmām publicē ministrija.",
-        "source": "Zinātnes un studiju likums, 59. panta 7. daļa"
+        "text": "Katru gadu līdz 1. oktobrim augstskolas savās vietnēs publicē, cik personu uzņemts katrā studiju programmā. Līdz tam pašam datumam ministrija publicē uzņemto skaitu pa augstskolām, studiju virzieniem, programmām un finansējuma veidiem.",
+        "source": "Zinātnes un studiju likums, 59. panta 8. daļa"
       },
       {
         "id": "contract-and-price",
@@ -158,7 +158,7 @@
         "id": "general-admission",
         "term": "Kopējā uzņemšana (bendrasis priėmimas)",
         "definition": "Centralizēta uzņemšana Lietuvas universitāšu un koledžu īsā cikla, pirmā cikla un integrētajās studijās. Tā notiek šim nolūkam paredzētā valsts informācijas sistēmā; to organizē LAMA BPO.",
-        "source": "Zinātnes un studiju likums, 59. panta 7. daļa; LAMA BPO 2026. gada kopējās uzņemšanas kārtība, 2. un 4. punkts"
+        "source": "Zinātnes un studiju likums, 59. panta 8. daļa; LAMA BPO 2026. gada kopējās uzņemšanas kārtība, 2. un 4. punkts"
       },
       {
         "id": "lama-bpo",
@@ -200,7 +200,7 @@
         "id": "competition-score",
         "term": "Konkursa punkti (konkursinis balas)",
         "definition": "Punkti, pēc kuriem reflektantus sarindo konkursā. Tos aprēķina no brieduma eksāmenu, mācību un citu īpašo spēju vērtējuma rezultātiem. Konkursa punktu veidošanas principus augstskolas izziņo katru gadu līdz 1. decembrim.",
-        "source": "Zinātnes un studiju likums, 77. panta 1. daļa, 59. panta 4. daļa"
+        "source": "Zinātnes un studiju likums, 77. panta 1. daļa, 59. panta 5. daļa"
       },
       {
         "id": "extra-points",
@@ -212,7 +212,7 @@
         "id": "minimum-score",
         "term": "Zemākie konkursa punkti (mažiausias stojamasis konkursinis balas)",
         "definition": "Zemākie konkursa punkti, ar kuriem var pretendēt uz studijām konkrētā augstskolā. Katra augstskola tos nosaka pati un izziņo ne vēlāk kā līdz 1. jūnijam; dažādās augstskolās tie var atšķirties.",
-        "source": "Zinātnes un studiju likums, 59. panta 4. daļa; LAMA BPO 2026. gada kopējās uzņemšanas kārtība, 54. punkts"
+        "source": "Zinātnes un studiju likums, 59. panta 5. daļa; LAMA BPO 2026. gada kopējās uzņemšanas kārtība, 54. punkts"
       },
       {
         "id": "competition-queue",
@@ -241,7 +241,7 @@
       {
         "id": "normative-price",
         "term": "Normatīvā studiju maksa (norminė studijų kaina)",
-        "definition": "Valdības noteiktā kārtībā aprēķināta studiju virziena vai programmu grupas studiju maksa. Katru gadu līdz 31. janvārim to apstiprina izglītības, zinātnes un sporta ministrs. Ja augstskolas noteiktā maksa ir lielāka, valsts sedz tikai normatīvo maksu.",
+        "definition": "Valdības noteiktā kārtībā aprēķināta studiju virziena, virzienu grupas vai programmas studiju maksa. Katru gadu līdz 31. janvārim to apstiprina izglītības, zinātnes un sporta ministrs. Ja augstskolas noteiktā maksa ir lielāka, valsts sedz tikai normatīvo maksu.",
         "source": "Zinātnes un studiju likums, 83. panta 4. daļa"
       },
       {
@@ -302,7 +302,7 @@
         "id": "study-field",
         "term": "Studiju virziens (studijų kryptis)",
         "definition": "Akadēmiska, profesionāla un pētniecības joma, ko vieno kopīga izpratne, studiju rezultāti un to sasniegšanas veidi. Virzienus apvieno virzienu grupās; pēc tām sadala valsts finansētās vietas un nosaka konkursa mācību priekšmetus.",
-        "source": "Zinātnes un studiju likums, 4. panta 24. daļa, 59. panta 2. daļa, 77. panta 3. daļa"
+        "source": "Zinātnes un studiju likums, 4. panta 24. daļa, 59. panta 3. daļa, 77. panta 3. daļa"
       }
     ]
   },
