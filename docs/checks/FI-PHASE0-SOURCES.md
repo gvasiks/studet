@@ -198,31 +198,41 @@ oph.fi. **Формат `Caller-Id` задан** ([вики, обновлена 0
 | Вуз | Подача до | Отбор по аттестату | До аттестата |
 |---|---|---|---|
 | [Savonia](https://www.savonia.fi/en/study-with-us/apply/bachelor-studies/certificate-grades/) | **31 июля** | средний балл от 60 % и подтверждение английского; или SAT | да, окончить до 31 июля |
-| [Centria](https://net.centria.fi/en/education/how-to-apply/application-periods/) | **31 мая** | аттестат или SAT, порог не читал | не читал |
-| [HAMK](https://www.hamk.fi/en/come-to-study/how-do-i-apply-or-register-for-the-studies/direct-application/) | **14 мая** | аттестат или SAT, порог у каждой программы свой | не читал |
-| [Lapland UAS](https://lapinamk.fi/en/studies/applying-for-degree-programmes/) | **12 мая** | условия в Studyinfo, не читал | не читал |
+| [Centria](https://net.centria.fi/en/education/how-to-apply/how-to-apply-for-bachelors/certificate-based-selection/) (7 программ) | **31 мая** | **Латвия, Литва — от 7/10, Эстония — от 4/5** (подробно ниже), потом онлайн-интервью; или SAT | да, аттестат до 13 июля |
+| [HAMK](https://www.hamk.fi/en/come-to-study/how-do-i-apply-or-register-for-the-studies/direct-application/) | **14 мая** | инженерные и природные: математика и физика выше середины шкалы, английский — тоже выше середины (аттестат страны ЕС); или SAT, OMPT. У бизнеса и дизайна условия свои, не читал | да, аттестат до 13 июля |
+| [Lapland UAS](https://lapinamk.fi/en/studies/applying-for-degree-programmes/) | **12 мая** | IB и инженеры Рованиеми: интервью, SAT или аттестат; английский — тестом. Из 28 мест IB по интервью 15, по SAT 5 | прямо не сказано |
 | [LAB](https://lab.fi/en/lab-separate-application) (11 программ) | **30 апреля** | от 75 %, медицинские — от 85 %; или SAT/ACT | да, окончить до 31 августа |
 | [VAMK](https://www.vamk.fi/en/applicant/apply/rolling-admission-for-bachelors-degrees-2) (3 программы) | **30 апреля** | аттестат и языковой тест; порог на странице не нашёл | да, со справкой школы |
 | [Novia](https://www.novia.fi/en/study/admission/application-bachelor/bachelor-selection-methods/) (2 программы) | **30 апреля** | нет, онлайн-экзамен | не выяснил |
 | [SEAMK](https://www.seamk.fi/en/admissions/application-periods/seamk-direct-application/) (3 программы) | 22 апреля | от 60 % в среднем, по английскому и математике, и интервью; или SAT | нет: нужен окончательный аттестат |
 | [Arcada](https://www.arcada.fi/en/study-arcada/application/bachelors-application/separate-application/admission-through-certificatediploma) (3 программы) | 19 апреля | **Латвия, Эстония** (пороги ниже); Литвы в списке нет — только ACT, OMPT или SAT | да, окончить летом 2027 |
 | [Turku UAS](https://www.turkuamk.fi/en/education/guide-for-applicants/separate-applications/) (11 программ) | 15 апреля | Балтии в списке стран нет — SAT или OMPT | не читал |
-| [Metropolia](https://www.metropolia.fi/en/study-at-metropolia/applying) | 31 марта (предварительно) | по программам, в Studyinfo, не читал | не читал |
+| [Metropolia](https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/technology/information-technology) | 31 марта | по IT: GMAT/GRE, SAT/ACT и другие пути; отбора по балтийскому аттестату нет | не читал |
 | [TAMK](https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply) | 28 февраля | по таблице вуза | нет: документы сразу окончательные |
 | [Karelia](https://www.karelia.fi/rolling-admission/) | 28 февраля | Балтии в списке систем нет — по английскому тесту или SAT, подробно не читал | не читал |
 | [Университет Оулу](https://www.oulu.fi/en/bachelors-admissions-deadlines) (International Business Management) | 25 февраля | нет, SAT или ACT | да |
 | [Xamk](https://www.xamk.fi/en/education-and-degrees/applying/rolling-admission-autumn/) | 15 февраля | Литва — от 7,0/10, Эстония — от 4,0/5; Латвия в таблице не названа, но список неполный по словам вуза | да, аттестат до 13 июля |
 
-Уже закрыты: KAMK (10.12.2026), JAMK (19.11.2026) [поиск]. У SAMK на осень 2027 — только общий приём. **Не проверены:** Laurea (есть
-страница отдельного приёма, срока не нашёл), Haaga-Helia (просит роботов не чаще раза в 2 минуты), Diak, Humak, университеты кроме Оулу.
+Уже закрыты: KAMK (10.12.2026), JAMK (19.11.2026) [поиск]. У SAMK на осень 2027 — только общий приём. У Laurea отдельный приём — в основном
+для тех, кто уже учился в вузе; срока и условий для выпускника школы не нашёл. **Не проверены:** Haaga-Helia (просит роботов не чаще раза в 2 минуты), Diak, Humak, университеты кроме Оулу.
 Oamk не читали: её `robots.txt` закрыт для ClaudeBot.
+
+**Centria — пороги по странам.** Латвия: средний балл, английский и (для инженеров) математика — от 7/10. Литва: то же, и аттестат должен
+быть получен через государственные экзамены (valstybinis brandos egzaminas), школьные не принимают. Эстония: от 4/5. Если оценка по
+английскому ниже — языковой тест. По углублённой математике хватает любой сдачи. Подать можно только на одну программу.
+
+**Для сборщика: всё это есть в Opintopolku.** Проверено 2026-12-13 четырьмя запросами (на будущее пауза — 30 секунд, так просит
+`robots.txt`): у пункта приёма есть название приёма («Rolling Application», «HAMK Direct application»), свои даты `hakuajat` и вид приёма
+`hakutapa` (у Lapland — `hakutapa_04`), а с параметром `valintaperustekuvaus=true` — полный текст условий отбора на английском. Значит,
+отдельный приём попадёт в каталог сам, и вручную таблицу вести не надо: она нужна для сверки. У программы бывает несколько приёмов —
+хранить срок на каждый приём, как и в Швеции (`SE-PHASE0-SOURCES.md`, 3б).
 
 **Arcada — пороги по странам.** Латвия (Atestāts par vispārējo vidējo izglītību): не ниже 7 по математике и по английскому. Эстония
 (Gümnaasiumi lõputunnistus): не ниже 3 по математике и по английскому B2. Отдельный тест по английскому не нужен. У выпускников 2027 года
 смотрят последнюю оценку в табеле. Вуз пишет, что место предложат всем, кто прошёл порог; при этом приём закроется раньше, если места
 кончатся, — на сайте давать только порог и ссылку, без «пройдёте» (правило о шансах).
 
-**LAB — единственный найденный вуз, который называет аттестаты всех трёх стран Балтии:**
+**LAB — как и Centria, называет аттестаты всех трёх стран Балтии:**
 - можно подать до окончания школы, если аттестат будет **до 31 августа 2027**: оценивают табели за каждый год или полугодие, зачисление
   условное; скан аттестата — до 31 августа, перевод — до 7 сентября. Итоговые оценки тоже должны пройти порог;
 - порог — средняя оценка в процентах от высшей возможной. Как именно LAB переводит 10-балльную шкалу, страница не показывает —
