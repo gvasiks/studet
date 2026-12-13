@@ -202,7 +202,23 @@ of Leadership and Theology, Norges musikkhøgskole (NMH), по 1 — UiO, NMBU, 
 
 **Вывод о списке:** фильтр Study in Norway неполон — брать его отправной точкой, а вузы проверять по одному. Проверены ещё:
 [UiT](https://en.uit.no/admission), [USN](https://www.usn.no/english/academics/how-to-apply/admission-contact-form/) и [HVL](https://www.hvl.no/en/studies-at-hvl/admission/) прямо
-пишут, что английских бакалавриатов у них нет. Не проверены: NTNU, OsloMet, UiB, Østfold, Molde, NLA, VID. Частные — ниже.
+пишут, что английских бакалавриатов у них нет. Остальные семь — в следующем разделе. Частные — ниже.
+
+### Остальные вузы по одному (прочитано 2026-12-13)
+
+| Вуз | Английский бакалавриат | Что на странице |
+|---|---|---|
+| **KHiO** (Академия искусств, Осло) | **да, один: классический балет** | [языки](https://khio.no/en/study-information/apply-for-admission/language-requirements): «one English taught bachelor»; остальные требуют норвежский. Срок — [15 декабря 2026 – **15 февраля 2027**, 23:59](https://khio.no/en/study-information/apply-for-admission), свой Søknadsweb; в [карточке](https://khio.no/en/study-programmes/bakb) язык «Norwegian/English» |
+| **Østfold** (актёрское дело, сценография) | **закрыты** | Учат на английском, на странице приёма даже стоит срок 1 марта, но вверху обеих программ — «This programme no longer admits students» ([актёры](https://www.hiof.no/english/studies/programmes/skuespill-bachelor-in-acting/), [сценография](https://www.hiof.no/english/studies/programmes/scenografi-bachelor-in-scenography/)). **Не показывать** |
+| NTNU | нет | «NTNU offers no bachelor's degrees taught in English» ([ответы](https://www.ntnu.edu/studies/faq-undergraduate)); «Bachelor in English» требует норвежский |
+| NLA | нет | на английском только две магистратуры ([список](https://www.nla.no/en/degree-seeking-students)) |
+| UiB | нет | [раздел учёбы](https://www.uib.no/en/studies) предлагает на английском магистратуры; прямая фраза о бакалавриате — только из поиска (страница ответила 404) |
+| OsloMet | не найдено | в [разделе приёма](https://www.oslomet.no/en/study/admission/) — только обмен и магистратура; прямой фразы нет |
+| Molde | не найдено | [приём](https://www.himolde.no/english/studies/admission-degree-students/) на полную степень описан только для магистратур; бакалаврский уровень — обмен |
+| VID | не читал | `robots.txt` запрещает ClaudeBot |
+
+**Итог:** новых программ к списку Study in Norway — две: NHH и балет KHiO. **Урок Østfold для сборщика:** срок на странице приёма
+не значит, что набор идёт, — сначала искать пометку «no longer admits» / «will not open» (такая же у Kristiania).
 
 ### INN, NMBU, UiA: уточнения (прочитано 2026-12-13)
 
@@ -213,8 +229,8 @@ of Leadership and Theology, Norges musikkhøgskole (NMH), по 1 — UiO, NMBU, 
   ([страница программы](https://www.nmbu.no/en/studies/bachelor/international-environment-and-development-studies)). Прежний вывод больше не вывод, а текст вуза.
 - **UiA, English (Bachelor)** — [страница](https://www.uia.no/english/studies/programmes/english-bachelor/index.html): ЕС/ЕЭЗ — 1 февраля – 1 марта; граждане стран Севера и живущие в Норвегии — до 15 апреля.
 
-**Порядок сроков для балтийского абитуриента:** NMBU и UiO 1 декабря (прошли) → NHH **15 февраля** → UiA и BI **1 марта** → INN, Nord,
-Kristiania **15 апреля**. Норвегию мы открываем 1 апреля — к этому дню пройдут сроки NHH, UiA и BI.
+**Порядок сроков для балтийского абитуриента:** NMBU и UiO 1 декабря (прошли) → NHH и балет KHiO **15 февраля** → UiA и BI **1 марта** → INN, Nord,
+Kristiania **15 апреля**. Норвегию мы открываем 1 апреля — к этому дню пройдут сроки NHH, KHiO, UiA и BI.
 
 ### Частные вузы: плата есть и для граждан ЕС (прочитано 2026-12-12)
 
