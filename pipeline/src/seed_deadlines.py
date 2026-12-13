@@ -273,6 +273,94 @@ RBK_ROUNDS = [
     },
 ]
 
+# Зимний приём 2027 (добавлено 2026-12-13): сроки со страниц самих вузов, копии — в
+# docs/source-documents/<вуз>/. Список программ — только тот, что назвал вуз: NIID
+# у RTU и RISEBA называет больше программ, чем их собственные страницы.
+# Разбор и то, что осталось без записи, — docs/checks/WINTER-ADMISSION-2027-REVIEW.md.
+RTU_SOURCE_URL = "https://www.rtu.lv/lv/studijas/uznemsana/ziemas-uznemsana"
+_RTU_WINTER_NOTE = (
+    "RTU 2027. gada ziemas uzņemšana norisināsies no 5. janvāra plkst. 9.00 līdz 25. janvāra plkst. 16.00; "
+    "rezultātus izziņos līdz 2027. gada 29. janvārim."
+)
+RTU_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027",
+        "degree_level": "master",
+        "programme_slugs": ["aga-01t00", "dmb-33000", "tmk-33000", "wmm-32000"],
+        "opens_on": date(2027, 1, 5),
+        "closes_on": date(2027, 1, 25),
+        "note": _RTU_WINTER_NOTE,
+    },
+    {
+        "label": "Ziemas uzņemšana 2027 (nepilna laika neklātiene, pēc īsā cikla programmas pabeigšanas)",
+        "degree_level": "bachelor",
+        "programme_slugs": ["icn-31000", "icu-22000-riga"],
+        "opens_on": date(2027, 1, 5),
+        "closes_on": date(2027, 1, 25),
+        "note": _RTU_WINTER_NOTE,
+    },
+]
+
+# RAI: дата открытия на сайте не названа — в базе пусто.
+RAI_SOURCE_URL = "https://rai.lv/news/uznemsana/"
+RAI_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027",
+        "opens_on": None,
+        "closes_on": date(2027, 1, 23),
+        "note": "RAI: dokumentu iesniegšana ziemas uzņemšanai līdz 2027. gada 23. janvārim, pilna un nepilna laika studijām.",
+    },
+]
+
+# RISEBA: для тех, кому нужна виза или ВНЖ, срок прошёл 22.11.2026 — это в названии,
+# потому что note на сайте не показывается. Докторантура сюда не входит: туда
+# принимают весь учебный год.
+RISEBA_SOURCE_URL = "https://riseba.lv/nac-studet/ziemas-uznemsana-2026-2027/"
+RISEBA_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027 (ja nav vajadzīga vīza vai uzturēšanās atļauja)",
+        "programme_slugs": [
+            "business-psychology-distance-lv",
+            "business-psychology-distance-en",
+            "business-management-3-distance-lv",
+            "business-management-3-distance-en",
+            "niid-4288",
+            "niid-707",
+            "niid-1873",
+            "niid-24263",
+        ],
+        "opens_on": None,
+        "closes_on": date(2027, 1, 17),
+        "note": (
+            "RISEBA ziemas uzņemšana 2026./2027.: pieteikumu iesniegšana līdz 2027. gada 17. janvārim plkst. 23.59; "
+            "reflektantiem, kuriem nepieciešama vīza vai uzturēšanās atļauja, – līdz 2026. gada 22. novembrim."
+        ),
+    },
+]
+
+HOTEL_SCHOOL_SOURCE_URL = "https://hotelschool.lv/wp-content/uploads/2025/11/Uznemsanas_noteikumi_VPO_2026_2027.pdf"
+HOTEL_SCHOOL_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027",
+        "opens_on": date(2026, 10, 5),
+        "closes_on": date(2027, 1, 26),
+        "note": (
+            "HOTEL SCHOOL uzņemšanas noteikumi 2026./2027. studiju gadam, 7.2. un 18.2. punkts: ziemas uzņemšanas "
+            "periods no 2026. gada 5. oktobra līdz 2027. gada 26. janvārim."
+        ),
+    },
+]
+
+GFK_SOURCE_URL = "https://www.koledza.lv/index.php/lv/uznemsana"
+GFK_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027",
+        "opens_on": date(2026, 12, 7),
+        "closes_on": date(2027, 1, 30),
+        "note": "GFK: uzņemšana no 7. decembra līdz 30. janvārim, nodarbību sākums 6. februārī (2026./2027. studiju gads).",
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
@@ -283,6 +371,11 @@ SOURCES = {
     "jvlma": (JVLMA_ROUNDS, JVLMA_SOURCE_URL),
     "vpk": (VPK_ROUNDS, VPK_SOURCE_URL),
     "rbk": (RBK_ROUNDS, RBK_SOURCE_URL),
+    "rtu": (RTU_ROUNDS, RTU_SOURCE_URL),
+    "rai": (RAI_ROUNDS, RAI_SOURCE_URL),
+    "riseba": (RISEBA_ROUNDS, RISEBA_SOURCE_URL),
+    "hotel-school": (HOTEL_SCHOOL_ROUNDS, HOTEL_SCHOOL_SOURCE_URL),
+    "gfk": (GFK_ROUNDS, GFK_SOURCE_URL),
 }
 
 
@@ -397,6 +490,10 @@ def selftest() -> None:
     assert all(r["opens_on"] < r["closes_on"] for r in VPK_ROUNDS)
     # RBK: зимний набор только на Būvniecība
     assert [r["programme_slugs"] for r in RBK_ROUNDS] == [["527"]]
+    # зимний приём: закрывается в январе 2027; у RTU метки разные (upsert по label)
+    for winter in (RTU_ROUNDS, RAI_ROUNDS, RISEBA_ROUNDS, HOTEL_SCHOOL_ROUNDS, GFK_ROUNDS):
+        assert all((r["closes_on"].year, r["closes_on"].month) == (2027, 1) for r in winter)
+        assert len({r["label"] for r in winter}) == len(winter)
     # LU: по записи на уровень, метки разные (upsert по university_id,label)
     assert {r["degree_level"] for r in LU_ROUNDS} == {"bachelor", "college"}
     # ранний приём — только бакалавриат, и пометка об этом в названии
