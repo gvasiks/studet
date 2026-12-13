@@ -687,6 +687,14 @@
     "caveat": "These are facts about the previous admission, not an estimate of anyone's chances. The portal does not publish admission scores.",
     "source": "Data from statistika.vupp.lv (updated {updated}), loaded automatically on {date}."
   },
+  "ltCalendar": {
+    "scope": "General admission {year} through LAMA BPO — the dates are the same for all institutions.",
+    "rounds": { "main": "Main admission", "additional1": "Additional admission, stage 1", "additional2": "Additional admission, stage 2" },
+    "after": "Offers: {offers}, by 10:00. Study contract: by {contracts}",
+    "exams": "Entrance exams (only for programmes that have them): spring session {springFrom} – {springTo}, registration {registrationFrom} – {registrationTo}; summer session {mainFrom} – {mainTo}.",
+    "nonEu": "Citizens of countries outside the EU and EFTA usually pay for their studies and apply directly to the institution, which sets its own deadlines. Exceptions, such as a permanent residence permit, are listed on the LAMA BPO website.",
+    "source": "Extracted automatically from {source} on {date} — check the LAMA BPO website before applying."
+  },
   "ltOutcomes": {
     "scope": "Graduates of {level} across Lithuania, classes of {from}–{to}, 12 months after graduation. Study field:",
     "levels": {

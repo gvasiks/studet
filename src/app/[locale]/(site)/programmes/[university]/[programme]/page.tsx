@@ -39,6 +39,7 @@ import { BackButton } from "@/components/BackButton";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import { LtAdmissionStats } from "@/components/LtAdmissionStats";
 import { VuppAdmissionStats } from "@/components/VuppAdmissionStats";
+import { LtAdmissionCalendar } from "@/components/LtAdmissionCalendar";
 import { LtFieldOutcome } from "@/components/LtFieldOutcome";
 import { EeAdmissionConditions } from "@/components/EeAdmissionConditions";
 import { EeNextRule } from "@/components/EeNextRule";
@@ -457,6 +458,8 @@ export default async function ProgrammePage({ params }: { params: Params }) {
               )}
             </p>
           </>
+        ) : generalAdmission ? (
+          <LtAdmissionCalendar dict={dict} language={language} now={now} />
         ) : applicationRounds.length > 0 ? (
           <ul className="mt-2 space-y-1 text-zinc-900">
             {applicationRounds.map((round) => (

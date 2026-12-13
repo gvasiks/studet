@@ -692,6 +692,14 @@
     "caveat": "Need on andmed eelmise vastuvõtu kohta, mitte hinnang kellegi võimalustele. Konkursipunkte portaal ei avalda.",
     "source": "Andmed: statistika.vupp.lv (uuendatud {updated}), laaditud automaatselt {date}."
   },
+  "ltCalendar": {
+    "scope": "{year}. aasta ühine vastuvõtt LAMA BPO kaudu — kuupäevad on kõigil kõrgkoolidel samad.",
+    "rounds": { "main": "Põhivastuvõtt", "additional1": "Lisavastuvõtu 1. etapp", "additional2": "Lisavastuvõtu 2. etapp" },
+    "after": "Õppima kutsumine: {offers}, hiljemalt kell 10:00; õppelepingu sõlmimine kuni {contracts}",
+    "exams": "Sisseastumiseksamid (ainult õppekavadel, kus need on ette nähtud): kevadine sessioon {springFrom} – {springTo}, sellele registreerimine {registrationFrom} – {registrationTo}; suvine sessioon {mainFrom} – {mainTo}.",
+    "nonEu": "EL-i ja EFTA väliste riikide kodanikud õpivad tavaliselt omal kulul ja kandideerivad otse kõrgkooli, mis määrab ka tähtajad. Erandid (näiteks alaline elamisluba) on loetletud LAMA BPO veebilehel.",
+    "source": "Saadud automaatselt allikast {source} {date} — enne kandideerimist tuleb kontrollida LAMA BPO veebilehelt."
+  },
   "ltOutcomes": {
     "scope": "Kogu Leedu {level} lõpetajad, {from}.–{to}. aasta lennud, 12 kuud pärast lõpetamist. Õppesuund:",
     "levels": {

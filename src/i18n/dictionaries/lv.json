@@ -687,6 +687,14 @@
     "caveat": "Tie ir fakti par iepriekšējo uzņemšanu, nevis izredžu vērtējums. Konkursa punktus portāls nepublicē.",
     "source": "Dati no statistika.vupp.lv (atjaunoti {updated}; ielādēti automātiski {date})."
   },
+  "ltCalendar": {
+    "scope": "Vispārējā uzņemšana {year}. gadā LAMA BPO sistēmā — termiņi visām augstskolām ir vienādi.",
+    "rounds": { "main": "Pamatuzņemšana", "additional1": "Papilduzņemšana, 1. kārta", "additional2": "Papilduzņemšana, 2. kārta" },
+    "after": "Uzaicinājumi studēt — {offers}, līdz plkst. 10:00; līguma slēgšana — līdz {contracts}",
+    "exams": "Iestājeksāmeni (tikai programmām, kurās tie paredzēti): pavasara sesija {springFrom}–{springTo}, reģistrācija tai {registrationFrom}–{registrationTo}; vasaras sesija {mainFrom}–{mainTo}",
+    "nonEu": "Ārpus ES un EBTA valstu pilsoņi parasti studē par saviem līdzekļiem un piesakās tieši augstskolā — termiņus nosaka tā. Izņēmumi (piemēram, pastāvīgās uzturēšanās atļauja) uzskaitīti LAMA BPO lapā.",
+    "source": "Iegūts automātiski no {source} {date} — pirms pieteikšanās jāpārbauda LAMA BPO lapā."
+  },
   "ltOutcomes": {
     "scope": "Visas Lietuvas {level} absolventi, {from}.–{to}. gada izlaidumi, 12 mēnešus pēc absolvēšanas. Studiju virziens:",
     "levels": {
