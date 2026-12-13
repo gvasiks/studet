@@ -12,6 +12,7 @@ import { buildAlternates, SITE_URL } from "@/lib/site";
 import { ReportErrorLink } from "@/components/ReportErrorLink";
 import { VuppAdmissionStats } from "@/components/VuppAdmissionStats";
 import { getVuppYear } from "@/lib/vupp-stat-queries";
+import { programmeTitle } from "@/lib/programme-title";
 import { CalculatorForm } from "./CalculatorForm";
 import { LtCalculatorForm } from "./LtCalculatorForm";
 
@@ -28,10 +29,9 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const record = await getProgramme(countryOf(locale), university, programmeSlug);
   if (!record) notFound();
 
-  const name = localizedName(record, languageOf(locale));
   const path = `/programmes/${university}/${programmeSlug}/calculator`;
   return {
-    title: { absolute: `${dict.calculator.title} — ${name}` },
+    title: { absolute: `${dict.calculator.title}: ${programmeTitle(record, dict, languageOf(locale))}` },
     alternates: buildAlternates(path, locale),
   };
 }

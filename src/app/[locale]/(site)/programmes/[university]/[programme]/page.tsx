@@ -49,6 +49,7 @@ import { ReportErrorLink } from "@/components/ReportErrorLink";
 import { buildAlternates, SITE_URL } from "@/lib/site";
 import { formatDate } from "@/lib/dates";
 import { durationLabel } from "@/lib/duration";
+import { programmeTitle } from "@/lib/programme-title";
 
 type Params = PageProps<"/[locale]/programmes/[university]/[programme]">["params"];
 
@@ -80,7 +81,9 @@ function buildDescription(
   const mode = record.study_mode ? enumLabel(dict.catalog.studyMode, record.study_mode) : null;
   const city = record.city ? enumLabel(dict.catalog.city, record.city) : null;
 
-  const parts = [`${degree} — ${universityName}${city ? `, ${city}` : ""}.`];
+  // Название — первым: без него описание было одинаковым у всех программ вуза
+  // с той же ценой, а в выдаче оно стоит отдельно от заголовка.
+  const parts = [`${localizedName(record, languageOf(locale))}: ${degree.toLowerCase()} — ${universityName}${city ? `, ${city}` : ""}.`];
   parts.push(`${dict.programme.language}: ${language}.${mode ? ` ${dict.programme.studyMode}: ${mode}.` : ""}`);
   if (record.tuition_fee_amount !== null) {
     parts.push(`${dict.programme.tuitionFee}: ${record.tuition_fee_amount} ${record.tuition_fee_currency}.`);
@@ -93,14 +96,12 @@ function buildDescription(
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { locale, record } = await loadProgramme(params);
   const dict = await getDictionary(locale);
-  const name = localizedName(record, languageOf(locale));
-  const universityName = localizedName(record.university, languageOf(locale));
   const path = `/programmes/${record.university.slug}/${record.slug}`;
 
   return {
     // title.absolute обходит шаблон "%s — {название сайта}" из
     // [locale]/layout.tsx — тут уже есть своё "программа — вуз".
-    title: { absolute: `${name} — ${universityName}` },
+    title: { absolute: programmeTitle(record, dict, languageOf(locale)) },
     description: buildDescription(record, dict, locale),
     alternates: buildAlternates(path, locale),
   };
