@@ -318,7 +318,7 @@ RAI_ROUNDS = [
 RISEBA_SOURCE_URL = "https://riseba.lv/nac-studet/ziemas-uznemsana-2026-2027/"
 RISEBA_ROUNDS = [
     {
-        "label": "Ziemas uzņemšana 2027 (ja nav vajadzīga vīza vai uzturēšanās atļauja)",
+        "label": "Ziemas uzņemšana 2027 (ja nav vajadzīga vīza vai uzturēšanās atļauja / if no visa or residence permit is needed)",
         "programme_slugs": [
             "business-psychology-distance-lv",
             "business-psychology-distance-en",

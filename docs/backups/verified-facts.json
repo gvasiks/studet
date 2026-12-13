@@ -100,6 +100,30 @@
   "application_channels": [],
   "application_rounds": [
     {
+      "closes_on": "2027-01-30",
+      "degree_level": null,
+      "label": "Ziemas uzņemšana 2027",
+      "language_of_instruction": null,
+      "note": "GFK: uzņemšana no 7. decembra līdz 30. janvārim, nodarbību sākums 6. februārī (2026./2027. studiju gads).",
+      "opens_on": "2026-12-07",
+      "programme_slugs": null,
+      "source_url": "https://www.koledza.lv/index.php/lv/uznemsana",
+      "university_slug": "gfk",
+      "verified_at": "2026-12-13T08:52:19.513966+00:00"
+    },
+    {
+      "closes_on": "2027-01-26",
+      "degree_level": null,
+      "label": "Ziemas uzņemšana 2027",
+      "language_of_instruction": null,
+      "note": "HOTEL SCHOOL uzņemšanas noteikumi 2026./2027. studiju gadam, 7.2. un 18.2. punkts: ziemas uzņemšanas periods no 2026. gada 5. oktobra līdz 2027. gada 26. janvārim.",
+      "opens_on": "2026-10-05",
+      "programme_slugs": null,
+      "source_url": "https://hotelschool.lv/wp-content/uploads/2025/11/Uznemsanas_noteikumi_VPO_2026_2027.pdf",
+      "university_slug": "hotel-school",
+      "verified_at": "2026-12-13T08:52:19.513966+00:00"
+    },
+    {
       "closes_on": null,
       "degree_level": null,
       "label": "Vasaras uzņemšana 2027",
@@ -228,6 +252,18 @@
       "verified_at": "2026-11-28T21:36:36.35714+00:00"
     },
     {
+      "closes_on": "2027-01-23",
+      "degree_level": null,
+      "label": "Ziemas uzņemšana 2027",
+      "language_of_instruction": null,
+      "note": "RAI: dokumentu iesniegšana ziemas uzņemšanai līdz 2027. gada 23. janvārim, pilna un nepilna laika studijām.",
+      "opens_on": null,
+      "programme_slugs": null,
+      "source_url": "https://rai.lv/news/uznemsana/",
+      "university_slug": "rai",
+      "verified_at": "2026-12-13T08:52:19.513966+00:00"
+    },
+    {
       "closes_on": "2027-01-15",
       "degree_level": "college",
       "label": "Ziemas uzņemšana 2027 (vakara studijas)",
@@ -240,6 +276,59 @@
       "source_url": "https://www.rck.lv/augstaka-izglitiba/uznemsana/",
       "university_slug": "rbk",
       "verified_at": "2026-12-12T17:37:45.462376+00:00"
+    },
+    {
+      "closes_on": "2027-01-17",
+      "degree_level": null,
+      "label": "Ziemas uzņemšana 2027 (ja nav vajadzīga vīza vai uzturēšanās atļauja / if no visa or residence permit is needed)",
+      "language_of_instruction": null,
+      "note": "RISEBA ziemas uzņemšana 2026./2027.: pieteikumu iesniegšana līdz 2027. gada 17. janvārim plkst. 23.59; reflektantiem, kuriem nepieciešama vīza vai uzturēšanās atļauja, – līdz 2026. gada 22. novembrim.",
+      "opens_on": null,
+      "programme_slugs": [
+        "business-psychology-distance-lv",
+        "business-psychology-distance-en",
+        "business-management-3-distance-lv",
+        "business-management-3-distance-en",
+        "niid-4288",
+        "niid-707",
+        "niid-1873",
+        "niid-24263"
+      ],
+      "source_url": "https://riseba.lv/nac-studet/ziemas-uznemsana-2026-2027/",
+      "university_slug": "riseba",
+      "verified_at": "2026-12-13T08:52:19.513966+00:00"
+    },
+    {
+      "closes_on": "2027-01-25",
+      "degree_level": "master",
+      "label": "Ziemas uzņemšana 2027",
+      "language_of_instruction": null,
+      "note": "RTU 2027. gada ziemas uzņemšana norisināsies no 5. janvāra plkst. 9.00 līdz 25. janvāra plkst. 16.00; rezultātus izziņos līdz 2027. gada 29. janvārim.",
+      "opens_on": "2027-01-05",
+      "programme_slugs": [
+        "aga-01t00",
+        "dmb-33000",
+        "tmk-33000",
+        "wmm-32000"
+      ],
+      "source_url": "https://www.rtu.lv/lv/studijas/uznemsana/ziemas-uznemsana",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-13T08:52:19.513966+00:00"
+    },
+    {
+      "closes_on": "2027-01-25",
+      "degree_level": "bachelor",
+      "label": "Ziemas uzņemšana 2027 (nepilna laika neklātiene, pēc īsā cikla programmas pabeigšanas)",
+      "language_of_instruction": null,
+      "note": "RTU 2027. gada ziemas uzņemšana norisināsies no 5. janvāra plkst. 9.00 līdz 25. janvāra plkst. 16.00; rezultātus izziņos līdz 2027. gada 29. janvārim.",
+      "opens_on": "2027-01-05",
+      "programme_slugs": [
+        "icn-31000",
+        "icu-22000-riga"
+      ],
+      "source_url": "https://www.rtu.lv/lv/studijas/uznemsana/ziemas-uznemsana",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-13T08:52:19.513966+00:00"
     },
     {
       "closes_on": "2027-07-31",
