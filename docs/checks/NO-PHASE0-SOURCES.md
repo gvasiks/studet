@@ -142,7 +142,7 @@ of Leadership and Theology, Norges musikkhøgskole (NMH), по 1 — UiO, NMBU, 
 | Вуз, программа | Срок для ЕС/ЕЭЗ | Год на странице | Куда подавать |
 |---|---|---|---|
 | [UiA, Global Development Studies](https://www.uia.no/english/studies/programmes/global-development-studies-bachelor/index.html) | 1 февраля – **1 марта** | приём «Autumn 2027», у срока года нет | для ЕС не сказано |
-| [INN, Animation / Game Art](https://www.inn.no/english/study-opportunities/our-studies/animation-and-digital-art/index.html) | **не решено**: на странице две даты, 1 декабря 2026 и 15 апреля 2027, без указания, кому какая (уточнено 2026-12-12, ниже) | указан | Samordna opptak — для стран Севера и тех, у кого есть норвежский; для остальных не сказано |
+| [INN, Animation / Game Art](https://www.inn.no/english/study-opportunities/our-studies/animation-and-digital-art/index.html) | **1 февраля – 15 апреля** (гражданство и образование ЕС/ЕЭЗ); вне ЕС — 1 декабря (решено 2026-12-13, ниже) | «год зачисления» | портал INN, вариант «English-taught programmes – Nordic/EU/EEA applicants» |
 | [Nord, Biology](https://www.studyinnorway.no/study-opportunities/biology-bachelor-science) (только Study in Norway) | **15 апреля** | нет | не сказано |
 | NMBU, International Environment and Development Studies | **расхождение**: [английская страница](https://www.nmbu.no/en/studies/bachelor/international-environment-and-development-studies) — 1 декабря, [норвежская](https://www.nmbu.no/studier/bachelor/internasjonale-miljo-og-utviklingsstudier) — 15 апреля | нет | **разобрано ниже**: без норвежского — 1 декабря, Søknadsweb |
 | [UiS, Dance](https://www.studyinnorway.no/study-opportunities/dance) (только Study in Norway) | 15 декабря, видео до 15 января | нет, текст может быть про приём 2026 | не сказано |
@@ -155,7 +155,7 @@ of Leadership and Theology, Norges musikkhøgskole (NMH), по 1 — UiO, NMBU, 
   и с граждан ЕС — таблица ниже.
 - **Закрыто**: `nord.no` запрещает ClaudeBot и anthropic-ai — не читать; страница UiS ответила 403 — не обходить.
 - **Для нас**: единого срока и единого пути нет — оба поля хранить на программу, с годом. Без года на странице
-  вуза срок не показывать как срок 2027 года. INN до выяснения — без срока.
+  вуза срок не показывать как срок 2027 года.
 
 ### NMBU и INN: срок зависит от норвежского, а не от гражданства (прочитано 2026-12-12)
 
@@ -174,11 +174,47 @@ of Leadership and Theology, Norges musikkhøgskole (NMH), по 1 — UiO, NMBU, 
   Латвия — государственный экзамен (с 2013) не ниже 70 % на уровне B2 или C1; Литва — английский B2 с оценкой от 4 или
   B1 со средней от 8,26; Эстония — 5,0 на выпускном школьном экзамене (с 2014) или госэкзамен от 58 %. Либо IELTS 6.0, TOEFL iBT 80.
   То есть языковое правило тоже хранить по вузу, а не одно на страну.
-- **INN — прежняя запись «15 апреля 2027 для ЕС» снята.** На [странице](https://www.inn.no/english/study-opportunities/our-studies/animation-and-digital-art/index.html)
+- **INN — решено 2026-12-13, см. раздел ниже; прежний разбор оставлен для истории.** На [странице](https://www.inn.no/english/study-opportunities/our-studies/animation-and-digital-art/index.html)
   две даты без пояснения: 1 декабря 2026 и 15 апреля 2027. Через Samordna opptak идут школы стран Севера и те, у кого есть
   норвежский; по образцу NMBU остальным, вероятно, 1 декабря, но страница этого не говорит. Спросить: opptak@inn.no.
 - **UiA — подтверждено второй страницей** ([How to apply](https://www.uia.no/english/studies/how-to-apply/index.html)): ЕС/ЕЭЗ на
   английские программы — **1 февраля – 1 марта**; года нет, приём на странице программы — осень 2027. Портал для ЕС не назван.
+
+### NHH — английский бакалавриат, которого нет в списке Study in Norway (прочитано 2026-12-13)
+
+**Business, Economics and Data Science**, NHH (Берген), государственный вуз, начало в августе 2027.
+[Порядок](https://nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/),
+[требования по странам](https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/),
+[плата](https://www.nhh.no/en/study-programmes/application-and-admission/financial-matters/).
+
+- **Граждане ЕС без норвежского: 1 января – 15 февраля 2027**, через Søknadsweb; документы — до той же даты. Год указан на странице.
+  Вне ЕС — 1–15 ноября 2026, уже закрыт. С норвежским, шведским или датским — Samordna opptak, 1 февраля – 15 апреля 2027.
+- **Выпускник этого года может подать** до аттестата: оценки за прошлые годы и прогноз — до 15 февраля, аттестат — до 6 июля 2027.
+- Граждане ЕС за учёбу не платят; вне ЕС — 140 000 NOK за первый год.
+
+| | Аттестат | Математика | Английский (или тест: IELTS, TOEFL и другие) |
+|---|---|---|---|
+| Латвия | общее или профессиональное среднее | математика в аттестате общего среднего **или** экзамен OMPT-F | государственный экзамен с 2013 года, от 70 % (B2 или C1) |
+| Литва | brandos atestatas | **только** экзамен OMPT-F | B2 с оценкой от 4 или B1 со средней школьной от 8,26 |
+| Эстония | аттестат гимназии или профшколы + три госэкзамена (с 2014 года можно два и языковой тест) | от 11 курсов **или** OMPT-F | B1 или B2 в аттестате от 5,0 или госэкзамен от 58 % |
+
+Результат OMPT-F и теста по английскому нужен до 15 февраля, поэтому литовскому абитуриенту записываться надо уже в январе.
+
+**Вывод о списке:** фильтр Study in Norway неполон — брать его отправной точкой, а вузы проверять по одному. Проверены ещё:
+[UiT](https://en.uit.no/admission), [USN](https://www.usn.no/english/academics/how-to-apply/admission-contact-form/) и [HVL](https://www.hvl.no/en/studies-at-hvl/admission/) прямо
+пишут, что английских бакалавриатов у них нет. Не проверены: NTNU, OsloMet, UiB, Østfold, Molde, NLA, VID. Частные — ниже.
+
+### INN, NMBU, UiA: уточнения (прочитано 2026-12-13)
+
+- **INN** — [порядок подачи](https://www.inn.no/english/study-options/incoming-full-degree-students/application-guidelines/): портал открыт для ЕС с 1 февраля, срок подачи и документов — **15 апреля**, ответ — до
+  конца мая. «Citizenship **and** education from EU/EEA»: гражданину ЕС с аттестатом третьей страны — 1 декабря. [Study in Norway](https://www.studyinnorway.no/study-opportunities/bachelor-animation-and-digital-art) пишет то же;
+  норвежский не нужен, есть вступительная работа.
+- **NMBU** — подтверждено прямо: «International applicants (including EU/EEA): 1 December»
+  ([страница программы](https://www.nmbu.no/en/studies/bachelor/international-environment-and-development-studies)). Прежний вывод больше не вывод, а текст вуза.
+- **UiA, English (Bachelor)** — [страница](https://www.uia.no/english/studies/programmes/english-bachelor/index.html): ЕС/ЕЭЗ — 1 февраля – 1 марта; граждане стран Севера и живущие в Норвегии — до 15 апреля.
+
+**Порядок сроков для балтийского абитуриента:** NMBU и UiO 1 декабря (прошли) → NHH **15 февраля** → UiA и BI **1 марта** → INN, Nord,
+Kristiania **15 апреля**. Норвегию мы открываем 1 апреля — к этому дню пройдут сроки NHH, UiA и BI.
 
 ### Частные вузы: плата есть и для граждан ЕС (прочитано 2026-12-12)
 
@@ -197,7 +233,9 @@ of Leadership and Theology, Norges musikkhøgskole (NMH), по 1 — UiO, NMBU, 
   Прямой фразы «срок для ЕС» у BI нет: «international» — 1 марта, «outside EU/EEA» — 1 июня, «Norwegian» — 15 апреля.
 - Математика уровня R1 или S1+S2 нужна на BI Data Science и у Noroff на трёх программах (Applied Data Science, Cyber
   Security, Digital Forensics).
-- Kristiania: в каталоге есть ещё бакалавриаты Artificial Intelligence и Data Science — язык не проверен.
+- Kristiania: бакалавриаты [Artificial Intelligence](https://www.kristiania.no/en/studies/bachelors-degree/artificial-intelligence/) и [Data Science](https://www.kristiania.no/en/studies/bachelors-degree/data-science/) «will not open for
+  applications for the academic year 2026/2027», а в [списке английских](https://www.kristiania.no/en/studies/bachelors-degree/) остался один Computer Arts — **не показывать** (прочитано 2026-12-13); в
+  январе открыть ещё раз.
 - Noroff — 6 из 34 программ списка, и все дистанционные: переезд в Норвегию не нужен. В каталоге такая программа обязана
   быть помечена как онлайн.
 - **Для нас:** у норвежской программы нужны поля «тип вуза / плата для ЕС», «срок» с условием («без норвежского» / «с
