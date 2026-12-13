@@ -66,7 +66,7 @@
   },
   "rights": {
     "intro": "Ką stojančiajam garantuoja Latvijos įstatymai ir Ministrų kabineto taisyklės: kada turi būti paskelbtos taisyklės, kada galima registruotis, kada pasirašoma sutartis, per kiek laiko turi būti paskelbti rezultatai ir kaip apskųsti sprendimą.",
-    "checkedNote": "Parengta pagal teisės aktų tekstus, kuriuos skaitėme svetainėje likumi.lv 2026 m. rugsėjo 20 d. (Ministrų kabineto taisyklės Nr. 846 — 2025-12-30 redakcija; Aukštųjų mokyklų įstatymas — galiojanti redakcija). Tai nėra teisinė konsultacija: lemia teisės aktų tekstai ir kiekvienos aukštosios mokyklos priėmimo taisyklės. Šis tekstas — vertimas iš latvių kalbos; jei tekstai skiriasi, vadovaukitės tekstu latvių kalba.",
+    "checkedNote": "Parengta pagal teisės aktų tekstus, kuriuos skaitėme svetainėje likumi.lv 2026 m. gruodžio 13 d. (Ministrų kabineto taisyklės Nr. 846 — 2025-12-30 redakcija; Aukštųjų mokyklų įstatymas — 2026-12-01 redakcija ir nuo 2026-12-31 įsigaliojantys pakeitimai). Tai nėra teisinė konsultacija: lemia teisės aktų tekstai ir kiekvienos aukštosios mokyklos priėmimo taisyklės. Šis tekstas — vertimas iš latvių kalbos; jei tekstai skiriasi, vadovaukitės tekstu latvių kalba.",
     "items": [
       {
         "id": "rules-published",
@@ -85,6 +85,12 @@
         "title": "Atviras ir lygiateisis konkursas",
         "text": "Priėmimas vyksta atviro ir lygiateisio konkurso tvarka pagal aukštosios mokyklos taisykles. Aukštoji mokykla negali niekam suteikti pranašumo, kuris prieštarautų jos pačios taisyklėms, įstatymui ar bendriesiems teisės principams.",
         "source": "Ministrų kabineto taisyklės Nr. 846, 2 ir 8 punktai; Aukštųjų mokyklų įstatymas, 46 straipsnio 3 dalis"
+      },
+      {
+        "id": "funded-places",
+        "title": "Į aukštosios mokyklos finansuojamas vietas priimama konkurso tvarka",
+        "text": "Nuo 2026 m. gruodžio 31 d. valstybė nebenustato biudžetinių vietų skaičiaus kiekvienoje aukštojoje mokykloje: aukštoji mokykla gauna bendrą finansavimą ir pati nustato, kiek studijų vietų finansuoja savo lėšomis — visiškai ar iš dalies. Į šias vietas priimama konkurso tvarka. Vienu metu galima studijuoti tik vienoje tokioje vietoje, bet šia teise galima pasinaudoti kelis kartus. Dalis aukštųjų mokyklų jas tebevadina biudžetinėmis vietomis.",
+        "source": "Aukštųjų mokyklų įstatymas, 46 straipsnio 2 dalis, 47 straipsnio 2 dalis, 51 straipsnio 2 dalis ir 78 straipsnis (2026-05-14 pakeitimai)"
       },
       {
         "id": "register-before-exams",
@@ -143,8 +149,8 @@
       {
         "id": "education-abroad",
         "title": "Jei išsilavinimą įgijote užsienyje",
-        "text": "Jei jūsų išsilavinimo dokumentas išduotas užsienyje, pridėkite Akademinės informacijos centro (arba įgaliotos aukštosios mokyklos) pažymą, kurį Latvijos dokumentą jis atitinka. Užsienietis taip pat turi pridėti studijų kalbos mokėjimo ne žemesniu kaip B2 lygiu įrodymą, jei netaikoma išimtis, ir aukštoji mokykla su juo surengia pokalbį.",
-        "source": "Ministrų kabineto taisyklės Nr. 846, 7, 7¹, 7² ir 13¹ punktai"
+        "text": "Jei jūsų išsilavinimo dokumentas išduotas užsienyje, pridėkite Akademinės informacijos centro (arba įgaliotos aukštosios mokyklos) pažymą, kurį Latvijos dokumentą jis atitinka. Užsienietis taip pat turi pridėti studijų kalbos mokėjimo ne žemesniu kaip B2 lygiu įrodymą, jei netaikoma išimtis. Aukštoji mokykla su užsieniečiu taip pat surengia pokalbį — išskyrus ES, EEE ir Šveicarijos piliečius bei nuolatinius ES gyventojus, turinčius galiojantį leidimą gyventi.",
+        "source": "Ministrų kabineto taisyklės Nr. 846, 7, 7¹, 7² ir 13¹ punktai; Aukštųjų mokyklų įstatymas, 45 straipsnio 2 dalis"
       }
     ],
     "sources": [
@@ -153,8 +159,12 @@
         "url": "https://likumi.lv/ta/id/146637-noteikumi-par-prasibam-kriterijiem-un-kartibu-uznemsanai-studiju-programmas"
       },
       {
-        "label": "Aukštųjų mokyklų įstatymas (Augstskolu likums, latvių kalba), 46 straipsnis",
+        "label": "Aukštųjų mokyklų įstatymas (Augstskolu likums, latvių kalba), 45–47, 51 ir 78 straipsniai",
         "url": "https://likumi.lv/ta/id/37967-augstskolu-likums"
+      },
+      {
+        "label": "Aukštųjų mokyklų įstatymo 2026-05-14 pakeitimai (latvių kalba)",
+        "url": "https://likumi.lv/ta/id/368491-grozijumi-augstskolu-likuma"
       }
     ]
   },
@@ -266,8 +276,8 @@
       {
         "id": "budget-place",
         "term": "Biudžetinė vieta (budžeta vieta)",
-        "definition": "Studijų vieta, kurioje studijos finansuojamos iš valstybės biudžeto.",
-        "source": "DU priėmimo taisyklės"
+        "definition": "Studijų vieta, kurioje studijos finansuojamos iš valstybės biudžeto. Nuo 2026 m. gruodžio 31 d. įstatyme tai aukštosios mokyklos lėšomis finansuojama studijų vieta, ir aukštoji mokykla gali ją finansuoti visiškai arba iš dalies.",
+        "source": "Aukštųjų mokyklų įstatymas, 47 straipsnio 2 dalis ir 78 straipsnis (2026-05-14 pakeitimai); DU priėmimo taisyklės"
       },
       {
         "id": "paid-place",
@@ -434,7 +444,7 @@
   "studentPermit": {
     "title": "Leidimas gyventi studijoms Latvijoje",
     "intro": "Ko reikia kitos šalies studentui, kad studijų metu galėtų gyventi Latvijoje: kam reikia leidimo gyventi, kas pateikia dokumentus, kokie mokesčiai ir kokios taisyklės galioja po įstojimo. Prie kiekvieno punkto nurodyta teisės norma. Jei vertimas skiriasi, galioja latviškas tekstas.",
-    "checkedNote": "Kiekvienas punktas 2026 m. lapkričio 14 d. palygintas su galiojančia redakcija likumi.lv. Dėl kiekvieno prašymo sprendžia Pilietybės ir migracijos reikalų valdyba (PMLP); šis puslapis jos nurodymų nepakeičia.",
+    "checkedNote": "Kiekvienas punktas 2026 m. gruodžio 13 d. palygintas su galiojančia redakcija likumi.lv. Dėl kiekvieno prašymo sprendžia Pilietybės ir migracijos reikalų valdyba (PMLP); šis puslapis jos nurodymų nepakeičia.",
     "items": [
       {
         "id": "eu-citizens",
@@ -445,8 +455,8 @@
       {
         "id": "who-needs-permit",
         "title": "Visiems kitiems: laikinasis leidimas gyventi nuolatinėms studijoms",
-        "text": "Kitos šalies pilietis, priimtas į nuolatinių studijų programą Latvijos universitete ar kolegijoje, gali prašyti laikinojo leidimo gyventi studijoms. Jis išduodamas nuolatinių studijų laikotarpiui ir dar keturiems mėnesiams.",
-        "source": "Imigracijos įstatymas, 1 straipsnio 7⁴ punktas ir 23 straipsnio 1 dalies 10¹ punktas"
+        "text": "Kitos šalies pilietis, priimtas į nuolatines studijas akredituotame Latvijos universitete ar kolegijoje, gali prašyti laikinojo leidimo gyventi studijoms. Jis išduodamas ne ilgesniam kaip dvejų metų laikotarpiui; jei studijos tęsiasi, leidimo galima prašyti pakartotinai. Iki 2026 m. rugsėjo 15 d. išduoti leidimai galioja iki jų registracijos termino pabaigos, o jei jo nėra – iki galiojimo pabaigos.",
+        "source": "Imigracijos įstatymas, 1 straipsnio 1 dalies 26 punktas, 27 straipsnio 1 dalies 21 punktas, 29 straipsnio 1 dalis ir pereinamųjų nuostatų 6 punktas"
       },
       {
         "id": "university-request",
@@ -463,38 +473,44 @@
       {
         "id": "fees-and-funds",
         "title": "Valstybės rinkliavos ir lėšos, kurias reikia įrodyti",
-        "text": "Valstybės rinkliava mokama už dokumentų nagrinėjimą ir atskirai už leidimo gyventi registravimą; ilgalaikė viza, jei jos reikia, turi savo rinkliavą. Patikrintos sumos rodomos programų puslapiuose, bloke „Išlaidos užsienio studentams“. Už kiekvieną buvimo mėnesį reikia turėti lėšų, ne mažesnių už minimalųjį mėnesinį darbo užmokestį.",
-        "source": "Ministrų kabineto nutarimas Nr. 731, 2.1, 5.1.1 ir 6.1.1 papunkčiai; Ministrų kabineto nutarimas Nr. 225, 11.7 papunktis"
+        "text": "Valstybės rinkliava mokama už dokumentų nagrinėjimą, taip pat prašant leidimo pakartotinai; ilgalaikė viza, jei jos reikia, turi savo rinkliavą. Nuo 2026 m. rugsėjo 15 d. laikinojo leidimo gyventi nebereikia kasmet registruoti. Patikrintos sumos rodomos programų puslapiuose, bloke „Išlaidos užsienio studentams“. Už kiekvieną buvimo mėnesį reikia turėti lėšų, ne mažesnių už minimalųjį mėnesinį darbo užmokestį.",
+        "source": "Ministrų kabineto nutarimas Nr. 731, 2.1 ir 5.1.1 papunkčiai; Imigracijos įstatymas, 24 straipsnio 2 dalis; Ministrų kabineto nutarimas Nr. 225, 11.7 papunktis"
       },
       {
         "id": "work",
         "title": "Darbas studijų metu",
-        "text": "Studentas, turintis leidimą gyventi arba ilgalaikę vizą nuolatinėms studijoms, gali dirbti bet kuriam darbdaviui iki 20 valandų per savaitę, o per studijų atostogas – iki 40 valandų per savaitę. Nuolatinių magistrantūros ir doktorantūros studijų studentams, turintiems leidimą gyventi, šis apribojimas netaikomas.",
-        "source": "Imigracijos įstatymas, 9 straipsnio 5 dalies 25 punktas ir 9 straipsnio 5¹ dalis"
+        "text": "Studentas, turintis leidimą gyventi arba ilgalaikę vizą nuolatinėms studijoms, gali dirbti bet kuriam darbdaviui iki 20 valandų per savaitę, o per studijų atostogas – iki 40 valandų per savaitę. Nuolatinių magistrantūros ir doktorantūros studijų studentams šis apribojimas netaikomas, jei studijos nenutrauktos.",
+        "source": "Imigracijos įstatymas, 44 straipsnio 19 punktas ir 45 straipsnis"
       },
       {
         "id": "progress",
         "title": "Studijų pažanga turi įtakos leidimui gyventi",
-        "text": "Leidimas gyventi neišduodamas, jei be nuo studento nepriklausančių aplinkybių jis per penkerius metus iki prašymo bent du kartus buvo pašalintas iš studijų programos dėl nepažangumo ar studijų sutarties nevykdymo, per tuos penkerius metus bent du kartus pradėjo ir nutraukė studijas arba vienoje programoje daugiau nei vienais metais (iki trejų metų programose) ar daugiau nei dvejais metais (ilgesnėse programose) viršija sutartyje nustatytą studijų laiką. Išduotas leidimas gyventi dėl studijų laiko viršijimo taip pat panaikinamas.",
-        "source": "Imigracijos įstatymas, 34 straipsnio 1 dalies 39 punktas ir 35 straipsnio 1 dalies 34 punktas"
+        "text": "Leidimas gyventi neišduodamas, jei be nuo studento nepriklausančių aplinkybių jis per penkerius metus iki prašymo bent du kartus buvo pašalintas iš studijų programos dėl nepažangumo ar studijų sutarties nevykdymo, per tuos penkerius metus bent du kartus pradėjo ir nutraukė studijas arba vienoje programoje daugiau nei vienais metais (iki ketverių metų programose) ar daugiau nei pusantrų metų (ilgesnėse programose) viršija sutartyje nustatytą studijų laiką. Išduotas leidimas gyventi dėl studijų laiko viršijimo taip pat panaikinamas. Jei studentas nutraukė studijas arba tris dienas iš eilės be pateisinamos priežasties nedalyvavo studijose ir su juo nepavyksta susisiekti, aukštoji mokykla apie tai praneša Valstybės sienos apsaugai.",
+        "source": "Imigracijos įstatymas, 34 straipsnio 1 dalies 27 punktas, 36 straipsnio 1 dalies 18 punktas ir 39 straipsnio 3 dalis"
+      },
+      {
+        "id": "family",
+        "title": "Šeimos nariai",
+        "text": "Bakalauro ir magistrantūros studijų studento šeimos narys negali prašyti laikinojo leidimo gyventi remdamasis studento leidimu, nebent studentas yra NATO valstybės narės pilietis. Doktorantams šis apribojimas netaikomas.",
+        "source": "Imigracijos įstatymas, 27 straipsnio 3 dalis"
       },
       {
         "id": "after-graduation",
         "title": "Po magistro ar daktaro laipsnio",
-        "text": "Latvijoje nuolatines magistrantūros ar doktorantūros studijas baigęs asmuo, turintis valstybės pripažintą diplomą, gali prašyti laikinojo leidimo gyventi devyniems mėnesiams. Prašymą reikia pateikti ne vėliau kaip per tris mėnesius nuo studijoms išduoto leidimo gyventi galiojimo pabaigos.",
-        "source": "Imigracijos įstatymas, 23 straipsnio 1 dalies 32 punktas"
+        "text": "Latvijoje nuolatines magistrantūros ar doktorantūros studijas baigęs asmuo, turintis valstybės pripažintą diplomą, gali prašyti laikinojo leidimo gyventi devyniems mėnesiams. Prašymą reikia pateikti ne vėliau kaip per tris mėnesius nuo studijoms išduoto leidimo gyventi galiojimo pabaigos. Pakartotinai šiuo pagrindu leidimo prašyti negalima.",
+        "source": "Imigracijos įstatymas, 27 straipsnio 1 dalies 24 punktas ir 29 straipsnio 1 dalis"
       },
       {
         "id": "russia-belarus",
         "title": "Rusijos ir Baltarusijos piliečiams: atskiros taisyklės",
-        "text": "Rusijos pilietis gali prašyti laikinojo leidimo gyventi studijoms ne ilgiau kaip vieneriems metams ir tik tada, jei teisė gyventi nustatyta Europos Sąjungos teisės aktais. Baltarusijos pilietis gali jo prašyti nuolatinių studijų laikotarpiui ir dar keturiems mėnesiams.",
-        "source": "Imigracijos įstatymas, 23¹ straipsnio 1 dalis, 2 dalies 3 punktas ir 3 dalies 12 punktas"
+        "text": "Rusijos ir Baltarusijos piliečiai leidimo gyventi studijoms gali prašyti tomis pačiomis sąlygomis kaip ir kiti. Tačiau iki 2027 m. gruodžio 31 d. Latvijos atstovybės Rusijos piliečių prašymus vizai gauti priima tik nutarime išvardytais išimtiniais atvejais, o studijos tarp jų neminimos; kirsti išorinę sieną Rusijos pilietis gali turėdamas galiojantį Latvijos leidimą gyventi. Baltarusijos piliečių prašymus ilgalaikei vizai atstovybės priima.",
+        "source": "Imigracijos įstatymas, 27 straipsnio 1 dalies 21 punktas, 7 ir 8 dalys; Ministrų kabineto nutarimas Nr. 669, 2, 4.1, 5.1 ir 7 punktai"
       }
     ],
     "sources": [
       {
-        "label": "Imigracijos įstatymas (Imigrācijas likums)",
-        "url": "https://likumi.lv/ta/id/68522"
+        "label": "Imigracijos įstatymas (Imigrācijas likums), galioja nuo 2026 m. rugsėjo 15 d.",
+        "url": "https://likumi.lv/ta/id/370622"
       },
       {
         "label": "ES, EEE ir Šveicarijos piliečių ir jų šeimos narių atvykimo ir buvimo Latvijoje įstatymas (galioja nuo 2026 m. liepos 10 d.)",
@@ -511,6 +527,10 @@
       {
         "label": "Ministrų kabineto nutarimas Nr. 225 dėl užsieniečių finansinių lėšų",
         "url": "https://likumi.lv/ta/id/290808"
+      },
+      {
+        "label": "Ministrų kabineto nutarimas Nr. 669 dėl trečiųjų šalių piliečių atvykimo apribojimų",
+        "url": "https://likumi.lv/ta/id/372389"
       }
     ]
   },

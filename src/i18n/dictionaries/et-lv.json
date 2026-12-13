@@ -36,7 +36,7 @@
   "rights": {
     "title": "Kandidaadi õigused kõrgkooli astumisel",
     "intro": "Mida Läti seadused ja Ministrite Kabineti määrused kandidaadile tagavad: millal tuleb eeskirjad avaldada, millal saab registreeruda, millal sõlmitakse leping, kui kiiresti tuleb tulemused teatavaks teha ja kuidas otsust vaidlustada.",
-    "checkedNote": "Koostatud õigusaktide tekstide põhjal, mida lugesime veebilehel likumi.lv 20. septembril 2026 (Ministrite Kabineti määrus nr 846 — redaktsioon seisuga 30.12.2025; kõrgkoolide seadus — kehtiv redaktsioon). See ei ole õigusnõu: määravad on õigusaktide tekstid ja konkreetse kõrgkooli vastuvõtueeskirjad. See tekst on tõlge läti keelest; lahknevuse korral kehtib lätikeelne tekst.",
+    "checkedNote": "Koostatud õigusaktide tekstide põhjal, mida lugesime veebilehel likumi.lv 13. detsembril 2026 (Ministrite Kabineti määrus nr 846 — redaktsioon seisuga 30.12.2025; kõrgkoolide seadus — redaktsioon seisuga 01.12.2026 ja 31.12.2026 jõustuvad muudatused). See ei ole õigusnõu: määravad on õigusaktide tekstid ja konkreetse kõrgkooli vastuvõtueeskirjad. See tekst on tõlge läti keelest; lahknevuse korral kehtib lätikeelne tekst.",
     "sourceLabel": "Allikas",
     "sourcesTitle": "Allikad",
     "glossaryLink": "Mõistete selgitused — sõnastikus",
@@ -58,6 +58,12 @@
         "title": "Avalik ja võrdne konkurss",
         "text": "Vastuvõtul toimub avalik ja võrdne konkurss kõrgkooli vastuvõtueeskirjade järgi. Kõrgkool ei tohi kellelegi anda eeliseid, mis on vastuolus tema eeskirjade, õigusaktide või õiguse üldpõhimõtetega.",
         "source": "Ministrite Kabineti määrus nr 846, punktid 2 ja 8; kõrgkoolide seadus, § 46 lõige 3"
+      },
+      {
+        "id": "funded-places",
+        "title": "Kõrgkooli rahastatavad kohad täidetakse konkursi korras",
+        "text": "Alates 31. detsembrist 2026 ei määra riik enam riigieelarveliste kohtade arvu igas kõrgkoolis: kõrgkool saab üldise rahastuse ja otsustab ise, mitut õppekohta ta oma vahenditest rahastab — täielikult või osaliselt. Nendele kohtadele võetakse vastu konkursi korras. Korraga saab õppida ühel sellisel kohal, kuid seda õigust saab kasutada mitu korda. Osa kõrgkoole nimetab neid endiselt riigieelarvelisteks kohtadeks.",
+        "source": "Kõrgkoolide seadus, § 46 lõige 2, § 47 lõige 2, § 51 lõige 2 ja § 78 (14.05.2026 muudatused)"
       },
       {
         "id": "register-before-exams",
@@ -116,8 +122,8 @@
       {
         "id": "education-abroad",
         "title": "Kui haridus on omandatud välisriigis",
-        "text": "Kui haridust tõendav dokument on saadud välisriigis, lisatakse avaldusele Akadeemilise Teabe Keskuse (või selleks õigust omava kõrgkooli) tõend selle kohta, millisele Läti dokumendile see vastab. Välismaalane peab lisama ka dokumendi õppekeele oskuse kohta vähemalt B2-tasemel, kui ei kehti erandid, ning kõrgkool viib temaga läbi vestluse.",
-        "source": "Ministrite Kabineti määrus nr 846, punktid 7, 7¹, 7² ja 13¹"
+        "text": "Kui haridust tõendav dokument on saadud välisriigis, lisatakse avaldusele Akadeemilise Teabe Keskuse (või selleks õigust omava kõrgkooli) tõend selle kohta, millisele Läti dokumendile see vastab. Välismaalane peab lisama ka dokumendi õppekeele oskuse kohta vähemalt B2-tasemel, kui ei kehti erandid. Kõrgkool viib välismaalasega läbi ka vestluse — välja arvatud EL-i, EMP ja Šveitsi kodanikud ning kehtiva elamisloaga EL-i alalised elanikud.",
+        "source": "Ministrite Kabineti määrus nr 846, punktid 7, 7¹, 7² ja 13¹; kõrgkoolide seadus, § 45 lõige 2"
       }
     ],
     "sources": [
@@ -126,8 +132,12 @@
         "url": "https://likumi.lv/ta/id/146637-noteikumi-par-prasibam-kriterijiem-un-kartibu-uznemsanai-studiju-programmas"
       },
       {
-        "label": "Kõrgkoolide seadus (Augstskolu likums, läti keeles), § 46",
+        "label": "Kõrgkoolide seadus (Augstskolu likums, läti keeles), § 45–47, 51 ja 78",
         "url": "https://likumi.lv/ta/id/37967-augstskolu-likums"
+      },
+      {
+        "label": "Kõrgkoolide seaduse 14.05.2026 muudatused (läti keeles)",
+        "url": "https://likumi.lv/ta/id/368491-grozijumi-augstskolu-likuma"
       }
     ]
   },
@@ -242,8 +252,8 @@
       {
         "id": "budget-place",
         "term": "Riigieelarveline koht (budžeta vieta)",
-        "definition": "Õppekoht, kus õpinguid rahastatakse riigieelarvest.",
-        "source": "DU vastuvõtueeskirjad"
+        "definition": "Õppekoht, kus õpinguid rahastatakse riigieelarvest. Alates 31. detsembrist 2026 on see seaduses kõrgkooli vahenditest rahastatav õppekoht ning kõrgkool võib seda rahastada täielikult või osaliselt.",
+        "source": "Kõrgkoolide seadus, § 47 lõige 2 ja § 78 (14.05.2026 muudatused); DU vastuvõtueeskirjad"
       },
       {
         "id": "paid-place",
@@ -411,7 +421,7 @@
   "studentPermit": {
     "title": "Elamisluba õppimiseks Lätis",
     "intro": "Mida on teise riigi üliõpilasel vaja, et õpingute ajal Lätis elada: kellele on elamisluba vaja, kes dokumendid esitab, millised on lõivud ja millised reeglid kehtivad pärast immatrikuleerimist. Iga punkti juures on õigusnorm. Tõlke erinevuse korral kehtib lätikeelne tekst.",
-    "checkedNote": "Iga punkti on 14. novembril 2026 võrreldud kehtiva redaktsiooniga likumi.lv-s. Iga taotluse üle otsustab Kodakondsus- ja migratsiooniasjade amet (PMLP); see leht ei asenda ameti juhiseid.",
+    "checkedNote": "Iga punkti on 13. detsembril 2026 võrreldud kehtiva redaktsiooniga likumi.lv-s. Iga taotluse üle otsustab Kodakondsus- ja migratsiooniasjade amet (PMLP); see leht ei asenda ameti juhiseid.",
     "sourceLabel": "Õiguslik alus",
     "sourcesTitle": "Õigusaktid",
     "items": [
@@ -424,8 +434,8 @@
       {
         "id": "who-needs-permit",
         "title": "Kõik teised: tähtajaline elamisluba päevaõppeks",
-        "text": "Teise riigi kodanik, kes on vastu võetud Läti ülikooli või kolledži päevaõppe õppekavale, võib taotleda tähtajalist elamisluba õppimiseks. See antakse päevaõppe ajaks ja veel neljaks kuuks.",
-        "source": "Immigratsiooniseadus, § 1 p 7⁴ ja § 23 lg 1 p 10¹"
+        "text": "Teise riigi kodanik, kes on vastu võetud päevaõppesse Läti akrediteeritud ülikoolis või kolledžis, võib taotleda tähtajalist elamisluba õppimiseks. See antakse kuni kaheks aastaks; kui õpingud jätkuvad, võib luba taotleda uuesti. Enne 15. septembrit 2026 antud load kehtivad kuni registreerimistähtaja lõpuni või, kui seda ei ole, kuni kehtivusaja lõpuni.",
+        "source": "Immigratsiooniseadus, § 1 lg 1 p 26, § 27 lg 1 p 21, § 29 lg 1 ja üleminekusätete p 6"
       },
       {
         "id": "university-request",
@@ -442,38 +452,44 @@
       {
         "id": "fees-and-funds",
         "title": "Riigilõivud ja tõendatavad vahendid",
-        "text": "Riigilõiv makstakse dokumentide läbivaatamise eest ja eraldi elamisloa registreerimise eest; pikaajalisel viisal, kui seda on vaja, on oma lõiv. Kontrollitud summad on näha õppekavade lehtedel plokis „Kulud välisüliõpilastele“. Iga viibimiskuu kohta peavad olema vahendid vähemalt kuu alampalga ulatuses.",
-        "source": "Ministrite kabineti määrus nr 731, alapunktid 2.1, 5.1.1 ja 6.1.1; Ministrite kabineti määrus nr 225, alapunkt 11.7"
+        "text": "Riigilõiv makstakse dokumentide läbivaatamise eest, ka loa korduval taotlemisel; pikaajalisel viisal, kui seda on vaja, on oma lõiv. Alates 15. septembrist 2026 ei ole tähtajalist elamisluba enam vaja igal aastal registreerida. Kontrollitud summad on näha õppekavade lehtedel plokis „Kulud välisüliõpilastele“. Iga viibimiskuu kohta peavad olema vahendid vähemalt kuu alampalga ulatuses.",
+        "source": "Ministrite kabineti määrus nr 731, alapunktid 2.1 ja 5.1.1; immigratsiooniseadus, § 24 lg 2; Ministrite kabineti määrus nr 225, alapunkt 11.7"
       },
       {
         "id": "work",
         "title": "Töötamine õpingute ajal",
-        "text": "Päevaõppe elamisloa või pikaajalise viisaga üliõpilane võib töötada mis tahes tööandja juures kuni 20 tundi nädalas ja õppepuhkuse ajal kuni 40 tundi nädalas. Elamisloaga päevaõppe magistri- ja doktoriõppe üliõpilastele see piirang ei kehti.",
-        "source": "Immigratsiooniseadus, § 9 lg 5 p 25 ja § 9 lg 5¹"
+        "text": "Päevaõppe elamisloa või pikaajalise viisaga üliõpilane võib töötada mis tahes tööandja juures kuni 20 tundi nädalas ja õppepuhkuse ajal kuni 40 tundi nädalas. Päevaõppe magistri- ja doktoriõppe üliõpilastele see piirang ei kehti, kui õpingud ei ole katkestatud.",
+        "source": "Immigratsiooniseadus, § 44 p 19 ja § 45"
       },
       {
         "id": "progress",
         "title": "Edasijõudmine õpingutes mõjutab elamisluba",
-        "text": "Elamisloa andmisest keeldutakse, kui üliõpilane ilma temast sõltumatute asjaoludeta on viie aasta jooksul enne taotlust vähemalt kaks korda õppekavast välja arvatud õppeedukuse või õppelepingu rikkumise tõttu, on nende viie aasta jooksul vähemalt kaks korda õpingud alustanud ja katkestanud või ületab ühel õppekaval lepingus ette nähtud õppeaega rohkem kui ühe aasta võrra (kuni kolmeaastastel õppekavadel) või rohkem kui kahe aasta võrra (pikematel õppekavadel). Antud elamisluba tunnistatakse õppeaja ületamise eest samamoodi kehtetuks.",
-        "source": "Immigratsiooniseadus, § 34 lg 1 p 39 ja § 35 lg 1 p 34"
+        "text": "Elamisloa andmisest keeldutakse, kui üliõpilane ilma temast sõltumatute asjaoludeta on viie aasta jooksul enne taotlust vähemalt kaks korda õppekavast välja arvatud õppeedukuse või õppelepingu rikkumise tõttu, on nende viie aasta jooksul vähemalt kaks korda õpingud alustanud ja katkestanud või ületab ühel õppekaval lepingus ette nähtud õppeaega rohkem kui ühe aasta võrra (kuni nelja-aastastel õppekavadel) või rohkem kui pooleteise aasta võrra (pikematel õppekavadel). Antud elamisluba tunnistatakse õppeaja ületamise eest samamoodi kehtetuks. Kui üliõpilane on õpingud katkestanud või ei ole kolm päeva järjest mõjuva põhjuseta õppetöös osalenud ega ole kättesaadav, teatab kõrgkool sellest piirivalvele.",
+        "source": "Immigratsiooniseadus, § 34 lg 1 p 27, § 36 lg 1 p 18 ja § 39 lg 3"
+      },
+      {
+        "id": "family",
+        "title": "Pereliikmed",
+        "text": "Bakalaureuse- ja magistriõppe üliõpilase pereliige ei saa üliõpilase loa alusel tähtajalist elamisluba taotleda, välja arvatud juhul, kui üliõpilane on NATO liikmesriigi kodanik. Doktorantidele see piirang ei kehti.",
+        "source": "Immigratsiooniseadus, § 27 lg 3"
       },
       {
         "id": "after-graduation",
         "title": "Pärast magistri- või doktorikraadi",
-        "text": "Lätis päevaõppe magistri- või doktoriõppe lõpetanu, kellel on riiklikult tunnustatud diplom, võib taotleda tähtajalist elamisluba üheksaks kuuks. Taotlus tuleb esitada hiljemalt kolm kuud pärast õppimiseks antud elamisloa tähtaja lõppu.",
-        "source": "Immigratsiooniseadus, § 23 lg 1 p 32"
+        "text": "Lätis päevaõppe magistri- või doktoriõppe lõpetanu, kellel on riiklikult tunnustatud diplom, võib taotleda tähtajalist elamisluba üheksaks kuuks. Taotlus tuleb esitada hiljemalt kolm kuud pärast õppimiseks antud elamisloa tähtaja lõppu. Samal alusel luba uuesti taotleda ei saa.",
+        "source": "Immigratsiooniseadus, § 27 lg 1 p 24 ja § 29 lg 1"
       },
       {
         "id": "russia-belarus",
         "title": "Venemaa ja Valgevene kodanikud: eraldi reeglid",
-        "text": "Venemaa kodanik võib taotleda tähtajalist elamisluba õppimiseks kõige rohkem üheks aastaks ja ainult juhul, kui viibimisõigus on sätestatud Euroopa Liidu õigusaktidega. Valgevene kodanik võib seda taotleda päevaõppe ajaks ja veel neljaks kuuks.",
-        "source": "Immigratsiooniseadus, § 23¹ lg 1, lg 2 p 3 ja lg 3 p 12"
+        "text": "Venemaa ja Valgevene kodanikud võivad taotleda elamisluba õppimiseks samadel tingimustel kui teised. Kuid kuni 31. detsembrini 2027 võtavad Läti välisesindused Venemaa kodanike viisataotlusi vastu ainult määruses loetletud erandjuhtudel ja õpinguid nende hulgas ei nimetata; välispiiri võib Venemaa kodanik ületada kehtiva Läti elamisloaga. Valgevene kodanike pikaajalise viisa taotlusi esindused võtavad vastu.",
+        "source": "Immigratsiooniseadus, § 27 lg 1 p 21, lg 7 ja 8; Ministrite kabineti määrus nr 669, punktid 2, 4.1, 5.1 ja 7"
       }
     ],
     "sources": [
       {
-        "label": "Immigratsiooniseadus (Imigrācijas likums)",
-        "url": "https://likumi.lv/ta/id/68522"
+        "label": "Immigratsiooniseadus (Imigrācijas likums), kehtib alates 15. septembrist 2026",
+        "url": "https://likumi.lv/ta/id/370622"
       },
       {
         "label": "EL-i, EMP ja Šveitsi kodanike ja nende pereliikmete Lätti sisenemise ja seal viibimise seadus (kehtib alates 10. juulist 2026)",
@@ -490,6 +506,10 @@
       {
         "label": "Ministrite kabineti määrus nr 225 välismaalaste rahaliste vahendite kohta",
         "url": "https://likumi.lv/ta/id/290808"
+      },
+      {
+        "label": "Ministrite kabineti määrus nr 669 kolmandate riikide kodanike sisenemispiirangute kohta",
+        "url": "https://likumi.lv/ta/id/372389"
       }
     ]
   },

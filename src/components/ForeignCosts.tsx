@@ -70,7 +70,6 @@ export function ForeignCosts({
     }
     for (const [code, label] of [
       ["residence_permit_review", t.residencePermitReview],
-      ["residence_permit_registration", t.residencePermitRegistration],
       ["long_stay_visa", t.longStayVisa],
     ] as const) {
       const cost = costFor(costs, code, appliesTo);

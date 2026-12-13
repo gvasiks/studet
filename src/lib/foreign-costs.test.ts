@@ -105,14 +105,13 @@ describe("плата программы", () => {
 describe("итог первого года", () => {
   const costs = [
     cost({ code: "residence_permit_review", amount: 160, period: "once" }),
-    cost({ code: "residence_permit_registration", amount: 75, period: "once" }),
     cost({ code: "long_stay_visa", amount: 90, period: "once" }),
     cost({ code: "means_per_month", amount: 780 }),
   ];
 
-  it("плата + взносы вуза + пошлины ВНЖ; виза и средства не входят", () => {
+  it("плата + взносы вуза + пошлина ВНЖ; виза и средства не входят", () => {
     const fees = feesFor([fee({}), fee({ kind: "application_fee", amount: 50, period: "once" })], "non_eu");
-    expect(firstYearTotal(fees, costs, "non_eu")).toEqual({ amount: 4000 + 50 + 160 + 75, currency: "EUR" });
+    expect(firstYearTotal(fees, costs, "non_eu")).toEqual({ amount: 4000 + 50 + 160, currency: "EUR" });
   });
 
   it("у граждан ЕС пошлин ВНЖ нет — только плата", () => {

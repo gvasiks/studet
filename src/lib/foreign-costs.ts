@@ -3,9 +3,11 @@
 // Сюда приходят только подтверждённые человеком строки: неподтверждённые
 // отсекает политика доступа в базе (правило 6).
 
+// Пошлины за регистрацию ВНЖ (75 €) здесь нет намеренно: с 15.09.2026 новый
+// закон об иммиграции (ст. 24, ч. 2) требует регистрировать только постоянное
+// разрешение, а временное — нет. Строка в базе осталась, но не показывается.
 export const COUNTRY_COST_CODES = [
   "residence_permit_review",
-  "residence_permit_registration",
   "long_stay_visa",
   "means_per_month",
 ] as const;
@@ -131,10 +133,8 @@ export function firstYearTotal(
     if (fee.academicYear !== tuition.academicYear) return null;
     parts.push(fee);
   }
-  for (const code of ["residence_permit_review", "residence_permit_registration"] as const) {
-    const cost = costFor(costs, code, appliesTo);
-    if (cost) parts.push(cost);
-  }
+  const permit = costFor(costs, "residence_permit_review", appliesTo);
+  if (permit) parts.push(permit);
   // Разные валюты не складываем: итог был бы бессмыслицей.
   if (parts.some((part) => part.currency !== tuition.currency)) return null;
   return { amount: parts.reduce((sum, part) => sum + part.amount, 0), currency: tuition.currency };

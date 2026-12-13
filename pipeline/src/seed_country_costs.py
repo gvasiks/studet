@@ -57,6 +57,8 @@ ROWS: list[dict] = [
             "laikā […] – 160 euro"
         ),
     },
+    # С 15.09.2026 временное разрешение не регистрируют (Imigrācijas likums,
+    # 370622, ст. 24 ч. 2) — сайт эту строку не показывает.
     {
         "code": "residence_permit_registration",
         "amount": 75,

@@ -203,7 +203,6 @@
       "enrolmentFee": "Imatrikulācijas maksa",
       "tuitionMissing": "Studiju maksa šai grupai vēl nav pārbaudīta — tā jāskatās augstskolas vietnē.",
       "residencePermitReview": "Uzturēšanās atļauja: dokumentu izskatīšana (30 dienās)",
-      "residencePermitRegistration": "Uzturēšanās atļauja: reģistrācija (30 dienās)",
       "longStayVisa": "Ilgtermiņa vīza, ja tā nepieciešama",
       "total": "Kopā pirmajā gadā",
       "totalNote": "Studiju maksa, augstskolas maksas un uzturēšanās atļaujas nodevas. Vīza un dzīvošanas izmaksas nav ieskaitītas.",
@@ -732,7 +731,7 @@
   "studentPermit": {
     "title": "Uzturēšanās atļauja studijām Latvijā",
     "intro": "Kas citas valsts studentam nepieciešams, lai studiju laikā dzīvotu Latvijā: kam vajadzīga uzturēšanās atļauja, kas iesniedz dokumentus, kādas ir nodevas un kādi noteikumi ir spēkā pēc imatrikulācijas. Pie katra punkta norādīta tiesību norma.",
-    "checkedNote": "Katrs punkts 2026. gada 14. novembrī salīdzināts ar spēkā esošo redakciju likumi.lv. Par katru pieteikumu lemj Pilsonības un migrācijas lietu pārvalde (PMLP); šī lapa neaizstāj tās norādījumus.",
+    "checkedNote": "Katrs punkts 2026. gada 13. decembrī salīdzināts ar spēkā esošo redakciju likumi.lv. Par katru pieteikumu lemj Pilsonības un migrācijas lietu pārvalde (PMLP); šī lapa neaizstāj tās norādījumus.",
     "sourceLabel": "Tiesiskais pamats",
     "sourcesTitle": "Tiesību akti",
     "items": [
@@ -745,8 +744,8 @@
       {
         "id": "who-needs-permit",
         "title": "Pārējiem: termiņuzturēšanās atļauja pilna laika studijām",
-        "text": "Citas valsts pilsonis, kas uzņemts pilna laika studiju programmā augstskolā vai koledžā Latvijā, var pieprasīt termiņuzturēšanās atļauju studijām. To izsniedz uz pilna laika studiju laiku un vēl četriem mēnešiem.",
-        "source": "Imigrācijas likums, 1. panta 7.⁴ punkts un 23. panta pirmās daļas 10.¹ punkts"
+        "text": "Citas valsts pilsonis, kas uzņemts pilna laika studijām akreditētā augstskolā vai koledžā Latvijā, var pieprasīt termiņuzturēšanās atļauju studijām. To izsniedz uz laiku līdz diviem gadiem; ja studijas turpinās, atļauju var pieprasīt atkārtoti. Atļaujas, kas izsniegtas līdz 2026. gada 15. septembrim, ir derīgas līdz to reģistrācijas termiņa beigām vai, ja tāda nav, līdz derīguma termiņa beigām.",
+        "source": "Imigrācijas likums, 1. panta pirmās daļas 26. punkts, 27. panta pirmās daļas 21. punkts, 29. panta pirmā daļa un pārejas noteikumu 6. punkts"
       },
       {
         "id": "university-request",
@@ -763,38 +762,44 @@
       {
         "id": "fees-and-funds",
         "title": "Valsts nodevas un līdzekļi, kas jāpierāda",
-        "text": "Valsts nodevu maksā par dokumentu izskatīšanu un atsevišķi par uzturēšanās atļaujas reģistrēšanu; ilgtermiņa vīzai, ja tā vajadzīga, ir sava nodeva. Summas pēc pārbaudes tiek parādītas programmu lapās blokā “Izmaksas ārvalstu studentiem”. Par katru uzturēšanās mēnesi jābūt līdzekļiem vismaz minimālās mēneša darba algas apmērā.",
-        "source": "Ministru kabineta noteikumi Nr. 731, 2.1., 5.1.1. un 6.1.1. apakšpunkts; Ministru kabineta noteikumi Nr. 225, 11.7. apakšpunkts"
+        "text": "Valsts nodevu maksā par dokumentu izskatīšanu, arī pieprasot atļauju atkārtoti; ilgtermiņa vīzai, ja tā vajadzīga, ir sava nodeva. Termiņuzturēšanās atļauja kopš 2026. gada 15. septembra vairs nav katru gadu jāreģistrē. Summas pēc pārbaudes tiek parādītas programmu lapās blokā “Izmaksas ārvalstu studentiem”. Par katru uzturēšanās mēnesi jābūt līdzekļiem vismaz minimālās mēneša darba algas apmērā.",
+        "source": "Ministru kabineta noteikumi Nr. 731, 2.1. un 5.1.1. apakšpunkts; Imigrācijas likums, 24. panta otrā daļa; Ministru kabineta noteikumi Nr. 225, 11.7. apakšpunkts"
       },
       {
         "id": "work",
         "title": "Darbs studiju laikā",
-        "text": "Students ar uzturēšanās atļauju vai ilgtermiņa vīzu pilna laika studijām drīkst strādāt pie jebkura darba devēja līdz 20 stundām nedēļā un studiju brīvlaikā līdz 40 stundām nedēļā. Pilna laika maģistra un doktora studentiem ar uzturēšanās atļauju šāda ierobežojuma nav.",
-        "source": "Imigrācijas likums, 9. panta piektās daļas 25. punkts un 9. panta 5.¹ daļa"
+        "text": "Students ar uzturēšanās atļauju vai ilgtermiņa vīzu pilna laika studijām drīkst strādāt pie jebkura darba devēja līdz 20 stundām nedēļā un studiju brīvlaikā līdz 40 stundām nedēļā. Pilna laika maģistra un doktora studentiem šāda ierobežojuma nav, ja studijas nav pārtrauktas.",
+        "source": "Imigrācijas likums, 44. panta 19. punkts un 45. pants"
       },
       {
         "id": "progress",
         "title": "Sekmes studijās ietekmē uzturēšanās atļauju",
-        "text": "Uzturēšanās atļauju atsaka, ja bez no studenta neatkarīgiem apstākļiem viņš piecos gados pirms pieteikuma vismaz divas reizes atskaitīts no studiju programmas nesekmības vai studiju līguma neizpildes dēļ, šajos piecos gados vismaz divas reizes uzsācis un pārtraucis studijas vai vienā programmā vairāk nekā par vienu gadu (programmās līdz trim gadiem) vai vairāk nekā par diviem gadiem (garākās programmās) pārsniedz līgumā noteikto studiju laiku. Izsniegtu uzturēšanās atļauju par studiju laika pārsniegšanu tāpat anulē.",
-        "source": "Imigrācijas likums, 34. panta pirmās daļas 39. punkts un 35. panta pirmās daļas 34. punkts"
+        "text": "Uzturēšanās atļauju atsaka, ja bez no studenta neatkarīgiem apstākļiem viņš piecos gados pirms pieteikuma vismaz divas reizes atskaitīts no studiju programmas nesekmības vai studiju līguma neizpildes dēļ, šajos piecos gados vismaz divas reizes uzsācis un pārtraucis studijas vai vienā programmā vairāk nekā par vienu gadu (programmās līdz četriem gadiem) vai vairāk nekā par pusotru gadu (garākās programmās) pārsniedz līgumā noteikto studiju laiku. Izsniegtu uzturēšanās atļauju par studiju laika pārsniegšanu tāpat anulē. Ja students studijas pārtraucis vai trīs dienas pēc kārtas bez attaisnojoša iemesla nav piedalījies studijās un nav sasniedzams, augstskola par to ziņo Valsts robežsardzei.",
+        "source": "Imigrācijas likums, 34. panta pirmās daļas 27. punkts, 36. panta pirmās daļas 18. punkts un 39. panta trešā daļa"
+      },
+      {
+        "id": "family",
+        "title": "Ģimenes locekļi",
+        "text": "Bakalaura un maģistra līmeņa studenta ģimenes loceklis nevar pieprasīt termiņuzturēšanās atļauju uz studenta atļaujas pamata, izņemot gadījumu, kad students ir NATO dalībvalsts pilsonis. Uz doktorantiem šis ierobežojums neattiecas.",
+        "source": "Imigrācijas likums, 27. panta trešā daļa"
       },
       {
         "id": "after-graduation",
         "title": "Pēc maģistra vai doktora grāda",
-        "text": "Pilna laika maģistra vai doktora programmas absolvents Latvijā ar valsts atzītu diplomu var pieprasīt termiņuzturēšanās atļauju uz deviņiem mēnešiem. Pieprasījums jāiesniedz ne vēlāk kā trīs mēnešus pēc tam, kad beidzies studijām izsniegtās uzturēšanās atļaujas termiņš.",
-        "source": "Imigrācijas likums, 23. panta pirmās daļas 32. punkts"
+        "text": "Pilna laika maģistra vai doktora programmas absolvents Latvijā ar valsts atzītu diplomu var pieprasīt termiņuzturēšanās atļauju uz deviņiem mēnešiem. Pieprasījums jāiesniedz ne vēlāk kā trīs mēnešus pēc tam, kad beidzies studijām izsniegtās uzturēšanās atļaujas termiņš. Atkārtoti uz šī pamata atļauju pieprasīt nevar.",
+        "source": "Imigrācijas likums, 27. panta pirmās daļas 24. punkts un 29. panta pirmā daļa"
       },
       {
         "id": "russia-belarus",
         "title": "Krievijas un Baltkrievijas pilsoņiem: atsevišķi noteikumi",
-        "text": "Krievijas pilsonis var pieprasīt termiņuzturēšanās atļauju studijām ne ilgāk kā uz vienu gadu un tikai tad, ja uzturēšanās tiesības noteiktas ar Eiropas Savienības tiesību aktiem. Baltkrievijas pilsonis to var pieprasīt uz pilna laika studiju laiku un vēl četriem mēnešiem.",
-        "source": "Imigrācijas likums, 23.¹ panta pirmā daļa, otrās daļas 3. punkts un trešās daļas 12. punkts"
+        "text": "Uzturēšanās atļauju studijām Krievijas un Baltkrievijas pilsoņi var pieprasīt ar tādiem pašiem nosacījumiem kā citi. Taču līdz 2027. gada 31. decembrim Latvijas pārstāvniecības Krievijas pilsoņu vīzu pieteikumus pieņem tikai noteikumos uzskaitītajos izņēmuma gadījumos, un studijas starp tiem nav minētas; šķērsot ārējo robežu Krievijas pilsonis var ar derīgu Latvijas uzturēšanās atļauju. Baltkrievijas pilsoņu pieteikumus ilgtermiņa vīzai pārstāvniecības pieņem.",
+        "source": "Imigrācijas likums, 27. panta pirmās daļas 21. punkts, septītā un astotā daļa; Ministru kabineta noteikumi Nr. 669, 2., 4.1., 5.1. un 7. punkts"
       }
     ],
     "sources": [
       {
-        "label": "Imigrācijas likums",
-        "url": "https://likumi.lv/ta/id/68522"
+        "label": "Imigrācijas likums (spēkā no 2026. gada 15. septembra)",
+        "url": "https://likumi.lv/ta/id/370622"
       },
       {
         "label": "Eiropas Savienības, Eiropas Ekonomikas zonas un Šveices Konfederācijas pilsoņu un viņu ģimenes locekļu ieceļošanas un uzturēšanās Latvijas Republikā likums (spēkā no 2026. gada 10. jūlija)",
@@ -811,6 +816,10 @@
       {
         "label": "Ministru kabineta noteikumi Nr. 225 par ārzemnieku finanšu līdzekļiem",
         "url": "https://likumi.lv/ta/id/290808"
+      },
+      {
+        "label": "Ministru kabineta noteikumi Nr. 669 par trešo valstu valstspiederīgo ieceļošanas ierobežojumiem",
+        "url": "https://likumi.lv/ta/id/372389"
       }
     ]
   },
@@ -865,7 +874,7 @@
   "rights": {
     "title": "Reflektanta tiesības, iestājoties augstskolā",
     "intro": "Ko Latvijas likumi un Ministru kabineta noteikumi garantē reflektantam: kad jāpublicē noteikumi, kad var reģistrēties, kad slēdz līgumu, cik ātri jāizziņo rezultāti un kā apstrīdēt lēmumu.",
-    "checkedNote": "Sagatavots pēc likumu teksta, ko lasījām likumi.lv 2026. gada 20. septembrī (MK noteikumi Nr. 846 — redakcija uz 30.12.2025.; Augstskolu likums — spēkā esošā redakcija). Tas nav juridisks padoms: noteicošie ir likumu teksti un konkrētās augstskolas uzņemšanas noteikumi.",
+    "checkedNote": "Sagatavots pēc likumu teksta, ko lasījām likumi.lv 2026. gada 13. decembrī (MK noteikumi Nr. 846 — redakcija uz 30.12.2025.; Augstskolu likums — redakcija uz 01.12.2026. un grozījumi, kas stājas spēkā 31.12.2026.). Tas nav juridisks padoms: noteicošie ir likumu teksti un konkrētās augstskolas uzņemšanas noteikumi.",
     "sourceLabel": "Avots",
     "sourcesTitle": "Avoti",
     "glossaryLink": "Terminu skaidrojumi — vārdnīcā",
@@ -887,6 +896,12 @@
         "title": "Atklāts un vienlīdzīgs konkurss",
         "text": "Uzņemšanā notiek atklāts un vienlīdzīgs konkurss pēc augstskolas uzņemšanas noteikumiem. Augstskola nedrīkst nevienam radīt priekšrocības, kas ir pretrunā tās noteikumiem, normatīvajiem aktiem vai vispārējiem tiesību principiem.",
         "source": "MK noteikumi Nr. 846, 2. un 8. punkts; Augstskolu likums, 46. panta trešā daļa"
+      },
+      {
+        "id": "funded-places",
+        "title": "Augstskolas finansētas vietas — konkursa kārtībā",
+        "text": "No 2026. gada 31. decembra valsts vairs nenosaka budžeta vietu skaitu katrā augstskolā: augstskola saņem kopēju finansējumu un pati nosaka, cik studiju vietu finansē no saviem līdzekļiem — pilnībā vai daļēji. Uzņemšana šajās vietās notiek konkursa kārtībā. Vienlaikus var studēt vienā šādā vietā, bet šīs tiesības var izmantot vairākas reizes. Daļa augstskolu tās joprojām sauc par budžeta vietām.",
+        "source": "Augstskolu likums, 46. panta otrā daļa, 47. panta otrā daļa, 51. panta otrā daļa un 78. pants (14.05.2026. grozījumi)"
       },
       {
         "id": "register-before-exams",
@@ -945,8 +960,8 @@
       {
         "id": "education-abroad",
         "title": "Ja izglītība iegūta ārvalstīs",
-        "text": "Ja izglītības dokuments iegūts ārvalstīs, iesniegumam pievieno Akadēmiskās informācijas centra (vai tiesīgas augstskolas) izziņu par to, kādam Latvijas dokumentam tas atbilst. Ārzemniekam jāpievieno arī dokuments par studiju valodas prasmi vismaz B2 līmenī, ja vien nav izņēmumu, un augstskola viņu intervē.",
-        "source": "MK noteikumi Nr. 846, 7., 7.¹, 7.² un 13.¹ punkts"
+        "text": "Ja izglītības dokuments iegūts ārvalstīs, iesniegumam pievieno Akadēmiskās informācijas centra (vai tiesīgas augstskolas) izziņu par to, kādam Latvijas dokumentam tas atbilst. Ārzemniekam jāpievieno arī dokuments par studiju valodas prasmi vismaz B2 līmenī, ja vien nav izņēmumu. Augstskola ārzemnieku arī intervē — izņemot ES, EEZ un Šveices pilsoņus un ES pastāvīgos iedzīvotājus ar derīgu uzturēšanās atļauju.",
+        "source": "MK noteikumi Nr. 846, 7., 7.¹, 7.² un 13.¹ punkts; Augstskolu likums, 45. panta otrā daļa"
       }
     ],
     "sources": [
@@ -955,8 +970,12 @@
         "url": "https://likumi.lv/ta/id/146637-noteikumi-par-prasibam-kriterijiem-un-kartibu-uznemsanai-studiju-programmas"
       },
       {
-        "label": "Augstskolu likums, 46. pants",
+        "label": "Augstskolu likums, 45.–47., 51. un 78. pants",
         "url": "https://likumi.lv/ta/id/37967-augstskolu-likums"
+      },
+      {
+        "label": "Grozījumi Augstskolu likumā (14.05.2026.)",
+        "url": "https://likumi.lv/ta/id/368491-grozijumi-augstskolu-likuma"
       }
     ]
   },
@@ -1071,8 +1090,8 @@
       {
         "id": "budget-place",
         "term": "Budžeta vieta",
-        "definition": "Studiju vieta, kurā studijas finansē no valsts budžeta.",
-        "source": "DU uzņemšanas noteikumi"
+        "definition": "Studiju vieta, kurā studijas finansē no valsts budžeta. No 2026. gada 31. decembra likumā tā ir no augstskolas līdzekļiem finansēta studiju vieta, un augstskola var finansēt to pilnībā vai daļēji.",
+        "source": "Augstskolu likums, 47. panta otrā daļa un 78. pants (14.05.2026. grozījumi); DU uzņemšanas noteikumi"
       },
       {
         "id": "paid-place",
