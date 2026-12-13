@@ -178,6 +178,35 @@ och framåt»; [antagning.se — Räkna ut ditt meritvärde](https://www.antagni
 прошлогодним проходным — по группе BI и HP, как факт прошлого года (решение
 2026-11-30). Иностранный и балтийский аттестат — `NORDIC-BALTIC-CERTIFICATE.md`.
 
+## 3б. Программы на английском: два круга, и кому какой (прочитано 2026-12-13)
+
+| | Первый круг | Второй круг |
+|---|---|---|
+| Подача на осень 2027 | 16 октября 2026 – **15 января 2027** | 15 марта – **15 апреля 2027** |
+| Документы | 1 февраля | 21 июня; **5 июля** — аттестат тех, кто этой весной оканчивает школу по программе страны ЕС/ЕЭЗ |
+| Ответ | 8 апреля (бакалавриат) | 9 июля, подтвердить до 16 июля; второй ответ 22 июля |
+| Что открыто | весь английский каталог | часть: «many courses and programmes taught in English are no longer available» |
+
+Источники: [даты осени](https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/) (31.08.2026),
+[два круга](https://www.universityadmissions.se/en/find-out-more/news-and-popular-topics/two-admission-rounds-explained/) (14.10.2025).
+
+- **Выпускнику этого года — второй круг.** Прямой совет [University Admissions](https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/students-in-their-final-year-of-upper-secondary-studies/) (18.09.2026)
+  школьникам из ЕС: в первом круге шанс ограничен — места делят в апреле, а без аттестата нет балла; «your best bet» — английские программы
+  второго круга. [KI](https://education.ki.se/bachelors-masters-studies/apply/apply-for-a-bachelors-programme): первый круг — для тех, кто школу уже окончил.
+- **Кто школу окончил раньше** — лучше первый круг: выбор полный, ответ в апреле. Мы открываем Швецию 10 марта и к нему не успеваем.
+- **Не из ЕС** — фактически только первый круг: на разрешение после июля нет времени.
+- **Исключение — Стокгольмская школа экономики** (частная; для граждан ЕС бесплатно): принимает **прогноз оценок**, срок один —
+  **15 января 2027**, документы и прогноз до 1 февраля, нужен ещё тест SAT, ACT или ITB-Business; ответ 8 апреля
+  ([страница](https://www.hhs.se/en/education/bsc/admission/international-applicant/international-predicted-grades)). Если школа прогноза не даёт — прежние оценки, включая осень последнего класса.
+- Вузы о втором круге: [Лунд](https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply) — международные бакалавриаты «in general» открыты в обоих;
+  [Гётеборг](https://www.gu.se/en/study-in-gothenburg/apply/apply-for-a-program-or-course-in-the-second-application-round) — многие программы, 15 марта – 15 апреля 2027; [Умео](https://www.umu.se/en/education/application-and-admission/key-dates-and-deadlines/) — часть только в первом;
+  [Уппсала](https://www.uu.se/en/study/bachelors-studies/application) — основной срок 15 января.
+
+**Для сборщика.** Одна программа может стоять в двух кругах: хранить **срок на круг**, а не один на программу. На карточке — круг второй,
+если он есть; если программа только в первом — «приём на осень 2027 закрыт 15 января». Откуда взять круг: поля `closeDate` и
+`visibleToInternationalApplicants` в Susa-navet — на пробе видел, по двум кругам не проверял. Предложения второго круга могут появиться в
+данных только ближе к 15 марта.
+
 ## 4. Что предлагаю дальше
 
 1. ~~Пробные запросы~~ — сделано 2026-12-02 (раздел 1). Число программ первой
