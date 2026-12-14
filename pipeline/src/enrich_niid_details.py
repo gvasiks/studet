@@ -157,7 +157,8 @@ def excerpt(text: str | None, limit: int = DESCRIPTION_LIMIT) -> str | None:
     # Последнее окончание предложения в пределах лимита — если оно не в самом
     # начале. Точка после цифры — номер пункта или порядковое числительное
     # («ietvarstruktūras 6. līmenim»), а не конец: так обрывались 26 описаний.
-    ends = [match.end() for match in re.finditer(r"[^\d\s][.!?](?=\s)", cut)]
+    # Одна буква перед точкой — сокращение («u. c.»).
+    ends = [match.end() for match in re.finditer(r"[^\d\s]{2}[.!?](?=\s)", cut)]
     if ends and ends[-1] > limit // 2:
         kept = cut[: ends[-1]].strip()
         # подзаголовок без текста под ним: «…\n\nKo es studēšu?»
