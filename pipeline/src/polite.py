@@ -300,14 +300,15 @@ def install() -> None:
     Page.goto = goto  # type: ignore[method-assign]
 
 
-def open_url(url: str, timeout: float = 60):  # type: ignore[no-untyped-def]
+def open_url(url: str, timeout: float = 60, headers: dict[str, str] | None = None):  # type: ignore[no-untyped-def]
     """Запрос без браузера по тем же правилам, что page.goto: User-Agent,
     robots.txt, пауза. Возвращает ответ urllib — его открывают в `with` и
     могут читать потоком (большой CSV не ложится ни в память, ни на диск).
+    headers — если сайт просит представиться ещё и своим заголовком.
     Отказ сайта — urllib.error.HTTPError, как у urlopen."""
     _wait_turn(url)
     try:
-        request = urllib.request.Request(url, headers={"User-Agent": user_agent()})
+        request = urllib.request.Request(url, headers={**(headers or {}), "User-Agent": user_agent()})
         return urllib.request.urlopen(request, timeout=timeout)
     finally:
         _stats["pages"] += 1
