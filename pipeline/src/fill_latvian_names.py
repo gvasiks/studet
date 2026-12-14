@@ -18,6 +18,8 @@ Robots.txt и паузы — polite.open_url, как у сборщиков.
   python src/fill_latvian_names.py                        # прочитать и показать
   python src/fill_latvian_names.py --save names.json      # и сохранить
   python src/fill_latvian_names.py --load names.json --apply   # записать сохранённое
+  python src/fill_latvian_names.py --niid                 # названия из таблицы NIID_NAMES (ниже)
+  python src/fill_latvian_names.py --niid --apply         # и записать их
 """
 
 from __future__ import annotations
@@ -33,6 +35,118 @@ from urllib.parse import urljoin, urlparse
 # Вузы, у которых hreflang ведёт на страницу той же программы (проверено
 # 2026-12-13). JVLMA ставит туда главную страницу, у EKA и LKA ссылки нет.
 UNIVERSITIES = ("lu", "rsu", "du", "riseba", "bsa", "rnu")
+
+# Названия из государственной базы NIID.lv (снимок 2026-12-14) для вузов, у которых
+# нет ссылки на латышскую страницу (EKA, LKA, JVLMA, LMA, TSI, Turība).
+# Сопоставлено вручную по английскому названию и уровню; в NIID каждому
+# соответствует одна запись. Пометка «(uzņemšana 2026./27. gadā)» убрана.
+# вуз -> слаг программы -> (номер записи NIID, название)
+NIID_NAMES: dict[str, dict[str, tuple[str, str]]] = {
+    "eka": {
+        "accounting-and-finance-management": ("28241", "Grāmatvedība un finanšu vadība"),
+        "business-economics-lv": ("24973", "Biznesa ekonomika"),
+        "computer-game-design": ("28059", "Datorspēļu dizains"),
+        "culture-management": ("106", "Kultūras vadība"),
+        "information-technologies-programming-lv": ("20860", "Informācijas tehnoloģijas"),
+        "interior-design": ("107", "Interjera dizains"),
+        "law": ("24974", "Tiesību zinātne"),
+        "management-lv": ("2074", "Vadības zinības"),
+        "marketing-lv": ("26595", "Mārketings"),
+        "international-trade-and-logistics": ("16402", "Starptautiskie tirdzniecības darījumi un loģistika"),
+        "brand-design": ("26593", "Zīmola dizains"),
+        "business-administration-lv": ("4348", "Biznesa vadība"),
+        "circular-economy-and-social-entrepreneurship-lv": ("26592", "Aprites ekonomika un sociālā uzņēmējdarbība"),
+        "international-cultural-project-management-lv": ("26594", "Starptautisko kultūras projektu vadība"),
+    },
+    "jvlma": {
+        "music-theatre-arts-dance-visual-arts-teacher-bachelor": ("533", "Mūzikas, teātra mākslas, dejas, vizuālās mākslas skolotājs"),
+        "music-dance-arts-vocationally-oriented-and-interest-related-education-teacher-college": ("25744", "Mūzikas, dejas un mākslas profesionālās ievirzes un interešu izglītības skolotājs"),
+        "arts-doctoral": ("26079", "Mākslas (Mūzika un skatuves māksla)"),
+        "musicology-doctoral": ("119", "Muzikoloģija"),
+        "musicology-master": ("120", "Muzikoloģija"),
+    },
+    "lka": {
+        "audiovisual-art": ("194", "Audiovizuālā māksla"),
+        "contemporary-dance": ("201", "Laikmetīgās dejas māksla"),
+        "creative-industries": ("24464", "Radošās industrijas"),
+        "culture-and-arts-studies": ("24530", "Kultūras un mākslu studijas"),
+        "drama-and-text-studies": ("197", "Drāmas un teksta studijas"),
+        "intercultural-relations": ("18397", "Starpkultūru sakari"),
+        "sociology-and-management-of-culture": ("196", "Kultūras socioloģija un menedžments"),
+        "stage-acting": ("198", "Dramatiskā teātra aktiera māksla"),
+        "theatre-directing": ("199", "Dramatiskā teātra režijas māksla"),
+        "academic-doctoral-study-programme-arts": ("204", "Mākslas"),
+        "professional-doctoral-study-programme-in-arts-arts-sub-programme-audiovisual-arts-theatre-and-contemporary-dance-lv": ("26080", "Mākslas - Audiovizuālā māksla, teātris un laikmetīgā deja"),
+        "audiovisual-and-performing-art": ("24944", "Audiovizuālā un skatuves māksla"),
+        "creative-industries-and-growth-management": ("25733", "Radošās industrijas un izaugsmes menedžments"),
+        "cultural-and-arts-management": ("172", "Kultūras un mākslas pārvaldība"),
+        "cultural-heritage-governance-and-communication": ("25732", "Kultūras mantojuma pārvaldība un komunikācija"),
+    },
+    "lma": {
+        "art-history-and-theory-1-bachelor": ("272", "Mākslas vēsture un teorija"),
+        "ceramics-bachelor": ("24223", "Keramika"),
+        "environmental-art-bachelor": ("24226", "Vides māksla"),
+        "fashion-design-bachelor": ("24227", "Modes dizains"),
+        "glass-art-bachelor": ("24224", "Stikla māksla"),
+        "graphic-art-bachelor": ("24221", "Grafika"),
+        "graphic-design-bachelor": ("270", "Grafikas dizains"),
+        "interior-design-bachelor": ("26849", "Interjera dizains"),
+        "metal-design-bachelor": ("24225", "Metāla dizains"),
+        "motion-image-sound-bachelor": ("24229", "Kustība. Attēls. Skaņa"),
+        "painting-bachelor": ("137", "Glezniecība"),
+        "product-design--bachelor": ("26850", "Produktu dizains"),
+        "restoration-bachelor": ("24230", "Restaurācija"),
+        "sculpture-bachelor": ("266", "Tēlniecība"),
+        "stage-design-bachelor": ("24228", "Scenogrāfija"),
+        "textile-art-bachelor": ("24222", "Tekstils"),
+        "visual-communication-bachelor": ("271", "Vizuālā komunikācija"),
+        "art-history-and-theory-1-master": ("2105", "Mākslas vēsture un teorija"),
+        "ceramics-master": ("24233", "Keramika"),
+        "drawing-master": ("26847", "Zīmēšana"),
+        "environmental-art-master": ("24236", "Vides māksla"),
+        "fashion-design-master": ("24237", "Modes dizains"),
+        "functional-design--master": ("2103", "Funkcionālais dizains"),
+        "glass-art-master": ("24234", "Stikla māksla"),
+        "graphic-art-master": ("24231", "Grafika"),
+        "metal-design-master": ("24235", "Metāla dizains"),
+        "painting-master": ("2101", "Glezniecība"),
+        "sculpture-master": ("2102", "Tēlniecība"),
+        "stage-design-master": ("2104", "Scenogrāfija"),
+        "textile-art-master": ("24232", "Tekstils"),
+        "visual-communication-master": ("24238", "Vizuālā komunikācija"),
+    },
+    "rsu": {
+        "health-psychology": ("18521", "Veselības psiholoģija"),
+    },
+    "tsi": {
+        "aviation-transport-lv": ("16405", "Avioinženierija"),
+        "business-and-management-bachelor-lv": ("573", "Uzņēmējdarbība un vadība"),
+        "computer-engineering-lv": ("571", "Datorinženierija un elektronika"),
+        "computer-science-cybersecurity-lv": ("28639", "Datorzinātnes: kiberdrošība"),
+        "computer-sciences-lv": ("572", "Datorzinātnes: programmatūras inženierija"),
+        "robotics-lv": ("25237", "Robotika"),
+        "transport-and-business-logistics-lv": ("581", "Transports un loģistika"),
+        "digital-economy-and-business-lv": ("26819", "Digitālā ekonomika un uzņēmējdarbība"),
+        "telematics-and-logistics-lv": ("575", "Telemātika un loģistika"),
+        "business-and-management-lv": ("578", "Uzņēmējdarbība un vadība"),
+        "computer-engineering-and-electronics-lv": ("28598", "Viedās elektroniskās sistēmas un robotika"),
+        "computer-sciences-master-lv": ("577", "Datorzinātnes: programmatūras inženierija"),
+        "management-of-information-systems-lv": ("6531", "Informācijas sistēmu vadība"),
+        "transport-and-logistics-lv": ("17576", "Intelektisks transports un viedā loģistika"),
+    },
+    "turiba": {
+        "information-technology-lv": ("28330", "Informācijas tehnoloģijas"),
+    },
+}
+
+# Три программы, которых нет в таблице выше, но название известно точно:
+# у двух магистратур LMA одна страница с бакалавриатом (его название — в NIID),
+# у психологии RSU название стоит на латышской странице вуза, а «Health
+# Psychology» — прежняя программа, которую вуз перенаправил на ту же страницу.
+OTHER_NAMES: dict[str, dict[str, str]] = {
+    "lma": {"motion-image-sound-master": "Kustība. Attēls. Skaņa", "restoration-master": "Restaurācija"},
+    "rsu": {"psychology-masters": "Psiholoģija"},
+}
 
 _LINK = re.compile(r"<link\b[^>]*>", re.I)
 _H1 = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.I | re.S)
@@ -120,14 +234,28 @@ def collect() -> list[dict]:
     return rows
 
 
-def _programmes() -> list[dict]:
+def from_niid() -> tuple[list[dict], list[str]]:
+    """Строки для записи из NIID_NAMES и программы, которых в таблице нет."""
+    rows, missing = [], []
+    for programme in _programmes(tuple(NIID_NAMES)):
+        university, slug = programme["university"]["slug"], programme["slug"]
+        entry = NIID_NAMES[university].get(slug)
+        name = entry[1] if entry else OTHER_NAMES.get(university, {}).get(slug)
+        if name:
+            rows.append({**programme, "university": university, "name_lv": name})
+        else:
+            missing.append(f"{university}/{slug} ({programme['name_en']}): нет в таблице NIID_NAMES")
+    return rows, missing
+
+
+def _programmes(universities: tuple[str, ...] = UNIVERSITIES) -> list[dict]:
     from db import fetch_all, get_service_client
 
     client = get_service_client()
     return fetch_all(
         lambda: client.table("programme")
         .select("id, slug, name_en, source_url, university!inner(slug)")
-        .in_("university.slug", list(UNIVERSITIES))
+        .in_("university.slug", list(universities))
         .eq("language_of_instruction", "lv")
         .is_("name_lv", "null")
         .order("id")
@@ -169,6 +297,11 @@ def _selftest() -> None:
         ]
     )
     assert [row["name_lv"] for row in good] == ["Farmācija"] and len(problems) == 4
+    for university, names in NIID_NAMES.items():
+        ids = [niid_id for niid_id, _ in names.values()]
+        assert len(ids) == len(set(ids)), f"{university}: одна запись NIID у двух программ"
+        for slug, (niid_id, name) in names.items():
+            assert niid_id.isdigit() and name and "uzņemšana" not in name.lower(), (university, slug)
     print("selftest ok")
 
 
@@ -184,11 +317,14 @@ def main() -> None:
     def option(name: str) -> str | None:
         return args[args.index(name) + 1] if name in args else None
 
-    loaded = option("--load")
-    rows = json.loads(Path(loaded).read_text(encoding="utf-8")) if loaded else collect()
-    if path := option("--save"):
-        Path(path).write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
-    good, problems = settle(rows)
+    if "--niid" in args:
+        good, problems = from_niid()
+    else:
+        loaded = option("--load")
+        rows = json.loads(Path(loaded).read_text(encoding="utf-8")) if loaded else collect()
+        if path := option("--save"):
+            Path(path).write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+        good, problems = settle(rows)
     for row in sorted(good, key=lambda r: (r["university"], r["name_en"] or "")):
         print(f"{row['university']:7} {row['name_en']} → {row['name_lv']}")
     print(f"\nможно записать: {len(good)}; отложено: {len(problems)}")
