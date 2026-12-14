@@ -123,6 +123,25 @@ def without_intake_dates(text: str) -> str:
     return text.lstrip()
 
 
+# Первое предложение — до точки, за которой пробел или конец; точка в дате и в
+# «2023./2024.» предложение не кончает.
+_FIRST_SENTENCE_RE = re.compile(r"\s*(.+?[^\d\s]\.)(?=\s|$)", re.S)
+
+
+def without_past_intake(text: str, year: int) -> str:
+    """Описание без первого предложения о приёме, который уже прошёл.
+
+    «2023./2024. akadēmiskajā gadā uzņemšana notiek tikai angļu valodas plūsmā»
+    стояло в NIID и в декабре 2026 года (ЛУ, антропология). Предложение о
+    текущем или будущем годе остаётся: «2026./2027. gadā uzņemšana nav plānota»."""
+    match = _FIRST_SENTENCE_RE.match(text)
+    if match and re.search("uzņemšan", match[1], re.I):
+        years = [int(found) for found in re.findall(r"20\d\d", match[1])]
+        if years and max(years) <= year:
+            return text[match.end() :].lstrip()
+    return text
+
+
 def excerpt(text: str | None, limit: int = DESCRIPTION_LIMIT) -> str | None:
     """Начало описания: не длиннее limit, по возможности до конца предложения."""
     if not text:
@@ -135,10 +154,14 @@ def excerpt(text: str | None, limit: int = DESCRIPTION_LIMIT) -> str | None:
     if len(cleaned) <= limit:
         return cleaned
     cut = cleaned[:limit]
-    # последнее окончание предложения в пределах лимита — если оно не в самом начале
-    end = max(cut.rfind(". "), cut.rfind(".\n"), cut.rfind("! "), cut.rfind("? "))
-    if end >= limit // 2:
-        return cut[: end + 1].strip()
+    # Последнее окончание предложения в пределах лимита — если оно не в самом
+    # начале. Точка после цифры — номер пункта или порядковое числительное
+    # («ietvarstruktūras 6. līmenim»), а не конец: так обрывались 26 описаний.
+    ends = [match.end() for match in re.finditer(r"[^\d\s][.!?](?=\s)", cut)]
+    if ends and ends[-1] > limit // 2:
+        kept = cut[: ends[-1]].strip()
+        # подзаголовок без текста под ним: «…\n\nKo es studēšu?»
+        return re.sub(r"\n\s*[^\n]{1,40}\?$", "", kept).strip()
     return cut.rsplit(" ", 1)[0].strip() + "…"
 
 
@@ -153,7 +176,9 @@ def details_from_fields(fields: dict[str, dict[str, str]]) -> dict[str, object]:
         "degree_awarded_lv": clean_line(text("Grāds")),
         "qualification_lv": clean_line(text("Profesionālā kvalifikācija", "withoutLinks")),
         "diploma_document_lv": clean_line(text("Izglītības dokuments")),
-        "description_lv": excerpt(without_intake_dates(text("Programmas apraksts") or "")),
+        "description_lv": excerpt(
+            without_past_intake(without_intake_dates(text("Programmas apraksts") or ""), datetime.now(timezone.utc).year)
+        ),
         "accreditation_valid_until": accreditation.isoformat() if accreditation else None,
     }
 
@@ -287,6 +312,8 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
 
 
 def selftest() -> None:
+    assert excerpt("Pirmais teikums ir garš. Atbilst 6. līmenim un vēl", 45) == "Pirmais teikums ir garš."
+    assert excerpt("Pirmais teikums ir garš.\n\nKo es studēšu?\n\n1. gads", 44) == "Pirmais teikums ir garš."
     moment = datetime(2026, 12, 14, tzinfo=timezone.utc)
     read = {"description_lv": "a", "accreditation_valid_until": "2027-08-05"}
     fresh = beside_site(read, {"accreditation_valid_until": "2030-01-18"}, moment)
@@ -322,6 +349,12 @@ def selftest() -> None:
         assert without_intake_dates(line) == ""
     for kept in ("Uzņemšana notiek vasarā.", "Programma licencēta 05.01.2027.", "Uzņemšanas noteikumi 2027: skatīt lapā"):
         assert without_intake_dates(kept) == kept
+
+    past = "2023./2024. akadēmiskajā gadā uzņemšana notiek tikai angļu valodas plūsmā.  Studenti atklāj."
+    assert without_past_intake(past, 2026) == "Studenti atklāj."
+    assert without_past_intake("Uzņemšana studiju programmā 2025./2026.akadēmiskajā gadā nenotiek.\n\nPar to.", 2026) == "Par to."
+    for kept in ("2026./2027. gadā uzņemšana nav plānota. Par to.", "Programma licencēta 2020. gadā. Par to.", "Uzņemšana notiek visu gadu. A."):
+        assert without_past_intake(kept, 2026) == kept
 
     fields = {
         "Grāds": {"text": "Profesionālais bakalaurs mehatronikā", "withoutLinks": "Profesionālais bakalaurs mehatronikā"},

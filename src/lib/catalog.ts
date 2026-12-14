@@ -68,6 +68,9 @@ export type Programme = {
   diploma_document_lv: string | null;
   details_source_url: string | null;
   details_extracted_at: string | null;
+  /** Страница NIID, если details_source_url занят страницей вуза. */
+  niid_url: string | null;
+  niid_extracted_at: string | null;
 };
 
 // Без description_lv/description_en: ни список каталога, ни карточка
@@ -94,7 +97,7 @@ const CATALOG_LIST_COLUMNS =
 const PROGRAMME_PAGE_COLUMNS =
   CATALOG_LIST_COLUMNS +
   ", description_lv, description_lt, description_et, description_en, degree_awarded_lv, degree_awarded_en, " +
-  "degree_awarded_lt, degree_awarded_et, qualification_lv, diploma_document_lv, details_source_url, details_extracted_at";
+  "degree_awarded_lt, degree_awarded_et, qualification_lv, diploma_document_lv, details_source_url, details_extracted_at, niid_url, niid_extracted_at";
 const UNIVERSITY_COLUMNS = "id, slug, name_lv, name_lt, name_et, name_en, kind, city, country, website_url, source_url, verified_at";
 
 // kind — для фильтра «государственный или частный»: он применяется к списку
