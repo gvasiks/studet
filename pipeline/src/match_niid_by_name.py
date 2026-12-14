@@ -4,13 +4,15 @@
 страницы программы в NIID.lv, но знает её адрес только у программ, которые
 из NIID и собраны (programme.source_url). У программ с собственным
 сборщиком вуза такой ссылки нет. Этот скрипт находит её по ЛАТЫШСКОМУ
-названию и уровню и записывает в programme.details_source_url — после
+названию и уровню и записывает в programme.niid_url — после
 этого enrich_niid_details.py заполняет такую программу наравне с остальными.
 
-Работает только для вузов, у программ которых в каталоге есть латышское
-название (в NIID все названия латышские): РТУ, RAI, Ventspils, EKRA, LNAA,
-Lutera — 209 программ на 2026-10-03. У ЛУ и других вузов названия
-английские; для них нужен другой способ.
+Работает для программ, у которых в каталоге есть латышское название (в NIID
+все названия латышские). До 2026-12-14 найденный адрес писался в
+details_source_url — у РТУ, RAI и других он там и остался. Теперь у NIID своя
+колонка: у ЛУ, RSU, LKA и других details_source_url занят английской
+страницей вуза, с которой взято английское описание, а их латышские названия
+появились 13–14 декабря (fill_latvian_names.py).
 
 Правило сопоставления — строгое, без догадок:
 - сравнивается нормализованное название (регистр, пробелы, кавычки, хвост
@@ -36,9 +38,10 @@ Lutera — 209 программ на 2026-10-03. У ЛУ и других вуз�
 
   python src/match_niid_by_name.py             # только отчёт
   python src/match_niid_by_name.py --apply     # записать найденные адреса
+  python src/match_niid_by_name.py lu rsu      # только перечисленные вузы
   python src/match_niid_by_name.py --selftest  # самотест без сети и базы
 
-Записывается только details_source_url и только там, где он пуст.
+Записывается только niid_url и только там, где он пуст.
 verified_at и остальные поля не трогаются.
 """
 
@@ -55,7 +58,10 @@ NIID_LEVELS = ("7", "8", "9")
 
 # Название вуза в NIID, если оно отличается от university.name_lv в каталоге.
 # Ключ — university.slug. Дополняется, когда отчёт покажет «в NIID 0 программ».
-PROVIDER_NAMES: dict[str, list[str]] = {}
+PROVIDER_NAMES: dict[str, list[str]] = {
+    "riseba": ['Biznesa, mākslas un tehnoloģiju augstskola "RISEBA"'],
+    "turiba": ["Biznesa augstskola Turība"],
+}
 
 # Вторая буква кода программы РТУ (slug «bcb-31000» -> «C») -> код типа
 # программы в NIID. Проверено 2026-10-04 на 151 уже привязанной программе:
@@ -87,7 +93,11 @@ _LANGUAGE_SUFFIX = re.compile(r"\((?:angļu|latviešu|krievu)\s+valodā\)", re.I
 # Пометки в скобках, не относящиеся к названию: «(kopīga programma ar Banku
 # augstskolu)» у РТУ, «(uzņemšana plānota 2027./28. studiju gadā)» в NIID.
 # Специализации («(pilots)») сюда не входят и остаются частью названия.
-_NOTE_SUFFIX = re.compile(r"\((?:kopīga programma|uzņemšana plānota)[^)]*\)", re.IGNORECASE)
+# У LKA такая пометка есть почти у каждой записи: «(Uzņemšana 2026./27. gadā)»,
+# «(Uzņemšanas gads tiks precizēts)».
+# Продолжительность в конце названия ЛУ — «Klīniskā optometrija (2 gadi)» — в
+# NIID не пишут: обе наши программы ведут к одной записи.
+_NOTE_SUFFIX = re.compile(r"\((?:kopīga programma|uzņemšan|\d+(?:,\d+)? gad[is]\))[^)]*\)?", re.IGNORECASE)
 
 
 def type_code(kind: str) -> str | None:
@@ -153,7 +163,7 @@ def clean_url(href: str, base_url: str) -> str:
     return urljoin(base_url, href).split("?", 1)[0]
 
 
-def main(apply: bool) -> None:
+def main(apply: bool, only: set[str]) -> None:
     from dotenv import load_dotenv
     from playwright.sync_api import sync_playwright
 
@@ -168,13 +178,23 @@ def main(apply: bool) -> None:
 
     rows = fetch_all(
         lambda: client.table("programme")
-        .select("id, slug, name_lv, degree_level, source_url, details_source_url, university:university_id(slug, name_lv)")
+        .select(
+            "id, slug, name_lv, degree_level, source_url, details_source_url, niid_url, "
+            "university:university_id!inner(slug, name_lv, country)"
+        )
         .not_.is_("name_lv", "null")
-        .is_("details_source_url", "null")
+        .eq("university.country", "LV")
+        .is_("niid_url", "null")
         .order("id")
     )
-    # программы, чей источник и так NIID, enrich_niid_details.py берёт сам
-    rows = [row for row in rows if "niid.lv" not in (row["source_url"] or "")]
+    # программы, чья страница NIID уже известна, enrich_niid_details.py берёт сам
+    rows = [
+        row
+        for row in rows
+        if "niid.lv" not in (row["source_url"] or "")
+        and "niid.lv" not in (row["details_source_url"] or "")
+        and (not only or row["university"]["slug"] in only)
+    ]
     by_university: dict[str, list[dict]] = defaultdict(list)
     for row in rows:
         by_university[row["university"]["slug"]].append(row)
@@ -247,7 +267,7 @@ def main(apply: bool) -> None:
                     ids_by_url[url].append(programme["id"])
                 for url, ids in ids_by_url.items():
                     # с повтором при временном сбое базы
-                    execute(client.table("programme").update({"details_source_url": url}).in_("id", ids))
+                    execute(client.table("programme").update({"niid_url": url}).in_("id", ids))
             total_matched += len(matched)
 
         browser.close()
@@ -286,6 +306,9 @@ def selftest() -> None:
     # пометки в скобках — не часть названия; специализация — часть
     assert normalize("Finanšu pārvaldības informācijas sistēmas (kopīga programma ar Banku augstskolu)") == normalize("Finanšu pārvaldības informācijas sistēmas")
     assert normalize("Datorzinātne un organizāciju tehnoloģijas (uzņemšana plānota 2027./28. studiju gadā)") == normalize("Datorzinātne un organizāciju tehnoloģijas")
+    assert normalize("Laikmetīgās dejas māksla (Uzņemšanas gads tiks precizēts)") == "laikmetīgās dejas māksla"
+    assert normalize("Klīniskā optometrija (2 gadi)") == normalize("Grāmatvedība (1,5 gadi)").replace("grāmatvedība", "klīniskā optometrija")
+    assert normalize("Finanšu ekonomika (1 gads)") == "finanšu ekonomika"
     assert normalize("Gaisa transportsistēmu vadība un ekspluatācija (pilots)") != normalize("Gaisa transportsistēmu vadība un ekspluatācija")
     assert normalize("Bībeles māksla (Ikonogrāfija)") != normalize("Bībeles māksla")
 
@@ -312,4 +335,4 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv:
         selftest()
     else:
-        main("--apply" in sys.argv)
+        main("--apply" in sys.argv, {arg for arg in sys.argv[1:] if not arg.startswith("--")})

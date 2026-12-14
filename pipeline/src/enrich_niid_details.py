@@ -27,10 +27,11 @@
 
 Берутся программы, для которых известна страница в NIID: либо программа
 оттуда и собрана (programme.source_url), либо её страницу нашёл по
-латышскому названию match_niid_by_name.py (programme.details_source_url) —
-так заполняются РТУ, RAI, Ventspils, LNAA, Lutera. У программ с английским
-названием (ЛУ и другие) страницы NIID нет, и этим скриптом они не
-заполняются.
+латышскому названию match_niid_by_name.py: до 2026-12-14 он писал её в
+programme.details_source_url (РТУ, RAI, Ventspils, LNAA, Lutera), теперь — в
+programme.niid_url (ЛУ, RSU, LKA и другие, у кого details_source_url занят
+английской страницей вуза). Во втором случае дата чтения пишется в
+niid_extracted_at, а английское описание и его источник не трогаются.
 
 Описание сохраняется НЕ целиком, а началом (DESCRIPTION_LIMIT знаков, до
 конца предложения): это авторский текст вуза, а не факт. На карточке рядом
@@ -157,6 +158,19 @@ def details_from_fields(fields: dict[str, dict[str, str]]) -> dict[str, object]:
     }
 
 
+def beside_site(update: dict[str, object], row: dict, now: datetime) -> dict[str, object]:
+    """Что записать программе, у которой есть и страница вуза, и страница NIID.
+
+    Источник и дата — в колонки NIID. Срок аккредитации пишут и сборщики
+    вузов: берётся более поздний — прежний срок значит, что один из источников
+    ещё не видел новой аккредитации."""
+    values = {**update, "niid_extracted_at": now.isoformat()}
+    known, found = row["accreditation_valid_until"], values.get("accreditation_valid_until")
+    if known and found and str(found) <= str(known)[:10]:
+        del values["accreditation_valid_until"]
+    return values
+
+
 def is_due(extracted_at: str | None, now: datetime) -> bool:
     """Пора ли перечитать страницу."""
     if extracted_at is None:
@@ -181,27 +195,30 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
     # Страница NIID известна двумя путями:
     #   source_url         — программа и собрана из NIID (sources/niid_*.py, via.py);
     #   details_source_url — программа собрана с сайта вуза, а её страницу в
-    #                        NIID нашёл match_niid_by_name.py по названию.
+    #                        NIID нашёл match_niid_by_name.py по названию;
+    #   niid_url           — то же, но details_source_url занят страницей вуза.
     pattern = f"*{NIID_PROGRAMME_PATH}*"
     try:
         rows = fetch_all(
             lambda: client.table("programme")
-            .select("id, slug, name_lv, source_url, details_source_url, details_extracted_at")
-            .or_(f"source_url.like.{pattern},details_source_url.like.{pattern}")
+            .select("id, slug, name_lv, source_url, details_source_url, details_extracted_at, niid_url, niid_extracted_at, accreditation_valid_until")
+            .or_(f"source_url.like.{pattern},details_source_url.like.{pattern},niid_url.not.is.null")
             .order("id")
         )
     except Exception as exc:  # noqa: BLE001
         # Колонки появляются миграцией 20261003120000_programme_details.sql,
         # а миграции в этом проекте применяет владелец вручную (Studio).
         print(
-            "Не удалось прочитать programme.details_source_url / details_extracted_at — "
+            "Не удалось прочитать programme.niid_url / niid_extracted_at — "
             "проверьте, применена ли миграция "
-            f"supabase/migrations/20261003120000_programme_details.sql. ({type(exc).__name__}: {exc})"
+            f"supabase/migrations/20261214120000_programme_niid_url.sql. ({type(exc).__name__}: {exc})"
         )
         sys.exit(1)
 
     def niid_url(row: dict) -> str:
         """Адрес страницы NIID для программы: найденный по названию важнее."""
+        if row["niid_url"]:
+            return row["niid_url"]
         details = row["details_source_url"] or ""
         return details if NIID_PROGRAMME_PATH in details else row["source_url"]
 
@@ -209,7 +226,7 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
     # angļu поток, разные города) — страницу открываем один раз.
     by_url: dict[str, list[dict]] = {}
     for row in rows:
-        if everything or is_due(row["details_extracted_at"], now):
+        if everything or is_due(row["niid_extracted_at" if row["niid_url"] else "details_extracted_at"], now):
             by_url.setdefault(niid_url(row), []).append(row)
 
     urls = sorted(by_url)[:limit] if limit else sorted(by_url)
@@ -253,13 +270,16 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
                 # значение, пришедшее из другого источника (например, срок
                 # аккредитации от собственного сборщика вуза).
                 update = {key: value for key, value in details.items() if value is not None}
-                update["details_source_url"] = url
-                update["details_extracted_at"] = now.isoformat()
-                ids = [row["id"] for row in by_url[url]]
                 # с повтором при временном сбое базы: без него один ответ 502
                 # обрывал обход на середине (аудит 2026-10-04)
-                execute(client.table("programme").update(update).in_("id", ids))
-                written += len(ids)
+                own = [row["id"] for row in by_url[url] if not row["niid_url"]]
+                if own:
+                    values = {**update, "details_source_url": url, "details_extracted_at": now.isoformat()}
+                    execute(client.table("programme").update(values).in_("id", own))
+                for row in by_url[url]:
+                    if row["niid_url"]:
+                        execute(client.table("programme").update(beside_site(update, row, now)).eq("id", row["id"]))
+                written += len(by_url[url])
         browser.close()
 
     print(polite.report_and_reset())
@@ -267,6 +287,14 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
 
 
 def selftest() -> None:
+    moment = datetime(2026, 12, 14, tzinfo=timezone.utc)
+    read = {"description_lv": "a", "accreditation_valid_until": "2027-08-05"}
+    fresh = beside_site(read, {"accreditation_valid_until": "2030-01-18"}, moment)
+    assert "accreditation_valid_until" not in fresh, "более поздний срок не затирается"
+    assert fresh["niid_extracted_at"] == moment.isoformat() and "details_source_url" not in fresh
+    assert beside_site(read, {"accreditation_valid_until": None}, moment)["accreditation_valid_until"] == "2027-08-05"
+    assert beside_site(read, {"accreditation_valid_until": "2026-01-01"}, moment)["accreditation_valid_until"] == "2027-08-05"
+
     assert clean_line("  Profesionālā bakalaura diploms;  ") == "Profesionālā bakalaura diploms"
     assert clean_line("") is None and clean_line(None) is None
     assert clean_line("Vides speciālists (7. PKL) ; Dabas speciālists (7. PKL)") == "Vides speciālists (7. PKL); Dabas speciālists (7. PKL)"

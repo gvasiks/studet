@@ -27,6 +27,10 @@ export type ProgrammeDetailsSource = {
   description_et?: string | null;
   details_source_url?: string | null;
   details_extracted_at?: string | null;
+  // Латышский набор рядом с английским со страницы вуза: свой источник и дата
+  // (миграция 20261214120000_programme_niid_url.sql).
+  niid_url?: string | null;
+  niid_extracted_at?: string | null;
 };
 
 export type ProgrammeDetails = {
@@ -61,9 +65,9 @@ export function sourceHost(url: string | null | undefined): string | null {
   }
 }
 
-// Латышский набор (NIID) и английский (ЛУ) на практике не пересекаются: у
-// программы есть один из них. Если когда-нибудь окажутся оба, берётся тот,
-// что на языке страницы.
+// У части программ есть и латышский набор (NIID), и английский (сайт вуза).
+// Берётся тот, что на языке страницы; на литовской и эстонской — английский:
+// его там поймут скорее, чем латышский.
 export function pickDetails(record: ProgrammeDetailsSource, language: Language): ProgrammeDetails | null {
   const latvian = {
     lang: "lv" as const,
@@ -96,18 +100,20 @@ export function pickDetails(record: ProgrammeDetailsSource, language: Language):
   const hasAny = (set: typeof latvian | typeof english | typeof lithuanian | typeof estonian) =>
     Boolean(set.degree || set.qualification || set.document || set.paragraphs.length > 0);
 
-  // Сначала набор на языке страницы, потом остальные: у программы на
-  // практике заполнен один.
-  const all = [latvian, lithuanian, estonian, english];
+  // Сначала набор на языке страницы, потом английский, потом остальные.
+  const all = [english, latvian, lithuanian, estonian];
   const preferred = [...all.filter((set) => set.lang === language), ...all.filter((set) => set.lang !== language)];
   const chosen = preferred.find(hasAny);
   if (!chosen) return null;
 
+  // niid_url заполнен, только когда details_source_url занят страницей вуза.
+  const fromNiid = chosen.lang === "lv" && Boolean(record.niid_url);
+  const url = fromNiid ? record.niid_url : record.details_source_url;
   return {
     ...chosen,
-    sourceHost: sourceHost(record.details_source_url),
-    sourceUrl: httpUrl(record.details_source_url),
-    extractedAt: record.details_extracted_at ?? null,
+    sourceHost: sourceHost(url),
+    sourceUrl: httpUrl(url),
+    extractedAt: (fromNiid ? record.niid_extracted_at : record.details_extracted_at) ?? null,
   };
 }
 

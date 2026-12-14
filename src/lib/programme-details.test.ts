@@ -52,6 +52,19 @@ describe("pickDetails", () => {
     expect(pickDetails(both, "en")?.lang).toBe("en");
   });
 
+  it("у каждого из двух наборов свой источник и своя дата", () => {
+    const both = {
+      ...NIID,
+      ...LU,
+      niid_url: "https://www.niid.lv/niid_search/program/1",
+      niid_extracted_at: "2026-12-14T12:00:00+00:00",
+    };
+    expect(pickDetails(both, "lv")).toMatchObject({ sourceHost: "niid.lv", extractedAt: "2026-12-14T12:00:00+00:00" });
+    expect(pickDetails(both, "en")).toMatchObject({ sourceHost: "lu.lv", extractedAt: "2026-10-03T12:00:00+00:00" });
+    // литовская и эстонская страницы — английский набор, а не латышский
+    expect(pickDetails(both, "lt")).toMatchObject({ lang: "en", sourceHost: "lu.lv" });
+  });
+
   it("только описание без степени — блок всё равно есть", () => {
     const details = pickDetails({ description_en: "Text." }, "lv");
     expect(details?.degree).toBeNull();
