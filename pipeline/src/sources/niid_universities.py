@@ -53,7 +53,7 @@ from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 
 from models import ProgrammeDraft, UniversityDraft
-from sources import du, lbtu, lma, niid_colleges as base, riseba, rsu, sse_riga, turiba
+from sources import du, lbtu, lma, lu, niid_colleges as base, riseba, rsu, sse_riga, turiba
 from sources.via import _extract_languages, _programme_id
 
 BASE_URL = base.BASE_URL
@@ -65,6 +65,9 @@ class Target:
     provider: str  # название учреждения в NIID
     levels: tuple[str, ...]  # level_1 в NIID: 7 бакалавриат и короткие, 8 магистратура, 9 докторантура
     covered: frozenset[tuple[str, str]]  # (наш уровень, название NIID) — уже есть в каталоге
+    # (наш уровень, название NIID, язык) — у нас есть только эта языковая версия,
+    # остальные языки записи NIID добираются
+    covered_languages: frozenset[tuple[str, str, str]] = frozenset()
 
 
 TARGETS = [
@@ -198,7 +201,56 @@ TARGETS = [
         levels=("8",),  # бакалавриат собирает sse_riga.py
         covered=frozenset(),
     ),
+    Target(
+        university=lu.UNIVERSITY,
+        provider="Latvijas Universitāte",
+        # Докторантура (добавлено 2026-12-15). Английский раздел сайта ЛУ, который
+        # читает lu.py, называет 25 докторских записей; NIID — 21 программу (без
+        # резидентуры). Двух с приёмом нет совсем (Daļiņu fizika…, «Globālā
+        # ekonomika un līderība»), у шести на сайте ЛУ только английская версия. Бакалавриат и магистратура
+        # сверены с NIID 2026-12-14 (match_niid_by_name.py) — пропусков там нет.
+        levels=("9",),
+        covered=frozenset(
+            ("doctoral", name)
+            for name in (
+                "Cilvēkfaktors, drošība darbā un arodveselība",
+                "Dabaszinātnes (Bioloģija)",
+                "Dabaszinātnes (Fizika un astronomija)",
+                "Dabaszinātnes (Ķīmija)",
+                "Dabaszinātnes (Sociālā un ekonomiskā ģeogrāfija)",
+                "Dabaszinātnes (Zemes zinātnes, fiziskā ģeogrāfija un vides zinātnes)",
+                "Datorzinātnes un matemātika (Datorzinātne un elektronika)",
+                "Datorzinātnes un matemātika (Matemātika)",
+                "Vēsture un arheoloģija",
+                # Не берём: описание в NIID начинается с «2026./2027. gadā uzņemšana
+                # nav plānota», сайт ЛУ их не называет (проверено 2026-12-15). Когда ЛУ
+                # объявит приём (правила докторантуры 2027/28), вычеркнуть отсюда.
+                "Filozofija",
+                "Tiesību zinātne",
+                "Medicīna un veselības zinātnes",
+                "Ekonomika un uzņēmējdarbība (Izglītības vadība)",
+            )
+        ),
+        covered_languages=frozenset(
+            ("doctoral", name, "en")
+            for name in (
+                "Ekonomika un uzņēmējdarbība (Ekonomika un vadība)",
+                "Izglītības zinātnes",  # у нас «Education Sciences (joint)» — та же совместная программа
+                "Psiholoģija",
+                "Sociālās zinātnes",
+                "Teoloģija un reliģijpētniecība",
+            )
+        ),
+        # «Valodu un kultūru studijas» NIID называет только латышской, а сайт ЛУ —
+        # английской: латышская версия добирается, английская остаётся от lu.py
+    ),
 ]
+
+
+def _is_residency(entry: dict) -> bool:
+    """Резидентура лежит в NIID на уровне докторантуры («Trešā cikla profesionālās
+    augstākās izglītības rezidentūra…»), _college_level считает её doctoral."""
+    return "rezident" in (entry["fields"].get("Programmas veids", "") + entry["name"]).lower()
 
 
 def _draft(target: Target, entry: dict, level: str) -> list[ProgrammeDraft]:
@@ -222,6 +274,7 @@ def _draft(target: Target, entry: dict, level: str) -> list[ProgrammeDraft]:
             source_url=source_url,
         )
         for language in languages
+        if (level, entry["name"], language) not in target.covered_languages
     ]
 
 
@@ -243,7 +296,7 @@ def scrape_all() -> list[tuple[UniversityDraft, list[ProgrammeDraft]]]:
                     seen_ids.add(programme_id)
 
                     level = base._college_level(entry["fields"].get("Programmas veids", ""))
-                    if level is None:
+                    if level is None or _is_residency(entry):
                         continue  # не степень высшего образования (например, резидентура)
                     if (level, entry["name"]) in target.covered:
                         continue  # уже есть у собственного сборщика
@@ -254,3 +307,25 @@ def scrape_all() -> list[tuple[UniversityDraft, list[ProgrammeDraft]]]:
         browser.close()
     return results
 
+
+
+def selftest() -> None:
+    entry = {"name": "Psiholoģija", "href": "/niid_search/program/386", "fields": {"Valoda": "latviešu/angļu (LV/EN)", "Ilgums": "3 gadi"}}
+    target = next(t for t in TARGETS if t.university.slug == "lu")
+    drafts = _draft(target, entry, "doctoral")
+    # английская версия уже есть у lu.py — добирается только латышская
+    assert [d.language_of_instruction for d in drafts] == ["lv"], drafts
+    assert drafts[0].slug == "niid-386-lv"
+    other = _draft(target, {**entry, "name": "Daļiņu fizika un paātrinātāju tehnoloģijas"}, "doctoral")
+    assert sorted(d.language_of_instruction for d in other) == ["en", "lv"]
+    assert _is_residency({"name": "Medicīna (rezidentūra)", "fields": {"Programmas veids": "Trešā cikla profesionālās augstākās izglītības rezidentūras programma"}})
+    assert not _is_residency({"name": "Filozofija", "fields": {"Programmas veids": "Trešā cikla zinātnes doktora studiju programma"}})
+    print("самотест пройден")
+
+
+if __name__ == "__main__":
+    import sys
+
+    sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
+    if "--selftest" in sys.argv:
+        selftest()
