@@ -356,6 +356,7 @@
   },
   "survey": {
     "title": "Õppekavade valiku küsitlus",
+    "metaDescription": "Mõni küsimus huvide, õppeastme, keele, linna ja rahastuse kohta ning sobivate õppekavade nimekiri. Registreerumist pole vaja; vastuseid serveris ei salvestata.",
     "stepLabel": "Samm",
     "of": "/",
     "back": "Tagasi",
@@ -432,6 +433,7 @@
   },
   "calculator": {
     "title": "Konkursipunktide kalkulaator",
+    "metaDescription": "{programme}: konkursipunktid vastuvõtutingimuste järgi koos selgitusega, millest punktid koosnevad. Eksamitulemusi ei salvestata; otsuse teeb kõrgkool.",
     "notAvailable": "Selle õppekava konkursipunktide arvutust ei ole veel avaldatud — valem on kas kogumata või ootab kontrollimist.",
     "totalLabel": "Konkursipunktid",
     "invalidPercent": "Sisestada tuleb arv vahemikus 0–100.",

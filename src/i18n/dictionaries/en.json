@@ -351,6 +351,7 @@
   },
   "survey": {
     "title": "What fits you?",
+    "metaDescription": "A few questions about interests, study level, language, city and funding — and a list of matching programmes. No registration; answers are not stored on our server.",
     "stepLabel": "Step",
     "of": "of",
     "back": "Back",
@@ -427,6 +428,7 @@
   },
   "calculator": {
     "title": "Competition score calculator",
+    "metaDescription": "{programme}: admission score calculated by the admission rules, with a breakdown of how it is made up. Exam results are not saved; the university makes the decision.",
     "notAvailable": "The competition-score calculation for this programme isn't published yet — either the formula hasn't been collected, or it's still awaiting review.",
     "totalLabel": "Competition score",
     "invalidPercent": "Enter a number from 0 to 100.",

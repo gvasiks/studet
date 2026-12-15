@@ -356,6 +356,7 @@
   },
   "survey": {
     "title": "Kas jums tinka?",
+    "metaDescription": "Keli klausimai apie jūsų interesus, studijų pakopą, kalbą, miestą ir finansavimą — ir tinkamų programų sąrašas. Be registracijos; atsakymai serveryje nesaugomi.",
     "stepLabel": "Žingsnis",
     "of": "iš",
     "back": "Atgal",
@@ -432,6 +433,7 @@
   },
   "calculator": {
     "title": "Konkursinio balo skaičiuoklė",
+    "metaDescription": "{programme}: konkursinis balas pagal priėmimo taisykles, su paaiškinimu, iš ko jis susideda. Egzaminų rezultatai neišsaugomi; sprendimą priima aukštoji mokykla.",
     "notAvailable": "Šios programos konkursinio balo skaičiavimas dar nepaskelbtas — formulė dar nesurinkta arba laukia patikros.",
     "totalLabel": "Konkursinis balas",
     "invalidPercent": "Įveskite skaičių nuo 0 iki 100.",

@@ -30,8 +30,11 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!record) notFound();
 
   const path = `/programmes/${university}/${programmeSlug}/calculator`;
+  const name = programmeTitle(record, dict, languageOf(locale));
   return {
-    title: { absolute: `${dict.calculator.title}: ${programmeTitle(record, dict, languageOf(locale))}` },
+    title: { absolute: `${dict.calculator.title}: ${name}` },
+    // название в описании — иначе у всех калькуляторов оно одинаковое
+    description: dict.calculator.metaDescription.replace("{programme}", name),
     alternates: buildAlternates(path, locale),
   };
 }

@@ -351,6 +351,7 @@
   },
   "survey": {
     "title": "Programmu atlases aptauja",
+    "metaDescription": "Daži jautājumi par interesēm, studiju līmeni, valodu, pilsētu un finansējumu — un saraksts ar atbilstošām programmām. Bez reģistrācijas; atbildes netiek saglabātas serverī.",
     "stepLabel": "Solis",
     "of": "no",
     "back": "Atpakaļ",
@@ -427,6 +428,7 @@
   },
   "calculator": {
     "title": "Konkursa punktu kalkulators",
+    "metaDescription": "{programme}: konkursa punktu aprēķins pēc uzņemšanas noteikumiem ar skaidrojumu, no kā punkti veidojas. Eksāmenu rezultāti netiek saglabāti; lēmumu pieņem augstskola.",
     "notAvailable": "Konkursa punktu aprēķins šai programmai vēl nav publicēts — vai nu formula vēl nav savākta, vai tā gaida pārbaudi.",
     "totalLabel": "Konkursa punkti",
     "invalidPercent": "Jāievada skaitlis no 0 līdz 100.",
