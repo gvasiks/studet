@@ -345,13 +345,25 @@ def collect(limit: int | None = None, only: str | None = None, year: int | None 
     with_variants = [item for item in hits if item[1].get("toteutukset")]
     skipped: Counter = Counter({"программа без вариантов": len(hits) - len(with_variants)})
     rows: list[Row] = []
+    failed: list[str] = []
     for number, (level, hit) in enumerate(with_variants[:limit], start=1):
         oid = hit["oid"]
-        koulutus = check_programme(fetch(f"koulutus/{oid}?toteutukset=true&hakukohteet=true&haut=true"), oid)
+        try:
+            koulutus = check_programme(fetch(f"koulutus/{oid}?toteutukset=true&hakukohteet=true&haut=true"), oid)
+        except urllib.error.HTTPError as error:
+            # Сбой каталога на одной программе (500) не должен обрывать весь сбор.
+            # Такая программа называется в сводке; записывая в базу, её строки
+            # нельзя считать исчезнувшими.
+            if error.code < 500:
+                raise
+            failed.append(oid)
+            continue
         rows.extend(rows_of(hit, koulutus, level, year, skipped))
         if number % 20 == 0:
             print(f"fi_opintopolku: {number} из {len(with_variants)}, строк {len(rows)}", flush=True)
     print("fi_opintopolku: не взято — " + ", ".join(f"{reason}: {count}" for reason, count in skipped.items() if count))
+    if failed:
+        print(f"fi_opintopolku: каталог ответил ошибкой сервера, не прочитано {len(failed)}: " + ", ".join(failed))
     return rows
 
 
