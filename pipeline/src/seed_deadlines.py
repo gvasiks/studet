@@ -361,6 +361,24 @@ GFK_ROUNDS = [
     },
 ]
 
+# RSU (добавлено 2026-12-15): зимний приём только у «Māszinības» в Риге — страница
+# программы в Лиепае (Kurzemes studiju centrs) и её запись в NIID его не называют.
+# Начало «14.12.» без года стоит перед «15.01.2027» — это 2026 год. Копия —
+# docs/source-documents/rsu/ziemas-uznemsana-2027.txt.
+RSU_SOURCE_URL = "https://www.rsu.lv/uznemsana-pamatstudiju-programmas"
+RSU_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027",
+        "programme_slugs": ["nursing-lv"],
+        "opens_on": date(2026, 12, 14),
+        "closes_on": date(2027, 1, 15),
+        "note": (
+            "RSU: 2027. gada ziemas uzņemšana programmā «Māszinības» — elektroniskā pieteikšanās 14.12.–15.01.2027. "
+            "plkst. 23.59; rezultāti 20.01.2027., līgumi 22.01.2027., semestra sākums 01.02.2027."
+        ),
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
@@ -376,6 +394,7 @@ SOURCES = {
     "riseba": (RISEBA_ROUNDS, RISEBA_SOURCE_URL),
     "hotel-school": (HOTEL_SCHOOL_ROUNDS, HOTEL_SCHOOL_SOURCE_URL),
     "gfk": (GFK_ROUNDS, GFK_SOURCE_URL),
+    "rsu": (RSU_ROUNDS, RSU_SOURCE_URL),
 }
 
 
@@ -515,5 +534,8 @@ if __name__ == "__main__":
     else:
         load_dotenv()
         client = get_service_client()
+        # python src/seed_deadlines.py rsu — только перечисленные вузы
+        only = {arg for arg in sys.argv[1:] if not arg.startswith("--")}
         for slug, (rounds, source_url) in SOURCES.items():
-            seed(client, slug, rounds, source_url)
+            if not only or slug in only:
+                seed(client, slug, rounds, source_url)

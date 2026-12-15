@@ -32,6 +32,7 @@
 | `rbk/uznemsanas-noteikumi.pdf` | Uzņemšanas noteikumi un imatrikulācija Rīgas Būvniecības koledžā, iekšējie noteikumi Nr. 2024_01-13/13.1 (Domes sēde 15.10.2024, prot. nr. 4) — без указания года | [rck.lv](https://www.rck.lv/augstaka-izglitiba/uznemsana/) | 2026-10-25 | 0 — требования |
 | `rbk/uznemsana-ziema-2026-27.html` | Страница приёма RBK: зимний набор на «Būvniecība», 15.12.2026–15.01.2027 | [rck.lv](https://www.rck.lv/augstaka-izglitiba/uznemsana/) | 2026-12-12 | 1 срок — черновик |
 | `rtu/ziemas-uznemsana-2027.txt` | Текст страницы RTU о зимнем приёме 2027 | [rtu.lv](https://www.rtu.lv/lv/studijas/uznemsana/ziemas-uznemsana) | 2026-12-13 | 2 срока — подтверждены |
+| `rsu/ziemas-uznemsana-2027.txt` | Текст страницы RSU о приёме: зимний приём 2027 на «Māszinības» | [rsu.lv](https://www.rsu.lv/uznemsana-pamatstudiju-programmas) | 2026-12-15 | 1 срок — черновик |
 | `rai/uznemsana-ziema-2027.txt` | Текст страницы приёма RAI | [rai.lv](https://rai.lv/news/uznemsana/) | 2026-12-13 | 1 срок — подтверждён |
 | `riseba/ziemas-uznemsana-2026-27.txt` | Текст страницы зимнего приёма RISEBA со списком программ | [riseba.lv](https://riseba.lv/nac-studet/ziemas-uznemsana-2026-2027/) | 2026-12-13 | 1 срок — подтверждён |
 | `gfk/uznemsana-ziema-2027.txt` | Текст страницы приёма GFK | [koledza.lv](https://www.koledza.lv/index.php/lv/uznemsana) | 2026-12-13 | 1 срок — подтверждён |

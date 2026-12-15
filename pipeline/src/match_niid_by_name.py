@@ -31,8 +31,8 @@ details_source_url — у РТУ, RAI и других он там и остал�
   программы (RTU_TYPE_CODES) — она однозначно соответствует типу программы
   в NIID;
 - названия, которые автоматически не совпадают, привязаны вручную
-  (MANUAL_PAGES): два отличаются от NIID одним словом, ещё у четырёх
-  программ (EKrA, RAI) в NIID в названии стоит специализация.
+  (MANUAL_PAGES): отличаются от NIID словом, знаком или пометкой в скобках,
+  либо в NIID две записи с одним названием.
 Специализация в скобках («(pilots)», «(Ikonogrāfija)») — НЕ хвост: такие
 программы автоматически не привязываются, только по решению владельца.
 
@@ -72,7 +72,7 @@ RTU_TYPE_CODES = {"B": "43", "C": "42", "M": "45", "G": "47", "K": "41", "D": "5
 # Привязка вручную: (university.slug, programme.slug) -> страница NIID.
 # Только для названий, которые отличаются от NIID одним словом и потому не
 # совпадают автоматически. Страница принимается, только пока она есть в
-# списке вуза в NIID на том же уровне.
+# списке вуза в NIID.
 MANUAL_PAGES: dict[tuple[str, str], str] = {
     # «Eiropas valodu un kultūras studijas» у нас, «…kultūru studijas» в NIID
     ("rtu", "hbe"): "https://www.niid.lv/niid_search/program/435",
@@ -86,6 +86,48 @@ MANUAL_PAGES: dict[tuple[str, str], str] = {
     # «Gaisa transportsistēmu vadība un ekspluatācija» -> «… (pilots)»
     ("rai", "gtve-lv"): "https://www.niid.lv/niid_search/program/8377",
     ("rai", "gtve-en"): "https://www.niid.lv/niid_search/program/8377",
+    # 2026-12-14: ЛУ, RSU и другие — сопоставлено вручную по названию, степени и
+    # квалификации.
+    # в NIID опечатка: «Vēsture un arheloģija»
+    ("lu", "history-and-archeology"): "https://www.niid.lv/niid_search/program/370",
+    ("lu", "history-master"): "https://www.niid.lv/niid_search/program/422",
+    # у нас «… (Rīgā un filiālēs)»
+    ("lu", "primary-education-teacher"): "https://www.niid.lv/niid_search/program/14447",
+    ("lu", "social-work-in-riga-and-ul-branches"): "https://www.niid.lv/niid_search/program/25222",
+    ("lu", "preschool-teacher-college"): "https://www.niid.lv/niid_search/program/4292",
+    ("lu", "sports-coach-college"): "https://www.niid.lv/niid_search/program/25218",
+    # второй «Skolotājs» в NIID (25686) — годичная программа после высшего
+    ("lu", "professional-bachelor-study-programme-teacher"): "https://www.niid.lv/niid_search/program/437",
+    # код 44: у нас магистратура, по NIID — после первого цикла
+    ("lu", "translate-to-anglu-latviesu-valodas-ka-svesvalodas-skolotajs-master"): "https://www.niid.lv/niid_search/program/28419",
+    ("lu", "translate-to-anglu-specialas-izglitibas-skolotajs-vai-skolotajs-logopeds-master"): "https://www.niid.lv/niid_search/program/28418",
+    # докторантуры: «Dabaszinātnes (Bioloģija)» в NIID, «Dabaszinātnes: Bioloģija» у нас
+    ("lu", "computer-science-and-mathematics-computer-science-and-electronics-lv-doctoral"): "https://www.niid.lv/niid_search/program/26812",
+    ("lu", "computer-science-and-mathematics-mathematics-lv-doctoral"): "https://www.niid.lv/niid_search/program/27321",
+    ("lu", "natural-sciences-biology-lv-doctoral"): "https://www.niid.lv/niid_search/program/396",
+    ("lu", "natural-sciences-chemistry-lv-doctoral"): "https://www.niid.lv/niid_search/program/26513",
+    ("lu", "natural-sciences-earth-sciences-physical-geography-and-environmental-sciences-lv-doctoral"): "https://www.niid.lv/niid_search/program/26509",
+    ("lu", "natural-sciences-physics-astronomy-lv-doctoral"): "https://www.niid.lv/niid_search/program/26508",
+    ("lu", "natural-sciences-social-and-economic-geography-lv-doctoral"): "https://www.niid.lv/niid_search/program/26510",
+    # у нас в скобках перечислены отделения
+    ("du", "language-and-culture-studies"): "https://www.niid.lv/niid_search/program/60",
+    # у нас в скобках перечислены подпрограммы
+    ("riseba", "public-relations-and-advertising-management-full_time-lv"): "https://www.niid.lv/niid_search/program/1868",
+    # академическая; 28535 — подпрограмма профессиональной «Mūzika un skatuves māksla»
+    ("jvlma", "musicology-master"): "https://www.niid.lv/niid_search/program/120",
+    # две «Māszinības»: 633 — Рига, 21015 — Лиепая (по ссылке на сайт RSU в NIID)
+    ("rsu", "nursing-lv"): "https://www.niid.lv/niid_search/program/633",
+    ("rsu", "nursing-liepaja-branch-0"): "https://www.niid.lv/niid_search/program/21015",
+    # «Ortozēšana - protezēšana» в NIID
+    ("rsu", "orthotics-and-prosthetics"): "https://www.niid.lv/niid_search/program/726",
+    # одна запись NIID на Ригу и Лиепаю
+    ("rsu", "sports-coach-liepaja-branch"): "https://www.niid.lv/niid_search/program/28571",
+    # в NIID — «Ārstniecība», квалификация та же; ссылка ведёт на /arsta-paligs
+    ("rsu", "physician-assistant-liepaja-branch"): "https://www.niid.lv/niid_search/program/456",
+    # академическая
+    ("rsu", "law-1"): "https://www.niid.lv/niid_search/program/4281",
+    # профессиональная
+    ("rsu", "law-professional-2"): "https://www.niid.lv/niid_search/program/733",
 }
 
 # Хвосты в скобках, которые сборщики вузов добавляют к названию, а NIID нет.
@@ -108,7 +150,9 @@ def type_code(kind: str) -> str | None:
 
 def extra_level(kind: str) -> str | None:
     """Уровень каталога для типов NIID, которых не знает сборщик колледжей."""
-    return "bachelor" if type_code(kind) == "44" else None
+    # 49 — врач, стоматолог, фармацевт (5–6 лет, без деления на ступени): в
+    # каталоге это бакалавриат; 48 — профессиональная программа после него
+    return {"44": "bachelor", "49": "bachelor", "48": "master"}.get(type_code(kind) or "")
 
 
 def rtu_type_code(slug: str) -> str | None:
@@ -218,21 +262,22 @@ def main(apply: bool, only: set[str]) -> None:
                     found, _ = base._scrape_provider(page, provider, niid_level)
                     for entry in found:
                         kind = entry["fields"].get("Programmas veids", "")
-                        level = base._college_level(kind) or extra_level(kind)
+                        # код 49 NIID называет вторым циклом, в каталоге это бакалавриат
+                        level = "bachelor" if type_code(kind) == "49" else base._college_level(kind) or extra_level(kind)
                         if level is not None:
                             url = clean_url(entry["href"], base.BASE_URL)
                             entries.append((level, entry["name"], url))
                             type_codes[url] = type_code(kind)
             index = build_index(entries)
-            levels_by_url = {url: level for level, _, url in entries}
+            known_urls = {url for _, _, url in entries}
 
             matched: list[tuple[dict, str]] = []
             skipped: dict[str, list[str]] = defaultdict(list)
             for programme in programmes:
                 manual = MANUAL_PAGES.get((slug, programme["slug"]))
                 if manual:
-                    # ручная привязка действует, пока страница есть у вуза в NIID на том же уровне
-                    if levels_by_url.get(manual) == programme["degree_level"]:
+                    # ручная привязка действует, пока страница есть у вуза в NIID
+                    if manual in known_urls:
                         url, reason = manual, "ok"
                     else:
                         url, reason = None, "страницы из MANUAL_PAGES нет в NIID"
