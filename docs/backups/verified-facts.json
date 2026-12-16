@@ -100,6 +100,30 @@
   "application_channels": [],
   "application_rounds": [
     {
+      "closes_on": "2027-08-31",
+      "degree_level": "bachelor",
+      "label": "Uzņemšana 2027 (ES pilsoņiem / EU citizens)",
+      "language_of_instruction": null,
+      "note": "BSA uzņemšanas noteikumi 2027./2028. studiju gadā, 41. punkts: uzņemšanas noslēguma termiņi ES pilsoņiem — pilna laika studijām rudens semestrī 31.08.2027., nepilna laika un maģistrantūras programmās 30.09.2027.",
+      "opens_on": null,
+      "programme_slugs": null,
+      "source_url": "https://bsa.edu.lv/docs/admission/uznemsanas_noteikumi_BSA_2027_28.pdf",
+      "university_slug": "bsa",
+      "verified_at": "2026-12-16T18:08:21.151237+00:00"
+    },
+    {
+      "closes_on": "2027-09-30",
+      "degree_level": "master",
+      "label": "Uzņemšana 2027, maģistrantūra (ES pilsoņiem / EU citizens)",
+      "language_of_instruction": null,
+      "note": "BSA uzņemšanas noteikumi 2027./2028. studiju gadā, 41. punkts: uzņemšanas noslēguma termiņi ES pilsoņiem — pilna laika studijām rudens semestrī 31.08.2027., nepilna laika un maģistrantūras programmās 30.09.2027.",
+      "opens_on": null,
+      "programme_slugs": null,
+      "source_url": "https://bsa.edu.lv/docs/admission/uznemsanas_noteikumi_BSA_2027_28.pdf",
+      "university_slug": "bsa",
+      "verified_at": "2026-12-16T18:08:21.151237+00:00"
+    },
+    {
       "closes_on": "2027-01-30",
       "degree_level": null,
       "label": "Ziemas uzņemšana 2027",
