@@ -73,16 +73,38 @@ LANGUAGE_ORDER = ["fi", "sv", "en"]
 TRANSFER = "haunkohdejoukontarkenne_1"
 TRANSFER_KIND = "hakutapa_05"
 # Предварительное образование, которого у выпускника школы нет: курсы
-# открытого университета, прежняя учёба в вузе, степень. Если у приёма названы
-# только эти коды, он не для выпускников (проверено 2026-12-14 на программе
-# медсестёр: таких приёмов было больше половины).
+# открытого вуза, уже полученная степень. Если у приёма названы только эти коды,
+# он не для выпускников (проверено 2026-12-14 на программе медсестёр: таких
+# приёмов было больше половины). Названия кодов — из ответов каталога, 2026-12-16.
 NOT_FOR_SCHOOL_LEAVERS = {
-    "pohjakoulutusvaatimuskouta_115",  # учёба в открытом вузе
-    "pohjakoulutusvaatimuskouta_106",  # особое решение вуза
-    "pohjakoulutusvaatimuskouta_xx",  # «без требований»: так отмечают приём по прежней учёбе
-    "pohjakoulutusvaatimuskouta_116",  # иностранная степень бакалавра
-    "pohjakoulutusvaatimuskouta_117",  # иностранная степень магистра
+    "pohjakoulutusvaatimuskouta_115",  # Avoimen ammattikorkeakoulun opinnot
+    "pohjakoulutusvaatimuskouta_118",  # Avoimen yliopiston opinnot
+    "pohjakoulutusvaatimuskouta_106",  # Harkinnanvaraisuus tai erivapaus — особое решение вуза
+    "pohjakoulutusvaatimuskouta_xx",  # Ei pohjakoulutusvaatimusta: одним кодом так отмечают приём по прежней учёбе
+    "pohjakoulutusvaatimuskouta_101",  # Ammattikorkeakoulututkinto
+    "pohjakoulutusvaatimuskouta_102",  # Alempi korkeakoulututkinto
+    "pohjakoulutusvaatimuskouta_103",  # Ylempi korkeakoulututkinto
+    "pohjakoulutusvaatimuskouta_108",  # Opisto- tai ammatillisen korkea-asteen tutkinto
+    "pohjakoulutusvaatimuskouta_116",  # Ulkomainen korkeakoulututkinto (Bachelor)
+    "pohjakoulutusvaatimuskouta_117",  # Ulkomainen korkeakoulututkinto (Master)
+    "pohjakoulutusvaatimuskouta_119",  # Ylempi ammattikorkeakoulututkinto
+    "pohjakoulutusvaatimuskouta_120",  # Lisensiaatin tutkinto
+    "pohjakoulutusvaatimuskouta_121",  # Tohtorin tutkinto
 }
+# Закрытые приёмы, у которых коды обычные: узнаются только по названию
+# (сбор 2026-12-15). Сравнение без учёта регистра, по всем языкам названия.
+CLOSED_ADMISSIONS = (
+    "avoimen väylän",  # после курсов открытого вуза; бывает и с кодом «общее право поступать»
+    "css nepal",  # совместный приём с партнёром в Непале
+    "for immigrants",  # Savonia: для иммигрантов, живущих в Финляндии
+    "who live in finland",  # Lapland UAS: медсёстры, живущие в Финляндии
+    "lukioväylä",  # для учеников финских лицеев-партнёров
+    "valmentavan koulutuksen perusteella",  # после подготовительного курса вуза
+    "fast track",  # Karelia: после «väylä»-учёбы в самом вузе
+    "ekonomiguru",  # Hanken: путь через школьный конкурс
+    "maol competition",  # Тампере: путь через финскую олимпиаду
+    "svenska meriter",  # Hanken: по оценкам финско-шведской школы
+)
 # Начало учёбы осенью. Январский набор закрывается ещё осенью предыдущего года.
 AUTUMN = "kausi_s"
 JOINT_KIND = "hakutapa_01"
@@ -184,6 +206,11 @@ def is_transfer(haku: dict) -> bool:
     return code(haku.get("kohdejoukonTarkenne")) == TRANSFER or code(haku.get("hakutapa")) == TRANSFER_KIND
 
 
+def is_closed(haku: dict) -> bool:
+    names = " ".join(texts(haku.get("nimi")).values()).lower()
+    return any(marker in names for marker in CLOSED_ADMISSIONS)
+
+
 def for_school_leavers(hakukohde: dict) -> bool:
     """Коды не названы — не отсеиваем: молчание источника не запрет."""
     required = {code(item) for item in hakukohde.get("pohjakoulutusvaatimus") or []}
@@ -237,6 +264,10 @@ def rows_of(hit: dict, koulutus: dict, level: str, year: int, skipped: Counter) 
         points = [point for point in points if for_school_leavers(point)]
         if not points:
             skipped["только после учёбы в вузе"] += 1
+            continue
+        points = [point for point in points if not is_closed(haut[point["hakuOid"]])]
+        if not points:
+            skipped["только закрытый приём"] += 1
             continue
         owner = owners.get(oid)
         if owner is None:
@@ -442,10 +473,11 @@ def _selftest() -> None:
     }
     rolling = {"oid": "rolling", "nimi": {"fi": "Jatkuva haku"}, "hakutapa": {"koodiUri": "hakutapa_04"}, "hakuajat": []}
     transfer = {**joint, "oid": "transfer", "kohdejoukonTarkenne": {"koodiUri": "haunkohdejoukontarkenne_1#1"}}
+    nepal = {**joint, "oid": "nepal", "nimi": {"en": "CSS Nepal shared application round - fall 2026"}}
     koulutus = {
         "nimi": {"fi": "Sairaanhoitaja (AMK)", "en": "Bachelor of Health Care"},
         "metadata": {"tutkintonimike": [{"nimi": {"fi": "Sairaanhoitaja (AMK)"}}]},
-        "haut": [joint, rolling, transfer],
+        "haut": [joint, rolling, transfer, nepal],
         "toteutukset": [
             toteutus(1, "4"),  # два приёма — одна строка
             toteutus(2, "4", "1"),  # финский и английский — строка финская, оба языка запомнены
@@ -456,6 +488,8 @@ def _selftest() -> None:
             toteutus(7, "1"),  # вуз в поиске не назван
             toteutus(8, "1"),  # учёба с января
             toteutus(9, "1"),  # только после открытого университета
+            toteutus(10, "1"),  # только закрытый приём
+            toteutus(11, "1"),  # только для имеющих степень
         ],
         "hakukohteet": [
             point(1, 1, "joint"),
@@ -467,13 +501,15 @@ def _selftest() -> None:
             point(8, 8, "joint", paateltyAlkamiskausi={"vuosi": "2027", "kausiUri": "kausi_k#1"}),
             point(9, 9, "joint", pohjakoulutusvaatimus=[{"koodiUri": "pohjakoulutusvaatimuskouta_115#1"}]),
             point(7, 5, "joint", tila="tallennettu"),  # черновик приёма не считается
+            point(10, 10, "nepal"),
+            point(11, 11, "joint", pohjakoulutusvaatimus=[{"koodiUri": "pohjakoulutusvaatimuskouta_101#1"}, {"koodiUri": "pohjakoulutusvaatimuskouta_116#1"}]),
         ],
     }
     hit = {
         "oid": "k",
         "toteutukset": [
             {"toteutusOid": f"1.2.17.{n:05}", "oppilaitosOid": "1.2.10.5", "oppilaitosNimi": {"fi": "Savonia-ammattikorkeakoulu"}}
-            for n in range(1, 7)
+            for n in (1, 2, 3, 4, 5, 6, 9, 10, 11)
         ],
     }
     skipped: Counter = Counter()
@@ -482,7 +518,8 @@ def _selftest() -> None:
     assert dict(skipped) == {
         "только перевод из другого вуза": 1,
         "учёба не с этой осени": 2,
-        "только после учёбы в вузе": 1,
+        "только после учёбы в вузе": 2,
+        "только закрытый приём": 1,
         "нет приёма": 1,
         "вариант не опубликован": 1,
         "вуз не назван в поиске": 1,
