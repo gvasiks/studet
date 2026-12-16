@@ -38,9 +38,14 @@ rtu_liepaja добавлен в тот же день, после вреда: о�
 # прогона из 4), rai.lv не отдаёт robots.txt даже браузеру (4 из 4). Из Риги
 # оба отвечают за доли секунды. via — тоже niid.lv (правило выше).
 # enrich-niid.yml (раз в месяц, тоже niid.lv) пока проходит — не тронут.
+# lka (решение владельца 2026-12-16, «Переноси LKA»): сборы на GitHub 7 и 14
+# декабря упали, 14-го — только из-за LKA: серверу GitHub lka.edu.lv отдаёт
+# 0 программ, с компьютера в Риге — все 17. Полный сбор не проходил с 30 ноября,
+# и проверка здоровья конвейера стала красной. Описания LKA (enrich_site_details
+# --skip-local) теперь тоже собираются только локально.
 LOCAL_ONLY: tuple[str, ...] = (
     "rtu_catalog", "rtu_english", "rtu_liepaja", "lma",
-    "niid_universities", "niid_colleges", "via", "rai",
+    "niid_universities", "niid_colleges", "via", "rai", "lka",
 )
 
 # Сколько дней источник из LOCAL_ONLY может не обновляться, прежде чем

@@ -142,7 +142,7 @@ ViA берёт программы из NIID) и `rai`: с 26 октября `nii
 **Чтобы не забыть** — `.github/workflows/local-scrape-reminder.yml`: раз в
 день проверяет, когда эти источники обновлялись в последний раз
 (`src/check_local_sources.py`), и падает, если прошло больше 7 дней. GitHub
-присылает письмо с темой «Reminder: run local scrape (RTU, LMA, NIID, RAI)»; письма
+присылает письмо с темой «Reminder: run local scrape (RTU, LMA, NIID, RAI, LKA)»; письма
 приходят каждый день, пока сбор не запущен. В логе упавшей проверки —
 готовая команда.
 
