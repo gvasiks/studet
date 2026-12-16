@@ -379,6 +379,32 @@ RSU_ROUNDS = [
     },
 ]
 
+# BSA (добавлено 2026-12-16): правила 2027./2028. (Senāts 08.12.2026, prot. Nr. 177; копия —
+# docs/source-documents/bsa/uznemsanas-noteikumi-2027-28.pdf), п. 41 — конец приёма граждан ЕС.
+# Начало регистрации, по п. 19, назначает Кабинет министров — в базе пусто. Заочных программ
+# в каталоге нет, поэтому окно п. 41.2 записано только для магистратуры.
+BSA_SOURCE_URL = "https://bsa.edu.lv/docs/admission/uznemsanas_noteikumi_BSA_2027_28.pdf"
+_BSA_NOTE = (
+    "BSA uzņemšanas noteikumi 2027./2028. studiju gadā, 41. punkts: uzņemšanas noslēguma termiņi ES pilsoņiem — "
+    "pilna laika studijām rudens semestrī 31.08.2027., nepilna laika un maģistrantūras programmās 30.09.2027."
+)
+BSA_ROUNDS = [
+    {
+        "label": "Uzņemšana 2027 (ES pilsoņiem / EU citizens)",
+        "degree_level": "bachelor",
+        "opens_on": None,
+        "closes_on": date(2027, 8, 31),
+        "note": _BSA_NOTE,
+    },
+    {
+        "label": "Uzņemšana 2027, maģistrantūra (ES pilsoņiem / EU citizens)",
+        "degree_level": "master",
+        "opens_on": None,
+        "closes_on": date(2027, 9, 30),
+        "note": _BSA_NOTE,
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
@@ -395,6 +421,7 @@ SOURCES = {
     "hotel-school": (HOTEL_SCHOOL_ROUNDS, HOTEL_SCHOOL_SOURCE_URL),
     "gfk": (GFK_ROUNDS, GFK_SOURCE_URL),
     "rsu": (RSU_ROUNDS, RSU_SOURCE_URL),
+    "bsa": (BSA_ROUNDS, BSA_SOURCE_URL),
 }
 
 
