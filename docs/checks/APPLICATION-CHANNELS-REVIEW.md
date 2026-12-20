@@ -42,12 +42,15 @@
 | RTU | `rtu/uznemsanas-noteikumi-pamatstudijas-2027-28.html`, п. 17.1 | «Elektroniski Vienotās uzņemšanas pamatstudiju programmu informācijas sistēmā…» |
 | DU | `du/uznemsanas-noteikumi-pamatstudijas-2027.pdf`, п. 2.1.1 и 4.12 | заявление и итоги конкурса на `latvija.lv` |
 | Ventspils | `venta/uznemsanas-noteikumi-2027-28.pdf`, п. 2.1 | «…vienotās uzņemšanas pamatstudiju programmās (VUPP) informācijas sistēmā» |
-| ViA | `via/uznemsanas-noteikumi-2027-28.pdf`, п. 2.1.1 | «…Vienotās uzņemšanas pamatstudiju programmu informācijas sistēmā (VUPP IS)…» |
+| ViA | `via/uznemsanas-noteikumi-2027-28.pdf`, п. 2.1.1 | «…Vienotās uzņemšanas pamatstudiju programmu informācijas sistēmā (turpmāk - VUPP IS)…» |
 
 У LU (`uzn-prasibas-pamat-2027-28.pdf` — требования, а не порядок подачи) и LBTU о способе подачи в просмотренных файлах
 ничего нет; правил 2027/28 EKA и RNU у нас нет (RNU по `rules_watch` — только 2026/27). Подтверждать строки раздела 1 всё
 равно по составу портала на 2027 год — эти четыре вуза его не заменяют, но строки RTU, DU, Ventspils и ViA можно показать
 владельцу первыми.
+
+**Решение владельца 2026-12-20: «Ждём портал».** Строки RTU, DU, Ventspils и ViA по их правилам заранее не
+подтверждаем: весь раздел 1 — после того, как портал объявит состав 2027 года. Состав смотрит владелец.
 
 ## 1. Единая подача — 15 строк, 8 вузов
 
