@@ -1,14 +1,13 @@
 # Норвегия, английские программы с ранним сроком — черновик текста страницы
 
 Написан 2026-12-20 по [NO-EARLY-ENGLISH-2027.md](NO-EARLY-ENGLISH-2027.md); страницы вузов в тот же день перечитаны. Страница
-нужна к 1 февраля 2027; на сайт — после 5 января. Здесь английский и латышский текст; литовский и эстонский — после того,
-как владелец одобрит содержание. Латышский — перевод не носителя.
+нужна к 1 февраля 2027; на сайт — после 5 января. Тексты — на
+английском, латышском, литовском и эстонском; три последних — перевод не носителя.
 
-## Что решить владельцу
+## Решено (владелец, 2026-12-20)
 
-1. **Балет KHiO — показывать ли.** Школа пишет, что язык обучения — норвежский, а для англоязычных студентов он приспособлен; в
-   программе есть курсы норвежского. Прежде я записал её как английскую. Предлагаю оставить, с этой оговоркой (в тексте она есть).
-2. **Прошедшие сроки.** Предлагаю не убирать строку, а подписать «срок прошёл»: страница останется полезной до 1 апреля.
+1. **Балет KHiO остаётся** с оговоркой: язык обучения — норвежский, приспособлен для тех, кто знает только английский.
+2. **Строку с прошедшим сроком не убирать**, а подписывать «срок прошёл» (предложено мной, возражений не было).
 
 ## Таблица (одна на все языки)
 
@@ -43,7 +42,8 @@ year, non-EU citizens · Places
 
 **Values:** "No tuition fee" · "Closed" · "Not stated" · "See the university's page" · "Priority deadline; later applications are accepted while places remain"
 
-**Note under the table:** UiA and BI do not print a year next to their deadlines; their pages list the programmes for autumn 2027.
+**Note under the table:** UiA and BI do not print a year next to their deadlines; their pages list the programmes for autumn 2027. The terms
+for EU citizens also apply to citizens of EEA countries and Switzerland.
 
 **No final certificate yet**
 - NHH: upload your yearly grades and official predicted grades by 15 February, and the final certificate by 6 July 2027.
@@ -80,7 +80,7 @@ year, non-EU citizens · Places
 
 **Tuition depends on citizenship**
 - EU citizens pay no tuition at NHH, UiA and KHiO, which are state institutions. BI is private and charges everyone.
-- A Latvian non-citizen's passport does not count as EU citizenship. The rules for non-EU citizens apply: tuition fees and other deadlines.
+- A residence permit in Latvia, Lithuania or Estonia does not replace EU citizenship, and neither does a Latvian non-citizen's passport. The rules for non-EU citizens apply: tuition fees and other deadlines.
   At NHH and UiA that deadline has passed. Confirm your case with the admissions office.
 
 ## Latviski
@@ -100,7 +100,8 @@ Studiju maksa gadā personām bez ES pilsonības · Vietas
 **Vērtības:** «Studijas bez maksas» · «Termiņš beidzies» · «Nav norādīts» · «Skatīt augstskolas lapā» · «Prioritārais termiņš; vēlāk
 pieteikumus pieņem, kamēr ir vietas»
 
-**Piezīme zem tabulas:** UiA un BI pie termiņa nenorāda gadu; to lapās programmas norādītas 2027. gada rudens uzņemšanai.
+**Piezīme zem tabulas:** UiA un BI pie termiņa nenorāda gadu; to lapās programmas norādītas 2027. gada rudens uzņemšanai. Nosacījumi ES
+pilsoņiem attiecas arī uz EEZ valstu un Šveices pilsoņiem.
 
 **Ja atestāta vēl nav**
 - NHH: līdz 15. februārim jāaugšupielādē iepriekšējo gadu atzīmes un skolas apstiprināta gala atzīmju prognoze, atestāts — līdz 2027. gada 6. jūlijam.
@@ -137,8 +138,122 @@ pieteikumus pieņem, kamēr ir vietas»
 
 **Studiju maksa ir atkarīga no pilsonības**
 - ES pilsoņi nemaksā par studijām NHH, UiA un KHiO — tās ir valsts augstskolas. BI ir privāta, un tajā maksā visi.
-- Latvijas nepilsoņa pase neapliecina ES pilsonību. Ir spēkā noteikumi personām bez ES pilsonības: studiju maksa un citi termiņi.
+- Uzturēšanās atļauja Latvijā, Lietuvā vai Igaunijā neaizstāj ES pilsonību, Latvijas nepilsoņa pase — arī ne. Tad ir spēkā noteikumi personām bez ES pilsonības: studiju maksa un citi termiņi.
   NHH un UiA šis termiņš jau ir beidzies. Konkrētais gadījums jāprecizē uzņemšanas nodaļā.
+
+## Lietuviškai
+
+**Antraštė:** Norvegija: bakalauro programos anglų kalba su ankstyvu prašymų terminu
+
+**Įžanga:** Dauguma studijų programų Norvegijoje vyksta norvegų kalba, o pagrindinis prašymų terminas – balandį. Į šias aštuonias
+programas priimama ir be norvegų kalbos, bet prašymų teikimas baigiasi anksčiau – 2027 m. vasario 15 d. arba kovo 1 d. Prašymas
+teikiamas tiesiai aukštajai mokyklai, o ne per „Samordna opptak“.
+
+**Šaltinio eilutė:** Surinkta automatiškai iš aukštųjų mokyklų svetainių 2026 m. gruodžio 20 d. Prieš teikdami prašymą pasitikrinkite
+aukštosios mokyklos svetainėje: sprendžia aukštoji mokykla.
+
+**Lentelės antraštės:** Programa · Miestas · Terminas ES piliečiams · Terminas ne ES piliečiams · Studijų kaina per metus ES piliečiams ·
+Studijų kaina per metus ne ES piliečiams · Vietos
+
+**Reikšmės:** „Studijos nemokamos“ · „Terminas pasibaigęs“ · „Nenurodyta“ · „Žr. aukštosios mokyklos svetainę“ · „Pirmenybinis terminas;
+vėliau prašymai priimami, kol yra vietų“
+
+**Pastaba po lentele:** UiA ir BI prie termino nenurodo metų; jų svetainėse programos pažymėtos 2027 m. rudens priėmimui. Sąlygos ES
+piliečiams galioja ir EEE šalių bei Šveicarijos piliečiams.
+
+**Jei atestato dar neturite**
+- NHH: iki vasario 15 d. įkelkite ankstesnių metų pažymius ir mokyklos patvirtintą galutinių pažymių prognozę, atestatą – iki 2027 m. liepos 6 d.
+- KHiO: prie prašymo pridėkite 2026 m. gruodžio arba 2027 m. sausio pažymių išrašą.
+- UiA: prašymų teikimas baigiasi kovo 1 d. Atestatą, pažymių išrašą ir kalbos testo rezultatą galima įkelti iki liepos 1 d.
+- BI: prašyme pažymėkite „I will upload my final diploma later“ ir pridėkite atestatą, kai tik jį gausite. Ne ES piliečiai, gyvenantys ne
+  Norvegijoje, visus dokumentus turi pateikti iki birželio 15 d.
+- Jei egzaminų rezultatai skelbiami vėliau nei nurodyta data, prieš teikdami prašymą pasiteiraukite priėmimo skyriuje.
+
+**Anglų kalba**
+| | Latvija | Lietuva | Estija |
+|---|---|---|---|
+| NHH | Valstybinis anglų kalbos egzaminas (nuo 2013 m.), ne mažiau kaip 70 % | B2, pažymys ne mažesnis kaip 4, arba B1, anglų kalbos mokyklinių pažymių vidurkis ne mažesnis kaip 8,26 | B1 arba B2 atestate, pažymys 5,0, arba valstybinis egzaminas, ne mažiau kaip 58 % (nuo 2014 m.) |
+| UiA | Valstybinis egzaminas, ne žemesnis kaip B1 lygis (nuo 2013 m.) | B1 arba B2 atestate (nuo 2013 m.) | B1 arba B2 atestate arba valstybiniame egzamine (nuo 2014 m.) |
+
+- Tinka ir kalbos testas. UiA: „IELTS Academic“ nuo 5,0. NHH: priimamų testų sąrašas yra aukštosios mokyklos svetainėje.
+- BI mokyklinę anglų kalbą įskaito tik tada, kai ji prilygsta 4 balams Norvegijoje; kaip vertinami Baltijos šalių atestatai, nenurodyta.
+  Pasiteiraukite BI arba laikykite testą: „IELTS Academic“ nuo 6,0, ne senesnis kaip dvejų metų.
+- KHiO vadovaujasi Norvegijos valstybiniu reikalavimų sąrašu. Jei atestatas anglų kalbos nepatvirtina, užtenka A2 lygio testo.
+
+**Matematika**
+- NHH: turint Lietuvos atestatą, internetinis egzaminas OMPT-F privalomas. Latvijoje tinka matematika bendrojo vidurinio išsilavinimo
+  atestate, Estijoje – ne mažiau kaip 11 kursų; kitu atveju taip pat laikomas OMPT-F.
+- BI, tik „Data Science for Business“: matematika, prilygstanti Norvegijos R1 arba S1+S2 kursui, arba OMPT-F, ne mažiau kaip 60 % (du bandymai).
+- NHH OMPT-F rezultato laukia iki vasario 15 d., todėl į egzaminą registruokitės sausį.
+- UiA ir kitos dvi BI programos atskiro matematikos įrodymo neprašo. KHiO svetainėje matematika neminima.
+
+**Dokumentai**
+- UiA ir BI: patvirtintas vertimas, jei dokumentas ne anglų ar kuria nors skandinavų kalba. NHH: visi dokumentai anglų kalba.
+- BI dar prašo motyvacinio laiško, gyvenimo aprašymo, paso kopijos ir finansinio plano.
+- KHiO: maždaug 15 minučių vaizdo įrašas, nuotraukos, pedagogų pažymos ir priėmimo anketa. Atrinkti kandidatai kviečiami į perklausas Osle
+  kovo 19 ir 20 d. Dėstoma norvegų kalba, mokymas pritaikytas studentams, kalbantiems tik angliškai.
+
+**Studijų kaina priklauso nuo pilietybės**
+- ES piliečiai NHH, UiA ir KHiO už studijas nemoka – tai valstybinės aukštosios mokyklos. BI yra privati, joje moka visi.
+- Leidimas gyventi Latvijoje, Lietuvoje ar Estijoje ES pilietybės nepakeičia, Latvijos nepiliečio pasas – taip pat. Tada galioja taisyklės
+  ne ES piliečiams: studijų kaina ir kiti terminai. NHH ir UiA šis terminas jau pasibaigęs. Savo atvejį pasitikslinkite priėmimo skyriuje.
+
+## Eesti keeles
+
+**Pealkiri:** Norra: ingliskeelsed bakalaureuseõppekavad, mille kandideerimistähtaeg on varakult
+
+**Sissejuhatus:** Enamik Norra õppekavu on norrakeelsed ja nende põhitähtaeg on aprillis. Nendele kaheksale õppekavale saab kandideerida
+norra keelt oskamata, kuid tähtaeg on varem — 15. veebruaril või 1. märtsil 2027. Avaldus esitatakse otse kõrgkoolile, mitte
+süsteemi Samordna opptak kaudu.
+
+**Allika rida:** Saadud automaatselt kõrgkoolide veebilehtedelt 20. detsembril 2026. Enne kandideerimist tuleb kontrollida kõrgkooli
+veebilehelt: otsustab kõrgkool.
+
+**Tabeli pealkirjad:** Õppekava · Linn · Tähtaeg EL-i kodanikele · Tähtaeg teistele kodanikele · Õppemaks aastas, EL-i kodanikud ·
+Õppemaks aastas, teised kodanikud · Õppekohad
+
+**Väärtused:** „Õppemaksu ei ole“ · „Tähtaeg on möödas“ · „Ei ole märgitud“ · „Vt kõrgkooli veebilehte“ · „Eelistähtaeg; hiljem võetakse
+avaldusi vastu, kuni kohti on“
+
+**Märkus tabeli all:** UiA ja BI ei märgi tähtaja juurde aastat; nende lehtedel on õppekavad märgitud 2027. aasta sügise vastuvõtuks. EL-i
+kodanike tingimused kehtivad ka EMP riikide ja Šveitsi kodanikele.
+
+**Kui lõputunnistust veel ei ole**
+- NHH: varasemate aastate hinded ja kooli kinnitatud lõpuhinnete prognoos tuleb üles laadida 15. veebruariks, lõputunnistus 6. juuliks 2027.
+- KHiO: avaldusele tuleb lisada 2026. aasta detsembri või 2027. aasta jaanuari hinneteleht.
+- UiA: kandideerimine lõpeb 1. märtsil. Lõputunnistuse, hinnetelehe ja keeletesti tulemuse saab üles laadida kuni 1. juulini.
+- BI: avalduses tuleb märkida „I will upload my final diploma later“ ja lisada lõputunnistus kohe, kui see on käes. EL-i kodakondsuseta
+  kandidaadid, kes ei ela Norras, peavad esitama kõik dokumendid 15. juuniks.
+- Kui eksamitulemused selguvad pärast nimetatud kuupäeva, tuleb enne kandideerimist küsida nõu vastuvõtuosakonnast.
+
+**Inglise keel**
+| | Läti | Leedu | Eesti |
+|---|---|---|---|
+| NHH | Inglise keele riigieksam (alates 2013), vähemalt 70% | B2 hindega vähemalt 4 või B1, kui inglise keele koolihinnete keskmine on vähemalt 8,26 | B1 või B2 lõputunnistusel hindega 5,0 või riigieksam vähemalt 58% (alates 2014) |
+| UiA | Riigieksam vähemalt B1-tasemel (alates 2013) | B1 või B2 lõputunnistusel (alates 2013) | B1 või B2 lõputunnistusel või riigieksamitunnistusel (alates 2014) |
+
+- Sobib ka keeletest. UiA: IELTS Academic alates 5,0. NHH: sobivate testide loend on kõrgkooli veebilehel.
+- BI arvestab kooli inglise keelt ainult siis, kui see vastab Norra hindele 4; kuidas hinnatakse Balti riikide lõputunnistusi, ei ole märgitud.
+  Tuleb küsida BI-st või teha test: IELTS Academic alates 6,0, mitte vanem kui kaks aastat.
+- KHiO lähtub Norra riiklikust nõuete loendist. Kui lõputunnistus inglise keelt ei tõenda, piisab A2-taseme testist.
+
+**Matemaatika**
+- NHH: Eestis vähemalt 11 kursust, Lätis matemaatika üldkeskhariduse tunnistusel. Muul juhul tuleb teha veebieksam OMPT-F. Leedu lõputunnistuse
+  puhul on OMPT-F kohustuslik.
+- BI, ainult Data Science for Business: Norra kursusele R1 või S1+S2 vastav matemaatika või OMPT-F vähemalt 60% (kaks katset).
+- NHH ootab OMPT-F-i tulemust 15. veebruariks, seega tuleb eksamile registreeruda jaanuaris.
+- UiA ja ülejäänud kaks BI õppekava eraldi matemaatika tõendit ei nõua. KHiO lehel matemaatikat ei mainita.
+
+**Dokumendid**
+- UiA ja BI: kinnitatud tõlge, kui dokument ei ole inglise või mõnes skandinaavia keeles. NHH: kõik dokumendid inglise keeles.
+- BI küsib ka motivatsioonikirja, CV-d, passi koopiat ja finantsplaani.
+- KHiO: umbes 15-minutiline video, fotod, õpetajate tõendid ja vastuvõtuankeet. Väljavalitud kandidaadid kutsutakse katsetele Oslosse
+  19. ja 20. märtsil. Õppetöö on norra keeles, kuid kohandatud üliõpilastele, kes räägivad ainult inglise keelt.
+
+**Õppemaks sõltub kodakondsusest**
+- EL-i kodanikud NHH-s, UiA-s ja KHiO-s õppemaksu ei maksa, need on riiklikud kõrgkoolid. BI on erakõrgkool ja seal maksavad kõik.
+- Läti, Leedu või Eesti elamisluba EL-i kodakondsust ei asenda, Läti mittekodaniku pass samuti mitte. Siis kehtivad EL-i kodakondsuseta
+  kandidaatide reeglid: õppemaks ja teised tähtajad. NHH-s ja UiA-s on see tähtaeg juba möödas. Oma olukorda tasub täpsustada vastuvõtuosakonnas.
 
 ## Что проверить перед выкладкой (январь)
 
@@ -146,6 +261,5 @@ pieteikumus pieņem, kamēr ir vietas»
 - Плата KHiO для граждан не из ЕС: страница ставок не прочитана. Если не откроется, на сайте остаётся ссылка.
 - О негражданах Латвии: вывод из общих правил и страницы PMLP ([NORDIC-NONCITIZENS.md](NORDIC-NONCITIZENS.md)), прямого ответа вузов нет —
   поэтому в тексте «уточнить в приёмной комиссии».
-
 - Даты выдачи аттестатов и результатов экзаменов в 2027 году с 1 и 6 июля не сверены; для Литвы срок UiA может оказаться впритык.
   Для абитуриентов без гражданства ЕС то же с 15 июня у BI.
