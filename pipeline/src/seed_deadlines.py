@@ -405,6 +405,56 @@ BSA_ROUNDS = [
     },
 ]
 
+# Четыре срока со страниц самих учреждений, прочитаны 2026-12-20 (черновики;
+# разбор — docs/checks/RULES-2027-28-FIRST-LOOK.md, «Найдено на сайтах»).
+RTK_SOURCE_URL = "https://www.rtk.lv/lv/uznemsana-koledza"
+RTK_ROUNDS = [
+    {
+        "label": "Reģistrācija 2027",
+        "opens_on": date(2027, 7, 7),
+        "closes_on": date(2027, 7, 22),
+        "note": "RTK: reģistrācija studijām notiek no 2027. gada 7. jūlija līdz 22. jūlijam (2027./2028. akadēmiskais gads).",
+    },
+]
+
+SSE_RIGA_SOURCE_URL = "https://www.sseriga.edu/education/bachelor/admission"
+SSE_RIGA_ROUNDS = [
+    {
+        "label": "Uzņemšana 2027",
+        "degree_level": "bachelor",
+        "opens_on": None,
+        "closes_on": date(2027, 4, 6),
+        "note": "SSE Riga: online application must be submitted by April 6, 2027; online Admissions Test on April 17, 2027.",
+    },
+]
+
+# Заочный приём VRSK (30.11.2026–04.01.2027) не записан: в каталоге программа очная.
+VRSK_SOURCE_URL = (
+    "https://www.vrk.rs.gov.lv/lv/isa-cikla-profesionalas-augstakas-izglitibas-programma-robezapsardze"
+)
+VRSK_ROUNDS = [
+    {
+        "label": "Dokumentu pieņemšana 2027 (pilna laika studijas)",
+        "opens_on": date(2027, 6, 7),
+        "closes_on": date(2027, 8, 24),
+        "note": "VRSK: dokumentu pieņemšana pilna laika studijām no 2027. gada 7. jūnija līdz 24. augustam.",
+    },
+]
+
+# Таблица на странице: на 1 курс зимой — только e-studijas и только эти пять
+# программ; у остальных четырёх в столбце «1. kurss» прочерк.
+ALBERTA_SOURCE_URL = "https://www.alberta-koledza.lv/?parent=19&lng=lva"
+ALBERTA_WINTER_SLUGS = ["3726", "13", "26928", "15980", "4327"]
+ALBERTA_ROUNDS = [
+    {
+        "label": "Ziemas uzņemšana 2027 (1. kurss – tikai e-studijas)",
+        "opens_on": date(2026, 11, 2),
+        "closes_on": date(2027, 2, 27),
+        "note": "Alberta koledža: pieteikties no 02.11.2026.; ziemas uzņemšana norisinās līdz 2027. gada 27. februārim.",
+        "programme_slugs": ALBERTA_WINTER_SLUGS,
+    },
+]
+
 # вуз -> (окна, источник); запуск пишет все
 SOURCES = {
     "turiba": (TURIBA_EN_ROUNDS, TURIBA_SOURCE_URL),
@@ -422,6 +472,10 @@ SOURCES = {
     "gfk": (GFK_ROUNDS, GFK_SOURCE_URL),
     "rsu": (RSU_ROUNDS, RSU_SOURCE_URL),
     "bsa": (BSA_ROUNDS, BSA_SOURCE_URL),
+    "rtk": (RTK_ROUNDS, RTK_SOURCE_URL),
+    "sse-riga": (SSE_RIGA_ROUNDS, SSE_RIGA_SOURCE_URL),
+    "vrsk": (VRSK_ROUNDS, VRSK_SOURCE_URL),
+    "alberta": (ALBERTA_ROUNDS, ALBERTA_SOURCE_URL),
 }
 
 
@@ -540,6 +594,7 @@ def selftest() -> None:
     for winter in (RTU_ROUNDS, RAI_ROUNDS, RISEBA_ROUNDS, HOTEL_SCHOOL_ROUNDS, GFK_ROUNDS):
         assert all((r["closes_on"].year, r["closes_on"].month) == (2027, 1) for r in winter)
         assert len({r["label"] for r in winter}) == len(winter)
+    assert all(r["opens_on"] < r["closes_on"] for r in RTK_ROUNDS + VRSK_ROUNDS + ALBERTA_ROUNDS)
     # LU: по записи на уровень, метки разные (upsert по university_id,label)
     assert {r["degree_level"] for r in LU_ROUNDS} == {"bachelor", "college"}
     # ранний приём — только бакалавриат, и пометка об этом в названии

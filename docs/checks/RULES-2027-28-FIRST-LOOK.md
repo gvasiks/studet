@@ -58,6 +58,23 @@ VPK на этот раз ответил (страница прочитана). �
 До появления дат у программ этих вузов на карточке нет летнего срока. Смотреть снова в марте и мае 2027 года; для
 единой подачи срок общий, его объявит портал.
 
+### Найдено на сайтах — четыре срока на подтверждение (2026-12-20)
+
+Черновики записаны (`seed_deadlines.py rtk sse-riga vrsk alberta`), на сайте их нет до подтверждения.
+
+| Учреждение | Программы | Срок | Что сказано на странице |
+|---|---|---|---|
+| RTK | все 8 | 07.07–22.07.2027 | «Reģistrācija studijām notiek no 2027.gada 7.jūlija līdz 2027. gada 22.jūlijam» — [страница](https://www.rtk.lv/lv/uznemsana-koledza) |
+| SSE Riga | бакалавриат | до 06.04.2027 | «The application deadline is April 6, 2027» — [страница](https://www.sseriga.edu/education/bachelor/admission) |
+| VRSK | Robežapsardze, очно | 07.06–24.08.2027 | «2027.gada 7.jūnija līdz 2027.gada 24.augustam - (pilna laika studijas)» — [страница](https://www.vrk.rs.gov.lv/lv/isa-cikla-profesionalas-augstakas-izglitibas-programma-robezapsardze) |
+| Alberta koledža | 5 из 9 | 02.11.2026–27.02.2027 | «Ziemas uzņemšana norisinās līdz 2027. gada 27. februārim» — [страница](https://www.alberta-koledza.lv/?parent=19&lng=lva) |
+
+У Alberta на первый курс зимой берут только в e-studijas и только на Digitālais mārketings, Cilvēkresursu vadība,
+Grāmatvedība, Komercdarbības tiesiskais regulējums («Tiesību zinātnes» на сайте колледжа) и Uzņēmējdarbības vadība; у
+остальных четырёх в столбце «1. kurss» прочерк. 13 декабря был записан только день начала.
+
+Подтвердить: «Подтверждаю сроки» — четыре записи.
+
 ## RSU
 
 Приложения перенумерованы (было 1–28B, стало 1–26), поэтому сравнивал по названию программы,
