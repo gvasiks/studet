@@ -47,6 +47,7 @@ for EU citizens also apply to citizens of EEA countries and Switzerland.
 
 **No final certificate yet**
 - NHH: upload your yearly grades and official predicted grades by 15 February, and the final certificate by 6 July 2027.
+  The school's prediction must include a total score and an average; applications without it are not processed.
 - KHiO: upload your December 2026 or January 2027 transcript with the application.
 - UiA: the application closes on 1 March. The final certificate, grades and language test result can be uploaded until 1 July.
 - BI: tick "I will upload my final diploma later" in the application and add the certificate as soon as you have it. Non-EU citizens living
@@ -111,6 +112,7 @@ pilsoņiem attiecas arī uz EEZ valstu un Šveices pilsoņiem.
 
 **Ja atestāta vēl nav**
 - NHH: līdz 15. februārim jāaugšupielādē iepriekšējo gadu atzīmes un skolas apstiprināta gala atzīmju prognoze, atestāts — līdz 2027. gada 6. jūlijam.
+  Skolas prognozē jābūt kopējam rezultātam un vidējai atzīmei; pieteikumus bez tās neizskata.
 - KHiO: pieteikumam jāpievieno 2026. gada decembra vai 2027. gada janvāra sekmju izraksts.
 - UiA: pieteikšanās beidzas 1. martā. Atestātu, sekmju izrakstu un valodas testa rezultātu var augšupielādēt līdz 1. jūlijam.
 - BI: pieteikumā jāatzīmē «I will upload my final diploma later», un atestāts jāpievieno, tiklīdz tas saņemts. Personām bez ES pilsonības,
@@ -175,6 +177,7 @@ piliečiams galioja ir EEE šalių bei Šveicarijos piliečiams.
 
 **Jei atestato dar neturite**
 - NHH: iki vasario 15 d. įkelkite ankstesnių metų pažymius ir mokyklos patvirtintą galutinių pažymių prognozę, atestatą – iki 2027 m. liepos 6 d.
+  Mokyklos prognozėje turi būti bendras rezultatas ir vidurkis; prašymai be jos nenagrinėjami.
 - KHiO: prie prašymo pridėkite 2026 m. gruodžio arba 2027 m. sausio pažymių išrašą.
 - UiA: prašymų teikimas baigiasi kovo 1 d. Atestatą, pažymių išrašą ir kalbos testo rezultatą galima įkelti iki liepos 1 d.
 - BI: prašyme pažymėkite „I will upload my final diploma later“ ir pridėkite atestatą, kai tik jį gausite. Ne ES piliečiai, gyvenantys ne
@@ -238,6 +241,7 @@ kodanike tingimused kehtivad ka EMP riikide ja Šveitsi kodanikele.
 
 **Kui lõputunnistust veel ei ole**
 - NHH: varasemate aastate hinded ja kooli kinnitatud lõpuhinnete prognoos tuleb üles laadida 15. veebruariks, lõputunnistus 6. juuliks 2027.
+  Kooli prognoosis peavad olema kogutulemus ja keskmine hinne; ilma selleta avaldust läbi ei vaadata.
 - KHiO: avaldusele tuleb lisada 2026. aasta detsembri või 2027. aasta jaanuari hinneteleht.
 - UiA: kandideerimine lõpeb 1. märtsil. Lõputunnistuse, hinnetelehe ja keeletesti tulemuse saab üles laadida kuni 1. juulini.
 - BI: avalduses tuleb märkida „I will upload my final diploma later“ ja lisada lõputunnistus kohe, kui see on käes. EL-i kodakondsuseta
@@ -286,7 +290,7 @@ kodanike tingimused kehtivad ka EMP riikide ja Šveitsi kodanikele.
 - О негражданах Латвии: вывод из общих правил и страницы PMLP ([NORDIC-NONCITIZENS.md](NORDIC-NONCITIZENS.md)), прямого ответа вузов нет —
   поэтому в тексте «уточнить в приёмной комиссии».
 - Литовскую дату результатов 2027 года: смотреть у NŠA; когда появится — заменить в тексте.
-- Спросить UiA и NHH письмом, примут ли латвийский и литовский аттестат позже срока: письмо отправляет владелец. Ответ изменит текст.
+- Письма в UiA и NHH — [NO-UIA-NHH-LETTER.md](NO-UIA-NHH-LETTER.md), владелец отправляет 5 января. Ответ изменит текст.
 
 ## Откуда даты аттестатов (прочитано 2026-12-20)
 
