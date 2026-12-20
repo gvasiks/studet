@@ -31,7 +31,8 @@ main.py не подключён.
 Язык «en» в данных НЕ значит, что на программу берут без норвежского: так
 помечены и программы, где английский — предмет изучения.
 
-Город — только если он назван в названии предложения или программы.
+Город — из названия предложения или программы; если там его нет — из таблицы
+no_cities.py, собранной по страницам вузов. Нет и там — поле пустое.
 
 Запуск (из папки pipeline):
   python src/sources/no_dbh.py --selftest              # без сети
@@ -59,6 +60,7 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import polite
+from no_cities import BY_OFFER, city_from_table
 
 API = "https://dbh.hkdir.no/api/Tabeller"
 CACHE_DIR = Path(__file__).resolve().parent.parent.parent / ".cache" / "no_dbh"
@@ -88,6 +90,7 @@ LEVELS = {
     "Høyskolekandidat, 2-årig": "short",
     "Høyskolekandidat, 3-årig": "short",
 }
+ONLINE = {"Rent nettbasert (ny)", "Nettbasert undervisning"}
 NOT_A_DEGREE = {"Årsstudium, 60-studiepoeng", "Lavere nivå (øvrige)"}
 
 # «se» — северносаамский язык, не страна.
@@ -100,10 +103,10 @@ LANGUAGES = {
 # Hallingdal) сюда не входят: какой это город, таблица не говорит.
 CITIES = {
     "Alta", "Arendal", "Bergen", "Bodø", "Bø", "Drammen", "Elverum", "Fredrikstad", "Førde", "Gjøvik", "Grimstad",
-    "Halden", "Hamar", "Hammerfest", "Harstad", "Haugesund", "Hønefoss", "Kongsberg", "Kongsvinger", "Kristiansand",
+    "Halden", "Hamar", "Hammerfest", "Harstad", "Haugesund", "Hønefoss", "Kirkenes", "Kongsberg", "Kongsvinger", "Kristiansand",
     "Kristiansund", "Levanger", "Lillehammer", "Mo i Rana", "Molde", "Namsos", "Narvik", "Notodden", "Oslo",
-    "Porsgrunn", "Rauland", "Rena", "Sandnes", "Sandnessjøen", "Sogndal", "Stavanger", "Stavern", "Steinkjer",
-    "Stjørdal", "Stord", "Tromsø", "Trondheim", "Volda", "Ålesund",
+    "Porsgrunn", "Rauland", "Rena", "Sandnes", "Sandvika", "Sandnessjøen", "Sogndal", "Stavanger", "Stavern", "Steinkjer",
+    "Stjørdal", "Stord", "Tromsø", "Trondheim", "Tynset", "Volda", "Ålesund",
 }
 
 
@@ -232,7 +235,12 @@ def rows_of(offers: list[list[str]], programmes: dict[tuple[str, str], dict], ye
                 level=LEVELS[level_name],
                 credits=float(programme["Studiepoeng"]),
                 language=LANGUAGES.get(language, language.lower()),
-                cities=cities_of(name, line[13]),
+                cities=(
+                    cities_of(name, line[13])
+                    or city_from_table(line[0], name, programme["Organisering"] in ONLINE)
+                    # NLA называет город в отделении: «Avdeling for pedagogikk - Bergen»
+                    or cities_of(line[3].rsplit(" - ", 1)[-1])
+                ),
                 full_time=float(programme["Andel av heltid"]) == 1,
                 organisation=programme["Organisering"],
                 spring_start=any(part.strip() == "vår" for part in name.split(",")),
@@ -316,6 +324,9 @@ def report(rows: list[Row]) -> None:
         print(f"{label}: {Counter(values).most_common(30)}")
     without_city = Counter(row.university for row in rows if not row.cities)
     print(f"без города, по вузам ({sum(without_city.values())}): {without_city.most_common()}")
+    names = {(row.university_no, row.name) for row in rows}
+    unused = [f"{number} {name}" for number, name in BY_OFFER if (number, name) not in names]
+    print(f"строк no_cities.py, которых нет в каталоге ({len(unused)}): {unused[:20]}")
     print(f"на английском: {[f'{row.university_no} {row.name}' for row in rows if row.language == 'en']}")
     slugs = Counter(row.slug for row in rows)
     print(f"повторы адресов: {[slug for slug, count in slugs.items() if count > 1][:10]}")
@@ -328,6 +339,12 @@ def _selftest() -> None:
     assert cities_of("Medisin, Trondheim/Ålesund", "Medisinstudiet") == ["trondheim", "alesund"]
     assert cities_of("Friluftsliv", "Friluftsliv, bachelorstudium, Sogndal") == ["sogndal"]
     assert cities_of("Sykepleie, deltid, Hallingdal") == [] and cities_of("Bergensk kultur") == []
+
+    assert city_from_table("1110", "Biologi", online=False) == ["oslo"]
+    assert city_from_table("1110", "Biologi", online=True) == []
+    assert city_from_table("1130", "Nautikk", online=False) == ["tromso"]
+    assert city_from_table("1130", "Nytt studium", online=False) == []
+    assert city_from_table("1160", "Sykepleie, distriktsvennlig i Ryfylke", online=False) == []
 
     full = limits_of("25.20", "31.90", "110", 2026)
     assert (full.first_diploma, full.ordinary, full.seats, full.all_admitted, full.own_scale) == (25.2, 31.9, 110, False, False)
