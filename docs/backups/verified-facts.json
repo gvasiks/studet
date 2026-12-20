@@ -97,8 +97,234 @@
       "verified_at": "2026-10-23T16:07:33.669751+00:00"
     }
   ],
-  "application_channels": [],
+  "application_channels": [
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://www.alberta-koledza.lv/?parent=19&lng=lva",
+      "university_slug": "alberta",
+      "url": "https://www.alberta-koledza.lv/?parent=19&lng=lva",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Pieteikumu iesniegšana, aizpildot elektronisko veidlapu un augšupielādējot nepieciešamos dokumentus:",
+      "source_url": "https://bsa.edu.lv/index.php/lv/uznemsana/e-pieteikums-studijam.html",
+      "university_slug": "bsa",
+      "url": "https://bsa.edu.lv/index.php/lv/uznemsana/e-pieteikums-studijam.html",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Uzņemšanai nepieciešamos dokumentus iesniedz elektroniski – bvk@bvk.lv vai BVK birojā Rīgas centrā, Alberta ielā 13, iepriekš saskaņajot ierašanās laiku.",
+      "source_url": "https://www.bvk.lv/uznemsana/",
+      "university_slug": "bvk",
+      "url": "https://www.bvk.lv/uznemsana/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Aizpildi elektronisko Pieteikuma veidlapu",
+      "source_url": "https://kra.lv/studiju-programmas/studentu-uznemsana/",
+      "university_slug": "ekra",
+      "url": "https://kra.lv/studiju-programmas/studentu-uznemsana/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Pieteikšanās studijām elektroniski no 7. decembra",
+      "source_url": "https://www.koledza.lv/index.php/lv/uznemsana",
+      "university_slug": "gfk",
+      "url": "https://www.koledza.lv/index.php/lv/uznemsana",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://hotelschool.lv/prasibas-reflektantiem/",
+      "university_slug": "hotel-school",
+      "url": "https://hotelschool.lv/prasibas-reflektantiem/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Pieteikšanās studijām notiek elektroniski. […] Lūdzu, aizpildiet pieteikuma veidlapu elektroniski!",
+      "source_url": "https://jk.lv/uznemsana/uznemsana/iesniedzamie-dokumenti/",
+      "university_slug": "juridiska-koledza",
+      "url": "https://jk.lv/uznemsana/uznemsana/iesniedzamie-dokumenti/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Latvijas pilsoņi no 18 gadiem var pieteikties dažādiem dienestiem un apmācībām, aizpildot pieteikuma anketu tiešsaistē.",
+      "source_url": "https://www.naa.mil.lv/lv",
+      "university_slug": "lnaa",
+      "url": "https://www.klustikaravirs.lv/pieteikties",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://rai.lv/news/uznemsana/uznemsana-2026-2027/",
+      "university_slug": "rai",
+      "url": "https://rai.lv/news/uznemsana/uznemsana-2026-2027/tiessaites-pieteikuma-forma/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "DOKUMENTU IESNIEGŠANA ELEKTRONISKI NO 2026. GADA 15. DECEBRA LĪDZ 2027. GADA 15. JANVĀRIM Piesakies studijām un iesniedz dokumentus šeit",
+      "source_url": "https://www.rck.lv/augstaka-izglitiba/uznemsana/",
+      "university_slug": "rbk",
+      "url": "https://www.rck.lv/augstaka-izglitiba/uznemsana/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Pietiekties studijām var gan tiešsaistē, gan arī klātienē, ierodoties augstskolā.",
+      "source_url": "https://riseba.lv/nac-studet/ka-pieteikties-studijam/",
+      "university_slug": "riseba",
+      "url": "https://riseba.lv/nac-studet/ka-pieteikties-studijam/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Lai pieteiktos studijām reflektantam ir jāaizpilda elektroniskā pieteikuma forma pievienojot visus nepieciešamos dokumentus.",
+      "source_url": "https://college.lv/uznemsanas-kartiba/",
+      "university_slug": "rmenk",
+      "url": "https://college.lv/uznemsanas-kartiba/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "bachelor",
+      "source_excerpt": "Iesniedz pieteikumu studijām RSU e-Uzņemšanā",
+      "source_url": "https://www.rsu.lv/studiju-iespejas/uznemsana-pamatstudiju-programmas",
+      "university_slug": "rsu",
+      "url": "https://uznemsana.rsu.lv/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "college",
+      "source_excerpt": "Iesniedz pieteikumu studijām RSU e-Uzņemšanā",
+      "source_url": "https://www.rsu.lv/studiju-iespejas/uznemsana-pamatstudiju-programmas",
+      "university_slug": "rsu",
+      "url": "https://uznemsana.rsu.lv/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "doctoral",
+      "source_excerpt": "Elektroniskā pieteikšanās studijām 3.08.–25.09. plkst. 16",
+      "source_url": "https://www.rsu.lv/uznemsana-doktorantura",
+      "university_slug": "rsu",
+      "url": "https://uznemsana.rsu.lv/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "master",
+      "source_excerpt": "Iesniedz pieteikumu studijām RSU e-Uzņemšanā",
+      "source_url": "https://www.rsu.lv/uznemsana-magistra-studiju-programmas",
+      "university_slug": "rsu",
+      "url": "https://uznemsana.rsu.lv/",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://www.rtk.lv/lv/uznemsana-koledza",
+      "university_slug": "rtk",
+      "url": "https://www.rtk.lv/lv/uznemsana-koledza",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "doctoral",
+      "source_excerpt": "Piesakoties doktorantūras vakancei, gan pretendenti uz budžeta vietām, gan tie, kuri plāno studēt par fizisko un juridisko personu līdzekļiem, iesniedz visus nepieciešamos dokumentus […], nosūtot tos uz e‑pastu: doktorantura@rtu.lv.",
+      "source_url": "https://www.rtu.lv/lv/studijas/doktora-limena-studijas/uznemsana-doktora/uznemsanas-process",
+      "university_slug": "rtu",
+      "url": "https://www.rtu.lv/lv/studijas/doktora-limena-studijas/uznemsana-doktora/uznemsanas-process",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "master",
+      "source_excerpt": "Dokumentu iesniegšana maksas studiju vietās otrā cikla augstākās izglītības (maģistra) studiju programmās norisinās elektroniski un klātienē RTU Uzņemšanas un servisa nodaļas darba laikā",
+      "source_url": "https://www.rtu.lv/lv/studijas/uznemsana/pieteiksanas-magistra-limena-studijam",
+      "university_slug": "rtu",
+      "url": "https://www.rtu.lv/lv/studijas/uznemsana/pieteiksanas-magistra-limena-studijam",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "bachelor",
+      "source_excerpt": "Step 1: Submit the Online Application by April 6, 2027",
+      "source_url": "https://www.sseriga.edu/education/bachelor/admission",
+      "university_slug": "sse-riga",
+      "url": "https://www.sseriga.edu/education/bachelor/admission",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "master",
+      "source_excerpt": "sūtot elektroniski parakstītu pieteikumu uz e-pastu studijas@venta.lv vai papīrā pašrocīgi parakstītu pa pastu uz adresi Inženieru iela 101, Ventspils, LV-3601, adresējot to Ventspils Augstskolas Uzņemšanas komisijai.",
+      "source_url": "https://www.venta.lv/pieteiksanas-magistra-studiju-programmam",
+      "university_slug": "venta",
+      "url": "https://www.venta.lv/pieteiksanas-magistra-studiju-programmam",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://www.policijas.koledza.gov.lv/lv/uznemsanas-noteikumi-0",
+      "university_slug": "vpk",
+      "url": "https://www.policijas.koledza.gov.lv/lv/uznemsanas-noteikumi-0",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Dokumentu pieņemšana: 2027.gada 7.jūnija līdz 2027.gada 24.augustam - (pilna laika studijas)",
+      "source_url": "https://www.vrk.rs.gov.lv/lv/isa-cikla-profesionalas-augstakas-izglitibas-programma-robezapsardze",
+      "university_slug": "vrsk",
+      "url": "https://www.vrk.rs.gov.lv/lv/isa-cikla-profesionalas-augstakas-izglitibas-programma-robezapsardze",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    }
+  ],
   "application_rounds": [
+    {
+      "closes_on": "2027-02-27",
+      "degree_level": null,
+      "label": "Ziemas uzņemšana 2027 (1. kurss – tikai e-studijas)",
+      "language_of_instruction": null,
+      "note": "Alberta koledža: pieteikties no 02.11.2026.; ziemas uzņemšana norisinās līdz 2027. gada 27. februārim.",
+      "opens_on": "2026-11-02",
+      "programme_slugs": [
+        "3726",
+        "13",
+        "26928",
+        "15980",
+        "4327"
+      ],
+      "source_url": "https://www.alberta-koledza.lv/?parent=19&lng=lva",
+      "university_slug": "alberta",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
     {
       "closes_on": "2027-08-31",
       "degree_level": "bachelor",
@@ -337,6 +563,18 @@
       "verified_at": "2026-12-15T19:17:33.817633+00:00"
     },
     {
+      "closes_on": "2027-07-22",
+      "degree_level": null,
+      "label": "Reģistrācija 2027",
+      "language_of_instruction": null,
+      "note": "RTK: reģistrācija studijām notiek no 2027. gada 7. jūlija līdz 22. jūlijam (2027./2028. akadēmiskais gads).",
+      "opens_on": "2027-07-07",
+      "programme_slugs": null,
+      "source_url": "https://www.rtk.lv/lv/uznemsana-koledza",
+      "university_slug": "rtk",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
       "closes_on": "2027-01-25",
       "degree_level": "master",
       "label": "Ziemas uzņemšana 2027",
@@ -369,6 +607,18 @@
       "verified_at": "2026-12-13T08:52:19.513966+00:00"
     },
     {
+      "closes_on": "2027-04-06",
+      "degree_level": "bachelor",
+      "label": "Uzņemšana 2027",
+      "language_of_instruction": null,
+      "note": "SSE Riga: online application must be submitted by April 6, 2027; online Admissions Test on April 17, 2027.",
+      "opens_on": null,
+      "programme_slugs": null,
+      "source_url": "https://www.sseriga.edu/education/bachelor/admission",
+      "university_slug": "sse-riga",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
       "closes_on": "2027-07-31",
       "degree_level": null,
       "label": "Reģistrācija 2027",
@@ -379,6 +629,18 @@
       "source_url": "https://www.policijas.koledza.gov.lv/lv/media/6830/download?attachment",
       "university_slug": "vpk",
       "verified_at": "2026-12-05T06:36:40.052196+00:00"
+    },
+    {
+      "closes_on": "2027-08-24",
+      "degree_level": null,
+      "label": "Dokumentu pieņemšana 2027 (pilna laika studijas)",
+      "language_of_instruction": null,
+      "note": "VRSK: dokumentu pieņemšana pilna laika studijām no 2027. gada 7. jūnija līdz 24. augustam.",
+      "opens_on": "2027-06-07",
+      "programme_slugs": null,
+      "source_url": "https://www.vrk.rs.gov.lv/lv/isa-cikla-profesionalas-augstakas-izglitibas-programma-robezapsardze",
+      "university_slug": "vrsk",
+      "verified_at": "2026-12-20T13:14:43.177162+00:00"
     }
   ],
   "country_costs": [
