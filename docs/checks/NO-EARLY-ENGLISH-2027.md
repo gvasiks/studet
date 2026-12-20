@@ -16,15 +16,14 @@ ClaudeBot и anthropic-ai не закрыты). Данные NHH — из чте
 |---|---|---|---|---|---|---|
 | [NHH, Business, Economics and Data Science](https://nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/) | Берген | 1 января – **15 февраля 2027**, Søknadsweb | да | нет | 140 000 NOK (первый год) | — |
 | [KHiO, Classical Ballet](https://khio.no/en/study-programmes/bakb) | Осло | 15 декабря 2026 – **15 февраля 2027**, 23:59, Søknadsweb | да | нет [пересказ, см. ниже] | 173 000 NOK, ставка 2026/27 [пересказ] | — |
-| [UiA, Global Development Studies](https://www.uia.no/english/studies/programmes/global-development-studies-bachelor/) | не прочитан | 1 февраля – **1 марта**, Application Web | нет («Semester: Autumn 2027») | нет | 49 000 NOK, 2027/28 | 45 |
-| [UiA, English](https://www.uia.no/english/studies/programmes/english-bachelor/) | не прочитан | 1 февраля – **1 марта** | нет («Autumn 2027») | нет | 49 000 NOK, 2027/28 | — |
-| [UiA, Academic Esports](https://www.uia.no/english/studies/programmes/academic-e-sport-bachelor/) | Гримстад | 1 февраля – **1 марта** | нет («Autumn 2027») | нет | не прочитано | 50 |
+| [UiA, Global Development Studies](https://www.uia.no/english/studies/programmes/global-development-studies-bachelor/) | Кристиансанн | 1 февраля – **1 марта**, Application Web | нет («Semester: Autumn 2027») | нет | 49 000 NOK, 2027/28 | 45 |
+| [UiA, English](https://www.uia.no/english/studies/programmes/english-bachelor/) | Кристиансанн | 1 февраля – **1 марта** | нет («Autumn 2027») | нет | 49 000 NOK, 2027/28 | — |
+| [UiA, Academic Esports](https://www.uia.no/english/studies/programmes/academic-esports-bachelor/) | Гримстад, один день в неделю Кристиансанн | 1 февраля – **1 марта** | нет («Autumn 2027») | нет | 57 000 NOK, 2027/28 | 50 |
 | [BI, Business Administration](https://www.bi.no/en/programmes-and-individual-courses/bachelor-programmes/business-administration/) | Осло | **1 марта** — приоритетный срок, потом приём, пока есть места; портал BI | нет | **110 700 NOK, 2027/28** | 144 000 NOK | — |
 | [BI, Data Science for Business](https://www.bi.no/en/programmes-and-individual-courses/bachelor-programmes/bachelor-in-data-science-for-business/) | Осло [по карточкам соседних программ] | то же | нет | 110 700 NOK | 144 000 NOK | — |
 | [BI, Digital Business](https://www.bi.no/en/programmes-and-individual-courses/bachelor-programmes/bachelor-in-digital-business/) | Осло | то же | нет | 110 700 NOK | 144 000 NOK | — |
 
-Источники платы: [UiA, ставки 2027/2028](https://www.uia.no/english/studies/how-to-apply/current-rates.html) (у Esports в таблице не
-найдено); [BI, 2027–28](https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/);
+Источники платы: [UiA, ставки 2027/2028](https://www.uia.no/english/studies/how-to-apply/current-rates.html) (Esports — 57 000); [BI, 2027–28](https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/);
 [NHH](https://www.nhh.no/en/study-programmes/application-and-admission/financial-matters/). Сроки UiA — ещё и на
 [How to apply](https://www.uia.no/english/studies/how-to-apply/index.html); BI — [How to apply full-time](https://www.bi.no/en/programmes-and-individual-courses/admissions/how-to-apply-full-time-programmes/)
 (обновлено 2.12.2026).
@@ -38,7 +37,8 @@ ClaudeBot и anthropic-ai не закрыты). Данные NHH — из чте
 
 ## Что нужно балтийскому абитуриенту
 
-**Норвежский не нужен ни одной из восьми программ.** Аттестат должен давать общее право поступать (GSU, HK-dir):
+**Норвежский для поступления не нужен ни на одну из восьми программ** (у балета KHiO язык обучения — норвежский, приспособлен для тех, кто
+знает только английский; это [текст школы](https://khio.no/en/study-information/apply-for-admission)). Аттестат должен давать общее право поступать (GSU, HK-dir):
 Atestāts par vispārējo vidējo izglītību (после 2000), Brandos atestatas, Gümnaasiumi lõputunnistus + Riigieksamitunnistus
 (`NORDIC-BALTIC-CERTIFICATE.md`). Английский у каждого вуза свой:
 
@@ -66,7 +66,8 @@ Atestāts par vispārējo vidējo izglītību (после 2000), Brandos atestat
 **Подать до аттестата:**
 - NHH — да: оценки и прогноз до 15 февраля, аттестат до 6 июля 2027.
 - BI — да: отметка «I will upload my final diploma later».
-- UiA и KHiO — не сказано.
+- UiA — да: аттестат, табель и языковой тест — до **1 июля** ([страница Латвии](https://www.uia.no/english/studies/how-to-apply/countries/latvia.html); то же на страницах Литвы и Эстонии).
+- KHiO — да: табель за декабрь 2026 или январь 2027 года.
 
 **BI просит ещё** мотивационное письмо, CV, копию паспорта и финансовый план.
 
@@ -80,6 +81,8 @@ Atestāts par vispārējo vidējo izglītību (после 2000), Brandos atestat
 - **BI: срок именно для граждан ЕС** не назван — «international» 1 марта, «outside EU/EEA» 1 июня. Писать «1 марта —
   приоритетный срок для иностранных абитуриентов».
 - **Город BI Data Science** — по карточкам соседних программ, на самой странице не назван.
+- **Абитуриент без гражданства ЕС** (в том числе негражданин Латвии): у NHH срок прошёл 15 ноября, у UiA — 1 декабря; у BI — до 1 июня.
+- Текст страницы — [NO-EARLY-ENGLISH-TEXT.md](NO-EARLY-ENGLISH-TEXT.md) (2026-12-20, страницы вузов перечитаны).
 - В январе перечитать все восемь страниц (у UiA и BI могут появиться годы, у KHiO — ставки 2027/28) и
   проверить, не открылась ли английская программа у Kristiania (`NO-PHASE0-SOURCES.md`).
 
