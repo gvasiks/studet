@@ -51,7 +51,13 @@ for EU citizens also apply to citizens of EEA countries and Switzerland.
 - UiA: the application closes on 1 March. The final certificate, grades and language test result can be uploaded until 1 July.
 - BI: tick "I will upload my final diploma later" in the application and add the certificate as soon as you have it. Non-EU citizens living
   outside Norway must submit all documents by 15 June.
-- If your exam results come out after the date given, ask the admissions office before applying.
+
+**Finishing school in 2027: will your certificate arrive in time?** UiA does not accept documents after its deadline, and NHH withdraws the offer.
+- Latvia: exam results come out on 2 July 2027. That is after UiA's deadline of 1 July and four days before NHH's.
+- Lithuania: the 2027 results date is not published yet. In 2026 results came out on 7 and 9 July, after both deadlines.
+- Estonia: exam results come out on 16 June, before both deadlines.
+- Finishing school in Latvia or Lithuania this year? Ask UiA or NHH before applying whether they can accept your certificate later. BI
+  accepts it as soon as it is available. If you already have your certificate, this does not affect you.
 
 **English language**
 | | Latvia | Lithuania | Estonia |
@@ -109,7 +115,13 @@ pilsoņiem attiecas arī uz EEZ valstu un Šveices pilsoņiem.
 - UiA: pieteikšanās beidzas 1. martā. Atestātu, sekmju izrakstu un valodas testa rezultātu var augšupielādēt līdz 1. jūlijam.
 - BI: pieteikumā jāatzīmē «I will upload my final diploma later», un atestāts jāpievieno, tiklīdz tas saņemts. Personām bez ES pilsonības,
   kas nedzīvo Norvēģijā, visi dokumenti jāiesniedz līdz 15. jūnijam.
-- Ja eksāmenu rezultāti tiek paziņoti pēc norādītā datuma, pirms pieteikšanās jājautā uzņemšanas nodaļai.
+
+**Skolas absolventiem 2027. gadā: vai atestāts būs laikā?** UiA pēc termiņa dokumentus nepieņem, un NHH atsauc piedāvājumu.
+- Latvija: eksāmenu rezultāti būs pieejami 2027. gada 2. jūlijā — pēc UiA termiņa 1. jūlijā un četras dienas pirms NHH termiņa.
+- Lietuva: 2027. gada rezultātu datums vēl nav paziņots. 2026. gadā rezultātus publicēja 7. un 9. jūlijā — pēc abiem termiņiem.
+- Igaunija: eksāmenu rezultāti būs pieejami 16. jūnijā — pirms abiem termiņiem.
+- Šī gada absolventiem Latvijā un Lietuvā pirms pieteikšanās jājautā UiA vai NHH, vai atestātu varēs iesniegt vēlāk. BI to pieņem, tiklīdz
+  tas saņemts. Ja atestāts jau ir, tas neattiecas.
 
 **Angļu valoda**
 | | Latvija | Lietuva | Igaunija |
@@ -167,7 +179,13 @@ piliečiams galioja ir EEE šalių bei Šveicarijos piliečiams.
 - UiA: prašymų teikimas baigiasi kovo 1 d. Atestatą, pažymių išrašą ir kalbos testo rezultatą galima įkelti iki liepos 1 d.
 - BI: prašyme pažymėkite „I will upload my final diploma later“ ir pridėkite atestatą, kai tik jį gausite. Ne ES piliečiai, gyvenantys ne
   Norvegijoje, visus dokumentus turi pateikti iki birželio 15 d.
-- Jei egzaminų rezultatai skelbiami vėliau nei nurodyta data, prieš teikdami prašymą pasiteiraukite priėmimo skyriuje.
+
+**Mokyklą baigiate 2027 m.: ar atestatą gausite laiku?** UiA po termino dokumentų nepriima, o NHH atšaukia pasiūlymą.
+- Latvija: egzaminų rezultatai skelbiami 2027 m. liepos 2 d. – po UiA termino (liepos 1 d.) ir likus keturioms dienoms iki NHH termino.
+- Lietuva: 2027 m. rezultatų data dar nepaskelbta. 2026 m. rezultatai skelbti liepos 7 ir 9 d. – po abiejų terminų.
+- Estija: egzaminų rezultatai skelbiami birželio 16 d. – iki abiejų terminų.
+- Jei šiemet baigiate mokyklą Latvijoje ar Lietuvoje, prieš teikdami prašymą paklauskite UiA arba NHH, ar atestatą galėsite pateikti vėliau.
+  BI jį priima, kai tik jį gaunate. Jei atestatą jau turite, tai jums netaikoma.
 
 **Anglų kalba**
 | | Latvija | Lietuva | Estija |
@@ -224,7 +242,13 @@ kodanike tingimused kehtivad ka EMP riikide ja Šveitsi kodanikele.
 - UiA: kandideerimine lõpeb 1. märtsil. Lõputunnistuse, hinnetelehe ja keeletesti tulemuse saab üles laadida kuni 1. juulini.
 - BI: avalduses tuleb märkida „I will upload my final diploma later“ ja lisada lõputunnistus kohe, kui see on käes. EL-i kodakondsuseta
   kandidaadid, kes ei ela Norras, peavad esitama kõik dokumendid 15. juuniks.
-- Kui eksamitulemused selguvad pärast nimetatud kuupäeva, tuleb enne kandideerimist küsida nõu vastuvõtuosakonnast.
+
+**Koolilõpetajale 2027. aastal: kas lõputunnistus jõuab õigeks ajaks?** UiA pärast tähtaega dokumente vastu ei võta ja NHH tühistab pakkumise.
+- Läti: eksamitulemused avaldatakse 2. juulil 2027 — pärast UiA tähtaega 1. juulil ja neli päeva enne NHH tähtaega.
+- Leedu: 2027. aasta tulemuste kuupäeva ei ole veel avaldatud. 2026. aastal avaldati tulemused 7. ja 9. juulil — pärast mõlemat tähtaega.
+- Eesti: eksamitulemused avaldatakse 16. juunil — enne mõlemat tähtaega.
+- Kes lõpetab kooli tänavu Lätis või Leedus, peaks enne kandideerimist küsima UiA-st või NHH-st, kas lõputunnistuse saab esitada hiljem. BI võtab
+  selle vastu kohe, kui see on käes. Kui lõputunnistus on juba olemas, see ei puuduta.
 
 **Inglise keel**
 | | Läti | Leedu | Eesti |
@@ -261,5 +285,18 @@ kodanike tingimused kehtivad ka EMP riikide ja Šveitsi kodanikele.
 - Плата KHiO для граждан не из ЕС: страница ставок не прочитана. Если не откроется, на сайте остаётся ссылка.
 - О негражданах Латвии: вывод из общих правил и страницы PMLP ([NORDIC-NONCITIZENS.md](NORDIC-NONCITIZENS.md)), прямого ответа вузов нет —
   поэтому в тексте «уточнить в приёмной комиссии».
-- Даты выдачи аттестатов и результатов экзаменов в 2027 году с 1 и 6 июля не сверены; для Литвы срок UiA может оказаться впритык.
-  Для абитуриентов без гражданства ЕС то же с 15 июня у BI.
+- Литовскую дату результатов 2027 года: смотреть у NŠA; когда появится — заменить в тексте.
+- Спросить UiA и NHH письмом, примут ли латвийский и литовский аттестат позже срока: письмо отправляет владелец. Ответ изменит текст.
+
+## Откуда даты аттестатов (прочитано 2026-12-20)
+
+| Страна | Результаты экзаменов | UiA, 1 июля | NHH, 6 июля |
+|---|---|---|---|
+| Латвия | **2 июля 2027** — [eksameni.gov.lv](https://eksameni.gov.lv/), [ЛУ](https://www.lu.lv/gribustudet/skoleniem/centralizetie-eksameni/); в дополнительные сроки — позже: экзамены идут до 6 июля ([решение министерства](https://likumi.lv/ta/id/371024)) | не успевает: UiA прямо требует сертификат экзаменов | впритык: 2 июля — пятница, нужен ещё английский перевод |
+| Литва | 2027 — не объявлено; 2026 — [7 июля](https://www.nsa.smsm.lt/2026/07/07/skelbiami-lietuviu-kalbos-ir-literaturos-bei-matematikos-egzaminu-rezultatai/) и [9 июля](https://www.nsa.smsm.lt/2026/07/09/skelbiami-dar-7-valstybiniu-brandos-egzaminu-rezultatai/) (NŠA). Основная сессия 2027 кончается 21 июня, повторная — 12 июля ([расписание](https://www.nsa.smsm.lt/pasiekimu-departamentas/egzaminai-ir-pasiekimu-patikrinimai/valstybiniai-brandos-egzaminai/vbe-tvarkarasciai/)) | вероятно, не успевает | вероятно, не успевает |
+| Эстония | **16 июня** каждого года, электронный сертификат в тот же день — [Harno](https://harno.ee/eksamid-testid-ja-uuringud/eksamid-testid-ja-lopudokumendid/riigieksamid) | успевает | успевает |
+
+- **UiA:** «We do not accept documents after the deadlines» ([вопросы и ответы](https://www.uia.no/english/studies/how-to-apply/frequently-asked-questions.html)).
+  **NHH:** опоздание ведёт к отзыву предложения ([требования](https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/)).
+- Что сам латвийский аттестат выдают не раньше результатов — вывод: без порога 20 % на обязательных экзаменах его не дают. Дня выдачи
+  аттестата в 2027 году ни у одной страны не нашёл; у Эстонии между результатами и 1 июля две недели.
