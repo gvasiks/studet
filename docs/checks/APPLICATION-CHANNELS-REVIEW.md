@@ -34,6 +34,21 @@
 2027 год нет. `robots.txt` портала закрывает вход ИИ-агентам (ClaudeBot, anthropic-ai), поэтому дальше его читает
 только владелец; я прочитал главную до того, как посмотрел `robots.txt`, — ошибка, больше не захожу.
 
+**Что говорят правила 2027/28 самих вузов** (копии в `docs/source-documents/`, просмотр 2026-12-20). Единую подачу
+(VUPP, заявление через `latvija.lv`) прямо называют правила четырёх из восьми прошлогодних участников:
+
+| Вуз | Документ | Что сказано |
+|---|---|---|
+| RTU | `rtu/uznemsanas-noteikumi-pamatstudijas-2027-28.html`, п. 17.1 | «Elektroniski Vienotās uzņemšanas pamatstudiju programmu informācijas sistēmā…» |
+| DU | `du/uznemsanas-noteikumi-pamatstudijas-2027.pdf`, п. 2.1.1 и 4.12 | заявление и итоги конкурса на `latvija.lv` |
+| Ventspils | `venta/uznemsanas-noteikumi-2027-28.pdf`, п. 2.1 | «…vienotās uzņemšanas pamatstudiju programmās (VUPP) informācijas sistēmā» |
+| ViA | `via/uznemsanas-noteikumi-2027-28.pdf`, п. 2.1.1 | «…Vienotās uzņemšanas pamatstudiju programmu informācijas sistēmā (VUPP IS)…» |
+
+У LU (`uzn-prasibas-pamat-2027-28.pdf` — требования, а не порядок подачи) и LBTU о способе подачи в просмотренных файлах
+ничего нет; правил 2027/28 EKA и RNU у нас нет (RNU по `rules_watch` — только 2026/27). Подтверждать строки раздела 1 всё
+равно по составу портала на 2027 год — эти четыре вуза его не заменяют, но строки RTU, DU, Ventspils и ViA можно показать
+владельцу первыми.
+
 ## 1. Единая подача — 15 строк, 8 вузов
 
 Все строки ведут на одну услугу: https://latvija.gov.lv/Services/54419
