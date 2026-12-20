@@ -22,9 +22,11 @@ main.py не подключён.
 (Årsstudium) и отдельные предметы.
 
 Проходные:
-- «0» в обеих квотах — конкурса не было, приняты все подходящие. Это вывод из
-  данных (доля нулей сходится с отчётом HK-dir), а не подпись таблицы: до
-  показа на сайте сверить с отчётом Samordna opptak;
+- «0» в обеих квотах — приняли всех подходящих (all_admitted), но только если
+  это же предложение было в таблице годом раньше. У предложений, которые
+  набирают впервые, стоит 0 и там, где конкурс был: психология в Agder — 0 в
+  таблице и 64,9 на странице вуза. У них проходной неизвестен (new_offer).
+  Сверено со страницами вузов 2026-12-20, docs/PLAN-NORWAY.md;
 - баллы больше 100 — шкала собственных испытаний вуза (AHO), с баллом общей
   подачи их сравнивать нельзя: own_scale.
 
@@ -121,6 +123,7 @@ class LastYear:
     first_diploma: float | None  # проходной в квоте первого аттестата
     ordinary: float | None  # проходной в обычной квоте
     all_admitted: bool
+    new_offer: bool  # годом раньше не было: «0» ничего не значит
     own_scale: bool
 
 
@@ -163,20 +166,22 @@ def number(text: str) -> float | None:
     return float(text) if text else None
 
 
-def limits_of(first: str, ordinary: str, seats: str, year: int) -> LastYear:
+def limits_of(first: str, ordinary: str, seats: str, year: int, new_offer: bool = False) -> LastYear:
     values = (number(first), number(ordinary))
     return LastYear(
         year=year,
         seats=int(float(seats or 0)),
         first_diploma=values[0] or None,
         ordinary=values[1] or None,
-        all_admitted=values == (0, 0),
+        all_admitted=values == (0, 0) and not new_offer,
+        new_offer=new_offer,
         own_scale=any(value is not None and value > 100 for value in values),
     )
 
 
-def offers_of(text: str) -> tuple[int, list[list[str]]]:
-    """Таблица 370: строки общей подачи за последний заполненный год."""
+def offers_of(text: str) -> tuple[int, list[list[str]], set[tuple[str, str]]]:
+    """Таблица 370: строки общей подачи за последний заполненный год и коды
+    предложений (вуз, предложение) предыдущего года."""
     reader = csv.reader(io.StringIO(text.lstrip("\ufeff")))
     if next(reader, None) != HEADER_370:
         raise CatalogueChanged("таблица 370: другая шапка")
@@ -190,7 +195,8 @@ def offers_of(text: str) -> tuple[int, list[list[str]]]:
     full = [year for year, lines in years.items() if len(lines) >= MIN_OFFERS]
     if not full:
         raise CatalogueChanged(f"таблица 370: нет года, где предложений общей подачи хотя бы {MIN_OFFERS}")
-    return max(full), years[max(full)]
+    year = max(full)
+    return year, years[year], {(line[0], line[9]) for line in years.get(year - 1, [])}
 
 
 def programmes_of(data: object, year: int) -> dict[tuple[str, str], dict]:
@@ -207,7 +213,10 @@ def programmes_of(data: object, year: int) -> dict[tuple[str, str], dict]:
     return result
 
 
-def rows_of(offers: list[list[str]], programmes: dict[tuple[str, str], dict], year: int, skipped: Counter) -> list[Row]:
+def rows_of(
+    offers: list[list[str]], programmes: dict[tuple[str, str], dict], year: int, skipped: Counter,
+    previous: set[tuple[str, str]],
+) -> list[Row]:
     rows = []
     for line in offers:
         programme = programmes.get((line[0], line[12]))
@@ -244,7 +253,7 @@ def rows_of(offers: list[list[str]], programmes: dict[tuple[str, str], dict], ye
                 full_time=float(programme["Andel av heltid"]) == 1,
                 organisation=programme["Organisering"],
                 spring_start=any(part.strip() == "vår" for part in name.split(",")),
-                last_year=limits_of(line[16], line[17], line[18], year),
+                last_year=limits_of(line[16], line[17], line[18], year, new_offer=(line[0], line[9]) not in previous),
             )
         )
     return rows
@@ -291,14 +300,14 @@ def programmes_query(year: int) -> dict:
 
 def collect(fresh: bool = False, t370: str | None = None, t347: str | None = None) -> list[Row]:
     if t370 and t347:
-        year, offers = offers_of(Path(t370).read_text(encoding="utf-8"))
+        year, offers, previous = offers_of(Path(t370).read_text(encoding="utf-8"))
         described = Path(t347).read_text(encoding="utf-8")
     else:
-        year, offers = offers_of(fetch("370.csv", f"{API}/bulk-csv?rptNr=370", fresh=fresh))
+        year, offers, previous = offers_of(fetch("370.csv", f"{API}/bulk-csv?rptNr=370", fresh=fresh))
         described = fetch(f"347-{year}.json", f"{API}/hentJSONTabellData", programmes_query(year), fresh)
     programmes = programmes_of(json.loads(described), year)
     skipped: Counter = Counter()
-    rows = rows_of(offers, programmes, year, skipped)
+    rows = rows_of(offers, programmes, year, skipped, previous)
     print(f"no_dbh: год {year}, предложений общей подачи {len(offers)}, описаний программ {len(programmes)}")
     print("no_dbh: не взято — " + ", ".join(f"{reason}: {count}" for reason, count in skipped.most_common()))
     return rows
@@ -317,7 +326,8 @@ def report(rows: list[Row]) -> None:
         ("старт весной", [row.spring_start for row in rows]),
         ("проходной", [
             "своя шкала" if row.last_year.own_scale else "приняли всех" if row.last_year.all_admitted
-            else "число" if row.last_year.ordinary else "пусто" for row in rows
+            else "число" if row.last_year.ordinary else "новое, неизвестно" if row.last_year.new_offer
+            else "пусто" for row in rows
         ]),
         ("город", [", ".join(row.cities) or None for row in rows]),
     ):
@@ -348,8 +358,9 @@ def _selftest() -> None:
 
     full = limits_of("25.20", "31.90", "110", 2026)
     assert (full.first_diploma, full.ordinary, full.seats, full.all_admitted, full.own_scale) == (25.2, 31.9, 110, False, False)
-    assert limits_of("0.00", "0.00", "20", 2026) == LastYear(2026, 20, None, None, True, False)
-    assert limits_of("", "52.30", "24", 2026) == LastYear(2026, 24, None, 52.3, False, False)
+    assert limits_of("0.00", "0.00", "20", 2026) == LastYear(2026, 20, None, None, True, False, False)
+    assert limits_of("0.00", "0.00", "45", 2026, new_offer=True) == LastYear(2026, 45, None, None, False, True, False)
+    assert limits_of("", "52.30", "24", 2026) == LastYear(2026, 24, None, 52.3, False, False, False)
     assert not limits_of("", "", "30", 2026).all_admitted and limits_of("131.90", "142.97", "60", 2026).own_scale
 
     def offer(code: str, name: str, programme: str, year: str = "2026", kind: str = "N") -> list[str]:
@@ -370,7 +381,10 @@ def _selftest() -> None:
 
     # последний заполненный год: у 2027 одна строка — он ещё не готов
     many = [offer(str(n), "Sykepleie, Molde", "40") for n in range(MIN_OFFERS)]
-    year, offers = offers_of(table([*many, offer("1", "IT", "21", year="2027"), offer("2", "IT", "21", kind="L")]))
+    year, offers, previous = offers_of(table([
+        *many, offer("1", "IT", "21", year="2027"), offer("2", "IT", "21", kind="L"), offer("7", "IT", "21", year="2025"),
+    ]))
+    assert previous == {("0232", "7")}
     assert year == 2026 and len(offers) == MIN_OFFERS and offers[0][12] == "40"
 
     skipped: Counter = Counter()
@@ -383,8 +397,9 @@ def _selftest() -> None:
             described("40", Semesternavn="Vår", **{"Underv.språk": "ENG"}), described("40"),
             described("41", level="Profesjonsstudium"), described("42", level="Årsstudium, 60-studiepoeng"),
         ], 2026),
-        2026, skipped,
+        2026, skipped, {("0232", "50")},
     )
+    assert [row.last_year.all_admitted for row in rows] == [True, False]
     assert [(row.name, row.level, row.language, row.spring_start) for row in rows] == [
         ("Sykepleie, Molde", "bachelor", "no", False), ("Medisin, vår", "professional", "no", True),
     ], rows
@@ -398,7 +413,7 @@ def _selftest() -> None:
         lambda: programmes_of([], 2026),
         lambda: programmes_of([{"title": "Valideringsfeil"}], 2026),
         lambda: programmes_of([described("40")], 2027),
-        lambda: rows_of(offers[:1], {("0232", "40"): described("40", level="Doktorgrad")}, 2026, Counter()),
+        lambda: rows_of(offers[:1], {("0232", "40"): described("40", level="Doktorgrad")}, 2026, Counter(), set()),
     ):
         try:
             broken()
