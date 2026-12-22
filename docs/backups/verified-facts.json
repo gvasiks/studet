@@ -9966,50 +9966,6 @@
     {
       "gates": [],
       "programme_name": "Vadībzinātne",
-      "programme_slug": "vadibzinatne-en-full_time",
-      "source_copy_fetched_on": "2026-11-30",
-      "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
-      "source_copy_sha256": "cbbec8aa2be05cee119a70e3e97e933f3dfdb681b343d947b615ddfd33d2183b",
-      "source_doc": "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā 2027./2028. akadēmiskajā gadā, 1. pielikums (VeA Senāta lēmums Nr. 26-45, 30.11.2026.)",
-      "source_doc_date": "2026-11-30",
-      "source_doc_number": "26-45",
-      "source_excerpt": "Pirmā cikla augstākās izglītības (bakalaura) studiju programma “Vadībzinātne” (ENG) … PLK, 3 gadi; Vidējā izglītība un angļu valodas zināšanas vismaz B2 līmenī. P1 – CE matemātikā; P2 – CE vai STIP angļu valodā; P3 – CE latviešu valodā; P3 – VeA iestājpārbaudījums (intervija); Konkursa rezultāta aprēķināšana: CE l.k.*P1*0,2+ CE l.k.*P2*0,3+ P3*0,4+ 0,1*visu CE kopvērtējumu vidējā vērtība. (Текст строки таблицы 1. pielikums, извлечён из PDF; в таблице два «P3» — в формуле P3 без CE l.k., то есть собеседование.)",
-      "source_url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf",
-      "terms": [
-        {
-          "coefficient": 0.3,
-          "kind": "ce",
-          "optional": false,
-          "subject": "english"
-        },
-        {
-          "coefficient": 0.2,
-          "kind": "ce",
-          "optional": false,
-          "subject": "mathematics"
-        },
-        {
-          "coefficient": 0.1,
-          "kind": "ce_average",
-          "optional": false,
-          "subject": null
-        },
-        {
-          "coefficient": 0.4,
-          "kind": "entrance_exam",
-          "optional": false,
-          "subject": "interview"
-        }
-      ],
-      "university_slug": "venta",
-      "valid_from": "2026-11-30",
-      "valid_to": null,
-      "variant": "ce",
-      "verified_at": "2026-12-02T19:26:26.202797+00:00"
-    },
-    {
-      "gates": [],
-      "programme_name": "Vadībzinātne",
       "programme_slug": "vadibzinatne-lv-distance",
       "source_copy_fetched_on": "2026-09-20",
       "source_copy_path": "docs/source-documents/venta/uznemsanas-noteikumi-2026-27-pielikums-2-grozits-06-2026.pdf",

@@ -40,6 +40,12 @@ DISPUTED: dict[tuple[str, str, str], str] = {
         "остальных слагаемых. Вопрос отправлен VeA (studijas@venta.lv), "
         "docs/checks/ADMISSION-COMMITTEE-QUESTIONS.md."
     ),
+    # 2026-12-22: сначала была подтверждена, снята решением владельца («Да, снимай»).
+    ("venta", "vadibzinatne-en-full_time", "ce"): (
+        "Вуз заменил файл правил 2027/28 12.12.2026: у P3 убрано «VeA iestājpārbaudījums (intervija)», "
+        "осталось «CE latviešu valodā», формула прежняя (P3*0,4 без CE l.k.). Наша формула считает "
+        "собеседование. Ждёт ответа VeA; docs/checks/RULES-2027-28-REVIEW.md, раздел Ventspils."
+    ),
 }
 
 
