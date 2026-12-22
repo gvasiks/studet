@@ -1,0 +1,482 @@
+{
+  "meta": {
+    "title": "Hjelp til å velge høyere utdanning i Estland"
+  },
+  "home": {
+    "description": "En katalog over høyere utdanning i Estland på ett sted, hentet fra den statlige utdanningsportalen."
+  },
+  "coverage": {
+    "notice": "Her finnes katalogen over høyere utdanning i Estland med søknadsfrister og opptaksvilkår fra den statlige utdanningsportalen og SAIS. For internasjonale søkere finnes en veiledning om oppholdstillatelse og dokumentlister. Ikke klart ennå: beregning av poeng for enkeltprogrammer («Sjekk av krav» dekker bare programmer ved TalTech med grenser på statlige eksamener) og kostnadene for et år."
+  },
+  "catalog": {
+    "degreeLevel": {
+      "college": "Profesjonsrettet høyere utdanning"
+    },
+    "tabs": {
+      "college": "Profesjonsrettet"
+    }
+  },
+  "rights": {
+    "title": "Dine rettigheter når du søker høyere utdanning",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukjente ord? Se ordlisten",
+    "intro": "Hva Estlands lov om høyere utdanning gir søkere og studenter: hvem som kan søke, hvem som fastsetter opptaksvilkårene, når studiene er gratis, og hvordan en avgjørelse påklages.",
+    "checkedNote": "Utarbeidet automatisk fra teksten i Estlands lov om høyere utdanning (Kõrgharidusseadus) slik vi leste den i Riigi Teataja 13. desember 2026: versjonen som gjelder fra 1. januar 2027 (RT I, 09.07.2026, 50). Ingen jurist har kontrollert teksten. Dette er ikke juridisk rådgivning: det er lovens estiske tekst og det enkelte lærestedets opptaksvilkår som gjelder. Dette er en oversettelse: ved avvik gjelder den estiske teksten.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Hvem som kan søke",
+        "text": "En person med videregående opplæring eller en tilsvarende kvalifikasjon kan søke bachelorstudier og profesjonsrettet høyere utdanning. For masterstudier kreves en bachelorgrad og for doktorgradsstudier en mastergrad, eller en tilsvarende kvalifikasjon.",
+        "source": "Loven om høyere utdanning, § 12"
+      },
+      {
+        "id": "apply-in-state-system",
+        "title": "Søknader går gjennom det statlige systemet",
+        "text": "Fra 1. januar 2027 krever loven at søknader til offentligrettslige universiteter og statlige høyskoler for profesjonsutdanning leveres i det elektroniske miljøet i Estlands informasjonssystem for utdanning. For internasjonale studenter kan lærestedene også bruke andre elektroniske kanaler.",
+        "source": "Loven om høyere utdanning, § 12 (4)"
+      },
+      {
+        "id": "conditions-published",
+        "title": "Lærestedet fastsetter og publiserer opptaksvilkårene sine",
+        "text": "Hvert lærested fastsetter og publiserer opptaksvilkårene sine, inkludert laveste nivå i undervisningsspråket. Vilkårene er lærestedets egne.",
+        "source": "Loven om høyere utdanning, § 13 (1)"
+      },
+      {
+        "id": "threshold-or-ranking",
+        "title": "Opptak ved oppfylte vilkår eller etter rangering",
+        "text": "Den som oppfyller lærestedets opptaksvilkår, tas opp. Når det er begrunnet, kan lærestedet begrense antallet studenter som tas opp til et program, og fylle plassene etter rangering – da tas de opp som oppfyller vilkårene og har en plassering i rangeringen som gir opptak.",
+        "source": "Loven om høyere utdanning, § 13 (2) og (4)"
+      },
+      {
+        "id": "no-grouping-by-fee",
+        "title": "Betalende og ikke-betalende søkere vurderes likt",
+        "text": "Når det vurderes om opptaksvilkårene er oppfylt, deles ikke søkere til første og andre nivå inn i grupper etter om lærestedet kan kreve betaling for studiene. Inndeling er tillatt i begrunnede tilfeller som følger av programmets art eller de lærendes særlige behov.",
+        "source": "Loven om høyere utdanning, § 13 (3)"
+      },
+      {
+        "id": "free-study",
+        "title": "Studier på estisk med full studiebelastning er gratis",
+        "text": "Studier etter en estiskspråklig studieplan er gratis for en student som studerer med full studiebelastning og hvert semester kumulativt fullfører studieomfanget som kreves.",
+        "source": "Loven om høyere utdanning, § 16 (1)"
+      },
+      {
+        "id": "no-admission-fee",
+        "title": "Ingen opptaksavgift når studiene er gratis",
+        "text": "Når studiene er gratis for studenten, kan lærestedet ikke kreve betaling for opptaket eller for prestasjoner som er fastsatt som opptaksvilkår.",
+        "source": "Loven om høyere utdanning, § 16 (5)"
+      },
+      {
+        "id": "when-fee-charged",
+        "title": "Når lærestedet kan kreve betaling for studiene",
+        "text": "Betaling for hele studieplanen kan blant annet kreves av en student som studerer med delvis studiebelastning, ikke studerer etter en estiskspråklig studieplan, allerede er immatrikulert i gratis høyere utdanning ved studiestart, allerede har studert gratis på samme nivå i minst 365 dager og det har gått mindre enn ti år siden eksmatrikuleringen, begynner på en estiskspråklig masterplan på under 120 studiepoeng, eller begynner på en studieplan ved et privat lærested der kostnadene ikke dekkes av statsstøtte. Hele listen står i loven.",
+        "source": "Loven om høyere utdanning, § 16 (6)"
+      },
+      {
+        "id": "fee-rates-in-advance",
+        "title": "Satsene fastsettes fire måneder på forhånd",
+        "text": "Lærestedet fastsetter betalingssatsene og satsen og vilkårene for refusjon av studiekostnader minst fire måneder før studieåret begynner. For en student som allerede studerer, kan satsen øke med høyst ti prosent sammenlignet med forrige studieår.",
+        "source": "Loven om høyere utdanning, § 16 (8)"
+      },
+      {
+        "id": "load-choice",
+        "title": "Studenten velger studiebelastning det første året",
+        "text": "Ved studiestart bestemmer studenten om det første studieåret skal tas med full eller delvis studiebelastning, med mindre studieplanen bare tillater én av dem. Med full studiebelastning fullfører studenten kumulativt minst 75 prosent av omfanget i studieplanen innen slutten av hvert studieår; med delvis studiebelastning 50 til 75 prosent.",
+        "source": "Loven om høyere utdanning, § 14 (1), (2), (3) og (5)"
+      },
+      {
+        "id": "appeal",
+        "title": "Minst tre arbeidsdager til å klage på en opptaksavgjørelse",
+        "text": "Fristen for å klage på en avgjørelse om opptak kan ikke være kortere enn tre arbeidsdager fra avgjørelsen ble meddelt. Den nøyaktige fristen fastsettes av lærestedet; for andre avgjørelser om studiene kan den ikke være kortere enn ti arbeidsdager.",
+        "source": "Loven om høyere utdanning, § 17¹"
+      },
+      {
+        "id": "student-rights",
+        "title": "Studentens rettigheter",
+        "text": "En student har blant annet rett til informasjonen som trengs for å fullføre studieplanen, til studie- og karriereveiledning, til å gi tilbakemelding og klage på avgjørelser om studiene, til minst to måneders ferie hvert studieår og, på første og andre nivå, til studiepermisjon, som regel i opptil ett år.",
+        "source": "Loven om høyere utdanning, § 15 (1)"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Tidligere studier og arbeidserfaring kan godkjennes",
+        "text": "Etter vilkårene og framgangsmåten lærestedet har fastsatt, har man rett til å søke om godkjenning av tidligere studier og arbeidserfaring.",
+        "source": "Loven om høyere utdanning, § 15 (5)"
+      },
+      {
+        "id": "diploma-free",
+        "title": "Vitnemålet og vitnemålstillegget utstedes gratis",
+        "text": "Når studieplanen er fullført i sin helhet, utsteder lærestedet et vitnemål for den akademiske graden sammen med et vitnemålstillegg på estisk og engelsk. Dokumenter som bekrefter høyere utdanning, utstedes gratis til den som har fullført.",
+        "source": "Loven om høyere utdanning, § 19 (1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Estlands lov om høyere utdanning (Kõrgharidusseadus), på estisk",
+        "url": "https://www.riigiteataja.ee/akt/KHaS"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om opptak",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheter når du søker",
+    "intro": "Ord du møter i estiske læresteders opptaksvilkår og på dette nettstedet. I parentes står det estiske begrepet slik det skrives i dokumentene. Definisjonene kommer fra Estlands lov om høyere utdanning; ved hvert ord står kilden. Dette er en oversettelse: ved avvik gjelder den estiske teksten.",
+    "items": [
+      {
+        "id": "levels",
+        "term": "Nivåer i høyere utdanning (kõrgharidusastmed)",
+        "definition": "Høyere utdanning har tre nivåer: det første er bachelorstudier og profesjonsrettet høyere utdanning, det andre masterstudier og det tredje doktorgradsstudier.",
+        "source": "Loven om høyere utdanning, § 3 (1)"
+      },
+      {
+        "id": "curriculum",
+        "term": "Studieplan (õppekava)",
+        "definition": "Grunnlaget for studiene: den fastsetter mål og læringsutbytte, normert studietid og omfang, vilkår for å begynne, emneliste, muligheter for spesialisering og vilkår for å fullføre.",
+        "source": "Loven om høyere utdanning, § 3 (2)"
+      },
+      {
+        "id": "credit-point",
+        "term": "Studiepoeng (ainepunkt, EAP)",
+        "definition": "Måleenheten for omfanget av studiene. Ett studieår er 60 studiepoeng; ett poeng tilsvarer 26 timer studiearbeid.",
+        "source": "Loven om høyere utdanning, § 4 (1)"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bachelorstudier (bakalaureuseõpe)",
+        "definition": "Studier på første nivå der studenten får grunnleggende kunnskaper og ferdigheter innen et fagområde og det som trengs for arbeid og masterstudier. Omfanget er 180–240 studiepoeng og normert studietid tre til fire studieår; de avsluttes med en bachelorgrad.",
+        "source": "Loven om høyere utdanning, § 5 (1), (3) og (6)"
+      },
+      {
+        "id": "professional-higher",
+        "term": "Profesjonsrettet høyere utdanning (rakenduskõrgharidusõpe)",
+        "definition": "Studier på første nivå der studenten i tillegg får kunnskapene, ferdighetene og holdningene som trengs i et bestemt yrke. Omfanget er 180–240 studiepoeng (270 for jordmødre, 210 for sykepleiere); de avsluttes med en bachelorgrad.",
+        "source": "Loven om høyere utdanning, § 5 (2), (3), (4) og (6)"
+      },
+      {
+        "id": "master",
+        "term": "Masterstudier (magistriõpe)",
+        "definition": "Studier på andre nivå der studenten fordyper fagkunnskapene og ferdighetene sine. Omfanget er 60–120 studiepoeng og normert studietid ett til to studieår; de avsluttes med en mastergrad.",
+        "source": "Loven om høyere utdanning, § 6"
+      },
+      {
+        "id": "integrated",
+        "term": "Integrerte bachelor- og masterstudier (integreeritud õpe)",
+        "definition": "Studier som forener de to første nivåene: slik utdannes leger, veterinærer, tannleger, arkitekter, bygningsingeniører og klasselærere. Omfanget er 300 studiepoeng over fem studieår, eller 360 studiepoeng over seks i medisin og veterinærmedisin; de avsluttes med en mastergrad. Fra 1. januar 2027 gis farmasøytutdanningen som egne studier på første og andre nivå.",
+        "source": "Loven om høyere utdanning, § 7 (1), (2) og (5); § 6 (4)"
+      },
+      {
+        "id": "doctoral",
+        "term": "Doktorgradsstudier (doktoriõpe)",
+        "definition": "Studier på tredje nivå som gir kunnskaper og ferdigheter til selvstendig forskning, utvikling eller profesjonelt skapende arbeid. Normert studietid er tre til fire studieår; de avsluttes med en doktorgrad.",
+        "source": "Loven om høyere utdanning, § 8 (1), (2) og (4)"
+      },
+      {
+        "id": "student",
+        "term": "Student, immatrikulering og eksmatrikulering (üliõpilane, immatrikuleerimine, eksmatrikuleerimine)",
+        "definition": "En student er en person som studerer på høyere utdanningsnivå fra opptaket til studiene, det vil si immatrikuleringen, til utskrivingen fra studiene, det vil si eksmatrikuleringen.",
+        "source": "Loven om høyere utdanning, § 2 (2)"
+      },
+      {
+        "id": "institution",
+        "term": "Høyere utdanningsinstitusjon: universitet og høyskole for profesjonsutdanning (kõrgkool, ülikool, rakenduskõrgkool)",
+        "definition": "Høyere utdanning gis av universiteter og høyskoler for profesjonsutdanning som har fått rett til det etter loven. Loven kaller dem under ett høyere utdanningsinstitusjoner (kõrgkool).",
+        "source": "Loven om høyere utdanning, § 2 (3)"
+      },
+      {
+        "id": "admission-conditions",
+        "term": "Opptaksvilkår (vastuvõtutingimused)",
+        "definition": "Vilkårene et lærested fastsetter og publiserer for opptak til studier, inkludert laveste nivå i undervisningsspråket.",
+        "source": "Loven om høyere utdanning, § 13 (1)"
+      },
+      {
+        "id": "ranking",
+        "term": "Rangering (paremusjärjestus)",
+        "definition": "Rekkefølgen på søkerne etter hvordan de oppfyller opptaksvilkårene. Når lærestedet har begrenset antallet som tas opp til et program, fylles plassene etter rangering: de som har en plassering som gir opptak, tas opp.",
+        "source": "Loven om høyere utdanning, § 13 (2) og (4)"
+      },
+      {
+        "id": "full-load",
+        "term": "Full studiebelastning (täiskoormus)",
+        "definition": "En studiebelastning der studenten kumulativt fullfører minst 75 prosent av omfanget i studieplanen innen slutten av hvert studieår.",
+        "source": "Loven om høyere utdanning, § 14 (2)"
+      },
+      {
+        "id": "partial-load",
+        "term": "Delvis studiebelastning (osakoormus)",
+        "definition": "En studiebelastning der studenten kumulativt fullfører 50 til 75 prosent av omfanget i studieplanen innen slutten av hvert studieår. Lærestedet kan kreve betaling for hele studieplanen av en student med delvis studiebelastning.",
+        "source": "Loven om høyere utdanning, § 14 (3); § 16 (6)"
+      },
+      {
+        "id": "nominal-duration",
+        "term": "Normert studietid (nominaalkestus)",
+        "definition": "Studietiden som er fastsatt i studieplanen. En students normerte studieperiode er som regel lik studieplanens normerte tid og forlenges for eksempel med tid i studiepermisjon.",
+        "source": "Loven om høyere utdanning, § 3 (2); § 14 (7)"
+      },
+      {
+        "id": "external-study",
+        "term": "Eksterne studier (eksternõpe)",
+        "definition": "Studier uten studentstatus: en ekstern deltaker må oppfylle opptaksvilkårene i studieplanen og har etter lærestedets ordning rett til å forsvare en avsluttende oppgave eller ta en avsluttende eksamen. En ekstern deltaker er ikke student.",
+        "source": "Loven om høyere utdanning, § 14 (9)"
+      },
+      {
+        "id": "study-cost-reimbursement",
+        "term": "Refusjon av studiekostnader (õppekulude hüvitamine)",
+        "definition": "En betaling for hele studieplanen som lærestedet kan kreve av en student i tilfellene loven regner opp – for eksempel ved delvis studiebelastning eller studier på et annet språk enn estisk.",
+        "source": "Loven om høyere utdanning, § 16 (6)"
+      },
+      {
+        "id": "academic-leave",
+        "term": "Studiepermisjon (akadeemiline puhkus)",
+        "definition": "En midlertidig pause i studiene. På første og andre nivå har en student rett til studiepermisjon etter lærestedets ordning, som regel i opptil ett år, og i tillegg i opptil to år av helsegrunner, opptil ett år for verneplikt eller siviltjeneste og, for å ta seg av et barn, til barnet fyller tre år.",
+        "source": "Loven om høyere utdanning, § 15 (1)"
+      },
+      {
+        "id": "diploma-supplement",
+        "term": "Vitnemålstillegg (akadeemiline õiend)",
+        "definition": "Et dokument på estisk og engelsk som utstedes sammen med vitnemålet. For dem som har fullført bachelorstudier eller profesjonsrettet høyere utdanning, kan lærestedet nøye seg med å utstede det engelske tillegget på forespørsel.",
+        "source": "Loven om høyere utdanning, § 19 (1) og (3)"
+      },
+      {
+        "id": "sais",
+        "term": "SAIS (sisseastumise infosüsteem)",
+        "definition": "Det statlige informasjonssystemet der søknader om opptak leveres. Sidene om opptaksrundene er offentlige; for å levere en søknad må man logge inn med statlig identifisering.",
+        "source": "sais.ee"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Personvernerklæring",
+    "intro": "Slik behandler dette nettstedet personopplysninger: hva vi lagrer, hva vi ikke lagrer, og hvilke rettigheter du har. Dette er en oversettelse: ved avvik gjelder den estiske teksten.",
+    "updated": "Versjon: 22. november 2026",
+    "authorityLabel": "Estlands datatilsyn (aki.ee)",
+    "authorityUrl": "https://www.aki.ee",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "Kort fortalt",
+        "body": [
+          "- Nettstedet har ingen brukerkontoer og krever ingen registrering.",
+          "- Eksamensresultater du skriver inn i kalkulatoren eller i «Sjekk av opptakskrav», beregnes i nettleseren din. De sendes ikke til serveren vår; for at de ikke skal gå tapt når du åpner en programside, lagres de bare i den nettleserfanen til du lukker den.",
+          "- Vi bruker ikke sporingskapsler og viser ingen reklame.",
+          "- De lagrede programmene dine (stjernene) ligger bare på din egen enhet."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Hvem som er ansvarlig",
+        "body": [
+          "Behandlingsansvarlig er {controller}. Spørsmål om personopplysninger sendes til: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "Når du besøker nettstedet",
+        "body": [
+          "Når du åpner en side, registrerer webserveren vår automatisk tekniske opplysninger: IP-adressen din, tidspunktet, den forespurte adressen og nettlesertypen. Det gjøres for at nettstedet skal fungere og være sikkert. Vi bruker ikke opplysningene til å identifisere noen.",
+          "Rettslig grunnlag: vår berettigede interesse i at nettstedet er sikkert og fungerer (personvernforordningen, artikkel 6 nr. 1 bokstav f). Opplysningene lagres i 14 dager og slettes deretter automatisk.",
+          "Ved første besøk velger vi språk (latvisk, litauisk eller engelsk) ut fra språkinnstillingen i nettleseren din, og engelsk hvis den er stilt inn på et annet språk; dette lagres ikke."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Spørreskjemaet og kalkulatorene",
+        "body": [
+          "- Eksamensresultatene i kalkulatoren og i «Sjekk av opptakskrav» beregnes bare i nettleseren din. De sendes ikke til en server og legges ikke inn i adressen til siden. De ligger i nettleserens øktlagring (sessionStorage) bare for den fanen og slettes når du lukker fanen eller velger «Slett resultater».",
+          "- Filtrene du velger i spørreskjemaet (interesseområde, studienivå, by, undervisningsspråk), legges inn i adressen til siden slik at programlisten kan vises. Sammen med besøket havner de i de tekniske loggene (se over), men vi knytter dem ikke til en person. Svarene om eksamener sendes ikke til serveren."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Lagrede programmer",
+        "body": [
+          "Listen over programmer du merker med en stjerne, ligger bare i nettleseren din (localStorage). Du kan slette den ved å fjerne nettstedets data i nettleserinnstillingene. Lagringen trengs for en funksjon du selv velger å bruke. Avkryssingene i dokumentlisten på en programside lagres på samme måte.",
+          "Når du åpner listen, henter nettleseren din opplysninger om programmene fra databasen vår. Forespørselen inneholder programmenes identifikatorer; som ethvert besøk havner den i leverandørens tekniske logger. Vi lagrer ikke listen og knytter den ikke til en person."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Informasjonskapsler",
+        "body": [
+          "Vi bruker ikke informasjonskapsler til sporing. I nettleseren din lagrer nettstedet bare listen over lagrede programmer og, til du lukker fanen, eksamensresultatene du har skrevet inn, og hvilken side av resultatlisten som er åpen (se over)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Bruksstatistikk",
+        "body": [
+          "For å forstå hvilke sider som leses, hvor raskt de lastes, og om spørreskjemaet og kalkulatoren brukes helt fram til et resultat, bruker vi analysetjenesten PostHog med servere i Den europeiske union. Den er satt opp slik:",
+          "- ingen informasjonskapsler og ingen data lagret i nettleseren;",
+          "- ingen identifisering av personer, ingen opptak av besøk og ikke noe innhold fra utfylte felt – eksamensresultater når aldri statistikken;",
+          "- IP-adresser lagres ikke.",
+          "Rettslig grunnlag: vår berettigede interesse i å forbedre nettstedet (artikkel 6 nr. 1 bokstav f). Du kan protestere – skriv til {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Skoleelever og unge",
+        "body": [
+          "Nettstedet er først og fremst for skoleelever og unge. I Estland kan et barn selv samtykke til en informasjonssamfunnstjeneste fra det er 13 år; for yngre barn kreves samtykke fra barnets rettslige representant (loven om vern av personopplysninger, § 8; personvernforordningen, artikkel 8).",
+          "Vi lagrer ikke eksamensresultatene du skriver inn på nettstedet, på serveren vår og sender dem ikke til noen: de blir bare værende i nettleserfanen din til du lukker den."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Hvem vi deler opplysninger med",
+        "body": [
+          "Vi selger ingen opplysninger og viser ingen reklame. Opplysningene behandles bare av tjenesteleverandørene våre (databehandlere), og bare på våre vegne:",
+          "- vertsleverandøren Contabo GmbH, Tyskland (drift av nettstedet; serveren står i Den europeiske union);",
+          "- databaseleverandøren (servere i Den europeiske union);",
+          "- PostHog (bruksstatistikk, servere i Den europeiske union);",
+          "Hvis du skriver til oss, ligger korrespondansen i en Gmail-postkasse. Google leverer tjenesten etter sine egne vilkår og sin egen personvernerklæring (policies.google.com/privacy) som selvstendig behandlingsansvarlig, ikke på våre vegne: vi har ingen databehandleravtale med Google. Korrespondansen kan også bli lagret utenfor Det europeiske økonomiske samarbeidsområdet.",
+          "Hvis en leverandør overfører opplysninger ut av Det europeiske økonomiske samarbeidsområdet, skjer det med garantier som Europakommisjonen har godkjent, for eksempel standard personvernbestemmelser."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Dine rettigheter",
+        "body": [
+          "Du har rett til å:",
+          "- få informasjon om opplysningene dine og innsyn i dem;",
+          "- be om at de rettes eller slettes;",
+          "- begrense behandlingen og protestere mot behandling som bygger på berettigede interesser;",
+          "- få opplysningene dine utlevert i et format som kan flyttes;",
+          "- trekke tilbake et samtykke når som helst.",
+          "Skriv til {email} – vi svarer innen én måned. Hvis du mener at rettighetene dine er krenket, kan du klage til Estlands datatilsyn (Andmekaitse Inspektsioon, aki.ee) eller til tilsynsmyndigheten i den behandlingsansvarliges land, Latvias datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Hvis du skriver til oss",
+        "body": [
+          "På programsiden og i kalkulatoren er det en lenke for å melde fra om feil. Den åpner ditt eget e-postprogram – du sender selv meldingen; nettstedet sender ingenting på dine vegne.",
+          "Hvis du skriver til oss, får vi e-postadressen din og innholdet i meldingen. Vi bruker dem bare til å kontrollere og rette opplysningene og til å svare deg. Ikke send med eksamensresultater – vi trenger dem ikke.",
+          "Rettslig grunnlag: vår berettigede interesse i at opplysningene på nettstedet er riktige (artikkel 6 nr. 1 bokstav f). Vi sletter korrespondansen senest 12 måneder etter den siste meldingen."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automatiserte avgjørelser",
+        "body": [
+          "Vi tar ingen automatiserte avgjørelser som påvirker deg, og driver ikke profilering. Beregningene på nettstedet er veiledende; den endelige avgjørelsen om opptak tas av lærestedet."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Endringer",
+        "body": [
+          "Hvis erklæringen endres, oppdaterer vi denne siden og versjonsdatoen."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Oppholdstillatelse for studier i Estland",
+    "sourceLabel": "Rettslig grunnlag",
+    "sourcesTitle": "Rettsakter",
+    "intro": "Hva en student fra et annet land trenger for å bo i Estland under studiene: hvem som må ha oppholdstillatelse, hvem som sender invitasjonen og hvor man søker, og reglene som gjelder etter innskrivingen. Ved hvert punkt står bestemmelsen det bygger på.",
+    "checkedNote": "Hvert punkt ble kontrollert mot gjeldende tekst i Riigi Teataja 19. november 2026 og sammenlignet på nytt 13. desember 2026 med versjonene av utlendingsloven og loven om borgere av Den europeiske union som gjelder fra 1. januar 2027. Punktene om sanksjoner ble kontrollert 27. november 2026: Russland og Belarus mot forskrift nr. 42 i Riigi Teataja, Iran mot opptaksvilkårene til TalTech. Politi- og grensevaktstyret (PPA) avgjør hver søknad; denne siden erstatter ikke veiledningen deres. Dette er en oversettelse: ved avvik gjelder den estiske teksten.",
+    "sources": [
+      {
+        "label": "Utlendingsloven (Välismaalaste seadus)",
+        "url": "https://www.riigiteataja.ee/akt/VMS"
+      },
+      {
+        "label": "Loven om borgere av Den europeiske union (Euroopa Liidu kodaniku seadus)",
+        "url": "https://www.riigiteataja.ee/akt/ELKS"
+      },
+      {
+        "label": "Regjeringens sanksjon mot Russland og Belarus (forskrift nr. 42)",
+        "url": "https://www.riigiteataja.ee/akt/120052023004"
+      },
+      {
+        "label": "Opptaksvilkårene til TalTech 2027/2028 (senatets vedtak nr. 40)",
+        "url": "https://oigusaktid.taltech.ee/i-ja-ii-korgharidusastme-uliopilaste-oppeaasta-vastuvotutingimused/"
+      }
+    ],
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Borgere av EU, EØS og Sveits trenger ikke oppholdstillatelse",
+        "text": "De kan oppholde seg i Estland med et gyldig reisedokument eller ID-kort. Senest tre måneder etter innreisen i Estland registrerer de bostedet sitt etter folkeregisterloven. Registreringen gir midlertidig oppholdsrett i fem år.",
+        "source": "Utlendingsloven, § 1 (2); loven om borgere av Den europeiske union, § 7 (1)–(2) og § 13 (1)"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alle andre: midlertidig oppholdstillatelse for studier",
+        "text": "Midlertidig oppholdstillatelse kan gis for studier. I høyere utdanning gis den for heltidsstudier i et program på første eller andre nivå, eller for doktorgradsstudier, ved et institusjonelt akkreditert lærested. Den gjelder til slutten av programmets normerte studietid, men ikke lenger enn studiene ventes å vare, og den kan forlenges.",
+        "source": "Utlendingsloven, § 118 (3), § 162 (2) og § 170 (1)–(2)"
+      },
+      {
+        "id": "invitation",
+        "title": "Lærestedet sender en invitasjon til PPA",
+        "text": "Når det søkes om oppholdstillatelse for studier, sender lærestedet en invitasjon til Politi- og grensevaktstyret. Kunnskapene i undervisningsspråket må oppfylle minstekravene lærestedet har fastsatt.",
+        "source": "Utlendingsloven, § 163 og § 168 (1)–(2)"
+      },
+      {
+        "id": "conditions",
+        "title": "Generelle vilkår: formål, bosted, inntekt og helseforsikring",
+        "text": "For enhver midlertidig oppholdstillatelse må formålet med søknaden begrunnes, og søkeren trenger et faktisk bosted i Estland, tilstrekkelig lovlig inntekt til å leve av og en helseforsikringsavtale som oppfyller lovens krav. For en tillatelse for studier kan inntektskravet også oppfylles med inntekt av typer som ikke er nevnt i § 9 i loven.",
+        "source": "Utlendingsloven, § 117 (1), § 120 og § 168¹"
+      },
+      {
+        "id": "submitting",
+        "title": "Hvor du søker",
+        "text": "Søknaden leveres personlig ved en estisk utenriksstasjon, som sender den videre til Politi- og grensevaktstyret. Den som allerede har lovlig grunnlag for å oppholde seg i Estland, kan søke hos styret. Personlig oppmøte er ikke nødvendig hvis fingeravtrykk er tatt i en tidligere sak og fortsatt gjør det mulig å fastslå identiteten. En mindreårig på 15 år eller mer kan bare søke alene med notarbekreftet samtykke fra en rettslig representant.",
+        "source": "Utlendingsloven, § 213 (1), (1¹) og (2), § 215 og § 216 (1) nr. 1"
+      },
+      {
+        "id": "visa",
+        "title": "Visum for å begynne på studiene",
+        "text": "En utlending som er tatt opp ved et lærested for høyere utdanning, kan få visum for kort eller lengre opphold for å begynne på studiene; for høyere utdanning bare hvis lærestedet er institusjonelt akkreditert. Visum for lengre opphold søkes det om personlig ved en estisk utenriksstasjon.",
+        "source": "Utlendingsloven, § 62² (1)–(2) og § 90 (2)"
+      },
+      {
+        "id": "russia-belarus",
+        "title": "Borgere av Russland og Belarus: sanksjoner",
+        "text": "Borgere av Russland får ikke midlertidig oppholdstillatelse for studier og, bortsett fra unntakene sanksjonen regner opp (for eksempel besøk hos nær familie eller rett til fri bevegelighet i EU), heller ikke visum. En oppholdstillatelse for studier som man allerede har, kan forlenges én gang, med opptil ett år. Sanksjonen gjelder ikke for en borger av Russland eller Belarus som har visum for lengre opphold eller oppholdstillatelse for studier og har fullført et estiskspråklig program eller kan estisk på minst nivå B2. For borgere av Belarus begrenser den visum og oppholdstillatelser for arbeid og næringsvirksomhet, ikke for studier.",
+        "source": "Regjeringens forskrift av 08.04.2022 nr. 42, § 2 (1¹) nr. 2, (1²), (6), (7) og (8)"
+      },
+      {
+        "id": "iran",
+        "title": "Borgere av Iran: stengte fagområder ved TalTech",
+        "text": "Ifølge opptaksvilkårene til TalTech for 2027/28 kan borgere av Iran ikke søke programmer innen fysiske vitenskaper, informatikk og informasjonsteknologi, og ingeniørfag, produksjon og teknologi, i henhold til regjeringens forskrift av 2. oktober 2026 nr. 94 om restriktive tiltak mot Iran.",
+        "source": "Senatsvedtak ved TalTech av 24.11.2026 nr. 40, punkt 5"
+      },
+      {
+        "id": "work",
+        "title": "Arbeid under studiene",
+        "text": "En utlending med oppholdstillatelse for studier kan arbeide i Estland uten egen tillatelse, forutsatt at arbeidet ikke hindrer studiene.",
+        "source": "Utlendingsloven, § 175"
+      },
+      {
+        "id": "progress",
+        "title": "Å holde følge med studiene",
+        "text": "Hvis programmet ikke fullføres i det omfanget som kreves for tillatelsen, eller studiene avbrytes, opphører tillatelsen 30 dager senere. Tillatelsen tilbakekalles hvis en plikt etter denne eller en annen lov i vesentlig grad ikke er oppfylt; for doktorgradsstudenter er det ikke grunnlag for tilbakekalling at programmet ikke er fullført i det omfanget som kreves.",
+        "source": "Utlendingsloven, § 173 og § 173¹"
+      },
+      {
+        "id": "after-permit",
+        "title": "Når tillatelsen går ut",
+        "text": "Hvis en oppholdstillatelse for studier opphører fordi gyldighetstiden er ute, kan personen oppholde seg lovlig i Estland i de neste 270 dagene.",
+        "source": "Utlendingsloven, § 43 (1) nr. 8 og § 43 (5)"
+      }
+    ]
+  },
+  "programme": {
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Før reisen til Estland"
+      },
+      "conditions": {
+        "visa_required": "hvis du trenger visum for å reise inn i Estland"
+      }
+    }
+  },
+  "studentDocuments": {
+    "intro": "Hva estiske læresteder ber internasjonale søkere til engelskspråklige bachelorstudier og profesjonsrettet høyere utdanning om: dokumenter trinn for trinn. Listene er samlet inn automatisk fra lærestedenes sider – kontroller dem før du søker. Avkryssingene dine lagres bare i denne nettleseren og er de samme som på programsidene.",
+    "empty": "Det finnes ingen dokumentlister ennå."
+  },
+  "match": {
+    "intro": "Skriv inn resultatene dine fra de statlige eksamenene for å sammenligne dem med grensene i universitetenes opptaksregler for neste studieår. Foreløpig bare TalTech."
+  }
+}
