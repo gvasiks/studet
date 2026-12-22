@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "title": "Hjælp til valg af videregående uddannelse i Letland"
+  },
+  "home": {
+    "description": "Spørgeskema, uddannelseskatalog og beregner til konkurrencepoint på ét sted. Lige nu dækkes det lettiske optagelsessystem for lokale ansøgere."
+  },
+  "coverage": {
+    "notice": "Lige nu dækkes det lettiske optagelsessystem for dem, der har gået i skole i Letland. Støtten til internationale ansøgere er under opbygning: vejledningen om opholdstilladelse er klar, udgifterne vises på uddannelsessiderne, efterhånden som de er kontrolleret, og dokumentlisterne vises på siderne for engelsksprogede uddannelser, også efter kontrol."
+  },
+  "catalog": {
+    "degreeLevel": {
+      "college": "Collegeuddannelse"
+    },
+    "tabs": {
+      "college": "College"
+    }
+  },
+  "programme": {
+    "applyTypes": {
+      "unified_portal": "Ansøgningen indgives i det fælles optagelsessystem på den statslige serviceportal – én ansøgning til flere universiteter."
+    },
+    "applyNote": "Gælder ansøgere med lettisk uddannelse; for internationale ansøgere kan fremgangsmåden være en anden.",
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Før rejsen til Letland"
+      },
+      "conditions": {
+        "visa_required": "hvis du skal have visum for at rejse ind i Letland"
+      }
+    }
+  },
+  "match": {
+    "intro": "Indtast dine resultater i de centrale eksamener, så viser vi, for hvilke uddannelser konkurrencepoint allerede kan beregnes, og hvilke eksamener der stadig mangler."
+  },
+  "rights": {
+    "title": "Dine rettigheder, når du søger en videregående uddannelse",
+    "intro": "Hvad lettisk lov og ministerkabinettets forordninger garanterer en ansøger: hvornår reglerne skal offentliggøres, hvornår du kan registrere dig, hvornår kontrakten underskrives, hvor hurtigt resultaterne skal meddeles, og hvordan man klager over en afgørelse.",
+    "checkedNote": "Udarbejdet ud fra de retsakter, vi læste på likumi.lv den 13. december 2026 (ministerkabinettets forordning nr. 846 – udgave af 30.12.2025; loven om videregående uddannelsesinstitutioner – udgave af 01.12.2026 og ændringerne i kraft fra 31.12.2026). Dette er ikke juridisk rådgivning: det er retsakternes tekst og den enkelte institutions optagelsesregler, der gælder. Dette er en oversættelse: ved uoverensstemmelse gælder den lettiske tekst.",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukendte ord? Se ordlisten",
+    "items": [
+      {
+        "id": "rules-published",
+        "title": "Reglerne skal offentliggøres senest den 30. november",
+        "text": "Hvert år senest den 30. november skal institutionen på sit websted offentliggøre optagelseskravene og startdatoen for registrering og optagelse til næste studieår.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46, stk. 5; ministerkabinettets forordning nr. 846, punkt 3"
+      },
+      {
+        "id": "rules-contents",
+        "title": "Hvad reglerne skal indeholde",
+        "text": "Optagelsesreglerne skal angive, hvilken tidligere uddannelse der kræves, hvilke centrale eksamener der skal være taget, eventuelle yderligere krav, hvornår registrering og optagelse begynder, konkurrencekriterierne og deres vægt, hvordan resultatet beregnes, konkurrencens frist, begge parters rettigheder og pligter, hvordan man får oplysninger om forløbet, og hvordan man klager over afgørelser.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 13"
+      },
+      {
+        "id": "open-competition",
+        "title": "En åben konkurrence på lige vilkår",
+        "text": "Optagelsen sker i en åben konkurrence på lige vilkår efter institutionens regler. Institutionen må ikke give nogen en fordel, der strider mod dens egne regler, loven eller almindelige retsprincipper.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 2 og 8; loven om videregående uddannelsesinstitutioner, artikel 46, stk. 3"
+      },
+      {
+        "id": "funded-places",
+        "title": "Pladser, som institutionen finansierer, fordeles ved konkurrence",
+        "text": "Fra den 31. december 2026 fastsætter staten ikke længere antallet af budgetpladser på den enkelte institution: institutionen får en samlet bevilling og bestemmer selv, hvor mange studiepladser den betaler for, helt eller delvist. Optagelse på disse pladser sker ved konkurrence. Du kan kun studere på én sådan plads ad gangen, men du kan bruge retten mere end én gang. Nogle institutioner kalder dem stadig budgetpladser.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46, stk. 2, artikel 47, stk. 2, artikel 51, stk. 2, og artikel 78 (ændringer af 14.05.2026)"
+      },
+      {
+        "id": "register-before-exams",
+        "title": "Du kan registrere dig før de centrale eksamener",
+        "text": "Institutionen må åbne for registrering og optagelse, før de centrale eksamener er taget. Du behøver ikke at vise eksamensbevis eller eksamenscertifikater ved registreringen.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46, stk. 5 og 6¹; ministerkabinettets forordning nr. 846, punkt 6¹ og 6⁴ (anvendes fra studieåret 2026/27)"
+      },
+      {
+        "id": "how-to-register",
+        "title": "Sådan kan du registrere dig",
+        "text": "Du kan registrere dig personligt på institutionen (ansøgning samt pas eller id-kort) eller elektronisk – via www.latvija.lv eller institutionens informationssystem med sikkert login.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 6"
+      },
+      {
+        "id": "contract-timing",
+        "title": "Studiekontrakten kommer efter dokumenter og resultater",
+        "text": "Institutionen må først indgå studiekontrakt, når du har indleveret dokumentet for gymnasial uddannelse og eksamenscertifikaterne, og konkurrencens resultater er meddelt. Efter resultaterne sender institutionen en indbydelse til at underskrive kontrakten; immatrikulationen følger efter underskriften.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46, stk. 6¹ og 6²; ministerkabinettets forordning nr. 846, punkt 4"
+      },
+      {
+        "id": "results-in-three-days",
+        "title": "Resultater inden for tre dage",
+        "text": "Optagelsesudvalget fastlægger og godkender konkurrencens resultater. De skal meddeles senest tre dage efter, at konkurrencen er afsluttet.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 14"
+      },
+      {
+        "id": "written-refusal",
+        "title": "Du kan bede om et skriftligt afslag",
+        "text": "Hvis institutionen afviser at immatrikulere dig, har du ret til at kræve afgørelsen skriftligt (efter forvaltningsprocesloven).",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 16"
+      },
+      {
+        "id": "appeal",
+        "title": "Du kan klage over en afgørelse",
+        "text": "Du kan anfægte optagelsesudvalgets afgørelse om resultaterne ved at skrive til institutionens rektor (på et college – direktøren). Rektors afgørelse kan indbringes for domstolen efter forvaltningsprocesloven. Klagefristerne står i institutionens egne regler.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 17"
+      },
+      {
+        "id": "exam-levels",
+        "title": "Eksamener på forskellige niveauer kan sammenlignes",
+        "text": "For at sammenligne centrale eksamener taget på forskellige niveauer bruges koefficienter: 0,75 for eksamener på optimalt niveau og 0,50 for eksamener på alment niveau i forhold til det højeste niveau. Eksamener efter det gamle system (før de nye standarder for gymnasial uddannelse) får koefficienten 0,75.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 10.1, 10.2 og 20"
+      },
+      {
+        "id": "no-exam-groups",
+        "title": "Hvem der kan undlade de centrale eksamener",
+        "text": "Personer, der afsluttede gymnasial uddannelse før 2004, personer, der afsluttede den i udlandet, og personer med særlige behov kan undlade de centrale eksamener; matematikeksamenen kan også undlades af dem, der afsluttede gymnasial uddannelse til og med 2008. Institutionen angiver i sine regler, hvordan disse personer optages.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 12; loven om videregående uddannelsesinstitutioner, artikel 46, stk. 3"
+      },
+      {
+        "id": "extra-requirements",
+        "title": "Institutionen kan stille yderligere krav",
+        "text": "Institutionen kan stille yderligere krav – særlig tidligere uddannelse, egnethed eller forberedelse – og holde optagelsesprøver for at kontrollere dem. Kravene skal stå i optagelsesreglerne.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46, stk. 4; ministerkabinettets forordning nr. 846, punkt 5¹ og 13.3"
+      },
+      {
+        "id": "education-abroad",
+        "title": "Hvis du er uddannet i udlandet",
+        "text": "Hvis dit uddannelsesdokument er udstedt i udlandet, skal du vedlægge en erklæring fra Akademisk Informationscenter (eller en bemyndiget institution) om, hvilket lettisk dokument det svarer til. En udlænding skal også vedlægge bevis for kundskaber i undervisningssproget på mindst niveau B2, medmindre en undtagelse gælder. Institutionen holder desuden en samtale med udlændinge, undtagen statsborgere i EU, EØS og Schweiz og fastboende udlændinge i EU med gyldig opholdstilladelse.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 7, 7¹, 7² og 13¹; loven om videregående uddannelsesinstitutioner, artikel 45, stk. 2"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministerkabinettets forordning nr. 846 af 10. oktober 2006 »Bestemmelser om krav, kriterier og fremgangsmåde for optagelse på uddannelser …« (på lettisk)",
+        "url": "https://likumi.lv/ta/id/146637-noteikumi-par-prasibam-kriterijiem-un-kartibu-uznemsanai-studiju-programmas"
+      },
+      {
+        "label": "Loven om videregående uddannelsesinstitutioner (Augstskolu likums), artikel 45–47, 51 og 78 (på lettisk)",
+        "url": "https://likumi.lv/ta/id/37967-augstskolu-likums"
+      },
+      {
+        "label": "Ændringer af 14.05.2026 i loven om videregående uddannelsesinstitutioner (på lettisk)",
+        "url": "https://likumi.lv/ta/id/368491-grozijumi-augstskolu-likuma"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om optagelse",
+    "intro": "Ord, du møder i institutionernes optagelsesregler og på dette websted. Definitionerne kommer fra lovene og institutionernes regler; ved hvert ord står kilden. Dette er en oversættelse: ved uoverensstemmelse gælder den lettiske tekst.",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheder, når du søger",
+    "items": [
+      {
+        "id": "accredited-programme",
+        "term": "Akkrediteret uddannelse (akreditēta studiju programma)",
+        "definition": "En uddannelse, der blev fundet i overensstemmelse med lovens krav, da dens fagområde blev evalueret.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 1, nr. 1¹"
+      },
+      {
+        "id": "licensing",
+        "term": "Licens (licencēšana)",
+        "definition": "Tildeling af retten til at udbyde en bestemt uddannelse. Institutionen må først optage studerende på en uddannelse, når den har fået licens.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 1, nr. 12, og artikel 46, stk. 1"
+      },
+      {
+        "id": "applicant",
+        "term": "Ansøger (reflektants)",
+        "definition": "En person, der søger om optagelse på en uddannelse. Ordet bruges i forordningerne og i optagelsesreglerne.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46; ministerkabinettets forordning nr. 846"
+      },
+      {
+        "id": "admission-rules",
+        "term": "Optagelsesregler (uzņemšanas noteikumi)",
+        "definition": "Institutionens dokument med optagelseskrav, konkurrencekriterier og fremgangsmåde. Det skal offentliggøres senest den 30. november for næste studieår.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 3 og 13"
+      },
+      {
+        "id": "admission-committee",
+        "term": "Optagelsesudvalg (uzņemšanas komisija)",
+        "definition": "Udvalget, som institutionen nedsætter for at gennemføre optagelsen og for at fastlægge og godkende konkurrencens resultater.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 5 og 14"
+      },
+      {
+        "id": "competition",
+        "term": "Konkurrence (konkurss)",
+        "definition": "Den åbne udvælgelse på lige vilkår til studiepladserne efter institutionens regler; formålet er at vælge de ansøgere, der passer bedst til uddannelsen.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 8"
+      },
+      {
+        "id": "ce",
+        "term": "Central eksamen (CE, centralizētais eksāmens)",
+        "definition": "Den nationale eksamen ved afslutningen af gymnasial uddannelse. I konkurrencen kan CE i matematik, lettisk og fremmedsprog tælle med samt andre CE, du selv har valgt at tage.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 9 og 10"
+      },
+      {
+        "id": "level",
+        "term": "Niveau for undervisningsindholdet (mācību satura apguves līmenis)",
+        "definition": "Det niveau, en CE er taget på: alment, optimalt eller højeste. Du vælger det selv.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 10"
+      },
+      {
+        "id": "level-coefficient",
+        "term": "Niveaukoefficient (līmeņa koeficients)",
+        "definition": "Det tal, et CE-resultat ganges med, så eksamener på forskellige niveauer kan sammenlignes: 1 for højeste, 0,75 for optimalt og 0,50 for alment niveau.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 10.1 og 10.2"
+      },
+      {
+        "id": "ce-percent",
+        "term": "Samlet CE-resultat i procent (CE kopvērtējums procentos)",
+        "definition": "CE-resultatet i procent, som det står på eksamenscertifikatet. Institutionerne ganger tallet med deres egne koefficienter.",
+        "source": "Institutionernes optagelsesregler (f.eks. LU, RTU)"
+      },
+      {
+        "id": "competition-score",
+        "term": "Konkurrencepoint (konkursa punkti, rangs)",
+        "definition": "Det tal, institutionen beregner efter sin egen regel ud fra CE-resultater og andre kriterier. Skalaerne er forskellige (f.eks. LU – 1000 point, RSU – 100), så point kan ikke sammenlignes mellem institutioner.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 13.4; LU's og RSU's optagelsesregler"
+      },
+      {
+        "id": "annual-mark",
+        "term": "Årskarakter (gada atzīme)",
+        "definition": "En karakter i dokumentet for gymnasial uddannelse. Institutionerne bruger den i konkurrencen for dem, der ikke har taget CE, for eksempel personer, der afsluttede skolen før 2004.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 12; LU's optagelsesregler"
+      },
+      {
+        "id": "international-test",
+        "term": "International sprogtest (STIP)",
+        "definition": "En test i fremmedsprog, der i de tilfælde, reglerne fastsætter, kan erstatte CE i fremmedsprog.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 6¹ 1.2"
+      },
+      {
+        "id": "additional-requirements",
+        "term": "Yderligere krav (papildu prasības)",
+        "definition": "Krav, som institutionen stiller ud over CE – for eksempel særlig tidligere uddannelse eller egnethed.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46, stk. 4"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Optagelsesprøve (iestājpārbaudījums)",
+        "definition": "En prøve, institutionen kan holde for at kontrollere, at du opfylder dens yderligere krav.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 5¹"
+      },
+      {
+        "id": "outside-competition",
+        "term": "Optagelse uden for konkurrencen (ārpus konkursa)",
+        "definition": "Institutionerne optager visse grupper uden konkurrence – for eksempel vindere af olympiader. Hvilke grupper det gælder, står i den enkelte institutions regler. Statslige institutioner giver en budgetplads uden konkurrence til personer, der har gennemført statslig forsvarstjeneste.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 17¹; DU's og LBTU's optagelsesregler"
+      },
+      {
+        "id": "priorities",
+        "term": "Prioriteter (prioritātes)",
+        "definition": "De uddannelser, ansøgeren rangordner i ansøgningen. Resultatet meddeles kun for én uddannelse – den højeste prioritet, hvor konkurrencen er bestået; de øvrige behandles ikke længere.",
+        "source": "RSU's og DU's optagelsesregler"
+      },
+      {
+        "id": "budget-place",
+        "term": "Budgetplads (budžeta vieta)",
+        "definition": "En studieplads, hvor studierne betales af statsbudgettet. Fra den 31. december 2026 kalder loven den en studieplads finansieret af institutionen, og institutionen kan finansiere den helt eller delvist.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 47, stk. 2, og artikel 78 (ændringer af 14.05.2026); DU's optagelsesregler"
+      },
+      {
+        "id": "paid-place",
+        "term": "Betalingsplads (maksas vieta)",
+        "definition": "En studieplads, hvor studierne betales af en privatperson eller en juridisk person.",
+        "source": "DU's optagelsesregler"
+      },
+      {
+        "id": "study-contract",
+        "term": "Studiekontrakt (studiju līgums)",
+        "definition": "Den skriftlige kontrakt mellem den studerende og institutionen. Den underskrives, efter at dokumenterne er indleveret og konkurrencens resultater er meddelt.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 46, stk. 2 og 6¹"
+      },
+      {
+        "id": "matriculation",
+        "term": "Immatrikulation (imatrikulācija)",
+        "definition": "Optagelse af en person på institutionens liste over studerende. Det sker, efter at studiekontrakten er underskrevet.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 1, nr. 6, og artikel 46, stk. 6²"
+      },
+      {
+        "id": "credit-point",
+        "term": "Studiepoint (kredītpunkts, KP)",
+        "definition": "Måleenheden for studiernes omfang. En fuldtidsstuderende tager 60 studiepoint pr. studieår; ét point svarer til 25–30 timers studiearbejde.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 1, nr. 8"
+      },
+      {
+        "id": "full-part-time",
+        "term": "Fuldtids- og deltidsstudier (pilna laika, nepilna laika)",
+        "definition": "Fuldtidsstudier svarer til 60 studiepoint pr. studieår, deltidsstudier til færre end 60.",
+        "source": "Loven om videregående uddannelsesinstitutioner, artikel 1, nr. 9 og 10"
+      },
+      {
+        "id": "short-cycle-first-cycle",
+        "term": "Kort uddannelse og uddannelse på første niveau (īsā cikla, pirmā cikla)",
+        "definition": "De uddannelsestyper, man kan søge med en gymnasial uddannelse: korte erhvervsrettede videregående uddannelser og videregående uddannelser på første niveau.",
+        "source": "Ministerkabinettets forordning nr. 846, punkt 1.2"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privatlivspolitik",
+    "intro": "Sådan behandler dette websted personoplysninger: hvad vi gemmer, hvad vi ikke gemmer, og hvilke rettigheder du har. Dette er en oversættelse: ved uoverensstemmelse gælder den lettiske tekst.",
+    "updated": "Version: 22. november 2026",
+    "authorityLabel": "Letlands datatilsyn (Datu valsts inspekcija, dvi.gov.lv)",
+    "authorityUrl": "https://www.dvi.gov.lv/en",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "Kort fortalt",
+        "body": [
+          "- Webstedet har ingen brugerkonti og kræver ingen registrering.",
+          "- Eksamensresultater, som du indtaster i beregneren eller i »Tjek af optagelseskrav«, beregnes i din browser. De sendes ikke til vores server; for at de ikke skal gå tabt, når du åbner en uddannelsesside, gemmes de kun i den browserfane, indtil du lukker den.",
+          "- Vi bruger ikke sporingscookies og viser ingen reklamer.",
+          "- Dine gemte uddannelser (stjernerne) ligger kun på din egen enhed."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Hvem der er ansvarlig",
+        "body": [
+          "Den dataansvarlige er {controller}. Spørgsmål om personoplysninger sendes til: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "Når du besøger webstedet",
+        "body": [
+          "Når du åbner en side, registrerer vores webserver automatisk tekniske oplysninger: din IP-adresse, tidspunktet, den ønskede adresse og browsertypen. Det sker, for at webstedet kan fungere og være sikkert. Vi bruger ikke oplysningerne til at identificere nogen.",
+          "Retsgrundlag: vores legitime interesse i, at webstedet er sikkert og fungerer (databeskyttelsesforordningen, artikel 6, stk. 1, litra f). Oplysningerne gemmes i 14 dage og slettes derefter automatisk.",
+          "Ved første besøg vælger vi sprog (lettisk, litauisk eller engelsk) ud fra sprogindstillingen i din browser, og engelsk, hvis den er indstillet til et andet sprog; det gemmes ikke."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Spørgeskemaet og beregnerne",
+        "body": [
+          "- Eksamensresultaterne i beregneren og i »Tjek af optagelseskrav« beregnes kun i din browser. De sendes ikke til en server og sættes ikke ind i sidens adresse. De ligger i browserens sessionslager (sessionStorage) kun for den fane og slettes, når du lukker fanen eller vælger »Ryd resultater«.",
+          "- De filtre, du vælger i spørgeskemaet (interesseområde, by, sprog og studieform, budgetpladser), sættes ind i sidens adresse, så listen over uddannelser kan vises. Sammen med besøget havner de i de tekniske logfiler (se ovenfor), men vi forbinder dem ikke med en person. Svarene om eksamener sendes ikke til serveren."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Gemte uddannelser",
+        "body": [
+          "Listen over uddannelser, som du markerer med en stjerne, ligger kun i din browser (localStorage). Du kan slette den ved at rydde webstedets data i browserens indstillinger. Lagringen er nødvendig for en funktion, som du selv vælger at bruge. Markeringerne i dokumentlisten på en uddannelsesside gemmes på samme måde.",
+          "Når du åbner listen, henter din browser oplysninger om uddannelserne fra vores database. Forespørgslen indeholder uddannelsernes identifikatorer; som ethvert besøg havner den i udbyderens tekniske logfiler. Vi gemmer ikke listen og forbinder den ikke med en person."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies",
+        "body": [
+          "Vi bruger ikke cookies til sporing. I din browser gemmer webstedet kun listen over gemte uddannelser og, indtil du lukker fanen, de eksamensresultater, du har indtastet, og den side af resultatlisten, der er åben (se ovenfor)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Brugsstatistik",
+        "body": [
+          "For at forstå, hvilke sider der læses, hvor hurtigt de indlæses, og om spørgeskemaet og beregneren bruges helt frem til et resultat, bruger vi analysetjenesten PostHog med servere i Den Europæiske Union. Den er sat op sådan:",
+          "- ingen cookies og ingen data gemt i browseren;",
+          "- ingen identifikation af personer, ingen optagelser af besøg og intet indhold fra udfyldte felter – eksamensresultater når aldrig statistikken;",
+          "- IP-adresser gemmes ikke.",
+          "Retsgrundlag: vores legitime interesse i at forbedre webstedet (artikel 6, stk. 1, litra f). Du kan gøre indsigelse – skriv til {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Skoleelever og unge",
+        "body": [
+          "Webstedet er især for skoleelever og unge. I Letland kan et barn selv give samtykke til en informationssamfundstjeneste fra 13 år; for yngre børn kræves samtykke fra en forælder eller værge (loven om behandling af personoplysninger, artikel 33).",
+          "Vi gemmer ikke de eksamensresultater, du indtaster på webstedet, på vores server og sender dem ikke til nogen: de bliver kun i din browserfane, indtil du lukker den."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Hvem vi deler oplysninger med",
+        "body": [
+          "Vi sælger ingen oplysninger og viser ingen reklamer. Oplysningerne behandles kun af vores tjenesteudbydere (databehandlere) og kun på vores vegne:",
+          "- hostingudbyderen Contabo GmbH, Tyskland (drift af webstedet; serveren står i Den Europæiske Union);",
+          "- databaseudbyderen (servere i Den Europæiske Union);",
+          "- PostHog (brugsstatistik, servere i Den Europæiske Union);",
+          "Hvis du skriver til os, ligger korrespondancen i en Gmail-postkasse. Google leverer tjenesten efter sine egne vilkår og sin egen privatlivspolitik (policies.google.com/privacy) som selvstændig dataansvarlig, ikke på vores vegne: vi har ingen databehandleraftale med Google. Korrespondancen kan også blive opbevaret uden for Det Europæiske Økonomiske Samarbejdsområde.",
+          "Hvis en udbyder overfører oplysninger uden for Det Europæiske Økonomiske Samarbejdsområde, sker det med garantier, som Europa-Kommissionen har godkendt, for eksempel standardkontraktbestemmelser."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Dine rettigheder",
+        "body": [
+          "Du har ret til at:",
+          "- få besked om dine oplysninger og få indsigt i dem;",
+          "- bede om, at de rettes eller slettes;",
+          "- begrænse behandlingen og gøre indsigelse mod behandling, der bygger på legitime interesser;",
+          "- få dine oplysninger udleveret i et format, der kan flyttes;",
+          "- trække et samtykke tilbage når som helst.",
+          "Skriv til {email} – vi svarer inden for en måned. Hvis du mener, at dine rettigheder er krænket, kan du klage til Letlands datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Hvis du skriver til os",
+        "body": [
+          "På uddannelsessiden og i beregneren er der et link til at melde fejl. Det åbner dit eget mailprogram – du sender selv beskeden; webstedet sender intet på dine vegne.",
+          "Hvis du skriver til os, modtager vi din mailadresse og beskedens indhold. Vi bruger dem kun til at kontrollere og rette oplysningerne og til at svare dig. Send ikke eksamensresultater med – vi har ikke brug for dem.",
+          "Retsgrundlag: vores legitime interesse i, at oplysningerne på webstedet er rigtige (artikel 6, stk. 1, litra f). Vi sletter korrespondancen senest 12 måneder efter den sidste besked."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automatiske afgørelser",
+        "body": [
+          "Vi træffer ingen automatiske afgørelser, der påvirker dig, og laver ikke profilering. Beregningerne på webstedet er vejledende; den endelige afgørelse om optagelse træffes af institutionen."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Ændringer",
+        "body": [
+          "Hvis politikken ændres, opdaterer vi denne side og versionsdatoen."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Opholdstilladelse til studier i Letland",
+    "intro": "Hvad en studerende fra et andet land skal bruge for at bo i Letland under studierne: hvem der skal have opholdstilladelse, hvem der søger, gebyrerne og de regler, der gælder efter indskrivningen. Ved hvert punkt står den bestemmelse, det bygger på.",
+    "checkedNote": "Hvert punkt blev kontrolleret mod den gældende tekst på likumi.lv den 13. december 2026. Myndigheden for statsborgerskab og migration (PMLP) afgør hver ansøgning; denne side erstatter ikke dens vejledninger. Dette er en oversættelse: ved uoverensstemmelse gælder den lettiske tekst.",
+    "sourceLabel": "Retsgrundlag",
+    "sourcesTitle": "Retsakter",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Statsborgere i EU, EØS og Schweiz skal ikke have opholdstilladelse",
+        "text": "De rejser ind i Letland med et gyldigt rejsedokument. For at opholde sig der i mere end tre måneder i træk registrerer de sig hos PMLP og beder om et registreringsbevis. En studerende, hvis ophold ikke forventes at vare mere end et år, behøver ikke at registrere sig. For at få beviset skal den studerende have tilstrækkelige midler til at forsørge sig selv og en sygeforsikring eller et EU-dokument, der giver ret til nødvendig lægehjælp i Letland.",
+        "source": "Loven om indrejse og ophold i Letland for statsborgere i EU, EØS og Schweiz og deres familiemedlemmer, artikel 9, artikel 19, stk. 1, artikel 24, stk. 3, og artikel 25, stk. 1, nr. 3"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alle andre: tidsbegrænset opholdstilladelse til fuldtidsstudier",
+        "text": "En statsborger i et andet land, der er optaget på et fuldtidsstudium på et akkrediteret universitet eller college i Letland, kan søge om tidsbegrænset opholdstilladelse til studier. Den udstedes for højst to år; hvis studierne fortsætter, kan der søges om en ny tilladelse. Tilladelser udstedt før den 15. september 2026 gælder, indtil registreringsperioden udløber, eller, hvis der ikke er nogen, indtil de selv udløber.",
+        "source": "Indvandringsloven, artikel 1, stk. 1, nr. 26, artikel 27, stk. 1, nr. 21, artikel 29, stk. 1, og punkt 6 i overgangsbestemmelserne"
+      },
+      {
+        "id": "university-request",
+        "title": "Først henvender institutionen sig til PMLP",
+        "text": "Institutionen indgiver som indbydende part en anmodning til PMLP. I den oplyser institutionen, hvornår studierne forventes afsluttet.",
+        "source": "Ministerkabinettets forordning nr. 564, underpunkt 16.4.5"
+      },
+      {
+        "id": "submitting",
+        "title": "Sådan indgives dokumenterne",
+        "text": "Den studerende vedlægger studiekontrakten til ansøgningen. Hvis den studerende ikke er i Letland, kan institutionen indgive dokumenterne til den første opholdstilladelse på den studerendes vegne. Det gælder ikke for statsborgere i lande på ministerkabinettets liste over lande med ekstra kontrol og heller ikke for personer, der i et andet land har fået flygtningestatus, status som statsløs, alternativ status eller midlertidig beskyttelse. Dokumenterne kan også indgives elektronisk, blandt andet i PMLP's e-tjeneste, og med post, hvis den studerende allerede er i Letland.",
+        "source": "Ministerkabinettets forordning nr. 564, punkt 2, 3¹ og 51"
+      },
+      {
+        "id": "fees-and-funds",
+        "title": "Statslige gebyrer og midler, der skal dokumenteres",
+        "text": "Der betales et statsligt gebyr for behandlingen af dokumenterne, også når der søges om tilladelse igen; et visum til længerevarende ophold har, hvis det er nødvendigt, sit eget gebyr. Siden den 15. september 2026 skal en tidsbegrænset opholdstilladelse ikke længere registreres hvert år. Beløbene vises i afsnittet »Udgifter for internationale studerende« på uddannelsessiderne, når de er kontrolleret. For hver måned af opholdet skal ansøgeren have midler svarende til mindst den laveste månedsløn.",
+        "source": "Ministerkabinettets forordning nr. 731, underpunkt 2.1 og 5.1.1; indvandringsloven, artikel 24, stk. 2; ministerkabinettets forordning nr. 225, underpunkt 11.7"
+      },
+      {
+        "id": "work",
+        "title": "Arbejde under studierne",
+        "text": "En studerende med opholdstilladelse eller visum til længerevarende ophold til fuldtidsstudier må arbejde for enhver arbejdsgiver i op til 20 timer om ugen og op til 40 timer om ugen i studieferier. Studerende på fuldtidsstudier på kandidat- og ph.d.-niveau må arbejde uden denne begrænsning, så længe studierne ikke afbrydes.",
+        "source": "Indvandringsloven, artikel 44, stk. 19, og artikel 45"
+      },
+      {
+        "id": "progress",
+        "title": "Studieresultaterne har betydning for opholdstilladelsen",
+        "text": "Opholdstilladelse afslås, hvis den studerende, uden omstændigheder uden for den studerendes kontrol, mindst to gange i de fem år før ansøgningen er blevet bortvist fra en uddannelse på grund af dårlige resultater eller brud på studiekontrakten, mindst to gange i de fem år har påbegyndt og afbrudt en uddannelse eller overskrider studietiden i kontrakten med mere end et år (uddannelser på op til fire år) eller mere end halvandet år (længere uddannelser). En udstedt opholdstilladelse annulleres, hvis studietiden overskrides på samme måde. Hvis en studerende holder op med at studere eller udebliver fra studierne tre dage i træk uden gyldig grund og ikke kan kontaktes, underretter institutionen den statslige grænsevagt.",
+        "source": "Indvandringsloven, artikel 34, stk. 1, nr. 27, artikel 36, stk. 1, nr. 18, og artikel 39, stk. 3"
+      },
+      {
+        "id": "family",
+        "title": "Familiemedlemmer",
+        "text": "Et familiemedlem til en studerende på bachelor- eller kandidatniveau kan ikke søge om tidsbegrænset opholdstilladelse på grundlag af den studerendes tilladelse, medmindre den studerende er statsborger i et NATO-medlemsland. Begrænsningen gælder ikke for ph.d.-studerende.",
+        "source": "Indvandringsloven, artikel 27, stk. 3"
+      },
+      {
+        "id": "after-graduation",
+        "title": "Efter en kandidat- eller ph.d.-grad",
+        "text": "Den, der har gennemført en kandidat- eller ph.d.-uddannelse på fuld tid i Letland og har et statsanerkendt eksamensbevis, kan søge om tidsbegrænset opholdstilladelse i ni måneder. Ansøgningen skal indgives senest tre måneder efter, at opholdstilladelsen til studier er udløbet. Der kan ikke søges om tilladelsen igen på dette grundlag.",
+        "source": "Indvandringsloven, artikel 27, stk. 1, nr. 24, og artikel 29, stk. 1"
+      },
+      {
+        "id": "russia-belarus",
+        "title": "Statsborgere i Rusland og Belarus: særlige regler",
+        "text": "Statsborgere i Rusland og Belarus kan søge om opholdstilladelse til studier på samme vilkår som andre. Til og med den 31. december 2027 modtager Letlands repræsentationer i udlandet dog kun visumansøgninger fra statsborgere i Rusland i de særlige tilfælde, der er nævnt i forordningen, og studier hører ikke til dem; en statsborger i Rusland må passere den ydre grænse med en gyldig lettisk opholdstilladelse. Repræsentationerne modtager ansøgninger om visum til længerevarende ophold fra statsborgere i Belarus.",
+        "source": "Indvandringsloven, artikel 27, stk. 1, nr. 21, samt stk. 7 og 8; ministerkabinettets forordning nr. 669, punkt 2, 4.1, 5.1 og 7"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Indvandringsloven (i kraft fra den 15. september 2026, på lettisk)",
+        "url": "https://likumi.lv/ta/id/370622"
+      },
+      {
+        "label": "Loven om indrejse og ophold i Letland for statsborgere i EU, EØS og Schweiz og deres familiemedlemmer (i kraft fra den 10. juli 2026, på lettisk)",
+        "url": "https://likumi.lv/ta/id/369282"
+      },
+      {
+        "label": "Ministerkabinettets forordning nr. 564 »Bestemmelser om opholdstilladelser«",
+        "url": "https://likumi.lv/ta/id/212441"
+      },
+      {
+        "label": "Ministerkabinettets forordning nr. 731 om statslige gebyrer for migrationstjenester",
+        "url": "https://likumi.lv/ta/id/356656"
+      },
+      {
+        "label": "Ministerkabinettets forordning nr. 225 om udlændinges økonomiske midler",
+        "url": "https://likumi.lv/ta/id/290808"
+      },
+      {
+        "label": "Ministerkabinettets forordning nr. 669 om indrejsebegrænsninger for tredjelandsstatsborgere",
+        "url": "https://likumi.lv/ta/id/372389"
+      }
+    ]
+  },
+  "studentDocuments": {
+    "intro": "Hvad institutionerne beder internationale ansøgere til bachelor- og kandidatuddannelser om: dokumenter trin for trin og mindste resultat i engelsk sprogtest. Dine markeringer gemmes kun i denne browser og er de samme som på uddannelsessiderne.",
+    "empty": "Der er ingen kontrollerede dokumentlister endnu."
+  }
+}

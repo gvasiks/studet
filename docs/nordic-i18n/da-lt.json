@@ -1,0 +1,500 @@
+{
+  "meta": {
+    "title": "Hjælp til valg af videregående uddannelse i Litauen"
+  },
+  "home": {
+    "description": "Et katalog over uddannelser på ét sted: uddannelser på første niveau og integrerede uddannelser med optagelse gennem Litauens fælles optagelse."
+  },
+  "coverage": {
+    "notice": "Her findes uddannelserne i Litauens fælles optagelse for dem, der har gået i skole i Litauen. For internationale ansøgere er der en vejledning om opholdstilladelse og dokumentlister; udgifterne til et år er ikke klar endnu."
+  },
+  "catalog": {
+    "funding": {
+      "budget": "Statsfinansierede pladser",
+      "both": "Statsfinansierede pladser og betalingspladser"
+    }
+  },
+  "programme": {
+    "applyTypes": {
+      "unified_portal": "Uddannelsen er på listen for den fælles optagelse: du søger i LAMA BPO's fælles optagelsessystem – én ansøgning til flere institutioner."
+    },
+    "applyNote": "Gælder ansøgere med litauisk uddannelse; for internationale ansøgere kan fremgangsmåden være en anden.",
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Før rejsen til Litauen"
+      },
+      "conditions": {
+        "visa_required": "hvis du skal have visum for at rejse ind i Litauen"
+      }
+    }
+  },
+  "match": {
+    "intro": "Indtast dine resultater i de statslige studentereksamener (VBE), så viser vi konkurrencepointene for uddannelserne i Litauens fælles optagelse, og hvilke eksamener der stadig mangler."
+  },
+  "rights": {
+    "title": "Dine rettigheder, når du søger en videregående uddannelse",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukendte ord? Se ordlisten",
+    "intro": "Hvad litauisk lov og ordningen for den fælles optagelse giver en ansøger: hvornår kravene offentliggøres, hvordan ansøgningen indgives og ændres, hvordan man anfægter en fejl, hvornår kontrakten underskrives, og hvad der sker med den statslige finansiering.",
+    "checkedNote": "Udarbejdet automatisk ud fra de retlige tekster, vi læste den 13. december 2026: den konsoliderede udgave af loven om forskning og studier, der gælder fra den 1. januar 2027, og LAMA BPO's ordning for den fælles optagelse i 2026, godkendt den 17. april 2026. Ingen jurist har gennemgået teksten. Ordningen for optagelsen i 2027 er ikke offentliggjort endnu, så tal og frister fra ordningen for 2026 kan ændre sig. Dette er ikke juridisk rådgivning: det er de retlige tekster og den enkelte institutions optagelsesregler, der gælder. Dette er en oversættelse: ved uoverensstemmelse gælder den litauiske tekst.",
+    "items": [
+      {
+        "id": "principles-published",
+        "title": "Principperne for pointene offentliggøres senest den 1. december",
+        "text": "Institutionerne godkender og offentliggør principperne for, hvordan konkurrencepointene opbygges, og de øvrige kriterier hvert år senest den 1. december og senest 6 måneder før optagelsen begynder. De mindste konkurrencepoint offentliggøres senest den 1. juni. De gælder ikke for personer, der genoptager afbrudte studier på samme institution inden for samme gruppe af studieretninger.",
+        "source": "Loven om forskning og studier, artikel 59, stk. 5"
+      },
+      {
+        "id": "subjects-three-years",
+        "title": "Konkurrencefagene er kendt tre år i forvejen",
+        "text": "Institutionerne offentliggør efter aftale med ministeriet listen over konkurrencefag for hver studieretning senest 3 år før den 1. september i det pågældende år. Listerne for 2027 findes allerede på LAMA BPO's websted.",
+        "source": "Loven om forskning og studier, artikel 59, stk. 3"
+      },
+      {
+        "id": "who-can-apply",
+        "title": "Hvem der kan deltage i konkurrencen",
+        "text": "På uddannelser på første niveau og integrerede uddannelser optages ved konkurrence personer, der mindst har en gymnasial uddannelse og har bestået mindst tre statslige studentereksamener med et gennemsnit, der når det fastsatte niveau. Eksamenskravet gælder ikke for personer, der er uddannet efter udenlandske eller internationale programmer, personer, der afsluttede gymnasial uddannelse i Litauen senest den 31. december 2023, eller personer, der på grund af sygdom er fritaget for en eller flere eksamener.",
+        "source": "Loven om forskning og studier, artikel 59, stk. 1 og 2"
+      },
+      {
+        "id": "no-fee",
+        "title": "Intet ansøgningsgebyr i 2026",
+        "text": "Der var intet ansøgningsgebyr i den fælles optagelse i 2026, og det var også gratis at ændre ønsker. Institutionerne kan opkræve deres eget registreringsgebyr, når studiekontrakten underskrives.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 10 og 70"
+      },
+      {
+        "id": "change-preferences",
+        "title": "Du kan ændre ønsker indtil fristen",
+        "text": "Du kan ændre listen over ønsker og deres rækkefølge, indtil ansøgningsperioden slutter. Rækkefølgen afgør, hvor du får tilbudt plads: du får kun ét tilbud, så ønskerne skal stå fra det mest til det mindst ønskede.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 23, 74 og 79"
+      },
+      {
+        "id": "check-score",
+        "title": "Du kan kontrollere dine point og anfægte en fejl",
+        "text": "I BPIS kan du for hvert ønske kontrollere dine konkurrencepoint og de mindste point, der gælder for dig. Hvis du opdager en fejl, kan du indgive en skriftlig klage til LAMA BPO senest 24 timer før den endelige ansøgningsfrist.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 64"
+      },
+      {
+        "id": "one-invitation",
+        "title": "Ét tilbud og en frist for kontrakten",
+        "text": "Hvis du klarer konkurrencen, får du ét tilbud om en studieplads; ellers et afslag. Den, der får tilbuddet, skal underskrive en studiekontrakt med institutionen inden for den periode, der står i tilbuddet; hvis kontrakten ikke underskrives i tide, bortfalder tilbuddet.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 71 og 79"
+      },
+      {
+        "id": "additional-admission",
+        "title": "Du kan deltage i den supplerende optagelse, selv om du sprang hovedoptagelsen over",
+        "text": "Personer, der ikke registrerede sig under hovedoptagelsen, kan også deltage i den supplerende optagelse. Hvis du allerede har underskrevet en kontrakt om statsfinansierede studier eller fået et studiestipendium, kan du i den supplerende optagelse kun konkurrere om en plads uden statslig finansiering.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 81"
+      },
+      {
+        "id": "programme-withdrawn",
+        "title": "En uddannelse kan trækkes tilbage – du skal have besked",
+        "text": "En institution kan trække en uddannelse tilbage fra årets optagelse, men senest 3 dage før ansøgningsperioden slutter, så ansøgere, der har valgt den, får besked og har tid til at vælge andre ønsker. Der optages ikke på en uddannelse på en statslig institution, hvis færre personer kan få tilbud, end det mindste antal pladser, som ministeren har fastsat.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 19 og 66"
+      },
+      {
+        "id": "results-published",
+        "title": "Optagelsens resultater offentliggøres",
+        "text": "Hvert år senest den 1. oktober offentliggør institutionerne på deres websteder, hvor mange der er optaget på hver uddannelse. Senest samme dato offentliggør ministeriet antallet af optagne fordelt på institution, studieretning, uddannelse og finansieringsform.",
+        "source": "Loven om forskning og studier, artikel 59, stk. 8"
+      },
+      {
+        "id": "contract-and-price",
+        "title": "Studiekontrakten og prisen",
+        "text": "Forholdet mellem den studerende og institutionen fastlægges i en studiekontrakt; standardvilkårene fastsættes af ministeren. Studieprisen skal stå i institutionens optagelsesregler. Kontrakten kan underskrives elektronisk eller personligt; det anbefales at læse teksten, før du skriver under.",
+        "source": "Loven om forskning og studier, artikel 61, stk. 2, og artikel 83, stk. 1; LAMA BPO's ordning for den fælles optagelse i 2026, punkt 68 og 69"
+      },
+      {
+        "id": "funding-kept",
+        "title": "Den statslige finansiering bevares, hvis studierne går godt",
+        "text": "En studerende på en statsfinansieret plads beholder finansieringen, hvis den studerende efter den vurderingsperiode, som institutionen har fastsat (højst et studieår), opfylder kriterierne for gode studier: ingen manglende prøver og et fremragende eller typisk præstationsniveau. En studerende, der ikke opfylder dem, mister finansieringen og betaler derefter institutionens studiepris; en undtagelse står i lovens artikel 78, stk. 6.",
+        "source": "Loven om forskning og studier, artikel 78, stk. 4, 5 og 6"
+      },
+      {
+        "id": "no-extra-payments",
+        "title": "Ingen ekstra betalinger på en statsfinansieret plads",
+        "text": "Personer, der studerer på statsfinansierede pladser, skal ikke betale en statslig institution afgifter, der er direkte forbundet med gennemførelsen af uddannelsen, undtagen i de tilfælde, der er nævnt i lovens artikel 80, stk. 3.",
+        "source": "Loven om forskning og studier, artikel 83, stk. 5"
+      },
+      {
+        "id": "complaints",
+        "title": "En studerendes klage behandles inden for 15 dage",
+        "text": "Når du er studerende, kan du skrive til institutionens leder om en krænkelse af dine rettigheder eller legitime interesser: lederen eller bemyndigede personer skal behandle anmodningen eller klagen inden for 15 kalenderdage og svare skriftligt. Institutionen har også et tvistnævn, der afgør tvister mellem studerende og ledelsen.",
+        "source": "Loven om forskning og studier, artikel 62, stk. 7 og 8"
+      },
+      {
+        "id": "your-data",
+        "title": "Dine oplysninger i optagelsessystemet",
+        "text": "Efter anmodning skal LAMA BPO eller institutionen uden forsinkelse oplyse præcist, hvilke af dine personoplysninger der behandles, og til hvilke formål. Hvis du beder om, at oplysningerne slettes, skal de slettes, medmindre formålet med behandlingen eller loven kræver, at de gemmes.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 96 og 97"
+      },
+      {
+        "id": "education-abroad",
+        "title": "Hvis du er uddannet i udlandet",
+        "text": "Hvis du har fået din uddannelse på en udenlandsk institution eller efter en international organisations program, skal du have et dokument, der anerkender den i Litauen; anerkendelsen foretages af centeret for kvalitetsvurdering af videregående uddannelse (SKVC) eller en institution, der har ret til det. Gymnasiale uddannelser fra Letland og Estland siden 2019 anerkendes automatisk. Hvis studierne er på litauisk, og du ikke har lært litauisk, skal du bestå en sprogprøve i litauisk. Udlændinge, der ikke har ret til statsfinansierede pladser, søger direkte til institutionen.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 24, 25 og 37"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Republikken Litauens lov om forskning og studier (nr. XI-242), konsolideret udgave (på litauisk)",
+        "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.343430/asr"
+      },
+      {
+        "label": "LAMA BPO: Ordning for den fælles optagelse på korte uddannelser, uddannelser på første niveau, integrerede uddannelser og erhvervsstudier på litauiske videregående uddannelsesinstitutioner i 2026 (på litauisk)",
+        "url": "https://lamabpo.lt/wp-content/uploads/2026/04/Bendrojo-priemimo-i-Lietuvos-aukstuju-mokyklu-trumposios-pakopos-pirmosios-pakopos-vientisasias-ir-profesines-studijas-2026-metu-tvarkos-aprasas.pdf"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om optagelse",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheder, når du søger",
+    "intro": "Ord, du møder i litauiske optagelsesregler og på dette websted. I parentes står det litauiske begreb, som det skrives i dokumenterne. Definitionerne kommer fra loven om forskning og studier og LAMA BPO's ordning for den fælles optagelse; ved hvert ord står kilden. Tal mærket 2026 kommer fra ordningen for 2026; ordningen for 2027 er ikke offentliggjort endnu. Dette er en oversættelse: ved uoverensstemmelse gælder den litauiske tekst.",
+    "items": [
+      {
+        "id": "general-admission",
+        "term": "Fælles optagelse (bendrasis priėmimas)",
+        "definition": "Central optagelse på korte uddannelser, uddannelser på første niveau og integrerede uddannelser på litauiske universiteter og colleges. Den foregår i et særligt statsligt informationssystem og organiseres af LAMA BPO.",
+        "source": "Loven om forskning og studier, artikel 59, stk. 8; LAMA BPO's ordning for den fælles optagelse i 2026, punkt 2 og 4"
+      },
+      {
+        "id": "lama-bpo",
+        "term": "LAMA BPO",
+        "definition": "De litauiske videregående uddannelsesinstitutioners sammenslutning til organisering af den fælles optagelse. Den organiserer og gennemfører optagelsen, behandler ansøgernes oplysninger, opstiller konkurrencekøerne og meddeler tilbud om studieplads.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 2"
+      },
+      {
+        "id": "bpis",
+        "term": "BPIS, informationssystemet for den fælles optagelse (Bendrojo priėmimo informacinė sistema)",
+        "definition": "Systemet, hvor ansøgeren registrerer sig, indgiver ansøgningen og ser sine oplysninger, konkurrencepoint og tilbuddet om studieplads. Man logger ind via lamabpo.lt.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 8 og 21"
+      },
+      {
+        "id": "application",
+        "term": "Ansøgning (prašymas priimti studijuoti)",
+        "definition": "Oplysningerne i BPIS: ansøgerens identitet og kontaktoplysninger, uddannelse og andre resultater samt de valgte ønsker. Ønskerne kan ændres, indtil ansøgningsperioden slutter.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 23"
+      },
+      {
+        "id": "preference",
+        "term": "Ønske (pageidavimas)",
+        "definition": "En uddannelse på en bestemt institution valgt sammen med en finansieringsform: en statsfinansieret plads, en plads uden statslig finansiering med studiestipendium eller en plads uden statslig finansiering. I 2026 kunne man angive op til 9 ønsker i hovedoptagelsen og op til 6 i den supplerende optagelse. Ønskerne står fra det mest til det mindst ønskede.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 26"
+      },
+      {
+        "id": "state-exam",
+        "term": "Statslig studentereksamen, VBE (valstybinis brandos egzaminas)",
+        "definition": "Eksamenen ved afslutningen af gymnasial uddannelse. For at blive optaget på uddannelser på første niveau og integrerede uddannelser skal man have bestået mindst tre: litauisk sprog og litteratur, matematik og én valgfri. For studieretningsgruppen kunst kræves matematikeksamenen ikke.",
+        "source": "Loven om forskning og studier, artikel 59, stk. 1"
+      },
+      {
+        "id": "minimum-average",
+        "term": "Krav til gennemsnit af tre eksamener (trijų VBE vidurkis)",
+        "definition": "Gennemsnittet af de tre krævede statslige studentereksamener skal nå et fastsat niveau: grundniveauet for universitetsstudier, det tilfredsstillende niveau for collegestudier. I optagelsen i 2026 betød det for dem, der afsluttede skolen i 2025 eller senere, mindst 50 point (universitetsstudier) og mindst 41 point (collegestudier).",
+        "source": "Loven om forskning og studier, artikel 59, stk. 1; LAMA BPO's ordning for den fælles optagelse i 2026, punkt 29"
+      },
+      {
+        "id": "competition-score",
+        "term": "Konkurrencepoint (konkursinis balas)",
+        "definition": "De point, ansøgerne rangordnes efter i konkurrencen. De beregnes ud fra resultater i studentereksamener, skoleresultater og vurderinger af andre særlige evner. Institutionerne offentliggør principperne for pointene hvert år senest den 1. december.",
+        "source": "Loven om forskning og studier, artikel 77, stk. 1, og artikel 59, stk. 5"
+      },
+      {
+        "id": "extra-points",
+        "term": "Ekstra point (papildomi balai)",
+        "definition": "Point, der lægges til konkurrencepointene for yderligere resultater, for eksempel præmieplaceringer i internationale og nationale olympiader og konkurrencer. I 2026 kunne de ekstra point højst være 2,5 i alt.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 28 og 55"
+      },
+      {
+        "id": "minimum-score",
+        "term": "Mindste konkurrencepoint (mažiausias stojamasis konkursinis balas)",
+        "definition": "De laveste konkurrencepoint, man kan konkurrere om en plads med på en bestemt institution. Hver institution fastsætter dem selv og offentliggør dem senest den 1. juni; de kan være forskellige fra institution til institution.",
+        "source": "Loven om forskning og studier, artikel 59, stk. 5; LAMA BPO's ordning for den fælles optagelse i 2026, punkt 54"
+      },
+      {
+        "id": "competition-queue",
+        "term": "Konkurrencekø, første og anden (konkursinė eilė)",
+        "definition": "Rangordenen efter konkurrencepoint af ansøgerne til statsfinansierede pladser og studiestipendier. Der er to køer: den første omfatter alle, der opfylder optagelseskravene; den anden dem af dem, der opfylder en yderligere betingelse, for eksempel at have gennemført en kort uddannelse eller have praktisk erhvervserfaring af den længde, loven fastsætter.",
+        "source": "Loven om forskning og studier, artikel 77, stk. 1 og 1¹"
+      },
+      {
+        "id": "state-funded-place",
+        "term": "Statsfinansieret plads (valstybės finansuojama studijų vieta)",
+        "definition": "En studieplads, hvor staten betaler studieprisen. Den, der studerer på en sådan plads, skal ikke betale en statslig institution afgifter, der er direkte forbundet med gennemførelsen af uddannelsen, undtagen i de tilfælde, loven nævner.",
+        "source": "Loven om forskning og studier, artikel 77, stk. 1, og artikel 83, stk. 5"
+      },
+      {
+        "id": "non-funded-place",
+        "term": "Plads uden statslig finansiering (valstybės nefinansuojama studijų vieta)",
+        "definition": "En studieplads, hvor den studerende selv betaler for studierne. Studieprisen fastsættes af institutionen og står i dens optagelsesregler.",
+        "source": "Loven om forskning og studier, artikel 83, stk. 1; LAMA BPO's ordning for den fælles optagelse i 2026, punkt 6"
+      },
+      {
+        "id": "study-stipend",
+        "term": "Studiestipendium (studijų stipendija)",
+        "definition": "Et stipendium til dem med de højeste konkurrencepoint, der er optaget på pladser uden statslig finansiering. Det svarer til den normative studiepris (eller den faktiske pris, hvis den er lavere) og betales af statsbudgettet i studietiden.",
+        "source": "Loven om forskning og studier, artikel 82, stk. 10"
+      },
+      {
+        "id": "normative-price",
+        "term": "Normativ studiepris (norminė studijų kaina)",
+        "definition": "Studieprisen for en studieretning, en gruppe af retninger eller en uddannelse beregnet efter en fremgangsmåde, som regeringen har fastsat. Ministeren for uddannelse, forskning og sport godkender den hvert år senest den 31. januar. Hvis institutionens egen pris er højere, betaler staten kun den normative pris.",
+        "source": "Loven om forskning og studier, artikel 83, stk. 4"
+      },
+      {
+        "id": "invitation",
+        "term": "Tilbud om studieplads (kvietimas studijuoti)",
+        "definition": "En ansøger, der klarer konkurrencen, får ét tilbud om en bestemt studieplads; en, der ikke gør, får et afslag. Den, der får tilbuddet, skal underskrive en studiekontrakt inden for den tid, der står i tilbuddet, ellers bortfalder det.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 71 og 79"
+      },
+      {
+        "id": "study-contract",
+        "term": "Studiekontrakt (studijų sutartis)",
+        "definition": "Kontrakten, der fastlægger forholdet mellem den studerende og institutionen. Standardvilkårene fastsættes af ministeren. Når kontrakten er underskrevet, anses ansøgeren for optaget.",
+        "source": "Loven om forskning og studier, artikel 61, stk. 2; LAMA BPO's ordning for den fælles optagelse i 2026, punkt 70"
+      },
+      {
+        "id": "main-additional",
+        "term": "Hovedoptagelse og supplerende optagelse (pagrindinis ir papildomas priėmimas)",
+        "definition": "Den fælles optagelse foregår i trin. Efter hovedoptagelsen åbnes en supplerende optagelse til de pladser, der ikke er besat; i 2026 foregik den i to trin.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 80 og 82"
+      },
+      {
+        "id": "direct-admission",
+        "term": "Direkte optagelse (tiesioginis priėmimas)",
+        "definition": "Optagelse på pladser uden statslig finansiering, som en institution selv organiserer uden for konkurrencen i den fælles optagelse. Institutionen indfører oplysninger om de direkte optagne i BPIS.",
+        "source": "LAMA BPO's ordning for den fælles optagelse i 2026, punkt 86"
+      },
+      {
+        "id": "cycles",
+        "term": "Uddannelsesniveauer (studijų pakopos)",
+        "definition": "Uddannelserne deles i korte uddannelser, første niveau (fører til professionsbachelor- eller bachelorgrad), andet niveau (kandidatgrad) og tredje niveau (ph.d.-grad).",
+        "source": "Loven om forskning og studier, artikel 52, stk. 2, 4 og 5"
+      },
+      {
+        "id": "integrated",
+        "term": "Integreret uddannelse (vientisosios studijos)",
+        "definition": "En uddannelse, der forener første og andet niveau: den afsluttes direkte med en kandidatgrad. Uddannelsen omfatter 300 eller 360 studiepoint. Man optages efter gymnasial uddannelse.",
+        "source": "Loven om forskning og studier, artikel 52, stk. 7, artikel 53, stk. 7, og artikel 59, stk. 1"
+      },
+      {
+        "id": "university-college",
+        "term": "Universitets- og collegestudier (universitetinės ir koleginės studijos)",
+        "definition": "Et universitet giver videregående uddannelse på universitetsniveau; universitetsstudier på første niveau fører til en bachelorgrad. Et college (kolegija) giver videregående uddannelse på collegeniveau, der bygger på anvendt forskning og erhvervspraksis; studierne fører til en professionsbachelorgrad.",
+        "source": "Loven om forskning og studier, artikel 10, stk. 4, artikel 11, stk. 1, og artikel 52, stk. 4"
+      },
+      {
+        "id": "study-mode",
+        "term": "Fuldtids- og deltidsform (nuolatinė ir ištęstinė forma)",
+        "definition": "Fuldtidsstudier omfatter normalt 60 studiepoint om året (mindst 45). Deltidsstudier kan have færre point om året, men må ikke vare mere end halvanden gang så længe. Uddannelse i de to former er ligeværdig.",
+        "source": "Loven om forskning og studier, artikel 53, stk. 3 og 4"
+      },
+      {
+        "id": "credit",
+        "term": "Studiepoint (studijų kreditas)",
+        "definition": "Måleenheden for studiernes omfang, der angiver den gennemsnitlige arbejdsindsats, en studerende skal yde for at nå læringsmålene. En uddannelse på første niveau kan være på 180, 210 eller 240 point.",
+        "source": "Loven om forskning og studier, artikel 4, nr. 23, og artikel 53, stk. 6"
+      },
+      {
+        "id": "study-field",
+        "term": "Studieretning (studijų kryptis)",
+        "definition": "Et område for studier, erhverv og forskning, der forenes af en fælles idé, fælles læringsmål og måder at nå dem på. Retningerne samles i grupper; efter dem fordeles de statsfinansierede pladser, og konkurrencefagene fastsættes.",
+        "source": "Loven om forskning og studier, artikel 4, nr. 24, artikel 59, stk. 3, og artikel 77, stk. 3"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privatlivspolitik",
+    "intro": "Sådan behandler dette websted personoplysninger: hvad vi gemmer, hvad vi ikke gemmer, og hvilke rettigheder du har. Dette er en oversættelse: ved uoverensstemmelse gælder den litauiske tekst.",
+    "updated": "Version: 22. november 2026",
+    "authorityLabel": "Litauens statslige databeskyttelsesinspektorat (vdai.lrv.lt)",
+    "authorityUrl": "https://vdai.lrv.lt/en/",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "Kort fortalt",
+        "body": [
+          "- Webstedet har ingen brugerkonti og kræver ingen registrering.",
+          "- Eksamensresultater, som du indtaster i beregneren eller i »Tjek af optagelseskrav«, beregnes i din browser. De sendes ikke til vores server; for at de ikke skal gå tabt, når du åbner en uddannelsesside, gemmes de kun i den browserfane, indtil du lukker den.",
+          "- Vi bruger ikke sporingscookies og viser ingen reklamer.",
+          "- Dine gemte uddannelser (stjernerne) ligger kun på din egen enhed."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Hvem der er ansvarlig",
+        "body": [
+          "Den dataansvarlige er {controller}. Spørgsmål om personoplysninger sendes til: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "Når du besøger webstedet",
+        "body": [
+          "Når du åbner en side, registrerer vores webserver automatisk tekniske oplysninger: din IP-adresse, tidspunktet, den ønskede adresse og browsertypen. Det sker, for at webstedet kan fungere og være sikkert. Vi bruger ikke oplysningerne til at identificere nogen.",
+          "Retsgrundlag: vores legitime interesse i, at webstedet er sikkert og fungerer (databeskyttelsesforordningen, artikel 6, stk. 1, litra f). Oplysningerne gemmes i 14 dage og slettes derefter automatisk.",
+          "Ved første besøg vælger vi sprog (lettisk, litauisk eller engelsk) ud fra sprogindstillingen i din browser, og engelsk, hvis den er indstillet til et andet sprog; det gemmes ikke."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Spørgeskemaet og beregnerne",
+        "body": [
+          "- Eksamensresultaterne i beregneren og i »Tjek af optagelseskrav« beregnes kun i din browser. De sendes ikke til en server og sættes ikke ind i sidens adresse. De ligger i browserens sessionslager (sessionStorage) kun for den fane og slettes, når du lukker fanen eller vælger »Ryd resultater«.",
+          "- De filtre, du vælger i spørgeskemaet (interesseområde, uddannelsesniveau, by, sprog og studieform), sættes ind i sidens adresse, så listen over uddannelser kan vises. Sammen med besøget havner de i de tekniske logfiler (se ovenfor), men vi forbinder dem ikke med en person. Svarene om eksamener sendes ikke til serveren."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Gemte uddannelser",
+        "body": [
+          "Listen over uddannelser, som du markerer med en stjerne, ligger kun i din browser (localStorage). Du kan slette den ved at rydde webstedets data i browserens indstillinger. Lagringen er nødvendig for en funktion, som du selv vælger at bruge. Markeringerne i dokumentlisten på en uddannelsesside gemmes på samme måde.",
+          "Når du åbner listen, henter din browser oplysninger om uddannelserne fra vores database. Forespørgslen indeholder uddannelsernes identifikatorer; som ethvert besøg havner den i udbyderens tekniske logfiler. Vi gemmer ikke listen og forbinder den ikke med en person."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies",
+        "body": [
+          "Vi bruger ikke cookies til sporing. I din browser gemmer webstedet kun listen over gemte uddannelser og, indtil du lukker fanen, de eksamensresultater, du har indtastet, og den side af resultatlisten, der er åben (se ovenfor)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Brugsstatistik",
+        "body": [
+          "For at forstå, hvilke sider der læses, hvor hurtigt de indlæses, og om spørgeskemaet og beregneren bruges helt frem til et resultat, bruger vi analysetjenesten PostHog med servere i Den Europæiske Union. Den er sat op sådan:",
+          "- ingen cookies og ingen data gemt i browseren;",
+          "- ingen identifikation af personer, ingen optagelser af besøg og intet indhold fra udfyldte felter – eksamensresultater når aldrig statistikken;",
+          "- IP-adresser gemmes ikke.",
+          "Retsgrundlag: vores legitime interesse i at forbedre webstedet (artikel 6, stk. 1, litra f). Du kan gøre indsigelse – skriv til {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Skoleelever og unge",
+        "body": [
+          "Webstedet er især for skoleelever og unge. I Litauen kan et barn selv give samtykke til en informationssamfundstjeneste fra 14 år; for yngre børn kræves samtykke fra en forælder eller værge (loven om retlig beskyttelse af personoplysninger, artikel 6; databeskyttelsesforordningen, artikel 8).",
+          "Vi gemmer ikke de eksamensresultater, du indtaster på webstedet, på vores server og sender dem ikke til nogen: de bliver kun i din browserfane, indtil du lukker den."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Hvem vi deler oplysninger med",
+        "body": [
+          "Vi sælger ingen oplysninger og viser ingen reklamer. Oplysningerne behandles kun af vores tjenesteudbydere (databehandlere) og kun på vores vegne:",
+          "- hostingudbyderen Contabo GmbH, Tyskland (drift af webstedet; serveren står i Den Europæiske Union);",
+          "- databaseudbyderen (servere i Den Europæiske Union);",
+          "- PostHog (brugsstatistik, servere i Den Europæiske Union);",
+          "Hvis du skriver til os, ligger korrespondancen i en Gmail-postkasse. Google leverer tjenesten efter sine egne vilkår og sin egen privatlivspolitik (policies.google.com/privacy) som selvstændig dataansvarlig, ikke på vores vegne: vi har ingen databehandleraftale med Google. Korrespondancen kan også blive opbevaret uden for Det Europæiske Økonomiske Samarbejdsområde.",
+          "Hvis en udbyder overfører oplysninger uden for Det Europæiske Økonomiske Samarbejdsområde, sker det med garantier, som Europa-Kommissionen har godkendt, for eksempel standardkontraktbestemmelser."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Dine rettigheder",
+        "body": [
+          "Du har ret til at:",
+          "- få besked om dine oplysninger og få indsigt i dem;",
+          "- bede om, at de rettes eller slettes;",
+          "- begrænse behandlingen og gøre indsigelse mod behandling, der bygger på legitime interesser;",
+          "- få dine oplysninger udleveret i et format, der kan flyttes;",
+          "- trække et samtykke tilbage når som helst.",
+          "Skriv til {email} – vi svarer inden for en måned. Hvis du mener, at dine rettigheder er krænket, kan du klage til Litauens statslige databeskyttelsesinspektorat (vdai.lrv.lt) eller til tilsynsmyndigheden i den dataansvarliges land, Letlands datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Hvis du skriver til os",
+        "body": [
+          "På uddannelsessiden og i beregneren er der et link til at melde fejl. Det åbner dit eget mailprogram – du sender selv beskeden; webstedet sender intet på dine vegne.",
+          "Hvis du skriver til os, modtager vi din mailadresse og beskedens indhold. Vi bruger dem kun til at kontrollere og rette oplysningerne og til at svare dig. Send ikke eksamensresultater med – vi har ikke brug for dem.",
+          "Retsgrundlag: vores legitime interesse i, at oplysningerne på webstedet er rigtige (artikel 6, stk. 1, litra f). Vi sletter korrespondancen senest 12 måneder efter den sidste besked."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automatiske afgørelser",
+        "body": [
+          "Vi træffer ingen automatiske afgørelser, der påvirker dig, og laver ikke profilering. Beregningerne på webstedet er vejledende; den endelige afgørelse om optagelse træffes af institutionen."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Ændringer",
+        "body": [
+          "Hvis politikken ændres, opdaterer vi denne side og versionsdatoen."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Opholdstilladelse til studier i Litauen",
+    "sourceLabel": "Retsgrundlag",
+    "sourcesTitle": "Retsakter",
+    "intro": "Hvad en studerende fra et andet land skal bruge for at bo i Litauen under studierne: hvem der skal have opholdstilladelse, hvilke betingelser der gælder, hvor man søger, og hvilke regler der gælder efter indskrivningen. Ved hvert punkt står den artikel i loven, det bygger på.",
+    "checkedNote": "Hvert punkt blev den 19. november 2026 kontrolleret mod den konsoliderede udgave af loven, der gælder fra den 1. januar 2027. Migrationsdepartementet afgør hver ansøgning; denne side erstatter ikke dets vejledninger. Dette er en oversættelse: ved uoverensstemmelse gælder den litauiske tekst.",
+    "sources": [
+      {
+        "label": "Loven om udlændinges retsstilling (Įstatymas dėl užsieniečių teisinės padėties, nr. IX-2206)",
+        "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.232378/asr"
+      }
+    ],
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Statsborgere i EU- og EFTA-lande skal ikke have opholdstilladelse",
+        "text": "En statsborger i en EU-medlemsstat må rejse ind i Litauen og opholde sig der i op til 3 måneder. Den, der kommer for at bo der i mere end 3 måneder inden for et halvt år, får et bevis for ret til midlertidigt ophold. En studerende har denne ret, hvis den studerende er optaget på et studium, har tilstrækkelige midler at leve for og en gyldig sygeforsikring. Ansøgningen afgøres inden for en måned. De samme regler gælder for statsborgere i EFTA-landene (Island, Liechtenstein, Norge og Schweiz).",
+        "source": "Artikel 1, stk. 2¹, artikel 97, stk. 1, artikel 99, stk. 1, artikel 99¹ og artikel 101, stk. 1, nr. 3"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alle andre: tidsbegrænset opholdstilladelse til studier",
+        "text": "Tidsbegrænset opholdstilladelse kan gives til en udlænding, der er optaget på en forsknings- og uddannelsesinstitution på en uddannelse, en kandidatuddannelse, en speciallægeuddannelse (rezidentūra) eller en ph.d.-uddannelse. Til studier udstedes den for studietiden, men højst for 2 år, og den kan fornyes; i det sidste studieår for op til 6 måneder længere. I alt højst 8 år, undtagen for speciallæge- og ph.d.-uddannelse (til ph.d.-uddannelse udstedes den for 3 år). Rejsedokumentet skal være gyldigt 3 måneder længere end tilladelsen; ellers udstedes tilladelsen for en kortere periode.",
+        "source": "Artikel 40, stk. 1, nr. 6, og stk. 4, artikel 46, stk. 1, nr. 1 og 5, stk. 2 og 4"
+      },
+      {
+        "id": "conditions",
+        "title": "Betingelser: midler, sygeforsikring, bolig og oplysninger om dig selv",
+        "text": "Ansøgeren skal opfylde indrejsebetingelserne i Schengengrænsekodeksen, have en gyldig sygeforsikring og tilstrækkelige midler til at leve i Litauen; det beløb, der anses for tilstrækkeligt, fastsættes af ministeren for social sikring og arbejde. En studerende får også afslag, hvis der ikke er tilstrækkelige midler til studierne og hjemrejsen. Du skal give et skriftligt tilsagn om at anmelde din bopæl i en bolig med mindst 4 m² boligareal pr. person, en liste over rejser og ophold i udlandet og detaljerede oplysninger om dig selv, blandt andet om forbindelser til personer, der bor i Litauen, og til udenlandske efterretnings-, sikkerheds- eller militærinstitutioner. Uden disse oplysninger modtages ansøgningen ikke.",
+        "source": "Artikel 26, stk. 1, 3¹ og 4, artikel 27, artikel 35, stk. 1, nr. 5"
+      },
+      {
+        "id": "submitting",
+        "title": "Hvor du søger",
+        "text": "Uden for Litauen kan ansøgningen til Migrationsdepartementet indgives gennem en ekstern tjenesteudbyder. En studerende, der er lovligt i Litauen, kan søge hos Migrationsdepartementet, hvis den studerende har et litauisk nationalt visum, en gyldig tidsbegrænset opholdstilladelse, en opholdstilladelse fra en anden Schengen- eller EU-stat eller er i Litauen visumfrit. At ansøgningen er indgivet, giver ikke i sig selv ret til at blive i Litauen, mens den behandles. Afgørelsen om tilladelse til studier træffes inden for 2 måneder.",
+        "source": "Artikel 11, stk. 2, artikel 28, stk. 2, 2¹ og 4, artikel 33, stk. 1, nr. 2, litra c"
+      },
+      {
+        "id": "visa",
+        "title": "Nationalt visum",
+        "text": "Et nationalt visum kan udstedes til en udlænding, der kommer til Litauen for et længerevarende ophold; det udstedes for højst 12 måneder. Ved ansøgningen optages et ansigtsbillede og ti fingeraftryk. Sygeforsikringen skal gælde i alle Schengenstater og dække mindst 30.000 euro.",
+        "source": "Artikel 17 og artikel 6¹"
+      },
+      {
+        "id": "work",
+        "title": "Arbejde under studierne",
+        "text": "En studerende med tidsbegrænset opholdstilladelse til studier har ret til at arbejde. Studerende på første niveau på 1. eller 2. år må højst arbejde 20 timer om ugen, undtagen i sommerferien og i de praktikperioder, institutionen har fastsat. Overtrædelse af grænsen er grundlag for at inddrage tilladelsen.",
+        "source": "Artikel 46, stk. 6, artikel 50, stk. 1, nr. 9, artikel 58, stk. 1, nr. 1¹"
+      },
+      {
+        "id": "progress",
+        "title": "Studieresultaterne har betydning for tilladelsen",
+        "text": "Tilladelsen kan fornyes, hvis den studerende har taget mindst 40 studiepoint i det seneste studieår, eller færre af gyldige grunde, og ikke har afbrudt studierne. Tilladelsen inddrages, hvis studierne afbrydes, hvis den studerende ikke mødte op til studierne eller tog færre end 40 point uden gyldige grunde; forinden hører Migrationsdepartementet institutionen. En studerende, der søger en tilsvarende uddannelse på en anden institution, skal inden for 2 måneder dokumentere at være optaget.",
+        "source": "Artikel 35, stk. 1, nr. 18, og stk. 1¹, artikel 46, stk. 2 og 7, artikel 50, stk. 1, nr. 9, og stk. 1¹"
+      },
+      {
+        "id": "after-studies",
+        "title": "Efter afsluttet uddannelse",
+        "text": "Når studietiden slutter, eller studierne afbrydes, skal udlændingen rejse ud, medmindre der gives opholdstilladelse på et andet grundlag. En udlænding, der har afsluttet en uddannelse i Litauen, kan få tidsbegrænset opholdstilladelse i 12 måneder til at søge arbejde og begynde at arbejde eller starte selvstændig virksomhed, hvis der er gået højst et år, siden kvalifikationen blev opnået. En sådan ansøgning afgøres inden for en måned.",
+        "source": "Artikel 33, stk. 1, nr. 3, litra c, artikel 40, stk. 1, nr. 15, artikel 46, stk. 5, artikel 49⁴"
+      }
+    ]
+  },
+  "studentDocuments": {
+    "intro": "Hvad litauiske videregående uddannelsesinstitutioner beder internationale ansøgere til engelsksprogede bachelor- og professionsbacheloruddannelser om: dokumenter trin for trin. Listerne er indsamlet automatisk fra institutionernes sider – kontrollér dem, før du søger. Dine markeringer gemmes kun i denne browser og er de samme som på uddannelsessiderne.",
+    "empty": "Der er ingen dokumentlister endnu."
+  }
+}
