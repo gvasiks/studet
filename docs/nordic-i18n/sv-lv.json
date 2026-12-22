@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "title": "Hjälp att välja högskola i Lettland"
+  },
+  "home": {
+    "description": "Frågeformulär, utbildningskatalog och kalkylator för konkurrenspoäng på ett ställe. Just nu omfattas det lettiska antagningssystemet för lokala sökande."
+  },
+  "coverage": {
+    "notice": "Just nu omfattas det lettiska antagningssystemet för den som gått ut skolan i Lettland. Stödet för internationella sökande byggs ut: guiden om uppehållstillstånd är klar, kostnaderna visas på programsidorna allteftersom de har kontrollerats och dokumentlistorna visas på sidorna för engelskspråkiga program, också de efter kontroll."
+  },
+  "catalog": {
+    "degreeLevel": {
+      "college": "Collegeutbildning"
+    },
+    "tabs": {
+      "college": "College"
+    }
+  },
+  "programme": {
+    "applyTypes": {
+      "unified_portal": "Ansökan görs i det gemensamma antagningssystemet på den statliga tjänsteportalen – en ansökan till flera lärosäten."
+    },
+    "applyNote": "Gäller sökande med lettisk utbildning; för internationella sökande kan andra regler gälla.",
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Före resan till Lettland"
+      },
+      "conditions": {
+        "visa_required": "om du behöver visering för att resa in i Lettland"
+      }
+    }
+  },
+  "match": {
+    "intro": "Ange dina resultat i de centrala proven så visar vi för vilka program konkurrenspoängen redan kan beräknas och vilka prov som saknas."
+  },
+  "rights": {
+    "title": "Dina rättigheter när du söker till högskolan",
+    "intro": "Vad lettisk lag och ministerkabinettets förordningar garanterar en sökande: när reglerna ska publiceras, när du kan registrera dig, när avtalet skrivs, hur snabbt resultaten ska meddelas och hur ett beslut överklagas.",
+    "checkedNote": "Sammanställt utifrån de rättsakter vi läste på likumi.lv den 13 december 2026 (ministerkabinettets förordning nr 846 – lydelse av den 30.12.2025; högskolelagen – lydelse av den 01.12.2026 och ändringarna i kraft från den 31.12.2026). Detta är inte juridisk rådgivning: det är rättsakternas text och varje lärosätes antagningsregler som gäller. Detta är en översättning: om texterna skiljer sig åt gäller den lettiska.",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Källor",
+    "glossaryLink": "Obekanta ord? Se ordlistan",
+    "items": [
+      {
+        "id": "rules-published",
+        "title": "Reglerna ska publiceras senast den 30 november",
+        "text": "Varje år senast den 30 november ska lärosätet på sin webbplats publicera antagningskraven och startdatumet för registrering och antagning till nästa läsår.",
+        "source": "Högskolelagen, artikel 46.5; ministerkabinettets förordning nr 846, punkt 3"
+      },
+      {
+        "id": "rules-contents",
+        "title": "Vad reglerna måste innehålla",
+        "text": "Antagningsreglerna ska ange vilken tidigare utbildning som krävs, vilka centrala prov som ska vara gjorda, eventuella ytterligare krav, när registrering och antagning börjar, konkurrenskriterierna och deras vikt, hur resultatet beräknas, konkurrensens tidsfrist, båda parters rättigheter och skyldigheter, hur man får information om förloppet och hur beslut överklagas.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 13"
+      },
+      {
+        "id": "open-competition",
+        "title": "En öppen konkurrens på lika villkor",
+        "text": "Antagningen sker i öppen konkurrens på lika villkor enligt lärosätets regler. Lärosätet får inte ge någon en fördel som strider mot dess egna regler, lagen eller allmänna rättsprinciper.",
+        "source": "Ministerkabinettets förordning nr 846, punkterna 2 och 8; högskolelagen, artikel 46.3"
+      },
+      {
+        "id": "funded-places",
+        "title": "Platser som lärosätet finansierar fördelas i konkurrens",
+        "text": "Från den 31 december 2026 bestämmer staten inte längre antalet budgetplatser vid varje lärosäte: lärosätet får en samlad finansiering och beslutar självt hur många studieplatser det betalar för, helt eller delvis. Antagning till de platserna sker i konkurrens. Du kan bara studera på en sådan plats i taget, men du kan använda rätten mer än en gång. Vissa lärosäten kallar dem fortfarande budgetplatser.",
+        "source": "Högskolelagen, artikel 46.2, artikel 47.2, artikel 51.2 och artikel 78 (ändringar av den 14.05.2026)"
+      },
+      {
+        "id": "register-before-exams",
+        "title": "Du kan registrera dig före de centrala proven",
+        "text": "Lärosätet får öppna registrering och antagning innan de centrala proven är gjorda. Du behöver inte visa avgångsbevis eller provcertifikat vid registreringen.",
+        "source": "Högskolelagen, artikel 46.5 och 46.6¹; ministerkabinettets förordning nr 846, punkterna 6¹ och 6⁴ (tillämpas från läsåret 2026/27)"
+      },
+      {
+        "id": "how-to-register",
+        "title": "Så kan du registrera dig",
+        "text": "Du kan registrera dig personligen vid lärosätet (ansökan samt pass eller id-kort) eller elektroniskt – via www.latvija.lv eller lärosätets informationssystem med säker inloggning.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 6"
+      },
+      {
+        "id": "contract-timing",
+        "title": "Studieavtalet kommer efter handlingar och resultat",
+        "text": "Lärosätet får skriva studieavtal först när du har lämnat in handlingen om gymnasieutbildning och provcertifikaten och konkurrensens resultat har meddelats. Efter resultaten skickar lärosätet en inbjudan att skriva avtal; immatrikuleringen följer efter att avtalet har undertecknats.",
+        "source": "Högskolelagen, artikel 46.6¹ och 46.6²; ministerkabinettets förordning nr 846, punkt 4"
+      },
+      {
+        "id": "results-in-three-days",
+        "title": "Resultat inom tre dagar",
+        "text": "Antagningskommittén bestämmer och fastställer konkurrensens resultat. De ska meddelas senast tre dagar efter att konkurrensen avslutats.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 14"
+      },
+      {
+        "id": "written-refusal",
+        "title": "Du kan begära ett skriftligt avslag",
+        "text": "Om lärosätet nekar dig immatrikulering har du rätt att kräva beslutet skriftligt (enligt förvaltningsprocesslagen).",
+        "source": "Ministerkabinettets förordning nr 846, punkt 16"
+      },
+      {
+        "id": "appeal",
+        "title": "Du kan överklaga ett beslut",
+        "text": "Du kan angripa antagningskommitténs beslut om resultaten genom en skrivelse till lärosätets rektor (vid ett college – direktören). Rektorns beslut kan prövas i domstol enligt förvaltningsprocesslagen. Tidsfristerna för överklagande anges i lärosätets egna regler.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 17"
+      },
+      {
+        "id": "exam-levels",
+        "title": "Prov på olika nivåer kan jämföras",
+        "text": "För att jämföra centrala prov som gjorts på olika nivåer används koefficienter: 0,75 för prov på optimal nivå och 0,50 för prov på allmän nivå, i förhållande till den högsta nivån. Prov enligt det gamla systemet (före de nya standarderna för gymnasieutbildningen) får koefficienten 0,75.",
+        "source": "Ministerkabinettets förordning nr 846, punkterna 10.1, 10.2 och 20"
+      },
+      {
+        "id": "no-exam-groups",
+        "title": "Vem som får avstå från de centrala proven",
+        "text": "Den som avslutade gymnasieutbildningen före 2004, den som avslutade den utomlands och personer med särskilda behov får avstå från de centrala proven; från matematikprovet får även den avstå som avslutade gymnasieutbildningen till och med 2008. Lärosätet anger i sina regler hur dessa personer antas.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 12; högskolelagen, artikel 46.3"
+      },
+      {
+        "id": "extra-requirements",
+        "title": "Lärosätet får ställa ytterligare krav",
+        "text": "Lärosätet får ställa ytterligare krav – särskild tidigare utbildning, lämplighet eller förberedelse – och ha antagningsprov för att pröva dem. Kraven ska anges i antagningsreglerna.",
+        "source": "Högskolelagen, artikel 46.4; ministerkabinettets förordning nr 846, punkterna 5¹ och 13.3"
+      },
+      {
+        "id": "education-abroad",
+        "title": "Om du är utbildad utomlands",
+        "text": "Om din utbildningshandling är utfärdad utomlands ska du bifoga ett intyg från Akademiskt informationscentrum (eller ett behörigt lärosäte) om vilken lettisk handling den motsvarar. En utlänning ska också bifoga bevis på kunskaper i undervisningsspråket på minst nivå B2, om inget undantag gäller. Lärosätet intervjuar dessutom utlänningar, utom medborgare i EU, EES och Schweiz och varaktigt bosatta i EU med giltigt uppehållstillstånd.",
+        "source": "Ministerkabinettets förordning nr 846, punkterna 7, 7¹, 7² och 13¹; högskolelagen, artikel 45.2"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministerkabinettets förordning nr 846 av den 10 oktober 2006 ”Bestämmelser om krav, kriterier och förfarande för antagning till utbildningsprogram …” (på lettiska)",
+        "url": "https://likumi.lv/ta/id/146637-noteikumi-par-prasibam-kriterijiem-un-kartibu-uznemsanai-studiju-programmas"
+      },
+      {
+        "label": "Högskolelagen (Augstskolu likums), artiklarna 45–47, 51 och 78 (på lettiska)",
+        "url": "https://likumi.lv/ta/id/37967-augstskolu-likums"
+      },
+      {
+        "label": "Ändringar i högskolelagen av den 14.05.2026 (på lettiska)",
+        "url": "https://likumi.lv/ta/id/368491-grozijumi-augstskolu-likuma"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordlista för antagningen",
+    "intro": "Ord som du möter i lärosätenas antagningsregler och på den här webbplatsen. Definitionerna kommer från lagarna och lärosätenas regler; vid varje ord anges källan. Detta är en översättning: om texterna skiljer sig åt gäller den lettiska.",
+    "sourceLabel": "Källa",
+    "rightsLink": "Dina rättigheter när du söker",
+    "items": [
+      {
+        "id": "accredited-programme",
+        "term": "Ackrediterat utbildningsprogram (akreditēta studiju programma)",
+        "definition": "Ett program som bedömdes uppfylla lagens krav när dess ämnesområde utvärderades.",
+        "source": "Högskolelagen, artikel 1, led 1¹"
+      },
+      {
+        "id": "licensing",
+        "term": "Licensiering (licencēšana)",
+        "definition": "Beviljande av rätten att ge ett visst utbildningsprogram. Lärosätet får anta studenter till ett program först när det är licensierat.",
+        "source": "Högskolelagen, artikel 1 led 12 och artikel 46.1"
+      },
+      {
+        "id": "applicant",
+        "term": "Sökande (reflektants)",
+        "definition": "En person som söker till ett utbildningsprogram. Ordet används i förordningarna och i antagningsreglerna.",
+        "source": "Högskolelagen, artikel 46; ministerkabinettets förordning nr 846"
+      },
+      {
+        "id": "admission-rules",
+        "term": "Antagningsregler (uzņemšanas noteikumi)",
+        "definition": "Lärosätets dokument med antagningskrav, konkurrenskriterier och förfarande. Det ska publiceras senast den 30 november för nästa läsår.",
+        "source": "Ministerkabinettets förordning nr 846, punkterna 3 och 13"
+      },
+      {
+        "id": "admission-committee",
+        "term": "Antagningskommitté (uzņemšanas komisija)",
+        "definition": "Kommittén som lärosätet inrättar för att sköta antagningen och för att bestämma och fastställa konkurrensens resultat.",
+        "source": "Ministerkabinettets förordning nr 846, punkterna 5 och 14"
+      },
+      {
+        "id": "competition",
+        "term": "Konkurrens (konkurss)",
+        "definition": "Det öppna urvalet på lika villkor till studieplatserna enligt lärosätets regler; syftet är att välja de sökande som passar programmet bäst.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 8"
+      },
+      {
+        "id": "ce",
+        "term": "Centralt prov (CE, centralizētais eksāmens)",
+        "definition": "Det nationella provet i slutet av gymnasieutbildningen. I konkurrensen kan CE i matematik, lettiska och främmande språk räknas, samt andra CE som du själv har valt att göra.",
+        "source": "Ministerkabinettets förordning nr 846, punkterna 9 och 10"
+      },
+      {
+        "id": "level",
+        "term": "Nivå på kursinnehållet (mācību satura apguves līmenis)",
+        "definition": "Nivån som ett CE gjordes på: allmän, optimal eller högsta. Du väljer den själv.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 10"
+      },
+      {
+        "id": "level-coefficient",
+        "term": "Nivåkoefficient (līmeņa koeficients)",
+        "definition": "Talet som ett CE-resultat multipliceras med för att prov på olika nivåer ska kunna jämföras: 1 för högsta, 0,75 för optimal och 0,50 för allmän nivå.",
+        "source": "Ministerkabinettets förordning nr 846, punkterna 10.1 och 10.2"
+      },
+      {
+        "id": "ce-percent",
+        "term": "Samlat CE-resultat i procent (CE kopvērtējums procentos)",
+        "definition": "CE-resultatet i procent så som det står på provcertifikatet. Lärosätena multiplicerar talet med sina egna koefficienter.",
+        "source": "Lärosätenas antagningsregler (t.ex. LU, RTU)"
+      },
+      {
+        "id": "competition-score",
+        "term": "Konkurrenspoäng (konkursa punkti, rangs)",
+        "definition": "Talet som lärosätet beräknar enligt sin egen regel utifrån CE-resultat och andra kriterier. Skalorna är olika (t.ex. LU – 1000 poäng, RSU – 100), så poäng kan inte jämföras mellan lärosäten.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 13.4; LU:s och RSU:s antagningsregler"
+      },
+      {
+        "id": "annual-mark",
+        "term": "Årsbetyg (gada atzīme)",
+        "definition": "Ett betyg i handlingen om gymnasieutbildning. Lärosätena använder det i konkurrensen för den som inte har gjort CE, till exempel den som gick ut skolan före 2004.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 12; LU:s antagningsregler"
+      },
+      {
+        "id": "international-test",
+        "term": "Internationellt språktest (STIP)",
+        "definition": "Ett test i främmande språk som i de fall reglerna anger kan ersätta CE i främmande språk.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 6¹ 1.2"
+      },
+      {
+        "id": "additional-requirements",
+        "term": "Ytterligare krav (papildu prasības)",
+        "definition": "Krav som lärosätet ställer utöver CE – till exempel särskild tidigare utbildning eller lämplighet.",
+        "source": "Högskolelagen, artikel 46.4"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Antagningsprov (iestājpārbaudījums)",
+        "definition": "Ett prov som lärosätet får ha för att pröva att du uppfyller dess ytterligare krav.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 5¹"
+      },
+      {
+        "id": "outside-competition",
+        "term": "Antagning utanför konkurrensen (ārpus konkursa)",
+        "definition": "Lärosätena antar vissa grupper utan konkurrens – till exempel pristagare i olympiader. Vilka grupper det gäller anges i varje lärosätes regler. Statliga lärosäten ger en budgetplats utan konkurrens till den som har fullgjort statlig försvarstjänst.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 17¹; DU:s och LBTU:s antagningsregler"
+      },
+      {
+        "id": "priorities",
+        "term": "Prioriteter (prioritātes)",
+        "definition": "Programmen som sökanden rangordnar i ansökan. Resultatet meddelas bara för ett program – det högst prioriterade där sökanden klarat konkurrensen; de övriga prövas inte längre.",
+        "source": "RSU:s och DU:s antagningsregler"
+      },
+      {
+        "id": "budget-place",
+        "term": "Budgetplats (budžeta vieta)",
+        "definition": "En studieplats där studierna betalas ur statsbudgeten. Från den 31 december 2026 kallar lagen den för en studieplats som finansieras av lärosätet, och lärosätet får finansiera den helt eller delvis.",
+        "source": "Högskolelagen, artikel 47.2 och artikel 78 (ändringar av den 14.05.2026); DU:s antagningsregler"
+      },
+      {
+        "id": "paid-place",
+        "term": "Avgiftsbelagd plats (maksas vieta)",
+        "definition": "En studieplats där studierna betalas av en privatperson eller en juridisk person.",
+        "source": "DU:s antagningsregler"
+      },
+      {
+        "id": "study-contract",
+        "term": "Studieavtal (studiju līgums)",
+        "definition": "Det skriftliga avtalet mellan studenten och lärosätet. Det undertecknas efter att handlingarna har lämnats in och konkurrensens resultat har meddelats.",
+        "source": "Högskolelagen, artikel 46.2 och 46.6¹"
+      },
+      {
+        "id": "matriculation",
+        "term": "Immatrikulering (imatrikulācija)",
+        "definition": "Att en person förs in på lärosätets lista över studenter. Det sker efter att studieavtalet har undertecknats.",
+        "source": "Högskolelagen, artikel 1 led 6 och artikel 46.6²"
+      },
+      {
+        "id": "credit-point",
+        "term": "Högskolepoäng (kredītpunkts, KP)",
+        "definition": "Måttet på studiernas omfattning. En heltidsstudent tar 60 poäng per läsår; en poäng motsvarar 25–30 timmars studier.",
+        "source": "Högskolelagen, artikel 1 led 8"
+      },
+      {
+        "id": "full-part-time",
+        "term": "Heltids- och deltidsstudier (pilna laika, nepilna laika)",
+        "definition": "Heltidsstudier motsvarar 60 högskolepoäng per läsår, deltidsstudier färre än 60.",
+        "source": "Högskolelagen, artikel 1 led 9 och 10"
+      },
+      {
+        "id": "short-cycle-first-cycle",
+        "term": "Kort utbildning och utbildning på första nivån (īsā cikla, pirmā cikla)",
+        "definition": "De programtyper man kan söka till med gymnasieutbildning: korta yrkesinriktade högskoleutbildningar och högskoleutbildningar på första nivån.",
+        "source": "Ministerkabinettets förordning nr 846, punkt 1.2"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Integritetspolicy",
+    "intro": "Så hanterar webbplatsen personuppgifter: vad vi sparar, vad vi inte sparar och vilka rättigheter du har. Detta är en översättning: om texterna skiljer sig åt gäller den lettiska.",
+    "updated": "Version: 22 november 2026",
+    "authorityLabel": "Lettlands dataskyddsmyndighet (Datu valsts inspekcija, dvi.gov.lv)",
+    "authorityUrl": "https://www.dvi.gov.lv/en",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "I korthet",
+        "body": [
+          "- Webbplatsen har inga användarkonton och kräver ingen registrering.",
+          "- Provresultat som du anger i kalkylatorn eller i ”Kontroll av antagningskrav” beräknas i din webbläsare. De skickas inte till vår server; för att de inte ska försvinna när du öppnar en programsida finns de bara i den webbläsarfliken tills du stänger den.",
+          "- Vi använder inga spårningskakor och visar ingen reklam.",
+          "- Dina sparade program (stjärnorna) lagras bara på din egen enhet."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Vem som är ansvarig",
+        "body": [
+          "Personuppgiftsansvarig är {controller}. Frågor om personuppgifter skickas till: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "När du besöker webbplatsen",
+        "body": [
+          "När du öppnar en sida registrerar vår webbserver automatiskt tekniska uppgifter: din IP-adress, tidpunkten, den begärda adressen och typen av webbläsare. Det görs för att webbplatsen ska fungera och vara säker. Vi använder inte uppgifterna för att identifiera någon.",
+          "Rättslig grund: vårt berättigade intresse av att webbplatsen är säker och fungerar (dataskyddsförordningen, artikel 6.1 f). Uppgifterna sparas i 14 dagar och raderas sedan automatiskt.",
+          "Vid första besöket väljer vi språk (lettiska, litauiska eller engelska) efter språkinställningen i din webbläsare, och engelska om den är inställd på något annat språk; detta sparas inte."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Frågorna och kalkylatorerna",
+        "body": [
+          "- Provresultaten i kalkylatorn och i ”Kontroll av antagningskrav” beräknas bara i din webbläsare. De skickas inte till någon server och läggs inte in i sidans adress. De finns i webbläsarens sessionslagring (sessionStorage) enbart för den fliken och raderas när du stänger fliken eller väljer ”Rensa resultat”.",
+          "- Filtren som du väljer i frågorna (intresseområde, ort, språk och studieform, budgetplatser) läggs in i sidans adress så att programlistan kan visas. Tillsammans med besöket hamnar de i de tekniska loggarna (se ovan), men vi kopplar dem inte till en person. Svaren om prov skickas inte till servern."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Sparade program",
+        "body": [
+          "Listan över program som du markerar med en stjärna finns bara i din webbläsare (localStorage). Du kan ta bort den genom att rensa webbplatsens data i webbläsarens inställningar. Lagringen behövs för en funktion som du själv väljer att använda. Markeringarna i dokumentlistan på en programsida sparas på samma sätt.",
+          "När du öppnar listan hämtar webbläsaren uppgifter om programmen från vår databas. Förfrågan innehåller programmens identifierare; som vid alla besök hamnar den i leverantörens tekniska loggar. Vi sparar inte listan och kopplar den inte till en person."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Kakor",
+        "body": [
+          "Vi använder inte kakor för spårning. I din webbläsare sparar webbplatsen bara listan över sparade program och, tills du stänger fliken, de provresultat du har angett och vilken sida av resultatlistan som är öppen (se ovan)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Användningsstatistik",
+        "body": [
+          "För att förstå vilka sidor som läses, hur snabbt de laddas och om frågorna och kalkylatorn används ända fram till ett resultat använder vi analystjänsten PostHog med servrar i Europeiska unionen. Den är inställd så här:",
+          "- inga kakor och inga uppgifter som sparas i webbläsaren;",
+          "- ingen identifiering av personer, inga inspelningar av besök och inget innehåll från ifyllda fält – provresultat når aldrig statistiken;",
+          "- IP-adresser sparas inte.",
+          "Rättslig grund: vårt berättigade intresse av att förbättra webbplatsen (artikel 6.1 f). Du kan invända – skriv till {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Skolelever och unga",
+        "body": [
+          "Webbplatsen riktar sig främst till skolelever och unga. I Lettland kan ett barn självt samtycka till en informationssamhällestjänst från 13 års ålder; för yngre barn krävs samtycke från en förälder eller vårdnadshavare (lagen om behandling av personuppgifter, artikel 33).",
+          "Vi sparar inte provresultaten som du anger på webbplatsen på vår server och skickar dem inte till någon: de finns bara i din webbläsarflik tills du stänger den."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Vilka vi delar uppgifter med",
+        "body": [
+          "Vi säljer inga uppgifter och visar ingen reklam. Uppgifterna behandlas bara av våra tjänsteleverantörer (personuppgiftsbiträden), och bara för vår räkning:",
+          "- webbhotellet Contabo GmbH, Tyskland (driften av webbplatsen; servern finns i Europeiska unionen);",
+          "- databasleverantören (servrar i Europeiska unionen);",
+          "- PostHog (användningsstatistik, servrar i Europeiska unionen);",
+          "Om du skriver till oss sparas korrespondensen i en brevlåda hos Gmail. Google tillhandahåller tjänsten enligt sina egna villkor och sin egen integritetspolicy (policies.google.com/privacy) som självständigt personuppgiftsansvarig, inte för vår räkning: vi har inget personuppgiftsbiträdesavtal med Google. Korrespondensen kan även lagras utanför Europeiska ekonomiska samarbetsområdet.",
+          "Om en leverantör överför uppgifter utanför Europeiska ekonomiska samarbetsområdet sker det med skyddsåtgärder som Europeiska kommissionen har godkänt, till exempel standardavtalsklausuler."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Dina rättigheter",
+        "body": [
+          "Du har rätt att:",
+          "- få information om dina uppgifter och tillgång till dem;",
+          "- begära att de rättas eller raderas;",
+          "- begränsa behandlingen och invända mot behandling som bygger på berättigat intresse;",
+          "- få ut dina uppgifter i ett format som kan flyttas;",
+          "- när som helst återkalla ett samtycke.",
+          "Skriv till {email} – vi svarar inom en månad. Om du anser att dina rättigheter har kränkts kan du klaga hos Lettlands dataskyddsmyndighet (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Om du skriver till oss",
+        "body": [
+          "På programsidan och i kalkylatorn finns en länk för att anmäla fel. Den öppnar ditt eget e-postprogram – du skickar själv meddelandet; webbplatsen skickar inget åt dig.",
+          "Om du skriver till oss får vi din e-postadress och innehållet i meddelandet. Vi använder dem bara för att kontrollera och rätta uppgifterna och för att svara dig. Skicka inte med provresultat – vi behöver dem inte.",
+          "Rättslig grund: vårt berättigade intresse av att uppgifterna på webbplatsen är riktiga (artikel 6.1 f). Vi raderar korrespondensen senast 12 månader efter det sista meddelandet."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automatiserade beslut",
+        "body": [
+          "Vi fattar inga automatiserade beslut som påverkar dig och gör ingen profilering. Beräkningarna på webbplatsen är vägledande; det slutliga antagningsbeslutet fattas av lärosätet."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Ändringar",
+        "body": [
+          "Om policyn ändras uppdaterar vi den här sidan och versionsdatumet."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Uppehållstillstånd för studier i Lettland",
+    "intro": "Vad en student från ett annat land behöver för att bo i Lettland under studierna: vem som behöver uppehållstillstånd, vem som ansöker, avgifterna och reglerna efter inskrivningen. Vid varje punkt anges den bestämmelse som den bygger på.",
+    "checkedNote": "Varje punkt kontrollerades mot den gällande texten på likumi.lv den 13 december 2026. Myndigheten för medborgarskap och migration (PMLP) beslutar om varje ansökan; den här sidan ersätter inte dess anvisningar. Detta är en översättning: om texterna skiljer sig åt gäller den lettiska.",
+    "sourceLabel": "Rättslig grund",
+    "sourcesTitle": "Rättsakter",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Medborgare i EU, EES och Schweiz behöver inget uppehållstillstånd",
+        "text": "De reser in i Lettland med en giltig resehandling. Den som ska vistas i landet längre än tre månader i följd registrerar sig hos PMLP och begär ett registreringsbevis. En student vars vistelse inte väntas bli längre än ett år behöver inte registrera sig. För beviset behöver studenten tillräckliga medel för sitt uppehälle och en sjukförsäkring, eller en EU-handling som ger rätt till nödvändig vård i Lettland.",
+        "source": "Lagen om inresa och vistelse i Lettland för medborgare i EU, EES och Schweiz och deras familjemedlemmar, artikel 9, artikel 19.1, artikel 24.3 och artikel 25.1 led 3"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alla andra: tillfälligt uppehållstillstånd för heltidsstudier",
+        "text": "En medborgare i ett annat land som har antagits till heltidsstudier vid ett ackrediterat universitet eller college i Lettland kan ansöka om tillfälligt uppehållstillstånd för studier. Det utfärdas för högst två år; om studierna fortsätter kan ett nytt tillstånd sökas. Tillstånd som utfärdats före den 15 september 2026 gäller tills registreringsperioden löper ut eller, om det inte finns någon sådan, tills tillståndet löper ut.",
+        "source": "Invandringslagen, artikel 1.1 led 26, artikel 27.1 led 21, artikel 29.1 och punkt 6 i övergångsbestämmelserna"
+      },
+      {
+        "id": "university-request",
+        "title": "Först vänder sig lärosätet till PMLP",
+        "text": "Lärosätet lämnar som inbjudande part in en begäran till PMLP. I den anger lärosätet när studierna väntas vara slut.",
+        "source": "Ministerkabinettets förordning nr 564, underpunkt 16.4.5"
+      },
+      {
+        "id": "submitting",
+        "title": "Så lämnas handlingarna in",
+        "text": "Studenten bifogar studieavtalet till ansökan. Om studenten inte är i Lettland får lärosätet lämna in handlingarna för det första uppehållstillståndet i studentens ställe. Det gäller inte medborgare i länder på ministerkabinettets lista över länder med ytterligare kontroll, och inte heller den som i ett annat land har beviljats flyktingstatus, status som statslös, alternativ status eller tillfälligt skydd. Handlingarna kan också lämnas in elektroniskt, bland annat i PMLP:s e-tjänst, och per post om studenten redan är i Lettland.",
+        "source": "Ministerkabinettets förordning nr 564, punkterna 2, 3¹ och 51"
+      },
+      {
+        "id": "fees-and-funds",
+        "title": "Statliga avgifter och medel som ska styrkas",
+        "text": "En statlig avgift betalas för prövningen av handlingarna, även när tillståndet söks på nytt; visering för längre vistelse har, om den behövs, en egen avgift. Sedan den 15 september 2026 behöver ett tillfälligt uppehållstillstånd inte längre registreras varje år. Beloppen visas i avsnittet ”Kostnader för internationella studenter” på programsidorna när de har kontrollerats. För varje månad av vistelsen ska sökanden ha medel som motsvarar minst den lägsta månadslönen.",
+        "source": "Ministerkabinettets förordning nr 731, underpunkterna 2.1 och 5.1.1; invandringslagen, artikel 24.2; ministerkabinettets förordning nr 225, underpunkt 11.7"
+      },
+      {
+        "id": "work",
+        "title": "Arbete under studierna",
+        "text": "En student med uppehållstillstånd eller visering för längre vistelse för heltidsstudier får arbeta hos vilken arbetsgivare som helst högst 20 timmar i veckan, och högst 40 timmar i veckan under studielov. Den som läser en master- eller doktorandutbildning på heltid får arbeta utan denna begränsning så länge studierna inte avbryts.",
+        "source": "Invandringslagen, artikel 44.19 och artikel 45"
+      },
+      {
+        "id": "progress",
+        "title": "Studieresultaten påverkar uppehållstillståndet",
+        "text": "Uppehållstillstånd nekas om studenten, utan omständigheter som studenten inte kunnat påverka, under de fem åren före ansökan minst två gånger har avskilts från en utbildning på grund av svaga resultat eller brott mot studieavtalet, minst två gånger under de fem åren har påbörjat och avbrutit en utbildning, eller överskrider studietiden i avtalet med mer än ett år (utbildningar på högst fyra år) eller mer än ett och ett halvt år (längre utbildningar). Ett utfärdat uppehållstillstånd återkallas om studietiden överskrids på samma sätt. Om en student slutar studera, eller är borta från studierna tre dagar i följd utan giltigt skäl och inte går att nå, anmäler lärosätet det till den statliga gränsbevakningen.",
+        "source": "Invandringslagen, artikel 34.1 led 27, artikel 36.1 led 18 och artikel 39.3"
+      },
+      {
+        "id": "family",
+        "title": "Familjemedlemmar",
+        "text": "En familjemedlem till en student på kandidat- eller masternivå kan inte ansöka om tillfälligt uppehållstillstånd på grund av studentens tillstånd, utom när studenten är medborgare i ett Natoland. Begränsningen gäller inte doktorander.",
+        "source": "Invandringslagen, artikel 27.3"
+      },
+      {
+        "id": "after-graduation",
+        "title": "Efter master- eller doktorsexamen",
+        "text": "Den som har gått en master- eller doktorandutbildning på heltid i Lettland och har ett statligt erkänt examensbevis kan ansöka om tillfälligt uppehållstillstånd för nio månader. Ansökan ska lämnas in senast tre månader efter att uppehållstillståndet för studier har löpt ut. Tillståndet kan inte sökas på nytt på samma grund.",
+        "source": "Invandringslagen, artikel 27.1 led 24 och artikel 29.1"
+      },
+      {
+        "id": "russia-belarus",
+        "title": "Medborgare i Ryssland och Belarus: särskilda regler",
+        "text": "Medborgare i Ryssland och Belarus kan ansöka om uppehållstillstånd för studier på samma villkor som andra. Till och med den 31 december 2027 tar dock Lettlands utlandsmyndigheter emot viseringsansökningar från medborgare i Ryssland bara i de undantagsfall som anges i förordningen, och studier hör inte till dem; en medborgare i Ryssland får passera den yttre gränsen med ett giltigt lettiskt uppehållstillstånd. Från medborgare i Belarus tar utlandsmyndigheterna emot ansökningar om visering för längre vistelse.",
+        "source": "Invandringslagen, artikel 27.1 led 21, 27.7 och 27.8; ministerkabinettets förordning nr 669, punkterna 2, 4.1, 5.1 och 7"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Invandringslagen (i kraft från den 15 september 2026, på lettiska)",
+        "url": "https://likumi.lv/ta/id/370622"
+      },
+      {
+        "label": "Lagen om inresa och vistelse i Lettland för medborgare i EU, EES och Schweiz och deras familjemedlemmar (i kraft från den 10 juli 2026, på lettiska)",
+        "url": "https://likumi.lv/ta/id/369282"
+      },
+      {
+        "label": "Ministerkabinettets förordning nr 564 ”Bestämmelser om uppehållstillstånd”",
+        "url": "https://likumi.lv/ta/id/212441"
+      },
+      {
+        "label": "Ministerkabinettets förordning nr 731 om statliga avgifter för migrationstjänster",
+        "url": "https://likumi.lv/ta/id/356656"
+      },
+      {
+        "label": "Ministerkabinettets förordning nr 225 om utlänningars ekonomiska medel",
+        "url": "https://likumi.lv/ta/id/290808"
+      },
+      {
+        "label": "Ministerkabinettets förordning nr 669 om inresebegränsningar för tredjelandsmedborgare",
+        "url": "https://likumi.lv/ta/id/372389"
+      }
+    ]
+  },
+  "studentDocuments": {
+    "intro": "Vad lärosätena begär av internationella sökande till kandidat- och masterutbildning: handlingar steg för steg och lägsta resultat i engelskt språktest. Dina markeringar sparas bara i den här webbläsaren och är desamma som på programsidorna.",
+    "empty": "Det finns inga kontrollerade dokumentlistor ännu."
+  }
+}
