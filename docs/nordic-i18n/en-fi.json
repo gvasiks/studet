@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Your rights when applying to university",
+    "sourceLabel": "Source",
+    "sourcesTitle": "Sources",
+    "glossaryLink": "Unfamiliar words? See the glossary",
+    "intro": "What Finnish law provides for applicants and students: who may apply, when studies are free, how many study places you may accept, and how to contest an admission decision or a grade. Finland has two kinds of higher education institution, each with its own act; the rules below are almost the same in both.",
+    "checkedNote": "Prepared automatically from the texts of the Universities Act (yliopistolaki 558/2009) and the Universities of Applied Sciences Act (ammattikorkeakoululaki 932/2014) as we read them on finlex.fi on 22 December 2026. A lawyer has not checked this text. Amendments to the second act that take effect on 1 August 2028 are not included. This is not legal advice: the Finnish and Swedish texts of the acts and each institution's admission criteria are what count.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Foreign secondary education can qualify you",
+        "text": "Besides Finnish qualifications, education completed abroad is accepted if it gives eligibility for higher education in the country where it was completed; for universities, eligibility for corresponding studies. An institution may also admit a person it finds to have sufficient knowledge and skills in another way.",
+        "source": "Universities Act, § 37; Universities of Applied Sciences Act, § 25"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "The same criteria within a group of applicants",
+        "text": "The institution decides its own admission criteria. It may divide applicants into groups by educational background, but must apply uniform criteria to everyone in the same group. A university may make a limited exception to secure the educational needs of a language group.",
+        "source": "Universities Act, § 36; Universities of Applied Sciences Act, § 28"
+      },
+      {
+        "id": "health",
+        "title": "Your health is not in itself a reason for refusal",
+        "text": "A circumstance related to your health or functional capacity must not prevent admission. The exception is fields of study with special safety requirements: there a person may be refused if they cannot cope with the practical tasks or training and the obstacle cannot be removed by reasonable measures. The institution must tell applicants about such requirements.",
+        "source": "Universities Act, § 37 a; Universities of Applied Sciences Act, § 26"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Joint application is the rule, separate admission the exception",
+        "text": "Admission to degree studies runs through the national joint application. An institution may instead organise its own separate admission in the cases listed in the acts, for example for programmes taught in a foreign language or for places left unfilled. A separate admission may be flexible: applications are decided one by one, and it ends once enough students have been selected.",
+        "source": "Universities Act, § 36 a; Universities of Applied Sciences Act, § 28 a"
+      },
+      {
+        "id": "one-place",
+        "title": "Only one study place per semester",
+        "text": "You may accept only one place leading to a higher education degree among programmes starting in the same semester. This applies across all institutions in Finland. Transfer places are not covered by the rule.",
+        "source": "Universities Act, § 38; Universities of Applied Sciences Act, § 28 c"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "A place not confirmed in time is lost",
+        "text": "The letter of admission states a deadline for accepting the place. If you do not tell the institution within it that you accept, you lose the place.",
+        "source": "Universities Act, § 38; Universities of Applied Sciences Act, § 28 c"
+      },
+      {
+        "id": "first-time-places",
+        "title": "Some places are kept for first-time applicants",
+        "text": "In the joint application, institutions must reserve part of the places for people who have neither completed a Finnish higher education degree nor accepted a place leading to one. They do not have to do so for programmes taught in a foreign language or where very few students are selected. A proper chance of admission must also remain for everyone else.",
+        "source": "Universities Act, § 36 b; Universities of Applied Sciences Act, § 28 b"
+      },
+      {
+        "id": "free-study",
+        "title": "Teaching and entrance exams are free unless the act says otherwise",
+        "text": "Teaching leading to a degree and the entrance exams used for admission are free of charge. The exception is the tuition fee for programmes taught in languages other than Finnish and Swedish. Applicants to such programmes may also be required to take an international test that costs money.",
+        "source": "Universities Act, §§ 8 and 10; Universities of Applied Sciences Act, §§ 12 and 13 a"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Who does not pay the tuition fee",
+        "text": "For programmes taught in languages other than Finnish and Swedish, the institution must charge a yearly fee that covers at least the cost of the education. It is not charged to citizens of European Economic Area countries, to people treated as EU citizens under an agreement with the EU, or to their family members. Holders of an EU Blue Card, a permanent residence permit or an EU long-term resident permit under the Finnish Aliens Act, and several other groups listed in the acts, do not pay either.",
+        "source": "Universities Act, § 10; Universities of Applied Sciences Act, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "title": "The application fee does not concern EEA citizens",
+        "text": "The Finnish National Agency for Education charges an application fee for each semester, and an application is not processed until it is paid. Citizens of European Economic Area countries and their family members do not pay it; the other exempt groups are listed in the acts.",
+        "source": "Universities Act, § 8 a; Universities of Applied Sciences Act, § 12 a"
+      },
+      {
+        "id": "contest-admission",
+        "title": "14 days to contest an admission decision",
+        "text": "You can ask the institution to correct an admission decision within 14 days of the publication of the results. When the results are published, you must be told how to find out how the criteria were applied to you. A correction may not worsen the position of anyone already selected.",
+        "source": "Universities Act, § 82; Universities of Applied Sciences Act, § 57"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "When you can postpone your studies in the first year",
+        "text": "After accepting a place you must enrol, and then enrol again every academic year as attending or absent. In the first academic year you may enrol as absent only for a reason named in the act: military or civilian service under Finnish law, leave to care for your child in connection with birth or adoption, or an illness or injury of your own that prevents you from starting.",
+        "source": "Universities Act, § 39; Universities of Applied Sciences Act, § 29"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "How long you may study",
+        "text": "At a university you may take one year longer than the target time for a bachelor's degree alone, and two years longer than the combined target time if you were admitted to a bachelor's and a master's degree together. At a university of applied sciences a full-time student has one extra year. Certain absences, such as leave in connection with the birth of a child, do not count.",
+        "source": "Universities Act, § 41; Universities of Applied Sciences Act, § 30"
+      },
+      {
+        "id": "more-time",
+        "title": "You can apply for more time",
+        "text": "If you have not finished in time, the institution grants additional time on application if you present a goal-oriented and feasible plan for completing your studies and can finish within a reasonable time. It must take your life situation into account. Without additional time, or if you do not enrol, you lose the right to study.",
+        "source": "Universities Act, §§ 42 and 43; Universities of Applied Sciences Act, §§ 30 a and 32"
+      },
+      {
+        "id": "see-your-work",
+        "title": "You can see your graded work",
+        "text": "You have the right to know how the grading criteria were applied to your work and must be given the opportunity to see a graded written or otherwise recorded assignment. Such work is kept for at least six months after the results are published.",
+        "source": "Universities Act, § 44; Universities of Applied Sciences Act, § 37"
+      },
+      {
+        "id": "contest-grade",
+        "title": "How to contest a grade",
+        "text": "First ask the teacher who gave the grade for a correction, orally or in writing, within 14 days of having had the opportunity to learn the result and how the criteria were applied. If you disagree with the answer, you can turn to the examination board or a similar body within another 14 days. At a university, the grade of a master's thesis is contested directly with the body the university has named. A decision on a grade cannot be appealed further.",
+        "source": "Universities Act, §§ 82 and 84; Universities of Applied Sciences Act, §§ 57 and 60"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Earlier studies and skills can count",
+        "text": "By decision of the institution, studies completed at another institution in Finland or abroad can be counted towards your degree or replace part of it. Skills demonstrated in another way can also be recognised.",
+        "source": "Universities Act, § 44; Universities of Applied Sciences Act, § 37"
+      },
+      {
+        "id": "safe-environment",
+        "title": "The right to a safe study environment",
+        "text": "A student has the right to a safe study environment. For this purpose the institution may adopt rules of order.",
+        "source": "Universities Act, § 41 a; Universities of Applied Sciences Act, § 31"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universities Act (yliopistolaki 558/2009), in Finnish",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/558"
+      },
+      {
+        "label": "Universities of Applied Sciences Act (ammattikorkeakoululaki 932/2014), in Finnish",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Admission glossary",
+    "sourceLabel": "Source",
+    "rightsLink": "Your rights when applying",
+    "intro": "Words you will meet in Finnish admission criteria and on this site. The Finnish term, as written in documents, is in brackets. Definitions come from the acts on universities and universities of applied sciences and from the institutions' joint admission websites, read on 22 December 2026; each one names its source.",
+    "items": [
+      {
+        "id": "university",
+        "term": "University (yliopisto)",
+        "definition": "An institution where you can take bachelor's, master's and postgraduate degrees. Teaching towards a bachelor's degree is based on research or artistic activity and on professional practice in the field.",
+        "source": "Universities Act, § 7; Government Decree 794/2004, § 7"
+      },
+      {
+        "id": "uas",
+        "term": "University of applied sciences (ammattikorkeakoulu, AMK)",
+        "definition": "A higher education institution that prepares students for professional expert work, based on the needs of working life. Studies for its first degree correspond to three to four academic years of full-time study, or more for a special reason.",
+        "source": "Universities of Applied Sciences Act, §§ 4 and 14"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bachelor's degree at a university (alempi korkeakoulututkinto)",
+        "definition": "The first degree at a university: 180 credits, or three academic years of full-time study. A Bachelor of Fine Arts is 210 credits and three and a half years.",
+        "source": "Government Decree 794/2004, § 8; Universities Act, § 40"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Admission to a bachelor's and a master's degree together (alempi ja ylempi korkeakoulututkinto)",
+        "definition": "A university may admit a student to a bachelor's degree, a master's degree or both at once. A student admitted to both does not apply separately for the master's degree. The target time for most master's degrees is two academic years.",
+        "source": "Universities Act, §§ 36, 40 and 41"
+      },
+      {
+        "id": "credit",
+        "term": "Credit (opintopiste, op)",
+        "definition": "The unit of study volume. At universities the 1,600 hours of work that an academic year requires on average correspond to 60 credits.",
+        "source": "Government Decree 794/2004, § 5"
+      },
+      {
+        "id": "joint-application",
+        "term": "Joint application (yhteishaku)",
+        "definition": "The national admission round of higher education institutions, through which students are selected for degree studies. The application is completed in the Opintopolku service (Studyinfo in English).",
+        "source": "Universities Act, § 36 a; Universities of Applied Sciences Act, § 28 a; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Separate admission (erillisvalinta)",
+        "definition": "Admission that an institution organises itself instead of the joint application, for example to programmes taught in a foreign language. On English pages it is also called a separate application, a direct application or rolling admission.",
+        "source": "Universities Act, § 36 a; Universities of Applied Sciences Act, § 28 a"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Certificate-based selection (todistusvalinta)",
+        "definition": "Selection by the grades of a school-leaving certificate, without an entrance exam. In the joint application, universities of applied sciences score the Finnish matriculation examination, the EB, IB and RP/DIA diplomas and a Finnish vocational qualification. Latvian, Lithuanian and Estonian certificates are not on that list, but some institutions accept them in their own separate admission.",
+        "source": "uasinfo.fi, certificate-based selection; admission pages of LAB, Centria and Arcada, read on 13 December 2026"
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Entrance exam (valintakoe)",
+        "definition": "An exam used to select students. Taking it is free of charge for the applicant.",
+        "source": "Universities Act, § 8; Universities of Applied Sciences Act, § 12"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "The joint digital entrance exam of universities of applied sciences for programmes taught in English. It is taken remotely on the applicant's own computer, once, however many programmes the applicant has chosen. Not every programme uses it.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Finnish matriculation examination (ylioppilastutkinto)",
+        "definition": "The Finnish school-leaving examination that gives eligibility for higher education. Its grades are scored in certificate-based selection.",
+        "source": "Universities Act, § 37; Universities of Applied Sciences Act, § 25; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Admission criteria (valintaperusteet)",
+        "definition": "The rules by which an institution selects its students. Each institution decides them itself; applicants in the same group must be treated by uniform criteria.",
+        "source": "Universities Act, § 36; Universities of Applied Sciences Act, § 28"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "First-time applicant (ensikertalainen)",
+        "definition": "A person who has neither completed a higher education degree in the Finnish system nor accepted a place leading to one. Someone who accepted a place that started in spring 2014 or earlier but did not complete a degree also counts. Part of the places in the joint application is reserved for this group.",
+        "source": "Universities Act, § 36 b; Universities of Applied Sciences Act, § 28 b"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "Accepting a study place (opiskelupaikan vastaanottaminen)",
+        "definition": "Telling the institution by the deadline in the letter of admission that you take the place. You may accept only one degree place among programmes starting in the same semester.",
+        "source": "Universities Act, § 38; Universities of Applied Sciences Act, § 28 c"
+      },
+      {
+        "id": "enrolment",
+        "term": "Enrolment as attending or absent (ilmoittautuminen läsnä olevaksi tai poissa olevaksi)",
+        "definition": "The registration a student makes every academic year. A student who does not enrol loses the right to study.",
+        "source": "Universities Act, §§ 39 and 43; Universities of Applied Sciences Act, §§ 29 and 32"
+      },
+      {
+        "id": "academic-year",
+        "term": "Academic year and semesters (lukuvuosi, syyslukukausi, kevätlukukausi)",
+        "definition": "The academic year runs from 1 August to 31 July. The autumn semester ends on 31 December and the spring semester starts on 1 January; the institution sets the teaching periods.",
+        "source": "Universities Act, § 39; Universities of Applied Sciences Act, § 29"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Tuition fee (lukuvuosimaksu)",
+        "definition": "The yearly fee for programmes taught in languages other than Finnish and Swedish. It is not charged to citizens of European Economic Area countries and several other groups.",
+        "source": "Universities Act, § 10; Universities of Applied Sciences Act, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "term": "Application fee (hakemusmaksu)",
+        "definition": "A fee charged by the Finnish National Agency for Education for each semester of application. Applications of those who have to pay are processed only after payment. Citizens of European Economic Area countries do not pay it.",
+        "source": "Universities Act, § 8 a; Universities of Applied Sciences Act, § 12 a"
+      },
+      {
+        "id": "correction-request",
+        "term": "Request for a correction (oikaisuvaatimus)",
+        "definition": "A request that the institution review its own decision, for example on admission. For an admission decision the time limit is 14 days from the publication of the results.",
+        "source": "Universities Act, § 82; Universities of Applied Sciences Act, § 57"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Transfer student (siirto-opiskelija)",
+        "definition": "A student already admitted to degree studies whose right to study moves from one institution to another, or from one degree to another within an institution. Admissions marked as a transfer are not open to school-leavers.",
+        "source": "Universities Act, § 36; Universities of Applied Sciences Act, § 28"
+      }
+    ]
+  }
+}
