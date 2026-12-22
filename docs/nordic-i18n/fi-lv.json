@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "title": "Apua korkeakoulun valintaan Latviassa"
+  },
+  "home": {
+    "description": "Kysely, koulutusluettelo ja valintapistelaskuri yhdessä paikassa. Toistaiseksi mukana on Latvian hakujärjestelmä paikallisille hakijoille."
+  },
+  "coverage": {
+    "notice": "Toistaiseksi mukana on Latvian oma hakujärjestelmä Latviassa koulunsa käyneille. Tukea kansainvälisille hakijoille rakennetaan: oleskelulupaopas on valmis, kustannukset tulevat koulutusten sivuille sitä mukaa kuin ne tarkistetaan, ja asiakirjaluettelot näkyvät englanninkielisten koulutusten sivuilla, nekin tarkistuksen jälkeen."
+  },
+  "catalog": {
+    "degreeLevel": {
+      "college": "College-koulutus"
+    },
+    "tabs": {
+      "college": "College"
+    }
+  },
+  "programme": {
+    "applyTypes": {
+      "unified_portal": "Hakemus lähetetään valtion palveluportaalin yhteisessä hakujärjestelmässä – yksi hakemus useaan yliopistoon."
+    },
+    "applyNote": "Koskee hakijoita, joilla on latvialainen koulutus; kansainvälisillä hakijoilla menettely voi olla toinen.",
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Ennen matkaa Latviaan"
+      },
+      "conditions": {
+        "visa_required": "jos tarvitset viisumin Latviaan"
+      }
+    }
+  },
+  "match": {
+    "intro": "Syötä keskitettyjen kokeiden tuloksesi, niin näytämme, mihin koulutuksiin valintapisteet voi jo laskea ja mitkä kokeet vielä puuttuvat."
+  },
+  "rights": {
+    "title": "Oikeutesi, kun haet korkeakouluun",
+    "intro": "Mitä Latvian laki ja ministerikabinetin asetukset takaavat hakijalle: milloin valintaperusteet on julkaistava, milloin voi rekisteröityä, milloin sopimus allekirjoitetaan, kuinka nopeasti tulokset on ilmoitettava ja miten päätökseen haetaan muutosta.",
+    "checkedNote": "Laadittu säädösteksteistä, jotka luimme likumi.lv-sivustolla 13. joulukuuta 2026 (ministerikabinetin asetus nro 846 – versio 30.12.2025; korkeakoululaki – versio 01.12.2026 ja 31.12.2026 voimaan tulevat muutokset). Tämä ei ole oikeudellista neuvontaa: ratkaisevia ovat säädöstekstit ja kunkin korkeakoulun valintaperusteet. Tämä on käännös: jos tekstit eroavat, latviankielinen teksti on ratkaiseva.",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lähteet",
+    "glossaryLink": "Outoja sanoja? Katso sanasto",
+    "items": [
+      {
+        "id": "rules-published",
+        "title": "Valintaperusteet on julkaistava viimeistään 30. marraskuuta",
+        "text": "Korkeakoulun on joka vuosi viimeistään 30. marraskuuta julkaistava verkkosivuillaan seuraavan lukuvuoden pääsyvaatimukset sekä rekisteröitymisen ja haun alkamispäivä.",
+        "source": "Korkeakoululaki, 46 artikla (5); ministerikabinetin asetus nro 846, kohta 3"
+      },
+      {
+        "id": "rules-contents",
+        "title": "Mitä valintaperusteissa on oltava",
+        "text": "Valintaperusteissa on ilmoitettava vaadittu aiempi koulutus, suoritettavat keskitetyt kokeet, mahdolliset lisävaatimukset, rekisteröitymisen ja haun alkaminen, valintakriteerit ja niiden painotus, tuloksen laskutapa, valinnan määräaika, molempien osapuolten oikeudet ja velvollisuudet, mistä menettelystä saa tietoa ja miten päätöksiin haetaan muutosta.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 13"
+      },
+      {
+        "id": "open-competition",
+        "title": "Avoin ja tasapuolinen kilpailu",
+        "text": "Opiskelijat valitaan avoimessa ja tasapuolisessa kilpailussa korkeakoulun valintaperusteiden mukaan. Korkeakoulu ei saa antaa kenellekään etua, joka on sen omien valintaperusteiden, lain tai yleisten oikeusperiaatteiden vastainen.",
+        "source": "Ministerikabinetin asetus nro 846, kohdat 2 ja 8; korkeakoululaki, 46 artikla (3)"
+      },
+      {
+        "id": "funded-places",
+        "title": "Korkeakoulun rahoittamat paikat täytetään kilpailulla",
+        "text": "Valtio ei 31. joulukuuta 2026 alkaen enää määrää kunkin korkeakoulun budjettipaikkojen määrää: korkeakoulu saa yleisen rahoituksen ja päättää itse, kuinka monta opiskelupaikkaa se maksaa kokonaan tai osittain. Näihin paikkoihin valitaan kilpailulla. Voit opiskella kerrallaan vain yhdellä tällaisella paikalla, mutta voit käyttää oikeutta useammin kuin kerran. Osa korkeakouluista kutsuu paikkoja edelleen budjettipaikoiksi.",
+        "source": "Korkeakoululaki, 46 artikla (2), 47 artikla (2), 51 artikla (2) ja 78 artikla (muutokset 14.05.2026)"
+      },
+      {
+        "id": "register-before-exams",
+        "title": "Voit rekisteröityä ennen keskitettyjä kokeita",
+        "text": "Korkeakoulu voi avata rekisteröitymisen ja haun ennen kuin keskitetyt kokeet on suoritettu. Rekisteröityessäsi sinun ei tarvitse esittää päättötodistusta eikä koetodistuksia.",
+        "source": "Korkeakoululaki, 46 artikla (5) ja (6¹); ministerikabinetin asetus nro 846, kohdat 6¹ ja 6⁴ (sovelletaan lukuvuodesta 2026/27)"
+      },
+      {
+        "id": "how-to-register",
+        "title": "Miten voit rekisteröityä",
+        "text": "Voit rekisteröityä henkilökohtaisesti korkeakoulussa (hakemus sekä passi tai henkilökortti) tai sähköisesti – osoitteessa www.latvija.lv tai korkeakoulun tietojärjestelmässä turvallisella tunnistautumisella.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 6"
+      },
+      {
+        "id": "contract-timing",
+        "title": "Opintosopimus tehdään vasta asiakirjojen ja tulosten jälkeen",
+        "text": "Korkeakoulu voi tehdä opintosopimuksen vasta, kun olet toimittanut toisen asteen koulutuksen todistuksen ja koetodistukset ja valinnan tulokset on ilmoitettu. Tulosten jälkeen korkeakoulu lähettää kutsun allekirjoittaa sopimus; immatrikulaatio tapahtuu sopimuksen allekirjoittamisen jälkeen.",
+        "source": "Korkeakoululaki, 46 artikla (6¹) ja (6²); ministerikabinetin asetus nro 846, kohta 4"
+      },
+      {
+        "id": "results-in-three-days",
+        "title": "Tulokset kolmessa päivässä",
+        "text": "Valintalautakunta määrittää ja vahvistaa valinnan tulokset. Ne on ilmoitettava viimeistään kolmen päivän kuluttua valinnan päättymisestä.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 14"
+      },
+      {
+        "id": "written-refusal",
+        "title": "Voit pyytää kielteisen päätöksen kirjallisena",
+        "text": "Jos korkeakoulu kieltäytyy immatrikuloimasta sinua, sinulla on oikeus vaatia päätös kirjallisena (hallintomenettelylain mukaisesti).",
+        "source": "Ministerikabinetin asetus nro 846, kohta 16"
+      },
+      {
+        "id": "appeal",
+        "title": "Voit hakea päätökseen muutosta",
+        "text": "Voit riitauttaa valintalautakunnan päätöksen tuloksista jättämällä hakemuksen korkeakoulun rehtorille (collegessa johtajalle). Rehtorin päätöksestä voi valittaa tuomioistuimeen hallintomenettelylain mukaisesti. Muutoksenhaun määräajat ovat korkeakoulun omissa valintaperusteissa.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 17"
+      },
+      {
+        "id": "exam-levels",
+        "title": "Eritasoiset kokeet ovat vertailukelpoisia",
+        "text": "Eri tasoilla suoritettujen keskitettyjen kokeiden vertaamiseen käytetään kertoimia: 0,75 optimaalisen tason kokeille ja 0,50 yleisen tason kokeille suhteessa korkeimpaan tasoon. Vanhan järjestelmän mukaan (ennen uusia toisen asteen koulutuksen standardeja) suoritetut kokeet saavat kertoimen 0,75.",
+        "source": "Ministerikabinetin asetus nro 846, kohdat 10.1, 10.2 ja 20"
+      },
+      {
+        "id": "no-exam-groups",
+        "title": "Kenen ei tarvitse suorittaa keskitettyjä kokeita",
+        "text": "Keskitettyjä kokeita ei tarvitse suorittaa henkilöiden, jotka ovat suorittaneet toisen asteen koulutuksen ennen vuotta 2004 tai ulkomailla, eikä henkilöiden, joilla on erityistarpeita; matematiikan kokeen voivat jättää suorittamatta myös ne, jotka ovat suorittaneet toisen asteen koulutuksen viimeistään vuonna 2008. Korkeakoulu määrää valintaperusteissaan, miten nämä henkilöt valitaan.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 12; korkeakoululaki, 46 artikla (3)"
+      },
+      {
+        "id": "extra-requirements",
+        "title": "Korkeakoulu voi asettaa lisävaatimuksia",
+        "text": "Korkeakoulu voi asettaa lisävaatimuksia – erityinen aiempi koulutus, soveltuvuus tai valmistautuminen – ja järjestää pääsykokeita niiden tarkistamiseksi. Ne on mainittava valintaperusteissa.",
+        "source": "Korkeakoululaki, 46 artikla (4); ministerikabinetin asetus nro 846, kohdat 5¹ ja 13.3"
+      },
+      {
+        "id": "education-abroad",
+        "title": "Jos olet saanut koulutuksesi ulkomailla",
+        "text": "Jos koulutustodistuksesi on annettu ulkomailla, liitä mukaan Akateemisen tietokeskuksen (tai valtuutetun korkeakoulun) lausunto siitä, mitä latvialaista asiakirjaa se vastaa. Ulkomaalaisen on liitettävä mukaan myös todistus opetuskielen taidosta vähintään tasolla B2, ellei poikkeus sovellu. Korkeakoulu myös haastattelee ulkomaalaiset, lukuun ottamatta EU:n, ETA:n ja Sveitsin kansalaisia ja EU:ssa pysyvästi oleskelevia, joilla on voimassa oleva oleskelulupa.",
+        "source": "Ministerikabinetin asetus nro 846, kohdat 7, 7¹, 7² ja 13¹; korkeakoululaki, 45 artikla (2)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministerikabinetin asetus nro 846, 10. lokakuuta 2006, ”Säännökset opiskelijavalinnan vaatimuksista, kriteereistä ja menettelystä…” (latviaksi)",
+        "url": "https://likumi.lv/ta/id/146637-noteikumi-par-prasibam-kriterijiem-un-kartibu-uznemsanai-studiju-programmas"
+      },
+      {
+        "label": "Korkeakoululaki (Augstskolu likums), 45–47, 51 ja 78 artikla (latviaksi)",
+        "url": "https://likumi.lv/ta/id/37967-augstskolu-likums"
+      },
+      {
+        "label": "Korkeakoululain muutokset 14.05.2026 (latviaksi)",
+        "url": "https://likumi.lv/ta/id/368491-grozijumi-augstskolu-likuma"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Hakusanasto",
+    "intro": "Sanoja, joita kohtaat korkeakoulujen valintaperusteissa ja tällä sivustolla. Määritelmät ovat laeista ja korkeakoulujen valintaperusteista; jokaisen kohdalla on lähde. Tämä on käännös: jos tekstit eroavat, latviankielinen teksti on ratkaiseva.",
+    "sourceLabel": "Lähde",
+    "rightsLink": "Oikeutesi, kun haet",
+    "items": [
+      {
+        "id": "accredited-programme",
+        "term": "Akkreditoitu koulutus (akreditēta studiju programma)",
+        "definition": "Koulutus, jonka todettiin täyttävän lain vaatimukset, kun sen koulutusala arvioitiin.",
+        "source": "Korkeakoululaki, 1 artikla, 1¹ kohta"
+      },
+      {
+        "id": "licensing",
+        "term": "Lisensiointi (licencēšana)",
+        "definition": "Oikeuden myöntäminen tietyn koulutuksen järjestämiseen. Korkeakoulu voi ottaa opiskelijoita koulutukseen vasta, kun se on lisensioitu.",
+        "source": "Korkeakoululaki, 1 artikla, 12 kohta ja 46 artikla (1)"
+      },
+      {
+        "id": "applicant",
+        "term": "Hakija (reflektants)",
+        "definition": "Henkilö, joka hakee koulutukseen. Sanaa käytetään asetuksissa ja valintaperusteissa.",
+        "source": "Korkeakoululaki, 46 artikla; ministerikabinetin asetus nro 846"
+      },
+      {
+        "id": "admission-rules",
+        "term": "Valintaperusteet (uzņemšanas noteikumi)",
+        "definition": "Korkeakoulun asiakirja, jossa määrätään pääsyvaatimukset, valintakriteerit ja menettely. Se on julkaistava viimeistään 30. marraskuuta seuraavaa lukuvuotta varten.",
+        "source": "Ministerikabinetin asetus nro 846, kohdat 3 ja 13"
+      },
+      {
+        "id": "admission-committee",
+        "term": "Valintalautakunta (uzņemšanas komisija)",
+        "definition": "Lautakunta, jonka korkeakoulu asettaa järjestämään opiskelijavalinnan sekä määrittämään ja vahvistamaan valinnan tulokset.",
+        "source": "Ministerikabinetin asetus nro 846, kohdat 5 ja 14"
+      },
+      {
+        "id": "competition",
+        "term": "Kilpailu (konkurss)",
+        "definition": "Avoin ja tasapuolinen valinta opiskelupaikoille korkeakoulun valintaperusteiden mukaan; sen tarkoituksena on löytää koulutukseen parhaiten sopivat hakijat.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 8"
+      },
+      {
+        "id": "ce",
+        "term": "Keskitetty koe (CE, centralizētais eksāmens)",
+        "definition": "Valtakunnallinen koe toisen asteen koulutuksen lopussa. Kilpailussa voidaan ottaa huomioon matematiikan, latvian ja vieraan kielen CE-kokeet sekä muut CE-kokeet, jotka olet itse valinnut.",
+        "source": "Ministerikabinetin asetus nro 846, kohdat 9 ja 10"
+      },
+      {
+        "id": "level",
+        "term": "Oppisisällön taso (mācību satura apguves līmenis)",
+        "definition": "Taso, jolla CE-koe on suoritettu: yleinen, optimaalinen tai korkein. Valitset sen itse.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 10"
+      },
+      {
+        "id": "level-coefficient",
+        "term": "Tasokerroin (līmeņa koeficients)",
+        "definition": "Luku, jolla CE-tulos kerrotaan, jotta eritasoisia kokeita voidaan verrata: korkein 1, optimaalinen 0,75 ja yleinen 0,50.",
+        "source": "Ministerikabinetin asetus nro 846, kohdat 10.1 ja 10.2"
+      },
+      {
+        "id": "ce-percent",
+        "term": "CE-kokeen kokonaistulos prosentteina (CE kopvērtējums procentos)",
+        "definition": "CE-kokeen tulos prosentteina niin kuin se on koetodistuksessa. Korkeakoulut kertovat luvun omilla kertoimillaan.",
+        "source": "Korkeakoulujen valintaperusteet (esim. LU, RTU)"
+      },
+      {
+        "id": "competition-score",
+        "term": "Valintapisteet (konkursa punkti, rangs)",
+        "definition": "Luku, jonka korkeakoulu laskee oman sääntönsä mukaan CE-tuloksista ja muista kriteereistä. Asteikot ovat erilaisia (esim. LU – 1000 pistettä, RSU – 100), joten pisteitä ei voi verrata korkeakoulujen välillä.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 13.4; LU:n ja RSU:n valintaperusteet"
+      },
+      {
+        "id": "annual-mark",
+        "term": "Vuosiarvosana (gada atzīme)",
+        "definition": "Toisen asteen koulutuksen todistuksessa oleva arvosana. Korkeakoulut käyttävät sitä kilpailussa niille, jotka eivät ole suorittaneet CE-kokeita, esimerkiksi ennen vuotta 2004 koulunsa päättäneille.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 12; LU:n valintaperusteet"
+      },
+      {
+        "id": "international-test",
+        "term": "Kansainvälinen kielikoe (STIP)",
+        "definition": "Vieraan kielen koe, joka voi säännöissä määrätyissä tapauksissa korvata vieraan kielen CE-kokeen.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 6¹ 1.2"
+      },
+      {
+        "id": "additional-requirements",
+        "term": "Lisävaatimukset (papildu prasības)",
+        "definition": "Vaatimukset, jotka korkeakoulu asettaa CE-kokeiden lisäksi – esimerkiksi erityinen aiempi koulutus tai soveltuvuus.",
+        "source": "Korkeakoululaki, 46 artikla (4)"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Pääsykoe (iestājpārbaudījums)",
+        "definition": "Koe, jolla korkeakoulu voi tarkistaa, että täytät sen lisävaatimukset.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 5¹"
+      },
+      {
+        "id": "outside-competition",
+        "term": "Valinta kilpailun ulkopuolella (ārpus konkursa)",
+        "definition": "Korkeakoulut ottavat tiettyjä ryhmiä ilman kilpailua – esimerkiksi olympialaisten palkittuja. Ryhmät määrätään kunkin korkeakoulun valintaperusteissa. Valtion korkeakoulut antavat budjettipaikan ilman kilpailua valtion puolustuspalveluksen suorittaneille.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 17¹; DU:n ja LBTU:n valintaperusteet"
+      },
+      {
+        "id": "priorities",
+        "term": "Hakusijat (prioritātes)",
+        "definition": "Koulutukset, jotka hakija asettaa hakemuksessa mieluisuusjärjestykseen. Tulos ilmoitetaan vain yhdestä koulutuksesta – korkeimmasta hakusijasta, jossa hakija menestyi kilpailussa; muita ei enää käsitellä.",
+        "source": "RSU:n ja DU:n valintaperusteet"
+      },
+      {
+        "id": "budget-place",
+        "term": "Budjettipaikka (budžeta vieta)",
+        "definition": "Opiskelupaikka, jonka opinnot rahoitetaan valtion budjetista. Laki kutsuu sitä 31. joulukuuta 2026 alkaen korkeakoulun rahoittamaksi opiskelupaikaksi, ja korkeakoulu voi rahoittaa sen kokonaan tai osittain.",
+        "source": "Korkeakoululaki, 47 artikla (2) ja 78 artikla (muutokset 14.05.2026); DU:n valintaperusteet"
+      },
+      {
+        "id": "paid-place",
+        "term": "Maksullinen paikka (maksas vieta)",
+        "definition": "Opiskelupaikka, jonka opinnot maksaa yksityishenkilö tai oikeushenkilö.",
+        "source": "DU:n valintaperusteet"
+      },
+      {
+        "id": "study-contract",
+        "term": "Opintosopimus (studiju līgums)",
+        "definition": "Opiskelijan ja korkeakoulun kirjallinen sopimus. Se allekirjoitetaan, kun asiakirjat on toimitettu ja valinnan tulokset ilmoitettu.",
+        "source": "Korkeakoululaki, 46 artikla (2) ja (6¹)"
+      },
+      {
+        "id": "matriculation",
+        "term": "Immatrikulaatio (imatrikulācija)",
+        "definition": "Henkilön merkitseminen korkeakoulun opiskelijaluetteloon. Se tapahtuu opintosopimuksen allekirjoittamisen jälkeen.",
+        "source": "Korkeakoululaki, 1 artikla, 6 kohta ja 46 artikla (6²)"
+      },
+      {
+        "id": "credit-point",
+        "term": "Opintopiste (kredītpunkts, KP)",
+        "definition": "Opintojen laajuuden yksikkö. Päätoiminen opiskelija suorittaa lukuvuodessa 60 opintopistettä; yksi opintopiste vastaa 25–30 tunnin opiskelua.",
+        "source": "Korkeakoululaki, 1 artikla, 8 kohta"
+      },
+      {
+        "id": "full-part-time",
+        "term": "Päätoimiset ja osa-aikaiset opinnot (pilna laika, nepilna laika)",
+        "definition": "Päätoimiset opinnot vastaavat 60 opintopistettä lukuvuodessa, osa-aikaiset alle 60:tä.",
+        "source": "Korkeakoululaki, 1 artikla, 9 ja 10 kohta"
+      },
+      {
+        "id": "short-cycle-first-cycle",
+        "term": "Lyhyen syklin ja ensimmäisen syklin koulutus (īsā cikla, pirmā cikla)",
+        "definition": "Koulutustyypit, joihin voi hakea toisen asteen koulutuksella: lyhyen syklin ammatillinen korkeakoulutus ja ensimmäisen syklin korkeakoulutus.",
+        "source": "Ministerikabinetin asetus nro 846, kohta 1.2"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Tietosuojaseloste",
+    "intro": "Miten tämä sivusto käsittelee henkilötietoja: mitä säilytämme, mitä emme ja mitkä ovat oikeutesi. Tämä on käännös: jos tekstit eroavat, latviankielinen teksti on ratkaiseva.",
+    "updated": "Versio: 22. marraskuuta 2026",
+    "authorityLabel": "Latvian tietosuojaviranomainen (Datu valsts inspekcija, dvi.gov.lv)",
+    "authorityUrl": "https://www.dvi.gov.lv/en",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "Lyhyesti",
+        "body": [
+          "- Sivustolla ei ole käyttäjätilejä, eikä se vaadi rekisteröitymistä.",
+          "- Laskuriin tai osioon ”Valintavaatimusten tarkistus” syöttämäsi koetulokset lasketaan selaimessasi. Niitä ei lähetetä palvelimellemme; jotta ne eivät katoaisi, kun avaat koulutuksen sivun, ne säilyvät vain kyseisessä selaimen välilehdessä, kunnes suljet sen.",
+          "- Emme käytä seurantaevästeitä emmekä näytä mainoksia.",
+          "- Tallentamasi koulutukset (tähdet) säilyvät vain omalla laitteellasi."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Kuka on vastuussa",
+        "body": [
+          "Rekisterinpitäjä on {controller}. Henkilötietoja koskevat kysymykset: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "Kun vierailet sivustolla",
+        "body": [
+          "Kun avaat sivun, verkkopalvelimemme tallentaa automaattisesti teknisiä tietoja: IP-osoitteesi, ajankohdan, pyydetyn osoitteen ja selaimen tyypin. Näin sivusto toimii ja pysyy turvallisena. Emme käytä tietoja kenenkään tunnistamiseen.",
+          "Oikeusperuste: oikeutettu etumme pitää sivusto turvallisena ja toiminnassa (yleinen tietosuoja-asetus, 6 artiklan 1 kohdan f alakohta). Tietoja säilytetään 14 päivää, minkä jälkeen ne poistetaan automaattisesti.",
+          "Ensimmäisellä käynnillä valitsemme kielen (latvia, liettua tai englanti) selaimesi kieliasetuksen mukaan, ja jos asetus on jokin muu kieli, englannin; tätä ei tallenneta."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Kysely ja laskurit",
+        "body": [
+          "- Laskurin ja osion ”Valintavaatimusten tarkistus” koetulokset lasketaan vain selaimessasi. Niitä ei lähetetä palvelimelle eikä lisätä sivun osoitteeseen. Ne säilyvät selaimen istuntomuistissa (sessionStorage) vain kyseisessä välilehdessä ja poistetaan, kun suljet välilehden tai valitset ”Poista tulokset”.",
+          "- Kyselyssä valitsemasi suodattimet (kiinnostava ala, kaupunki, opiskelun kieli ja muoto, budjettipaikat) lisätään sivun osoitteeseen, jotta koulutusten luettelo voidaan näyttää. Ne päätyvät käynnin mukana teknisiin lokeihin (ks. edellä), mutta emme yhdistä niitä henkilöön. Kyselyn kokeita koskevia vastauksia ei lähetetä palvelimelle."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Tallennetut koulutukset",
+        "body": [
+          "Luettelo tähdellä merkitsemistäsi koulutuksista säilyy vain selaimessasi (localStorage). Voit poistaa sen tyhjentämällä sivuston tiedot selaimen asetuksissa. Tallennus tarvitaan toimintoon, jonka käytön valitset itse. Koulutuksen sivun asiakirjaluettelon merkinnät säilyvät samalla tavalla.",
+          "Kun avaat luettelon, selaimesi hakee koulutusten tiedot tietokannastamme. Pyynnössä ovat koulutusten tunnisteet; kuten mikä tahansa käynti, se päätyy palveluntarjoajan teknisiin lokeihin. Emme tallenna luetteloa emmekä yhdistä sitä henkilöön."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Evästeet",
+        "body": [
+          "Emme käytä evästeitä seurantaan. Sivusto säilyttää selaimessasi vain tallennettujen koulutusten luettelon sekä välilehden sulkemiseen asti syöttämäsi koetulokset ja tulosluettelon avoinna olevan sivun (ks. edellä)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Käyttötilastot",
+        "body": [
+          "Käytämme PostHog-analytiikkaa, jonka palvelimet ovat Euroopan unionissa, ymmärtääksemme, mitä sivuja luetaan, kuinka nopeasti ne latautuvat ja käytetäänkö kyselyä ja laskuria tulokseen asti. Sen asetukset ovat:",
+          "- ei evästeitä eikä selaimeen tallennettuja tietoja;",
+          "- ei henkilöiden tunnistamista, ei käyntien tallentamista eikä täytettyjen kenttien sisältöä – koetulokset eivät koskaan päädy analytiikkaan;",
+          "- IP-osoitteita ei tallenneta.",
+          "Oikeusperuste: oikeutettu etumme parantaa sivustoa (6 artiklan 1 kohdan f alakohta). Voit vastustaa käsittelyä – kirjoita osoitteeseen {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Koululaiset ja nuoret",
+        "body": [
+          "Sivusto on tarkoitettu ennen kaikkea koululaisille ja nuorille. Latviassa lapsi voi itse antaa suostumuksen tietoyhteiskunnan palveluun 13 vuoden iästä alkaen; nuoremman lapsen osalta tarvitaan vanhemman tai laillisen huoltajan suostumus (henkilötietojen käsittelylaki, 33 artikla).",
+          "Emme tallenna sivustolle syöttämiäsi koetuloksia palvelimellemme emmekä lähetä niitä kenellekään: ne pysyvät vain selaimesi välilehdessä, kunnes suljet sen."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Kenelle luovutamme tietoja",
+        "body": [
+          "Emme myy tietoja emmekä näytä mainoksia. Tietoja käsittelevät vain palveluntarjoajamme (henkilötietojen käsittelijät) ja vain meidän puolestamme:",
+          "- palvelintilan tarjoaja Contabo GmbH, Saksa (sivuston ylläpito; palvelin on Euroopan unionissa);",
+          "- tietokannan tarjoaja (palvelimet Euroopan unionissa);",
+          "- PostHog (käyttötilastot, palvelimet Euroopan unionissa);",
+          "Jos kirjoitat meille, kirjeenvaihto säilyy Gmail-postilaatikossa. Google tarjoaa palvelun omien ehtojensa ja tietosuojakäytäntönsä (policies.google.com/privacy) mukaisesti itsenäisenä rekisterinpitäjänä, ei meidän puolestamme: meillä ei ole Googlen kanssa sopimusta henkilötietojen käsittelystä. Kirjeenvaihtoa voidaan säilyttää myös Euroopan talousalueen ulkopuolella.",
+          "Jos palveluntarjoaja siirtää tietoja Euroopan talousalueen ulkopuolelle, se tekee sen Euroopan komission hyväksymin suojatoimin, esimerkiksi vakiosopimuslausekkeilla."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Oikeutesi",
+        "body": [
+          "Sinulla on oikeus:",
+          "- saada tietoa tiedoistasi ja tutustua niihin;",
+          "- pyytää niiden oikaisemista tai poistamista;",
+          "- rajoittaa käsittelyä ja vastustaa oikeutettuun etuun perustuvaa käsittelyä;",
+          "- saada tietosi siirrettävässä muodossa;",
+          "- peruuttaa suostumus milloin tahansa.",
+          "Kirjoita osoitteeseen {email} – vastaamme kuukauden kuluessa. Jos katsot, että oikeuksiasi on loukattu, voit tehdä valituksen Latvian tietosuojaviranomaiselle (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Jos kirjoitat meille",
+        "body": [
+          "Koulutuksen sivulla ja laskurissa on linkki virheestä ilmoittamiseen. Se avaa oman sähköpostiohjelmasi – lähetät viestin itse; sivusto ei lähetä mitään puolestasi.",
+          "Jos kirjoitat meille, saamme sähköpostiosoitteesi ja viestisi sisällön. Käytämme niitä vain tietojen tarkistamiseen ja korjaamiseen sekä sinulle vastaamiseen. Älä liitä mukaan koetuloksia – emme tarvitse niitä.",
+          "Oikeusperuste: oikeutettu etumme pitää sivuston tiedot oikeina (6 artiklan 1 kohdan f alakohta). Poistamme kirjeenvaihdon viimeistään 12 kuukauden kuluttua viimeisestä viestistä."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automaattiset päätökset",
+        "body": [
+          "Emme tee automaattisia päätöksiä, jotka vaikuttavat sinuun, emmekä harjoita profilointia. Sivuston laskelmat ovat suuntaa antavia; lopullisen valintapäätöksen tekee korkeakoulu."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Muutokset",
+        "body": [
+          "Jos seloste muuttuu, päivitämme tämän sivun ja version päivämäärän."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Oleskelulupa opintoja varten Latviassa",
+    "intro": "Mitä toisesta maasta tuleva opiskelija tarvitsee asuakseen Latviassa opintojen aikana: kuka tarvitsee oleskeluluvan, kuka sitä hakee, maksut ja säännöt, jotka ovat voimassa kirjoittautumisen jälkeen. Jokaisessa kohdassa mainitaan säännös, johon se perustuu.",
+    "checkedNote": "Jokainen kohta on tarkistettu likumi.lv-sivuston voimassa olevasta tekstistä 13. joulukuuta 2026. Jokaisen hakemuksen ratkaisee kansalaisuus- ja maahanmuuttoasioiden virasto (PMLP); tämä sivu ei korvaa sen ohjeita. Tämä on käännös: jos tekstit eroavat, latviankielinen teksti on ratkaiseva.",
+    "sourceLabel": "Oikeusperusta",
+    "sourcesTitle": "Säädökset",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EU:n, ETA:n ja Sveitsin kansalaiset eivät tarvitse oleskelulupaa",
+        "text": "He saapuvat Latviaan voimassa olevalla matkustusasiakirjalla. Yli kolme kuukautta yhtäjaksoisesti oleskellakseen he rekisteröityvät PMLP:ssä ja pyytävät rekisteröintitodistusta. Opiskelijan, jonka oleskelun ei odoteta kestävän yli vuotta, ei tarvitse rekisteröityä. Todistusta varten opiskelijalla on oltava riittävät toimeentulovarat ja sairausvakuutus tai EU:n asiakirja, joka antaa oikeuden välttämättömään sairaanhoitoon Latviassa.",
+        "source": "Laki EU:n, ETA:n ja Sveitsin kansalaisten ja heidän perheenjäsentensä maahantulosta ja oleskelusta Latviassa, 9 artikla, 19 artikla (1), 24 artikla (3) ja 25 artikla (1), 3 kohta"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kaikki muut: määräaikainen oleskelulupa päätoimisia opintoja varten",
+        "text": "Toisen maan kansalainen, joka on hyväksytty päätoimisiin opintoihin akkreditoituun yliopistoon tai collegeen Latviassa, voi hakea määräaikaista oleskelulupaa opintoja varten. Se myönnetään enintään kahdeksi vuodeksi; jos opinnot jatkuvat, voi hakea uutta lupaa. Ennen 15. syyskuuta 2026 myönnetyt luvat ovat voimassa rekisteröintikautensa loppuun tai, jos sellaista ei ole, oman voimassaoloaikansa loppuun.",
+        "source": "Maahanmuuttolaki, 1 artikla (1), 26 kohta, 27 artikla (1), 21 kohta, 29 artikla (1) ja siirtymäsäännösten 6 kohta"
+      },
+      {
+        "id": "university-request",
+        "title": "Ensin korkeakoulu kääntyy PMLP:n puoleen",
+        "text": "Korkeakoulu toimittaa kutsuvana osapuolena pyynnön PMLP:lle. Siinä korkeakoulu ilmoittaa opintojen odotetun päättymispäivän.",
+        "source": "Ministerikabinetin asetus nro 564, alakohta 16.4.5"
+      },
+      {
+        "id": "submitting",
+        "title": "Miten asiakirjat toimitetaan",
+        "text": "Opiskelija liittää hakemukseen opintosopimuksen. Jos opiskelija ei ole Latviassa, korkeakoulu voi toimittaa ensimmäisen oleskeluluvan asiakirjat opiskelijan puolesta. Tämä ei koske niiden maiden kansalaisia, jotka ovat ministerikabinetin lisätarkastusluettelossa, eikä henkilöitä, joille on ulkomailla myönnetty pakolaisasema, kansalaisuudettoman asema, vaihtoehtoinen asema tai tilapäinen suojelu. Asiakirjat voi toimittaa myös sähköisesti, esimerkiksi PMLP:n sähköisessä palvelussa, ja postitse, jos opiskelija on jo Latviassa.",
+        "source": "Ministerikabinetin asetus nro 564, kohdat 2, 3¹ ja 51"
+      },
+      {
+        "id": "fees-and-funds",
+        "title": "Valtion maksut ja osoitettavat varat",
+        "text": "Asiakirjojen käsittelystä maksetaan valtion maksu, myös silloin kun lupaa haetaan uudelleen; pitkäaikaisella viisumilla, jos se tarvitaan, on oma maksunsa. Määräaikaista oleskelulupaa ei ole 15. syyskuuta 2026 alkaen enää tarvinnut rekisteröidä joka vuosi. Summat näkyvät koulutusten sivuilla osiossa ”Kansainvälisen opiskelijan kustannukset”, kun ne on tarkistettu. Hakijalla on oltava jokaista oleskelukuukautta kohti varoja vähintään kuukausittaisen vähimmäispalkan verran.",
+        "source": "Ministerikabinetin asetus nro 731, alakohdat 2.1 ja 5.1.1; maahanmuuttolaki, 24 artikla (2); ministerikabinetin asetus nro 225, alakohta 11.7"
+      },
+      {
+        "id": "work",
+        "title": "Työnteko opintojen aikana",
+        "text": "Opiskelija, jolla on oleskelulupa tai pitkäaikainen viisumi päätoimisia opintoja varten, voi työskennellä minkä tahansa työnantajan palveluksessa enintään 20 tuntia viikossa ja opintojen lomien aikana enintään 40 tuntia viikossa. Päätoimiset maisteri- ja tohtoriopiskelijat voivat työskennellä ilman tätä rajaa niin kauan kuin opinnot eivät keskeydy.",
+        "source": "Maahanmuuttolaki, 44 artikla (19) ja 45 artikla"
+      },
+      {
+        "id": "progress",
+        "title": "Opintojen eteneminen vaikuttaa oleskelulupaan",
+        "text": "Oleskelulupa evätään, jos opiskelija on ilman hänestä riippumattomia olosuhteita hakemista edeltäneiden viiden vuoden aikana vähintään kaksi kertaa erotettu koulutuksesta heikon menestyksen tai opintosopimuksen rikkomisen vuoksi, on näiden viiden vuoden aikana vähintään kaksi kertaa aloittanut ja keskeyttänyt koulutuksen tai ylittää sopimuksessa määrätyn opiskeluajan yli vuodella (enintään neljän vuoden koulutukset) tai yli puolellatoista vuodella (pidemmät koulutukset). Myönnetty oleskelulupa peruutetaan, jos opiskeluaika ylittyy samalla tavalla. Jos opiskelija lopettaa opinnot tai on ilman pätevää syytä poissa opinnoista kolme päivää peräkkäin eikä häntä tavoiteta, korkeakoulu ilmoittaa asiasta valtion rajavartiolaitokselle.",
+        "source": "Maahanmuuttolaki, 34 artikla (1), 27 kohta, 36 artikla (1), 18 kohta ja 39 artikla (3)"
+      },
+      {
+        "id": "family",
+        "title": "Perheenjäsenet",
+        "text": "Kandidaatti- tai maisteriopiskelijan perheenjäsen ei voi hakea määräaikaista oleskelulupaa opiskelijan luvan perusteella, ellei opiskelija ole Nato-maan kansalainen. Rajoitus ei koske tohtoriopiskelijoita.",
+        "source": "Maahanmuuttolaki, 27 artikla (3)"
+      },
+      {
+        "id": "after-graduation",
+        "title": "Maisterin tai tohtorin tutkinnon jälkeen",
+        "text": "Latviassa päätoimisesta maisteri- tai tohtorikoulutuksesta valmistunut, jolla on valtion tunnustama tutkintotodistus, voi hakea määräaikaista oleskelulupaa yhdeksäksi kuukaudeksi. Hakemus on jätettävä viimeistään kolmen kuukauden kuluttua siitä, kun opintoja varten myönnetty oleskelulupa on päättynyt. Lupaa ei voi hakea uudelleen tällä perusteella.",
+        "source": "Maahanmuuttolaki, 27 artikla (1), 24 kohta ja 29 artikla (1)"
+      },
+      {
+        "id": "russia-belarus",
+        "title": "Venäjän ja Valko-Venäjän kansalaiset: erilliset säännöt",
+        "text": "Venäjän ja Valko-Venäjän kansalaiset voivat hakea oleskelulupaa opintoja varten samoin ehdoin kuin muut. Latvian ulkomaanedustustot ottavat kuitenkin 31. joulukuuta 2027 asti Venäjän kansalaisilta vastaan viisumihakemuksia vain asetuksessa luetelluissa poikkeustapauksissa, eivätkä opinnot kuulu niihin; Venäjän kansalainen voi ylittää ulkorajan voimassa olevalla Latvian oleskeluluvalla. Valko-Venäjän kansalaisilta edustustot ottavat vastaan pitkäaikaisen viisumin hakemuksia.",
+        "source": "Maahanmuuttolaki, 27 artikla (1), 21 kohta, (7) ja (8); ministerikabinetin asetus nro 669, kohdat 2, 4.1, 5.1 ja 7"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maahanmuuttolaki (voimassa 15. syyskuuta 2026 alkaen, latviaksi)",
+        "url": "https://likumi.lv/ta/id/370622"
+      },
+      {
+        "label": "Laki EU:n, ETA:n ja Sveitsin kansalaisten ja heidän perheenjäsentensä maahantulosta ja oleskelusta Latviassa (voimassa 10. heinäkuuta 2026 alkaen, latviaksi)",
+        "url": "https://likumi.lv/ta/id/369282"
+      },
+      {
+        "label": "Ministerikabinetin asetus nro 564 ”Oleskelulupasäännökset”",
+        "url": "https://likumi.lv/ta/id/212441"
+      },
+      {
+        "label": "Ministerikabinetin asetus nro 731 maahanmuuttopalvelujen valtion maksuista",
+        "url": "https://likumi.lv/ta/id/356656"
+      },
+      {
+        "label": "Ministerikabinetin asetus nro 225 ulkomaalaisten varoista",
+        "url": "https://likumi.lv/ta/id/290808"
+      },
+      {
+        "label": "Ministerikabinetin asetus nro 669 kolmansien maiden kansalaisten maahantulon rajoituksista",
+        "url": "https://likumi.lv/ta/id/372389"
+      }
+    ]
+  },
+  "studentDocuments": {
+    "intro": "Mitä korkeakoulut pyytävät kansainvälisiltä hakijoilta kandidaatti- ja maisterikoulutuksissa: asiakirjat vaiheittain ja englannin kielikokeen vähimmäistulos. Merkintäsi tallentuvat vain tähän selaimeen ja ovat samat kuin koulutusten sivuilla.",
+    "empty": "Tarkistettuja asiakirjaluetteloita ei vielä ole."
+  }
+}

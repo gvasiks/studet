@@ -18,7 +18,7 @@
   },
   "catalog": {
     "title": "Katalog över utbildningsprogram",
-    "subtitle": "Alla program som vi hittills har samlat in.",
+    "subtitle": "Alla program som vi hittills har kontrollerat.",
     "empty": "Här finns inget ännu.",
     "emptyFiltered": "Inget program matchar filtret. Prova att bredda urvalet.",
     "years": "år",

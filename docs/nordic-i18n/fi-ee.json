@@ -1,0 +1,482 @@
+{
+  "meta": {
+    "title": "Apua korkeakoulun valintaan Virossa"
+  },
+  "home": {
+    "description": "Viron korkeakoulutuksen luettelo yhdessä paikassa, tiedot valtion koulutusportaalista."
+  },
+  "coverage": {
+    "notice": "Täällä on Viron korkeakoulutuksen luettelo sekä hakuajat ja valintaperusteet valtion koulutusportaalista ja SAISista. Kansainvälisille hakijoille on oleskelulupaopas ja asiakirjaluettelot. Vielä puuttuvat pisteiden laskenta yksittäisiin koulutuksiin (”Vaatimusten tarkistus” kattaa vain ne TalTechin koulutukset, joissa on valtiollisten kokeiden rajat) ja vuoden kustannukset."
+  },
+  "catalog": {
+    "degreeLevel": {
+      "college": "Ammatillinen korkeakoulutus"
+    },
+    "tabs": {
+      "college": "Ammatillinen"
+    }
+  },
+  "rights": {
+    "title": "Oikeutesi, kun haet korkeakouluun",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lähteet",
+    "glossaryLink": "Outoja sanoja? Katso sanasto",
+    "intro": "Mitä Viron korkeakoululaki antaa hakijoille ja opiskelijoille: kuka voi hakea, kuka määrää valintaperusteet, milloin opiskelu on maksutonta ja miten päätös riitautetaan.",
+    "checkedNote": "Laadittu automaattisesti Viron korkeakoululain (Kõrgharidusseadus) tekstistä, jonka luimme Riigi Teatajassa 13. joulukuuta 2026: 1. tammikuuta 2027 voimaan tuleva versio (RT I, 09.07.2026, 50). Juristi ei ole tarkistanut tekstiä. Tämä ei ole oikeudellista neuvontaa: ratkaisevia ovat lain vironkielinen teksti ja kunkin korkeakoulun valintaperusteet. Tämä on käännös: jos tekstit eroavat, vironkielinen teksti on ratkaiseva.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Kuka voi hakea",
+        "text": "Kandidaattiopintoihin ja ammatilliseen korkeakoulutukseen voi hakea henkilö, jolla on toisen asteen koulutus tai sitä vastaava pätevyys. Maisteriopintoihin vaaditaan kandidaatin tutkinto ja tohtoriopintoihin maisterin tutkinto tai vastaava pätevyys.",
+        "source": "Korkeakoululaki, 12 §"
+      },
+      {
+        "id": "apply-in-state-system",
+        "title": "Hakemukset jätetään valtion järjestelmässä",
+        "text": "Laki edellyttää 1. tammikuuta 2027 alkaen, että hakemukset julkisoikeudellisiin yliopistoihin ja valtion ammattikorkeakouluihin jätetään Viron koulutuksen tietojärjestelmän sähköisessä ympäristössä. Kansainvälisten opiskelijoiden osalta korkeakoulut voivat käyttää myös muita sähköisiä kanavia.",
+        "source": "Korkeakoululaki, 12 § (4)"
+      },
+      {
+        "id": "conditions-published",
+        "title": "Korkeakoulu määrää ja julkaisee valintaperusteensa",
+        "text": "Jokainen korkeakoulu määrää ja julkaisee valintaperusteensa, myös opetuskielen taidon vähimmäistason. Perusteet ovat korkeakoulun omat.",
+        "source": "Korkeakoululaki, 13 § (1)"
+      },
+      {
+        "id": "threshold-or-ranking",
+        "title": "Valinta ehtojen täyttymisen tai paremmuusjärjestyksen perusteella",
+        "text": "Henkilö, joka täyttää korkeakoulun valintaperusteet, otetaan opiskelijaksi. Perustellusta syystä korkeakoulu voi rajoittaa koulutukseen otettavien määrää ja täyttää paikat paremmuusjärjestyksessä – silloin otetaan ne, jotka täyttävät ehdot ja ovat järjestyksessä valintaan oikeuttavalla sijalla.",
+        "source": "Korkeakoululaki, 13 § (2) ja (4)"
+      },
+      {
+        "id": "no-grouping-by-fee",
+        "title": "Maksavia ja maksuttomasti opiskelevia hakijoita arvioidaan samoin",
+        "text": "Kun arvioidaan valintaperusteiden täyttymistä, ensimmäisen ja toisen asteen hakijoita ei jaeta ryhmiin sen mukaan, voiko korkeakoulu periä heiltä maksun opinnoista. Ryhmittely on sallittu perustelluissa tapauksissa, jotka johtuvat koulutuksen luonteesta tai opiskelijoiden erityistarpeista.",
+        "source": "Korkeakoululaki, 13 § (3)"
+      },
+      {
+        "id": "free-study",
+        "title": "Vironkielinen opiskelu täydellä kuormalla on maksutonta",
+        "text": "Opiskelu vironkielisen opetussuunnitelman mukaan on maksutonta opiskelijalle, joka opiskelee täydellä kuormalla ja suorittaa joka lukukausi kumulatiivisesti vaaditun opintomäärän.",
+        "source": "Korkeakoululaki, 16 § (1)"
+      },
+      {
+        "id": "no-admission-fee",
+        "title": "Ei hakumaksua, kun opiskelu on maksutonta",
+        "text": "Kun opiskelu on opiskelijalle maksutonta, korkeakoulu ei saa periä maksua hakemisesta eikä suorituksista, jotka on määrätty valintaperusteiksi.",
+        "source": "Korkeakoululaki, 16 § (5)"
+      },
+      {
+        "id": "when-fee-charged",
+        "title": "Milloin korkeakoulu voi periä maksun opinnoista",
+        "text": "Maksu koko opetussuunnitelmasta voidaan periä muun muassa opiskelijalta, joka opiskelee osittaisella kuormalla, ei opiskele vironkielisen opetussuunnitelman mukaan, on opintojen alkaessa jo kirjoilla maksuttomassa korkeakoulutuksessa, on jo opiskellut maksutta samalla asteella vähintään 365 päivää ja eksmatrikulaatiosta on alle kymmenen vuotta, aloittaa alle 120 opintopisteen vironkielisen maisterin opetussuunnitelman tai aloittaa yksityisen korkeakoulun opetussuunnitelman, jonka kuluja valtion tuki ei kata. Täydellinen luettelo on laissa.",
+        "source": "Korkeakoululaki, 16 § (6)"
+      },
+      {
+        "id": "fee-rates-in-advance",
+        "title": "Maksujen suuruus vahvistetaan neljä kuukautta etukäteen",
+        "text": "Korkeakoulu vahvistaa maksunsa sekä opintokulujen korvaamisen määrän ja ehdot vähintään neljä kuukautta ennen lukuvuoden alkua. Jo opiskelevalla maksu voi nousta enintään kymmenen prosenttia edelliseen lukuvuoteen verrattuna.",
+        "source": "Korkeakoululaki, 16 § (8)"
+      },
+      {
+        "id": "load-choice",
+        "title": "Opiskelija valitsee ensimmäisen vuoden opintokuorman",
+        "text": "Opintojen alkaessa opiskelija päättää, opiskeleeko hän ensimmäisen lukuvuoden täydellä vai osittaisella kuormalla, ellei opetussuunnitelma salli vain toista niistä. Täydellä kuormalla opiskelija suorittaa kunkin lukuvuoden loppuun mennessä kumulatiivisesti vähintään 75 prosenttia opetussuunnitelman laajuudesta, osittaisella kuormalla 50–75 prosenttia.",
+        "source": "Korkeakoululaki, 14 § (1), (2), (3) ja (5)"
+      },
+      {
+        "id": "appeal",
+        "title": "Vähintään kolme työpäivää valintapäätöksen riitauttamiseen",
+        "text": "Valintaan liittyvän päätöksen riitauttamisen määräaika ei saa olla lyhyempi kuin kolme työpäivää päätöksen tiedoksi antamisesta. Tarkan määräajan vahvistaa korkeakoulu; muissa opintoihin liittyvissä päätöksissä se ei saa olla lyhyempi kuin kymmenen työpäivää.",
+        "source": "Korkeakoululaki, 17¹ §"
+      },
+      {
+        "id": "student-rights",
+        "title": "Opiskelijan oikeudet",
+        "text": "Opiskelijalla on oikeus muun muassa opetussuunnitelman suorittamiseen tarvittaviin tietoihin, opinto- ja uraohjaukseen, palautteen antamiseen ja opintoihin liittyvien päätösten riitauttamiseen, vähintään kahden kuukauden lomaan jokaisena lukuvuonna sekä ensimmäisellä ja toisella asteella opintovapaaseen, joka on yleensä enintään yksi vuosi.",
+        "source": "Korkeakoululaki, 15 § (1)"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Aiemmat opinnot ja työkokemus voidaan tunnustaa",
+        "text": "Henkilöllä on oikeus hakea aiempien opintojen ja työkokemuksen tunnustamista korkeakoulun määräämin ehdoin ja sen määräämällä tavalla.",
+        "source": "Korkeakoululaki, 15 § (5)"
+      },
+      {
+        "id": "diploma-free",
+        "title": "Tutkintotodistus ja sen liite annetaan maksutta",
+        "text": "Kun opetussuunnitelma on suoritettu kokonaan, korkeakoulu antaa akateemisesta tutkinnosta tutkintotodistuksen ja sen liitteen viroksi ja englanniksi. Korkeakoulutusta osoittavat asiakirjat annetaan valmistuneelle maksutta.",
+        "source": "Korkeakoululaki, 19 § (1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Viron korkeakoululaki (Kõrgharidusseadus), viroksi",
+        "url": "https://www.riigiteataja.ee/akt/KHaS"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Hakusanasto",
+    "sourceLabel": "Lähde",
+    "rightsLink": "Oikeutesi, kun haet",
+    "intro": "Sanoja, joita kohtaat Viron korkeakoulujen valintaperusteissa ja tällä sivustolla. Suluissa on vironkielinen termi niin kuin se kirjoitetaan asiakirjoissa. Määritelmät ovat Viron korkeakoululaista; jokaisen kohdalla on lähde. Tämä on käännös: jos tekstit eroavat, vironkielinen teksti on ratkaiseva.",
+    "items": [
+      {
+        "id": "levels",
+        "term": "Korkeakoulutuksen asteet (kõrgharidusastmed)",
+        "definition": "Korkeakoulutuksessa on kolme astetta: ensimmäinen on kandidaattiopinnot ja ammatillinen korkeakoulutus, toinen maisteriopinnot ja kolmas tohtoriopinnot.",
+        "source": "Korkeakoululaki, 3 § (1)"
+      },
+      {
+        "id": "curriculum",
+        "term": "Opetussuunnitelma (õppekava)",
+        "definition": "Korkeakouluopintojen perusta: siinä määrätään tavoitteet ja oppimistulokset, ohjeellinen kesto ja laajuus, opintojen aloittamisen ehdot, aineluettelo, suuntautumismahdollisuudet ja valmistumisen ehdot.",
+        "source": "Korkeakoululaki, 3 § (2)"
+      },
+      {
+        "id": "credit-point",
+        "term": "Opintopiste (ainepunkt, EAP)",
+        "definition": "Opintojen laajuuden yksikkö. Yksi lukuvuosi on 60 opintopistettä; yksi opintopiste vastaa 26 tuntia opiskelijan työtä.",
+        "source": "Korkeakoululaki, 4 § (1)"
+      },
+      {
+        "id": "bachelor",
+        "term": "Kandidaattiopinnot (bakalaureuseõpe)",
+        "definition": "Ensimmäisen asteen opinnot, joissa opiskelija hankkii alan perustiedot ja -taidot sekä sen, mitä työ ja maisteriopinnot edellyttävät. Laajuus on 180–240 opintopistettä ja ohjeellinen kesto kolmesta neljään lukuvuotta; valmistuva saa kandidaatin tutkinnon.",
+        "source": "Korkeakoululaki, 5 § (1), (3) ja (6)"
+      },
+      {
+        "id": "professional-higher",
+        "term": "Ammatillinen korkeakoulutus (rakenduskõrgharidusõpe)",
+        "definition": "Ensimmäisen asteen opinnot, joissa opiskelija hankkii lisäksi tietyssä ammatissa tarvittavat tiedot, taidot ja asenteet. Laajuus on 180–240 opintopistettä (kätilöillä 270, sairaanhoitajilla 210); valmistuva saa kandidaatin tutkinnon.",
+        "source": "Korkeakoululaki, 5 § (2), (3), (4) ja (6)"
+      },
+      {
+        "id": "master",
+        "term": "Maisteriopinnot (magistriõpe)",
+        "definition": "Toisen asteen opinnot, joissa opiskelija syventää alansa tietoja ja taitoja. Laajuus on 60–120 opintopistettä ja ohjeellinen kesto yhdestä kahteen lukuvuotta; valmistuva saa maisterin tutkinnon.",
+        "source": "Korkeakoululaki, 6 §"
+      },
+      {
+        "id": "integrated",
+        "term": "Yhtenäiset kandidaatti- ja maisteriopinnot (integreeritud õpe)",
+        "definition": "Opinnot, joissa yhdistyvät kaksi ensimmäistä astetta: näin koulutetaan lääkärit, eläinlääkärit, hammaslääkärit, arkkitehdit, rakennusinsinöörit ja luokanopettajat. Laajuus on 300 opintopistettä viidessä lukuvuodessa tai lääketieteessä ja eläinlääketieteessä 360 opintopistettä kuudessa; valmistuva saa maisterin tutkinnon. Proviisorikoulutus järjestetään 1. tammikuuta 2027 alkaen erillisinä ensimmäisen ja toisen asteen opintoina.",
+        "source": "Korkeakoululaki, 7 § (1), (2) ja (5); 6 § (4)"
+      },
+      {
+        "id": "doctoral",
+        "term": "Tohtoriopinnot (doktoriõpe)",
+        "definition": "Kolmannen asteen opinnot, jotka antavat tiedot ja taidot itsenäiseen tutkimus-, kehittämis- tai ammatilliseen luovaan työhön. Ohjeellinen kesto on kolmesta neljään lukuvuotta; valmistuva saa tohtorin tutkinnon.",
+        "source": "Korkeakoululaki, 8 § (1), (2) ja (4)"
+      },
+      {
+        "id": "student",
+        "term": "Opiskelija, immatrikulaatio ja eksmatrikulaatio (üliõpilane, immatrikuleerimine, eksmatrikuleerimine)",
+        "definition": "Opiskelija on henkilö, joka opiskelee korkeakouluasteella opiskelijaksi ottamisesta eli immatrikulaatiosta opiskelijaluettelosta poistamiseen eli eksmatrikulaatioon.",
+        "source": "Korkeakoululaki, 2 § (2)"
+      },
+      {
+        "id": "institution",
+        "term": "Korkeakoulu: yliopisto ja ammattikorkeakoulu (kõrgkool, ülikool, rakenduskõrgkool)",
+        "definition": "Korkeakoulutusta antavat yliopistot ja ammattikorkeakoulut, joille on lain mukaan myönnetty siihen oikeus. Laissa niitä kutsutaan yhteisesti korkeakouluiksi (kõrgkool).",
+        "source": "Korkeakoululaki, 2 § (3)"
+      },
+      {
+        "id": "admission-conditions",
+        "term": "Valintaperusteet (vastuvõtutingimused)",
+        "definition": "Ehdot, jotka korkeakoulu määrää ja julkaisee opiskelijaksi ottamiselle, myös opetuskielen taidon vähimmäistaso.",
+        "source": "Korkeakoululaki, 13 § (1)"
+      },
+      {
+        "id": "ranking",
+        "term": "Paremmuusjärjestys (paremusjärjestus)",
+        "definition": "Hakijoiden järjestys sen mukaan, miten he täyttävät valintaperusteet. Kun korkeakoulu on rajoittanut koulutukseen otettavien määrää, paikat täytetään paremmuusjärjestyksessä: valintaan oikeuttavalla sijalla olevat otetaan.",
+        "source": "Korkeakoululaki, 13 § (2) ja (4)"
+      },
+      {
+        "id": "full-load",
+        "term": "Täysi opintokuorma (täiskoormus)",
+        "definition": "Opintokuorma, jolla opiskelija suorittaa kunkin lukuvuoden loppuun mennessä kumulatiivisesti vähintään 75 prosenttia opetussuunnitelmassa määrätystä laajuudesta.",
+        "source": "Korkeakoululaki, 14 § (2)"
+      },
+      {
+        "id": "partial-load",
+        "term": "Osittainen opintokuorma (osakoormus)",
+        "definition": "Opintokuorma, jolla opiskelija suorittaa kunkin lukuvuoden loppuun mennessä kumulatiivisesti 50–75 prosenttia opetussuunnitelmassa määrätystä laajuudesta. Korkeakoulu voi periä osittaisella kuormalla opiskelevalta maksun koko opetussuunnitelmasta.",
+        "source": "Korkeakoululaki, 14 § (3); 16 § (6)"
+      },
+      {
+        "id": "nominal-duration",
+        "term": "Ohjeellinen kesto (nominaalkestus)",
+        "definition": "Opetussuunnitelmassa määrätty opintojen kesto. Opiskelijan ohjeellinen opiskeluaika on yleensä sama kuin opetussuunnitelman ohjeellinen kesto, ja sitä pidentää esimerkiksi opintovapaalla vietetty aika.",
+        "source": "Korkeakoululaki, 3 § (2); 14 § (7)"
+      },
+      {
+        "id": "external-study",
+        "term": "Eksternopiskelu (eksternõpe)",
+        "definition": "Opiskelu ilman opiskelijan asemaa: eksternin on täytettävä opetussuunnitelman valintaperusteet, ja hänellä on oikeus korkeakoulun määräämällä tavalla puolustaa lopputyötä tai suorittaa loppukoe. Eksterni ei ole opiskelija.",
+        "source": "Korkeakoululaki, 14 § (9)"
+      },
+      {
+        "id": "study-cost-reimbursement",
+        "term": "Opintokulujen korvaaminen (õppekulude hüvitamine)",
+        "definition": "Maksu koko opetussuunnitelmasta, jonka korkeakoulu voi vaatia opiskelijalta laissa luetelluissa tapauksissa – esimerkiksi kun hän opiskelee osittaisella kuormalla tai muulla kielellä kuin viroksi.",
+        "source": "Korkeakoululaki, 16 § (6)"
+      },
+      {
+        "id": "academic-leave",
+        "term": "Opintovapaa (akadeemiline puhkus)",
+        "definition": "Opintojen tilapäinen keskeytys. Ensimmäisellä ja toisella asteella opiskelijalla on oikeus opintovapaaseen korkeakoulun määräämällä tavalla yleensä enintään yhdeksi vuodeksi ja lisäksi terveyssyistä enintään kahdeksi vuodeksi, varusmies- tai siviilipalvelusta varten enintään yhdeksi vuodeksi ja lapsen hoitamista varten siihen asti, kun lapsi täyttää kolme vuotta.",
+        "source": "Korkeakoululaki, 15 § (1)"
+      },
+      {
+        "id": "diploma-supplement",
+        "term": "Tutkintotodistuksen liite (akadeemiline õiend)",
+        "definition": "Viron- ja englanninkielinen asiakirja, joka annetaan tutkintotodistuksen mukana. Kandidaattiopinnoista tai ammatillisesta korkeakoulutuksesta valmistuneille korkeakoulu voi antaa englanninkielisen liitteen vain pyynnöstä.",
+        "source": "Korkeakoululaki, 19 § (1) ja (3)"
+      },
+      {
+        "id": "sais",
+        "term": "SAIS (sisseastumise infosüsteem)",
+        "definition": "Valtion tietojärjestelmä, jossa hakemukset jätetään. Hakujen sivut ovat julkisia; hakemuksen jättäminen edellyttää kirjautumista valtion tunnistautumisella.",
+        "source": "sais.ee"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Tietosuojaseloste",
+    "intro": "Miten tämä sivusto käsittelee henkilötietoja: mitä säilytämme, mitä emme ja mitkä ovat oikeutesi. Tämä on käännös: jos tekstit eroavat, vironkielinen teksti on ratkaiseva.",
+    "updated": "Versio: 22. marraskuuta 2026",
+    "authorityLabel": "Viron tietosuojaviranomainen (aki.ee)",
+    "authorityUrl": "https://www.aki.ee",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "Lyhyesti",
+        "body": [
+          "- Sivustolla ei ole käyttäjätilejä, eikä se vaadi rekisteröitymistä.",
+          "- Laskuriin tai osioon ”Valintavaatimusten tarkistus” syöttämäsi koetulokset lasketaan selaimessasi. Niitä ei lähetetä palvelimellemme; jotta ne eivät katoaisi, kun avaat koulutuksen sivun, ne säilyvät vain kyseisessä selaimen välilehdessä, kunnes suljet sen.",
+          "- Emme käytä seurantaevästeitä emmekä näytä mainoksia.",
+          "- Tallentamasi koulutukset (tähdet) säilyvät vain omalla laitteellasi."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Kuka on vastuussa",
+        "body": [
+          "Rekisterinpitäjä on {controller}. Henkilötietoja koskevat kysymykset: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "Kun vierailet sivustolla",
+        "body": [
+          "Kun avaat sivun, verkkopalvelimemme tallentaa automaattisesti teknisiä tietoja: IP-osoitteesi, ajankohdan, pyydetyn osoitteen ja selaimen tyypin. Näin sivusto toimii ja pysyy turvallisena. Emme käytä tietoja kenenkään tunnistamiseen.",
+          "Oikeusperuste: oikeutettu etumme pitää sivusto turvallisena ja toiminnassa (yleinen tietosuoja-asetus, 6 artiklan 1 kohdan f alakohta). Tietoja säilytetään 14 päivää, minkä jälkeen ne poistetaan automaattisesti.",
+          "Ensimmäisellä käynnillä valitsemme kielen (latvia, liettua tai englanti) selaimesi kieliasetuksen mukaan, ja jos asetus on jokin muu kieli, englannin; tätä ei tallenneta."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Kysely ja laskurit",
+        "body": [
+          "- Laskurin ja osion ”Valintavaatimusten tarkistus” koetulokset lasketaan vain selaimessasi. Niitä ei lähetetä palvelimelle eikä lisätä sivun osoitteeseen. Ne säilyvät selaimen istuntomuistissa (sessionStorage) vain kyseisessä välilehdessä ja poistetaan, kun suljet välilehden tai valitset ”Poista tulokset”.",
+          "- Kyselyssä valitsemasi suodattimet (kiinnostava ala, koulutustaso, kaupunki, opiskelun kieli) lisätään sivun osoitteeseen, jotta koulutusten luettelo voidaan näyttää. Ne päätyvät käynnin mukana teknisiin lokeihin (ks. edellä), mutta emme yhdistä niitä henkilöön. Kyselyn kokeita koskevia vastauksia ei lähetetä palvelimelle."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Tallennetut koulutukset",
+        "body": [
+          "Luettelo tähdellä merkitsemistäsi koulutuksista säilyy vain selaimessasi (localStorage). Voit poistaa sen tyhjentämällä sivuston tiedot selaimen asetuksissa. Tallennus tarvitaan toimintoon, jonka käytön valitset itse. Koulutuksen sivun asiakirjaluettelon merkinnät säilyvät samalla tavalla.",
+          "Kun avaat luettelon, selaimesi hakee koulutusten tiedot tietokannastamme. Pyynnössä ovat koulutusten tunnisteet; kuten mikä tahansa käynti, se päätyy palveluntarjoajan teknisiin lokeihin. Emme tallenna luetteloa emmekä yhdistä sitä henkilöön."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Evästeet",
+        "body": [
+          "Emme käytä evästeitä seurantaan. Sivusto säilyttää selaimessasi vain tallennettujen koulutusten luettelon sekä välilehden sulkemiseen asti syöttämäsi koetulokset ja tulosluettelon avoinna olevan sivun (ks. edellä)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Käyttötilastot",
+        "body": [
+          "Käytämme PostHog-analytiikkaa, jonka palvelimet ovat Euroopan unionissa, ymmärtääksemme, mitä sivuja luetaan, kuinka nopeasti ne latautuvat ja käytetäänkö kyselyä ja laskuria tulokseen asti. Sen asetukset ovat:",
+          "- ei evästeitä eikä selaimeen tallennettuja tietoja;",
+          "- ei henkilöiden tunnistamista, ei käyntien tallentamista eikä täytettyjen kenttien sisältöä – koetulokset eivät koskaan päädy analytiikkaan;",
+          "- IP-osoitteita ei tallenneta.",
+          "Oikeusperuste: oikeutettu etumme parantaa sivustoa (6 artiklan 1 kohdan f alakohta). Voit vastustaa käsittelyä – kirjoita osoitteeseen {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Koululaiset ja nuoret",
+        "body": [
+          "Sivusto on tarkoitettu ennen kaikkea koululaisille ja nuorille. Virossa lapsi voi itse antaa suostumuksen tietoyhteiskunnan palveluun 13 vuoden iästä alkaen; nuoremman lapsen osalta tarvitaan lapsen laillisen edustajan suostumus (henkilötietojen suojaa koskeva laki, 8 §; yleinen tietosuoja-asetus, 8 artikla).",
+          "Emme tallenna sivustolle syöttämiäsi koetuloksia palvelimellemme emmekä lähetä niitä kenellekään: ne pysyvät vain selaimesi välilehdessä, kunnes suljet sen."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Kenelle luovutamme tietoja",
+        "body": [
+          "Emme myy tietoja emmekä näytä mainoksia. Tietoja käsittelevät vain palveluntarjoajamme (henkilötietojen käsittelijät) ja vain meidän puolestamme:",
+          "- palvelintilan tarjoaja Contabo GmbH, Saksa (sivuston ylläpito; palvelin on Euroopan unionissa);",
+          "- tietokannan tarjoaja (palvelimet Euroopan unionissa);",
+          "- PostHog (käyttötilastot, palvelimet Euroopan unionissa);",
+          "Jos kirjoitat meille, kirjeenvaihto säilyy Gmail-postilaatikossa. Google tarjoaa palvelun omien ehtojensa ja tietosuojakäytäntönsä (policies.google.com/privacy) mukaisesti itsenäisenä rekisterinpitäjänä, ei meidän puolestamme: meillä ei ole Googlen kanssa sopimusta henkilötietojen käsittelystä. Kirjeenvaihtoa voidaan säilyttää myös Euroopan talousalueen ulkopuolella.",
+          "Jos palveluntarjoaja siirtää tietoja Euroopan talousalueen ulkopuolelle, se tekee sen Euroopan komission hyväksymin suojatoimin, esimerkiksi vakiosopimuslausekkeilla."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Oikeutesi",
+        "body": [
+          "Sinulla on oikeus:",
+          "- saada tietoa tiedoistasi ja tutustua niihin;",
+          "- pyytää niiden oikaisemista tai poistamista;",
+          "- rajoittaa käsittelyä ja vastustaa oikeutettuun etuun perustuvaa käsittelyä;",
+          "- saada tietosi siirrettävässä muodossa;",
+          "- peruuttaa suostumus milloin tahansa.",
+          "Kirjoita osoitteeseen {email} – vastaamme kuukauden kuluessa. Jos katsot, että oikeuksiasi on loukattu, voit tehdä valituksen Viron tietosuojaviranomaiselle (Andmekaitse Inspektsioon, aki.ee) tai rekisterinpitäjän maan valvontaviranomaiselle, Latvian tietosuojaviranomaiselle (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Jos kirjoitat meille",
+        "body": [
+          "Koulutuksen sivulla ja laskurissa on linkki virheestä ilmoittamiseen. Se avaa oman sähköpostiohjelmasi – lähetät viestin itse; sivusto ei lähetä mitään puolestasi.",
+          "Jos kirjoitat meille, saamme sähköpostiosoitteesi ja viestisi sisällön. Käytämme niitä vain tietojen tarkistamiseen ja korjaamiseen sekä sinulle vastaamiseen. Älä liitä mukaan koetuloksia – emme tarvitse niitä.",
+          "Oikeusperuste: oikeutettu etumme pitää sivuston tiedot oikeina (6 artiklan 1 kohdan f alakohta). Poistamme kirjeenvaihdon viimeistään 12 kuukauden kuluttua viimeisestä viestistä."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automaattiset päätökset",
+        "body": [
+          "Emme tee automaattisia päätöksiä, jotka vaikuttavat sinuun, emmekä harjoita profilointia. Sivuston laskelmat ovat suuntaa antavia; lopullisen valintapäätöksen tekee korkeakoulu."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Muutokset",
+        "body": [
+          "Jos seloste muuttuu, päivitämme tämän sivun ja version päivämäärän."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Oleskelulupa opintoja varten Virossa",
+    "sourceLabel": "Oikeusperusta",
+    "sourcesTitle": "Säädökset",
+    "intro": "Mitä toisesta maasta tuleva opiskelija tarvitsee asuakseen Virossa opintojen aikana: kuka tarvitsee oleskeluluvan, kuka lähettää kutsun ja missä lupaa haetaan sekä mitkä säännöt ovat voimassa kirjoittautumisen jälkeen. Jokaisessa kohdassa mainitaan säännös, johon se perustuu.",
+    "checkedNote": "Jokainen kohta on tarkistettu Riigi Teatajan voimassa olevasta tekstistä 19. marraskuuta 2026 ja verrattu uudelleen 13. joulukuuta 2026 ulkomaalaislain ja Euroopan unionin kansalaisen lain versioihin, jotka ovat voimassa 1. tammikuuta 2027 alkaen. Pakotteita koskevat kohdat on tarkistettu 27. marraskuuta 2026: Venäjä ja Valko-Venäjä Riigi Teatajan asetuksesta nro 42, Iran TalTechin valintaperusteista. Jokaisen hakemuksen ratkaisee poliisi- ja rajavartiolaitos (PPA); tämä sivu ei korvaa sen ohjeita. Tämä on käännös: jos tekstit eroavat, vironkielinen teksti on ratkaiseva.",
+    "sources": [
+      {
+        "label": "Ulkomaalaislaki (Välismaalaste seadus)",
+        "url": "https://www.riigiteataja.ee/akt/VMS"
+      },
+      {
+        "label": "Euroopan unionin kansalaisen laki (Euroopa Liidu kodaniku seadus)",
+        "url": "https://www.riigiteataja.ee/akt/ELKS"
+      },
+      {
+        "label": "Hallituksen Venäjää ja Valko-Venäjää koskeva pakote (asetus nro 42)",
+        "url": "https://www.riigiteataja.ee/akt/120052023004"
+      },
+      {
+        "label": "TalTechin valintaperusteet 2027/2028 (senaatin päätös nro 40)",
+        "url": "https://oigusaktid.taltech.ee/i-ja-ii-korgharidusastme-uliopilaste-oppeaasta-vastuvotutingimused/"
+      }
+    ],
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EU:n, ETA:n ja Sveitsin kansalaiset eivät tarvitse oleskelulupaa",
+        "text": "He voivat oleskella Virossa voimassa olevalla matkustusasiakirjalla tai henkilökortilla. Viimeistään kolmen kuukauden kuluttua Viroon saapumisesta he rekisteröivät asuinpaikkansa väestörekisterilain mukaisesti. Rekisteröinti antaa tilapäisen oleskeluoikeuden viideksi vuodeksi.",
+        "source": "Ulkomaalaislaki, 1 § (2); Euroopan unionin kansalaisen laki, 7 § (1)–(2) ja 13 § (1)"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kaikki muut: määräaikainen oleskelulupa opintoja varten",
+        "text": "Määräaikainen oleskelulupa voidaan myöntää opintoja varten. Korkeakoulutuksessa se myönnetään päätoimisiin opintoihin ensimmäisen tai toisen asteen koulutuksessa tai tohtoriopintoihin institutionaalisesti akkreditoidussa korkeakoulussa. Se on voimassa koulutuksen ohjeellisen keston loppuun, kuitenkin enintään opintojen odotetun keston, ja sitä voidaan jatkaa.",
+        "source": "Ulkomaalaislaki, 118 § (3), 162 § (2) ja 170 § (1)–(2)"
+      },
+      {
+        "id": "invitation",
+        "title": "Korkeakoulu lähettää kutsun PPA:lle",
+        "text": "Kun haetaan oleskelulupaa opintoja varten, oppilaitos toimittaa kutsun poliisi- ja rajavartiolaitokselle. Opetuskielen taidon on täytettävä oppilaitoksen asettamat vähimmäisvaatimukset.",
+        "source": "Ulkomaalaislaki, 163 § ja 168 § (1)–(2)"
+      },
+      {
+        "id": "conditions",
+        "title": "Yleiset ehdot: tarkoitus, asuinpaikka, tulot ja sairausvakuutus",
+        "text": "Kaikissa määräaikaisissa oleskeluluvissa hakemuksen tarkoitus on perusteltava, ja hakijalla on oltava tosiasiallinen asuinpaikka Virossa, riittävät lailliset tulot toimeentuloon ja sairausvakuutussopimus, joka täyttää lain vaatimukset. Opintoja varten haetussa luvassa tulovaatimuksen voi täyttää myös tuloilla, joita ei ole lueteltu lain 9 §:ssä.",
+        "source": "Ulkomaalaislaki, 117 § (1), 120 § ja 168¹ §"
+      },
+      {
+        "id": "submitting",
+        "title": "Missä haetaan",
+        "text": "Hakemus jätetään henkilökohtaisesti Viron ulkomaanedustustossa, joka välittää sen poliisi- ja rajavartiolaitokselle. Se, jolla on jo laillinen peruste oleskella Virossa, voi hakea poliisi- ja rajavartiolaitoksessa. Henkilökohtaista käyntiä ei tarvita, jos sormenjäljet on otettu aiemmassa menettelyssä ja henkilö voidaan yhä tunnistaa niistä. Vähintään 15-vuotias alaikäinen voi hakea yksin vain laillisen edustajan notaarin vahvistamalla suostumuksella.",
+        "source": "Ulkomaalaislaki, 213 § (1), (1¹) ja (2), 215 § ja 216 § (1), 1 kohta"
+      },
+      {
+        "id": "visa",
+        "title": "Viisumi opintojen aloittamista varten",
+        "text": "Korkeakouluun hyväksytylle ulkomaalaiselle voidaan myöntää lyhytaikainen tai pitkäaikainen viisumi opintojen aloittamista varten; korkeakoulutuksessa vain, jos korkeakoulu on institutionaalisesti akkreditoitu. Pitkäaikaista viisumia haetaan henkilökohtaisesti Viron ulkomaanedustustossa.",
+        "source": "Ulkomaalaislaki, 62² § (1)–(2) ja 90 § (2)"
+      },
+      {
+        "id": "russia-belarus",
+        "title": "Venäjän ja Valko-Venäjän kansalaiset: pakotteet",
+        "text": "Venäjän kansalaisille ei myönnetä määräaikaista oleskelulupaa opintoja varten eikä myöskään viisumia, lukuun ottamatta pakotteessa lueteltuja poikkeuksia (esimerkiksi vierailu lähisukulaisen luona tai EU:n vapaan liikkuvuuden oikeus). Jo voimassa olevaa opintoja varten myönnettyä oleskelulupaa voidaan jatkaa kerran, enintään yhdellä vuodella. Pakote ei koske Venäjän tai Valko-Venäjän kansalaista, jolla on pitkäaikainen viisumi tai oleskelulupa opintoja varten ja joka on valmistunut vironkielisestä koulutuksesta tai osaa viroa vähintään tasolla B2. Valko-Venäjän kansalaisilta se rajoittaa työntekoa ja yritystoimintaa varten myönnettäviä viisumeja ja oleskelulupia, ei opintoja varten myönnettäviä.",
+        "source": "Hallituksen asetus 08.04.2022 nro 42, 2 § (1¹), 2 kohta, (1²), (6), (7) ja (8)"
+      },
+      {
+        "id": "iran",
+        "title": "Iranin kansalaiset: suljetut alat TalTechissä",
+        "text": "TalTechin valintaperusteiden 2027/28 mukaan Iranin kansalaiset eivät voi hakea koulutuksiin fysikaalisten tieteiden, tietojenkäsittelyn ja tietotekniikan eikä tekniikan, valmistuksen ja teknologian aloilla, hallituksen 2. lokakuuta 2026 antaman asetuksen nro 94 (Iraniin kohdistuvat rajoittavat toimenpiteet) nojalla.",
+        "source": "TalTechin senaatin päätös 24.11.2026 nro 40, kohta 5"
+      },
+      {
+        "id": "work",
+        "title": "Työnteko opintojen aikana",
+        "text": "Ulkomaalainen, jolla on oleskelulupa opintoja varten, voi työskennellä Virossa ilman erillistä lupaa, jos työ ei haittaa opintoja.",
+        "source": "Ulkomaalaislaki, 175 §"
+      },
+      {
+        "id": "progress",
+        "title": "Opinnoissa pysyminen",
+        "text": "Jos koulutusta ei suoriteta luvan edellyttämässä laajuudessa tai opinnot keskeytetään, lupa päättyy 30 päivän kuluttua. Lupa peruutetaan, jos tämän tai muun lain mukainen velvollisuus on olennaisesti jätetty täyttämättä; tohtoriopiskelijoilla se, ettei koulutusta ole suoritettu vaaditussa laajuudessa, ei ole peruuttamisen peruste.",
+        "source": "Ulkomaalaislaki, 173 § ja 173¹ §"
+      },
+      {
+        "id": "after-permit",
+        "title": "Kun luvan voimassaolo päättyy",
+        "text": "Jos opintoja varten myönnetty oleskelulupa päättyy voimassaoloajan loppuessa, henkilö voi oleskella Virossa laillisesti seuraavat 270 päivää.",
+        "source": "Ulkomaalaislaki, 43 § (1), 8 kohta ja 43 § (5)"
+      }
+    ]
+  },
+  "programme": {
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Ennen matkaa Viroon"
+      },
+      "conditions": {
+        "visa_required": "jos tarvitset viisumin Viroon"
+      }
+    }
+  },
+  "studentDocuments": {
+    "intro": "Mitä Viron korkeakoulut pyytävät kansainvälisiltä hakijoilta englanninkielisissä kandidaattiopinnoissa ja ammatillisessa korkeakoulutuksessa: asiakirjat vaiheittain. Luettelot on koottu automaattisesti korkeakoulujen sivuilta – tarkista ne ennen hakemista. Merkintäsi tallentuvat vain tähän selaimeen ja ovat samat kuin koulutusten sivuilla.",
+    "empty": "Asiakirjaluetteloita ei vielä ole."
+  },
+  "match": {
+    "intro": "Syötä valtiollisten kokeidesi tulokset, niin voit verrata niitä rajoihin, jotka ovat korkeakoulujen seuraavan lukuvuoden valintaperusteissa. Toistaiseksi mukana on vain TalTech."
+  }
+}

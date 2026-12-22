@@ -1,0 +1,500 @@
+{
+  "meta": {
+    "title": "Apua korkeakoulun valintaan Liettuassa"
+  },
+  "home": {
+    "description": "Koulutusluettelo yhdessä paikassa: ensimmäisen syklin ja yhtenäiset koulutukset, joihin haetaan Liettuan yhteishaussa."
+  },
+  "coverage": {
+    "notice": "Täällä ovat Liettuan yhteishaun koulutukset Liettuassa koulunsa käyneille. Kansainvälisille hakijoille on oleskelulupaopas ja asiakirjaluettelot; vuoden kustannukset eivät ole vielä valmiina."
+  },
+  "catalog": {
+    "funding": {
+      "budget": "Valtion rahoittamat paikat",
+      "both": "Valtion rahoittamat ja maksulliset paikat"
+    }
+  },
+  "programme": {
+    "applyTypes": {
+      "unified_portal": "Koulutus on yhteishaun luettelossa: haku tapahtuu LAMA BPO:n yhteishakujärjestelmässä – yksi hakemus useaan korkeakouluun."
+    },
+    "applyNote": "Koskee hakijoita, joilla on liettualainen koulutus; kansainvälisillä hakijoilla menettely voi olla toinen.",
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Ennen matkaa Liettuaan"
+      },
+      "conditions": {
+        "visa_required": "jos tarvitset viisumin Liettuaan"
+      }
+    }
+  },
+  "match": {
+    "intro": "Syötä valtiollisten päättökokeidesi (VBE) tulokset, niin näytämme valintapisteet Liettuan yhteishaun koulutuksiin ja mitkä kokeet vielä puuttuvat."
+  },
+  "rights": {
+    "title": "Oikeutesi, kun haet korkeakouluun",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lähteet",
+    "glossaryLink": "Outoja sanoja? Katso sanasto",
+    "intro": "Mitä Liettuan laki ja yhteishaun menettely antavat hakijalle: milloin vaatimukset julkaistaan, miten hakemus jätetään ja miten sitä muutetaan, miten virhe riitautetaan, milloin sopimus allekirjoitetaan ja mitä valtion rahoitukselle tapahtuu.",
+    "checkedNote": "Laadittu automaattisesti säädösteksteistä, jotka luimme 13. joulukuuta 2026: tiede- ja opiskelulain 1. tammikuuta 2027 voimaan tuleva konsolidoitu versio ja LAMA BPO:n vuoden 2026 yhteishaun menettely, joka hyväksyttiin 17. huhtikuuta 2026. Juristi ei ole tarkistanut tekstiä. Vuoden 2027 haun menettelyä ei ole vielä julkaistu, joten vuoden 2026 menettelystä otetut luvut ja määräajat voivat muuttua. Tämä ei ole oikeudellista neuvontaa: ratkaisevia ovat säädöstekstit ja kunkin korkeakoulun valintaperusteet. Tämä on käännös: jos tekstit eroavat, liettuankielinen teksti on ratkaiseva.",
+    "items": [
+      {
+        "id": "principles-published",
+        "title": "Pisteiden periaatteet julkaistaan viimeistään 1. joulukuuta",
+        "text": "Korkeakoulut hyväksyvät ja julkaisevat valintapisteiden muodostamisen periaatteet ja muut kriteerit joka vuosi viimeistään 1. joulukuuta ja viimeistään 6 kuukautta ennen haun alkua. Vähimmäisvalintapisteet ne julkaisevat viimeistään 1. kesäkuuta. Ne eivät koske henkilöitä, jotka jatkavat keskeytyneitä opintojaan samassa korkeakoulussa samassa opintoalojen ryhmässä.",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (5)"
+      },
+      {
+        "id": "subjects-three-years",
+        "title": "Valinnassa laskettavat aineet tiedetään kolme vuotta etukäteen",
+        "text": "Korkeakoulut julkaisevat ministeriön kanssa sovittuaan luettelon valinnassa laskettavista aineista opintoaloittain viimeistään 3 vuotta ennen kyseisen vuoden syyskuun 1. päivää. Vuoden 2027 luettelot ovat jo LAMA BPO:n verkkosivuilla.",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (3)"
+      },
+      {
+        "id": "who-can-apply",
+        "title": "Kuka voi osallistua kilpailuun",
+        "text": "Ensimmäisen syklin ja yhtenäisiin opintoihin valitaan kilpailulla henkilöitä, joilla on vähintään toisen asteen koulutus ja jotka ovat läpäisseet vähintään kolme valtiollista päättökoetta, joiden keskiarvo yltää asetetulle tasolle. Koevaatimus ei koske henkilöitä, jotka ovat saaneet koulutuksensa ulkomaisten tai kansainvälisten ohjelmien mukaan, henkilöitä, jotka ovat suorittaneet toisen asteen koulutuksen Liettuassa viimeistään 31. joulukuuta 2023, eikä henkilöitä, jotka on sairauden vuoksi vapautettu yhdestä tai useammasta kokeesta.",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (1) ja (2)"
+      },
+      {
+        "id": "no-fee",
+        "title": "Ei hakemusmaksua vuonna 2026",
+        "text": "Vuoden 2026 yhteishaussa ei ollut hakemusmaksua, ja myös hakutoiveiden muuttaminen oli maksutonta. Korkeakoulut voivat periä oman rekisteröintimaksunsa, kun opintosopimus allekirjoitetaan.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 10 ja 70"
+      },
+      {
+        "id": "change-preferences",
+        "title": "Voit muuttaa hakutoiveita määräaikaan asti",
+        "text": "Voit muuttaa hakutoiveiden luetteloa ja järjestystä hakuajan loppuun asti. Järjestys ratkaisee, mihin sinut kutsutaan: saat vain yhden kutsun, joten hakutoiveet on lueteltava mieluisimmasta vähiten mieluisaan.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 23, 74 ja 79"
+      },
+      {
+        "id": "check-score",
+        "title": "Voit tarkistaa pisteesi ja riitauttaa virheen",
+        "text": "BPIS-järjestelmässä voit tarkistaa jokaisen hakutoiveen kohdalta valintapisteesi ja sinua koskevat vähimmäispisteet. Jos huomaat virheen, voit jättää LAMA BPO:lle kirjallisen valituksen viimeistään 24 tuntia ennen hakemisen lopullista määräaikaa.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohta 64"
+      },
+      {
+        "id": "one-invitation",
+        "title": "Yksi kutsu ja määräaika sopimukselle",
+        "text": "Jos menestyt kilpailussa, saat yhden kutsun opiskelupaikalle; jos et, saat kielteisen vastauksen. Kutsutun on allekirjoitettava opintosopimus korkeakoulun kanssa kutsussa ilmoitetussa ajassa; jos sopimusta ei allekirjoiteta ajoissa, kutsu perutaan.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 71 ja 79"
+      },
+      {
+        "id": "additional-admission",
+        "title": "Voit osallistua lisähakuun, vaikka jätit päähaun väliin",
+        "text": "Lisähakuun voivat osallistua myös henkilöt, jotka eivät rekisteröityneet päähaun aikana. Jos olet jo allekirjoittanut sopimuksen valtion rahoittamista opinnoista tai saanut opintostipendin, voit lisähaussa kilpailla vain paikasta ilman valtion rahoitusta.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohta 81"
+      },
+      {
+        "id": "programme-withdrawn",
+        "title": "Koulutus voidaan perua – siitä on ilmoitettava sinulle",
+        "text": "Korkeakoulu voi perua koulutuksen kuluvan vuoden hausta, mutta viimeistään 3 päivää ennen hakuajan päättymistä, jotta sen valinneet hakijat saavat tiedon ja ehtivät valita muita hakutoiveita. Valtion korkeakoulun koulutukseen ei oteta opiskelijoita, jos kutsuttavia olisi vähemmän kuin ministerin vahvistama paikkojen vähimmäismäärä.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 19 ja 66"
+      },
+      {
+        "id": "results-published",
+        "title": "Haun tulokset julkistetaan",
+        "text": "Korkeakoulut julkaisevat verkkosivuillaan joka vuosi viimeistään 1. lokakuuta, kuinka monta henkilöä kuhunkin koulutukseen otettiin. Samaan päivään mennessä ministeriö julkaisee valittujen määrät korkeakouluittain, opintoaloittain, koulutuksittain ja rahoitusmuodoittain.",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (8)"
+      },
+      {
+        "id": "contract-and-price",
+        "title": "Opintosopimus ja hinta",
+        "text": "Opiskelijan ja korkeakoulun suhteesta tehdään opintosopimus; sen vakioehdot vahvistaa ministeri. Opintojen hinta on ilmoitettava korkeakoulun valintaperusteissa. Sopimuksen voi allekirjoittaa sähköisesti tai paikan päällä; sen teksti kannattaa lukea ennen allekirjoittamista.",
+        "source": "Tiede- ja opiskelulaki, 61 artikla (2) ja 83 artikla (1); LAMA BPO:n yhteishaun menettely 2026, kohdat 68 ja 69"
+      },
+      {
+        "id": "funding-kept",
+        "title": "Valtion rahoitus säilyy, jos opiskelet hyvin",
+        "text": "Valtion rahoittamalla paikalla oleva opiskelija säilyttää rahoituksen, jos hän korkeakoulun määräämän arviointijakson (enintään opiskeluvuosi) jälkeen täyttää hyvän opiskelun kriteerit: ei suorittamattomia opintoja ja erinomainen tai tyypillinen saavutustaso. Opiskelija, joka ei täytä niitä, menettää rahoituksen ja maksaa siitä lähtien korkeakoulun opintojen hinnan; poikkeuksesta säädetään lain 78 artiklassa (6).",
+        "source": "Tiede- ja opiskelulaki, 78 artikla (4), (5) ja (6)"
+      },
+      {
+        "id": "no-extra-payments",
+        "title": "Ei ylimääräisiä maksuja valtion rahoittamalla paikalla",
+        "text": "Valtion rahoittamilla paikoilla opiskelevien ei tarvitse maksaa valtion korkeakoululle maksuja, jotka liittyvät suoraan koulutuksen toteuttamiseen, paitsi lain 80 artiklassa (3) mainituissa tapauksissa.",
+        "source": "Tiede- ja opiskelulaki, 83 artikla (5)"
+      },
+      {
+        "id": "complaints",
+        "title": "Opiskelijan valitus käsitellään 15 päivässä",
+        "text": "Kun olet opiskelija, voit kirjoittaa korkeakoulun johtajalle oikeuksiesi tai oikeutettujen etujesi loukkaamisesta: johtajan tai valtuutettujen henkilöiden on käsiteltävä pyyntö tai valitus 15 kalenteripäivän kuluessa ja vastattava kirjallisesti. Korkeakoulussa on myös riitojenratkaisulautakunta, joka ratkaisee opiskelijoiden ja hallinnon väliset riidat.",
+        "source": "Tiede- ja opiskelulaki, 62 artikla (7) ja (8)"
+      },
+      {
+        "id": "your-data",
+        "title": "Tietosi hakujärjestelmässä",
+        "text": "LAMA BPO:n tai korkeakoulun on pyynnöstä kerrottava sinulle viipymättä tarkasti, mitä henkilötietojasi käsitellään ja mihin tarkoituksiin. Jos pyydät tietojesi poistamista, ne on poistettava, ellei käsittelyn tarkoitus tai laki edellytä niiden säilyttämistä.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 96 ja 97"
+      },
+      {
+        "id": "education-abroad",
+        "title": "Jos olet saanut koulutuksesi ulkomailla",
+        "text": "Jos olet saanut koulutuksesi ulkomaisessa oppilaitoksessa tai kansainvälisen järjestön ohjelman mukaan, tarvitset asiakirjan, jolla se tunnustetaan Liettuassa; tunnustamisen tekee korkeakoulutuksen laadunarviointikeskus (SKVC) tai siihen oikeutettu korkeakoulu. Latviassa ja Virossa vuodesta 2019 alkaen suoritettu toisen asteen koulutus tunnustetaan automaattisesti. Jos opinnot ovat liettuankielisiä etkä ole opiskellut liettuaa, sinun on läpäistävä liettuan kielen koe. Ulkomaalaiset, joilla ei ole oikeutta valtion rahoittamiin paikkoihin, hakevat suoraan korkeakouluun.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 24, 25 ja 37"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Liettuan tasavallan tiede- ja opiskelulaki (nro XI-242), konsolidoitu versio (liettuaksi)",
+        "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.343430/asr"
+      },
+      {
+        "label": "LAMA BPO: Yhteishaun menettely Liettuan korkeakoulujen lyhyen syklin, ensimmäisen syklin, yhtenäisiin ja ammatillisiin opintoihin vuonna 2026 (liettuaksi)",
+        "url": "https://lamabpo.lt/wp-content/uploads/2026/04/Bendrojo-priemimo-i-Lietuvos-aukstuju-mokyklu-trumposios-pakopos-pirmosios-pakopos-vientisasias-ir-profesines-studijas-2026-metu-tvarkos-aprasas.pdf"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Hakusanasto",
+    "sourceLabel": "Lähde",
+    "rightsLink": "Oikeutesi, kun haet",
+    "intro": "Sanoja, joita kohtaat Liettuan valintaperusteissa ja tällä sivustolla. Suluissa on liettuankielinen termi niin kuin se kirjoitetaan asiakirjoissa. Määritelmät ovat tiede- ja opiskelulaista ja LAMA BPO:n yhteishaun menettelystä; jokaisen kohdalla on lähde. Vuodella 2026 merkityt luvut ovat vuoden 2026 menettelystä; vuoden 2027 menettelyä ei ole vielä julkaistu. Tämä on käännös: jos tekstit eroavat, liettuankielinen teksti on ratkaiseva.",
+    "items": [
+      {
+        "id": "general-admission",
+        "term": "Yhteishaku (bendrasis priėmimas)",
+        "definition": "Keskitetty haku Liettuan yliopistojen ja collegeiden lyhyen syklin, ensimmäisen syklin ja yhtenäisiin opintoihin. Se tapahtuu erillisessä valtion tietojärjestelmässä, ja sen järjestää LAMA BPO.",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (8); LAMA BPO:n yhteishaun menettely 2026, kohdat 2 ja 4"
+      },
+      {
+        "id": "lama-bpo",
+        "term": "LAMA BPO",
+        "definition": "Liettuan korkeakoulujen yhdistys yhteishaun järjestämistä varten. Se järjestää ja toteuttaa haun, käsittelee hakijoiden tiedot, muodostaa valintajonot ja ilmoittaa kutsut opiskelemaan.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohta 2"
+      },
+      {
+        "id": "bpis",
+        "term": "BPIS, yhteishaun tietojärjestelmä (Bendrojo priėmimo informacinė sistema)",
+        "definition": "Järjestelmä, jossa hakija rekisteröityy, jättää hakemuksen ja näkee tietonsa, valintapisteensä ja kutsun opiskelemaan. Siihen kirjaudutaan osoitteessa lamabpo.lt.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 8 ja 21"
+      },
+      {
+        "id": "application",
+        "term": "Hakemus (prašymas priimti studijuoti)",
+        "definition": "BPIS-järjestelmän tiedot: hakijan henkilöllisyys ja yhteystiedot, koulutus ja muut saavutukset sekä valitut hakutoiveet. Hakutoiveita voi muuttaa hakuajan loppuun asti.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohta 23"
+      },
+      {
+        "id": "preference",
+        "term": "Hakutoive (pageidavimas)",
+        "definition": "Tietyn korkeakoulun koulutus, joka valitaan yhdessä rahoitusmuodon kanssa: valtion rahoittama paikka, paikka ilman valtion rahoitusta mutta opintostipendillä tai paikka ilman valtion rahoitusta. Vuonna 2026 päähaussa sai olla enintään 9 hakutoivetta ja lisähaussa enintään 6. Hakutoiveet luetellaan mieluisimmasta vähiten mieluisaan.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohta 26"
+      },
+      {
+        "id": "state-exam",
+        "term": "Valtiollinen päättökoe, VBE (valstybinis brandos egzaminas)",
+        "definition": "Toisen asteen koulutuksen lopussa suoritettava koe. Ensimmäisen syklin ja yhtenäisiin opintoihin pääsyyn on läpäistävä vähintään kolme: liettuan kieli ja kirjallisuus, matematiikka ja yksi valinnainen. Taiteiden opintoalaryhmässä matematiikan koetta ei vaadita.",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (1)"
+      },
+      {
+        "id": "minimum-average",
+        "term": "Kolmen kokeen keskiarvovaatimus (trijų VBE vidurkis)",
+        "definition": "Kolmen vaaditun valtiollisen päättökokeen keskiarvon on yllettävä asetetulle tasolle: perustasolle yliopisto-opinnoissa ja tyydyttävälle tasolle college-opinnoissa. Vuoden 2026 haussa tämä tarkoitti vuonna 2025 tai myöhemmin koulunsa päättäneille vähintään 50 pistettä (yliopisto-opinnot) ja vähintään 41 pistettä (college-opinnot).",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (1); LAMA BPO:n yhteishaun menettely 2026, kohta 29"
+      },
+      {
+        "id": "competition-score",
+        "term": "Valintapisteet (konkursinis balas)",
+        "definition": "Pisteet, joiden mukaan hakijat asetetaan kilpailussa järjestykseen. Ne lasketaan päättökokeiden tuloksista, koulumenestyksestä ja muiden erityisten kykyjen arvioinneista. Korkeakoulut julkaisevat pisteiden muodostamisen periaatteet joka vuosi viimeistään 1. joulukuuta.",
+        "source": "Tiede- ja opiskelulaki, 77 artikla (1) ja 59 artikla (5)"
+      },
+      {
+        "id": "extra-points",
+        "term": "Lisäpisteet (papildomi balai)",
+        "definition": "Pisteet, jotka lisätään valintapisteisiin muista saavutuksista, esimerkiksi palkintosijoista kansainvälisissä ja kansallisissa olympialaisissa ja kilpailuissa. Vuonna 2026 lisäpisteitä sai olla yhteensä enintään 2,5.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 28 ja 55"
+      },
+      {
+        "id": "minimum-score",
+        "term": "Vähimmäisvalintapisteet (mažiausias stojamasis konkursinis balas)",
+        "definition": "Pienimmät valintapisteet, joilla voi kilpailla paikasta tietyssä korkeakoulussa. Jokainen korkeakoulu asettaa ne itse ja julkaisee ne viimeistään 1. kesäkuuta; ne voivat olla eri korkeakouluissa erilaiset.",
+        "source": "Tiede- ja opiskelulaki, 59 artikla (5); LAMA BPO:n yhteishaun menettely 2026, kohta 54"
+      },
+      {
+        "id": "competition-queue",
+        "term": "Valintajono, ensimmäinen ja toinen (konkursinė eilė)",
+        "definition": "Valtion rahoittamien paikkojen ja opintostipendien hakijoiden järjestys valintapisteiden mukaan. Jonoja on kaksi: ensimmäisessä ovat kaikki, jotka täyttävät pääsyvaatimukset; toisessa heistä ne, jotka täyttävät lisäehdon, esimerkiksi ovat suorittaneet lyhyen syklin opinnot tai joilla on laissa määrätyn pituinen käytännön työkokemus.",
+        "source": "Tiede- ja opiskelulaki, 77 artikla (1) ja (1¹)"
+      },
+      {
+        "id": "state-funded-place",
+        "term": "Valtion rahoittama paikka (valstybės finansuojama studijų vieta)",
+        "definition": "Opiskelupaikka, jonka opintojen hinnan maksaa valtio. Tällaisella paikalla opiskelevan ei tarvitse maksaa valtion korkeakoululle maksuja, jotka liittyvät suoraan koulutuksen toteuttamiseen, paitsi laissa mainituissa tapauksissa.",
+        "source": "Tiede- ja opiskelulaki, 77 artikla (1) ja 83 artikla (5)"
+      },
+      {
+        "id": "non-funded-place",
+        "term": "Paikka ilman valtion rahoitusta (valstybės nefinansuojama studijų vieta)",
+        "definition": "Opiskelupaikka, jonka opinnot opiskelija maksaa itse. Opintojen hinnan määrää korkeakoulu, ja se ilmoitetaan valintaperusteissa.",
+        "source": "Tiede- ja opiskelulaki, 83 artikla (1); LAMA BPO:n yhteishaun menettely 2026, kohta 6"
+      },
+      {
+        "id": "study-stipend",
+        "term": "Opintostipendi (studijų stipendija)",
+        "definition": "Stipendi, joka myönnetään korkeimmat valintapisteet saaneille, jotka on otettu paikoille ilman valtion rahoitusta. Se vastaa opintojen normihintaa (tai todellista hintaa, jos se on pienempi) ja maksetaan valtion budjetista opiskeluajalta.",
+        "source": "Tiede- ja opiskelulaki, 82 artikla (10)"
+      },
+      {
+        "id": "normative-price",
+        "term": "Opintojen normihinta (norminė studijų kaina)",
+        "definition": "Opintoalan, opintoalojen ryhmän tai koulutuksen opintojen hinta, joka lasketaan hallituksen määräämällä tavalla. Opetus-, tiede- ja urheiluministeri vahvistaa sen joka vuosi viimeistään 31. tammikuuta. Jos korkeakoulun oma hinta on korkeampi, valtio maksaa vain normihinnan.",
+        "source": "Tiede- ja opiskelulaki, 83 artikla (4)"
+      },
+      {
+        "id": "invitation",
+        "term": "Kutsu opiskelemaan (kvietimas studijuoti)",
+        "definition": "Kilpailussa menestynyt hakija saa yhden kutsun tietylle opiskelupaikalle; muut saavat kielteisen vastauksen. Kutsutun on allekirjoitettava opintosopimus kutsussa ilmoitetussa ajassa, muuten kutsu perutaan.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 71 ja 79"
+      },
+      {
+        "id": "study-contract",
+        "term": "Opintosopimus (studijų sutartis)",
+        "definition": "Sopimus, jolla vahvistetaan opiskelijan ja korkeakoulun suhde. Sen vakioehdot vahvistaa ministeri. Kun sopimus on allekirjoitettu, hakija katsotaan otetuksi opiskelijaksi.",
+        "source": "Tiede- ja opiskelulaki, 61 artikla (2); LAMA BPO:n yhteishaun menettely 2026, kohta 70"
+      },
+      {
+        "id": "main-additional",
+        "term": "Päähaku ja lisähaku (pagrindinis ir papildomas priėmimas)",
+        "definition": "Yhteishaku etenee vaiheittain. Päähaun jälkeen täyttämättä jääneistä paikoista ilmoitetaan lisähaku; vuonna 2026 siinä oli kaksi vaihetta.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohdat 80 ja 82"
+      },
+      {
+        "id": "direct-admission",
+        "term": "Suora haku (tiesioginis priėmimas)",
+        "definition": "Haku paikoille ilman valtion rahoitusta, jonka korkeakoulu järjestää itse yhteishaun kilpailun ulkopuolella. Korkeakoulu vie suoraan valittujen tiedot BPIS-järjestelmään.",
+        "source": "LAMA BPO:n yhteishaun menettely 2026, kohta 86"
+      },
+      {
+        "id": "cycles",
+        "term": "Opintojen syklit (studijų pakopos)",
+        "definition": "Opinnot jakautuvat lyhyeen sykliin, ensimmäiseen sykliin (ammatillisen kandidaatin tutkinto tai kandidaatin tutkinto), toiseen sykliin (maisterin tutkinto) ja kolmanteen sykliin (tohtorin tutkinto).",
+        "source": "Tiede- ja opiskelulaki, 52 artikla (2), (4) ja (5)"
+      },
+      {
+        "id": "integrated",
+        "term": "Yhtenäiset opinnot (vientisosios studijos)",
+        "definition": "Opinnot, joissa yhdistyvät ensimmäinen ja toinen sykli: valmistuva saa suoraan maisterin tutkinnon. Koulutuksen laajuus on 300 tai 360 opintopistettä. Niihin haetaan toisen asteen koulutuksen jälkeen.",
+        "source": "Tiede- ja opiskelulaki, 52 artikla (7), 53 artikla (7) ja 59 artikla (1)"
+      },
+      {
+        "id": "university-college",
+        "term": "Yliopisto- ja college-opinnot (universitetinės ir koleginės studijos)",
+        "definition": "Yliopisto antaa yliopistotasoista korkeakoulutusta; ensimmäisen syklin yliopisto-opinnot johtavat kandidaatin tutkintoon. College (kolegija) antaa college-tasoista korkeakoulutusta, joka perustuu soveltavaan tutkimukseen ja ammatilliseen käytäntöön; sen opinnot johtavat ammatillisen kandidaatin tutkintoon.",
+        "source": "Tiede- ja opiskelulaki, 10 artikla (4), 11 artikla (1) ja 52 artikla (4)"
+      },
+      {
+        "id": "study-mode",
+        "term": "Päätoiminen ja osa-aikainen muoto (nuolatinė ir ištęstinė forma)",
+        "definition": "Päätoimiset opinnot ovat yleensä 60 opintopistettä vuodessa (vähintään 45). Osa-aikaisissa opinnoissa opintopisteitä voi olla vuodessa vähemmän, mutta ne saavat kestää enintään puolitoistakertaisen ajan. Kummassakin muodossa saatu koulutus on samanarvoinen.",
+        "source": "Tiede- ja opiskelulaki, 53 artikla (3) ja (4)"
+      },
+      {
+        "id": "credit",
+        "term": "Opintopiste (studijų kreditas)",
+        "definition": "Opintojen laajuuden yksikkö, joka mittaa opiskelijan keskimääräistä työmäärää osaamistavoitteiden saavuttamiseksi. Ensimmäisen syklin koulutus voi olla 180, 210 tai 240 opintopistettä.",
+        "source": "Tiede- ja opiskelulaki, 4 artikla (23) ja 53 artikla (6)"
+      },
+      {
+        "id": "study-field",
+        "term": "Opintoala (studijų kryptis)",
+        "definition": "Opintojen, ammatin ja tutkimuksen alue, jota yhdistävät yhteinen ajatus, osaamistavoitteet ja tavat saavuttaa ne. Alat kootaan ryhmiksi; niiden mukaan jaetaan valtion rahoittamat paikat ja määrätään valinnassa laskettavat aineet.",
+        "source": "Tiede- ja opiskelulaki, 4 artikla (24), 59 artikla (3) ja 77 artikla (3)"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Tietosuojaseloste",
+    "intro": "Miten tämä sivusto käsittelee henkilötietoja: mitä säilytämme, mitä emme ja mitkä ovat oikeutesi. Tämä on käännös: jos tekstit eroavat, liettuankielinen teksti on ratkaiseva.",
+    "updated": "Versio: 22. marraskuuta 2026",
+    "authorityLabel": "Liettuan valtion tietosuojaviranomainen (vdai.lrv.lt)",
+    "authorityUrl": "https://vdai.lrv.lt/en/",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "Lyhyesti",
+        "body": [
+          "- Sivustolla ei ole käyttäjätilejä, eikä se vaadi rekisteröitymistä.",
+          "- Laskuriin tai osioon ”Valintavaatimusten tarkistus” syöttämäsi koetulokset lasketaan selaimessasi. Niitä ei lähetetä palvelimellemme; jotta ne eivät katoaisi, kun avaat koulutuksen sivun, ne säilyvät vain kyseisessä selaimen välilehdessä, kunnes suljet sen.",
+          "- Emme käytä seurantaevästeitä emmekä näytä mainoksia.",
+          "- Tallentamasi koulutukset (tähdet) säilyvät vain omalla laitteellasi."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Kuka on vastuussa",
+        "body": [
+          "Rekisterinpitäjä on {controller}. Henkilötietoja koskevat kysymykset: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "Kun vierailet sivustolla",
+        "body": [
+          "Kun avaat sivun, verkkopalvelimemme tallentaa automaattisesti teknisiä tietoja: IP-osoitteesi, ajankohdan, pyydetyn osoitteen ja selaimen tyypin. Näin sivusto toimii ja pysyy turvallisena. Emme käytä tietoja kenenkään tunnistamiseen.",
+          "Oikeusperuste: oikeutettu etumme pitää sivusto turvallisena ja toiminnassa (yleinen tietosuoja-asetus, 6 artiklan 1 kohdan f alakohta). Tietoja säilytetään 14 päivää, minkä jälkeen ne poistetaan automaattisesti.",
+          "Ensimmäisellä käynnillä valitsemme kielen (latvia, liettua tai englanti) selaimesi kieliasetuksen mukaan, ja jos asetus on jokin muu kieli, englannin; tätä ei tallenneta."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Kysely ja laskurit",
+        "body": [
+          "- Laskurin ja osion ”Valintavaatimusten tarkistus” koetulokset lasketaan vain selaimessasi. Niitä ei lähetetä palvelimelle eikä lisätä sivun osoitteeseen. Ne säilyvät selaimen istuntomuistissa (sessionStorage) vain kyseisessä välilehdessä ja poistetaan, kun suljet välilehden tai valitset ”Poista tulokset”.",
+          "- Kyselyssä valitsemasi suodattimet (kiinnostava ala, koulutustaso, kaupunki, opiskelun kieli ja muoto) lisätään sivun osoitteeseen, jotta koulutusten luettelo voidaan näyttää. Ne päätyvät käynnin mukana teknisiin lokeihin (ks. edellä), mutta emme yhdistä niitä henkilöön. Kyselyn kokeita koskevia vastauksia ei lähetetä palvelimelle."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Tallennetut koulutukset",
+        "body": [
+          "Luettelo tähdellä merkitsemistäsi koulutuksista säilyy vain selaimessasi (localStorage). Voit poistaa sen tyhjentämällä sivuston tiedot selaimen asetuksissa. Tallennus tarvitaan toimintoon, jonka käytön valitset itse. Koulutuksen sivun asiakirjaluettelon merkinnät säilyvät samalla tavalla.",
+          "Kun avaat luettelon, selaimesi hakee koulutusten tiedot tietokannastamme. Pyynnössä ovat koulutusten tunnisteet; kuten mikä tahansa käynti, se päätyy palveluntarjoajan teknisiin lokeihin. Emme tallenna luetteloa emmekä yhdistä sitä henkilöön."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Evästeet",
+        "body": [
+          "Emme käytä evästeitä seurantaan. Sivusto säilyttää selaimessasi vain tallennettujen koulutusten luettelon sekä välilehden sulkemiseen asti syöttämäsi koetulokset ja tulosluettelon avoinna olevan sivun (ks. edellä)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Käyttötilastot",
+        "body": [
+          "Käytämme PostHog-analytiikkaa, jonka palvelimet ovat Euroopan unionissa, ymmärtääksemme, mitä sivuja luetaan, kuinka nopeasti ne latautuvat ja käytetäänkö kyselyä ja laskuria tulokseen asti. Sen asetukset ovat:",
+          "- ei evästeitä eikä selaimeen tallennettuja tietoja;",
+          "- ei henkilöiden tunnistamista, ei käyntien tallentamista eikä täytettyjen kenttien sisältöä – koetulokset eivät koskaan päädy analytiikkaan;",
+          "- IP-osoitteita ei tallenneta.",
+          "Oikeusperuste: oikeutettu etumme parantaa sivustoa (6 artiklan 1 kohdan f alakohta). Voit vastustaa käsittelyä – kirjoita osoitteeseen {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Koululaiset ja nuoret",
+        "body": [
+          "Sivusto on tarkoitettu ennen kaikkea koululaisille ja nuorille. Liettuassa lapsi voi itse antaa suostumuksen tietoyhteiskunnan palveluun 14 vuoden iästä alkaen; nuoremman lapsen osalta tarvitaan vanhemman tai laillisen huoltajan suostumus (laki henkilötietojen oikeudellisesta suojasta, 6 artikla; yleinen tietosuoja-asetus, 8 artikla).",
+          "Emme tallenna sivustolle syöttämiäsi koetuloksia palvelimellemme emmekä lähetä niitä kenellekään: ne pysyvät vain selaimesi välilehdessä, kunnes suljet sen."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Kenelle luovutamme tietoja",
+        "body": [
+          "Emme myy tietoja emmekä näytä mainoksia. Tietoja käsittelevät vain palveluntarjoajamme (henkilötietojen käsittelijät) ja vain meidän puolestamme:",
+          "- palvelintilan tarjoaja Contabo GmbH, Saksa (sivuston ylläpito; palvelin on Euroopan unionissa);",
+          "- tietokannan tarjoaja (palvelimet Euroopan unionissa);",
+          "- PostHog (käyttötilastot, palvelimet Euroopan unionissa);",
+          "Jos kirjoitat meille, kirjeenvaihto säilyy Gmail-postilaatikossa. Google tarjoaa palvelun omien ehtojensa ja tietosuojakäytäntönsä (policies.google.com/privacy) mukaisesti itsenäisenä rekisterinpitäjänä, ei meidän puolestamme: meillä ei ole Googlen kanssa sopimusta henkilötietojen käsittelystä. Kirjeenvaihtoa voidaan säilyttää myös Euroopan talousalueen ulkopuolella.",
+          "Jos palveluntarjoaja siirtää tietoja Euroopan talousalueen ulkopuolelle, se tekee sen Euroopan komission hyväksymin suojatoimin, esimerkiksi vakiosopimuslausekkeilla."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Oikeutesi",
+        "body": [
+          "Sinulla on oikeus:",
+          "- saada tietoa tiedoistasi ja tutustua niihin;",
+          "- pyytää niiden oikaisemista tai poistamista;",
+          "- rajoittaa käsittelyä ja vastustaa oikeutettuun etuun perustuvaa käsittelyä;",
+          "- saada tietosi siirrettävässä muodossa;",
+          "- peruuttaa suostumus milloin tahansa.",
+          "Kirjoita osoitteeseen {email} – vastaamme kuukauden kuluessa. Jos katsot, että oikeuksiasi on loukattu, voit tehdä valituksen Liettuan valtion tietosuojaviranomaiselle (vdai.lrv.lt) tai rekisterinpitäjän maan valvontaviranomaiselle, Latvian tietosuojaviranomaiselle (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Jos kirjoitat meille",
+        "body": [
+          "Koulutuksen sivulla ja laskurissa on linkki virheestä ilmoittamiseen. Se avaa oman sähköpostiohjelmasi – lähetät viestin itse; sivusto ei lähetä mitään puolestasi.",
+          "Jos kirjoitat meille, saamme sähköpostiosoitteesi ja viestisi sisällön. Käytämme niitä vain tietojen tarkistamiseen ja korjaamiseen sekä sinulle vastaamiseen. Älä liitä mukaan koetuloksia – emme tarvitse niitä.",
+          "Oikeusperuste: oikeutettu etumme pitää sivuston tiedot oikeina (6 artiklan 1 kohdan f alakohta). Poistamme kirjeenvaihdon viimeistään 12 kuukauden kuluttua viimeisestä viestistä."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automaattiset päätökset",
+        "body": [
+          "Emme tee automaattisia päätöksiä, jotka vaikuttavat sinuun, emmekä harjoita profilointia. Sivuston laskelmat ovat suuntaa antavia; lopullisen valintapäätöksen tekee korkeakoulu."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Muutokset",
+        "body": [
+          "Jos seloste muuttuu, päivitämme tämän sivun ja version päivämäärän."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Oleskelulupa opintoja varten Liettuassa",
+    "sourceLabel": "Oikeusperusta",
+    "sourcesTitle": "Säädökset",
+    "intro": "Mitä toisesta maasta tuleva opiskelija tarvitsee asuakseen Liettuassa opintojen aikana: kuka tarvitsee oleskeluluvan, mitkä ehdot ovat voimassa, missä lupaa haetaan ja mitkä säännöt ovat voimassa kirjoittautumisen jälkeen. Jokaisessa kohdassa mainitaan lain artikla, johon se perustuu.",
+    "checkedNote": "Jokainen kohta on tarkistettu 19. marraskuuta 2026 lain konsolidoidusta versiosta, joka on voimassa 1. tammikuuta 2027 alkaen. Jokaisen hakemuksen ratkaisee maahanmuuttovirasto (Migracijos departamentas); tämä sivu ei korvaa sen ohjeita. Tämä on käännös: jos tekstit eroavat, liettuankielinen teksti on ratkaiseva.",
+    "sources": [
+      {
+        "label": "Laki ulkomaalaisten oikeusasemasta (Įstatymas dėl užsieniečių teisinės padėties, nro IX-2206)",
+        "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.232378/asr"
+      }
+    ],
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EU- ja EFTA-maiden kansalaiset eivät tarvitse oleskelulupaa",
+        "text": "EU:n jäsenvaltion kansalainen voi saapua Liettuaan ja oleskella siellä enintään 3 kuukautta. Jos hän tulee asumaan yli 3 kuukaudeksi puolen vuoden aikana, hän saa todistuksen tilapäisestä oleskeluoikeudesta. Opiskelijalla on tämä oikeus, jos hänet on hyväksytty opiskelemaan ja hänellä on riittävät varat elämiseen ja voimassa oleva sairausvakuutus. Hakemus ratkaistaan kuukauden kuluessa. Samat säännöt koskevat EFTA-maiden (Islanti, Liechtenstein, Norja ja Sveitsi) kansalaisia.",
+        "source": "1 artikla (2¹), 97 artikla (1), 99 artikla (1), 99¹ artikla ja 101 artikla (1), 3 kohta"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kaikki muut: määräaikainen oleskelulupa opintoja varten",
+        "text": "Määräaikainen oleskelulupa voidaan myöntää ulkomaalaiselle, joka on hyväksytty korkeakouluun koulutukseen, maisterikoulutukseen, erikoistumiskoulutukseen (rezidentūra) tai tohtoriopintoihin. Opintoja varten se myönnetään opintojen ajaksi, kuitenkin enintään 2 vuodeksi, ja se voidaan uusia; viimeisenä opiskeluvuonna enintään 6 kuukautta pidemmäksi ajaksi. Yhteensä enintään 8 vuotta, lukuun ottamatta erikoistumiskoulutusta ja tohtoriopintoja (tohtoriopintoihin se myönnetään 3 vuodeksi). Matkustusasiakirjan on oltava voimassa 3 kuukautta pidempään kuin luvan; muuten lupa myönnetään lyhyemmäksi ajaksi.",
+        "source": "40 artikla (1), 6 kohta ja (4), 46 artikla (1), 1 ja 5 kohta, (2) ja (4)"
+      },
+      {
+        "id": "conditions",
+        "title": "Ehdot: varat, sairausvakuutus, asunto ja tiedot itsestäsi",
+        "text": "Hakijan on täytettävä Schengenin rajasäännöstön maahantuloedellytykset, ja hänellä on oltava voimassa oleva sairausvakuutus ja riittävät varat elämiseen Liettuassa; riittävänä pidettävän summan vahvistaa sosiaaliturva- ja työministeri. Opiskelijalta lupa evätään myös, jos varat eivät riitä opintoihin ja paluumatkaan. Sinun on annettava kirjallinen sitoumus ilmoittaa asuinpaikkasi tiloissa, joissa on asuinpinta-alaa vähintään 4 m² henkilöä kohti, luettelo matkoista ja oleskeluista ulkomailla sekä yksityiskohtaiset tiedot itsestäsi, myös yhteyksistä Liettuassa asuviin henkilöihin ja ulkomaisiin tiedustelu-, turvallisuus- tai sotilaslaitoksiin. Ilman näitä tietoja hakemusta ei oteta vastaan.",
+        "source": "26 artikla (1), (3¹) ja (4), 27 artikla, 35 artikla (1), 5 kohta"
+      },
+      {
+        "id": "submitting",
+        "title": "Missä haetaan",
+        "text": "Liettuan ulkopuolelta hakemuksen maahanmuuttovirastolle voi jättää ulkoisen palveluntarjoajan kautta. Laillisesti Liettuassa oleva opiskelija voi hakea maahanmuuttovirastossa, jos hänellä on Liettuan kansallinen viisumi, voimassa oleva määräaikainen oleskelulupa tai toisen Schengen- tai EU-valtion oleskelulupa tai jos hän on Liettuassa viisumivapaasti. Hakemuksen jättäminen ei sinänsä anna oikeutta jäädä Liettuaan sen käsittelyn ajaksi. Päätös opintoja varten haetusta luvasta tehdään 2 kuukauden kuluessa.",
+        "source": "11 artikla (2), 28 artikla (2), (2¹) ja (4), 33 artikla (1), 2 kohdan c alakohta"
+      },
+      {
+        "id": "visa",
+        "title": "Kansallinen viisumi",
+        "text": "Kansallinen viisumi voidaan myöntää ulkomaalaiselle, joka tulee Liettuaan pitkäaikaiseen oleskeluun; se myönnetään enintään 12 kuukaudeksi. Hakemisen yhteydessä otetaan kasvokuva ja kymmenen sormenjälkeä. Sairausvakuutuksen on oltava voimassa kaikissa Schengen-valtioissa, ja sen vakuutusmäärän on oltava vähintään 30 000 euroa.",
+        "source": "17 artikla ja 6¹ artikla"
+      },
+      {
+        "id": "work",
+        "title": "Työnteko opintojen aikana",
+        "text": "Opiskelijalla, jolla on määräaikainen oleskelulupa opintoja varten, on oikeus työskennellä. Ensimmäisen syklin 1. ja 2. vuoden opiskelijat voivat työskennellä enintään 20 tuntia viikossa, lukuun ottamatta kesälomaa ja korkeakoulun määräämiä harjoittelujaksoja. Rajan rikkominen on peruste luvan peruuttamiselle.",
+        "source": "46 artikla (6), 50 artikla (1), 9 kohta, 58 artikla (1), 1¹ kohta"
+      },
+      {
+        "id": "progress",
+        "title": "Opintojen eteneminen vaikuttaa lupaan",
+        "text": "Lupa voidaan uusia, jos opiskelija on suorittanut viimeisen lukuvuoden aikana vähintään 40 opintopistettä, tai perustellusta syystä vähemmän, eikä ole keskeyttänyt opintojaan. Lupa peruutetaan, jos opinnot keskeytetään, opiskelija ei saapunut opiskelemaan tai suoritti ilman perusteltua syytä alle 40 opintopistettä; ennen sitä maahanmuuttovirasto kuulee korkeakoulua. Opiskelijan, joka hakee vastaavaan koulutukseen toisessa korkeakoulussa, on osoitettava 2 kuukauden kuluessa, että hänet on hyväksytty.",
+        "source": "35 artikla (1), 18 kohta ja (1¹), 46 artikla (2) ja (7), 50 artikla (1), 9 kohta ja (1¹)"
+      },
+      {
+        "id": "after-studies",
+        "title": "Valmistumisen jälkeen",
+        "text": "Kun opiskeluaika päättyy tai opinnot keskeytetään, ulkomaalaisen on poistuttava maasta, ellei hän saa oleskelulupaa muulla perusteella. Liettuassa valmistunut ulkomaalainen voi saada määräaikaisen oleskeluluvan 12 kuukaudeksi etsiäkseen työtä ja aloittaakseen työn tai ryhtyäkseen yrittäjäksi, jos tutkinnon saamisesta on kulunut enintään yksi vuosi. Tällainen hakemus ratkaistaan kuukauden kuluessa.",
+        "source": "33 artikla (1), 3 kohdan c alakohta, 40 artikla (1), 15 kohta, 46 artikla (5), 49⁴ artikla"
+      }
+    ]
+  },
+  "studentDocuments": {
+    "intro": "Mitä Liettuan korkeakoulut pyytävät kansainvälisiltä hakijoilta englanninkielisissä kandidaatin ja ammatillisen kandidaatin koulutuksissa: asiakirjat vaiheittain. Luettelot on koottu automaattisesti korkeakoulujen sivuilta – tarkista ne ennen hakemista. Merkintäsi tallentuvat vain tähän selaimeen ja ovat samat kuin koulutusten sivuilla.",
+    "empty": "Asiakirjaluetteloita ei vielä ole."
+  }
+}
