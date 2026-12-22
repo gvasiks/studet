@@ -118,8 +118,8 @@ EDITIONS: dict[int, Edition] = {
     2027: Edition(
         copy_path="docs/source-documents/rsu/uznemsanas-noteikumi-pamatstudijas-2027-28.pdf",
         source_url=(
-            "https://www.rsu.lv/sites/default/files/imce/Dokumenti/noteikumi/"
-            "uznemsanas_noteikumi_pamatstudijas_2027_2028_akad_gads.pdf"
+            # до 2026-12-22 — PDF; вуз его удалил и опубликовал те же правила страницей
+            "https://www.rsu.lv/uznemsanas-noteikumi-pamatstudijas-2027-2028"
         ),
         source_doc=(
             "Uzņemšanas noteikumi īsā cikla, pirmā cikla un otrā cikla studiju programmās "
