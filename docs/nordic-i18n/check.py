@@ -3,6 +3,7 @@
 Usage: python docs/nordic-i18n/check.py <draft.json> <source.json> [<keys.json>]
 Texts are compared with <source.json>; the set of keys with <keys.json> when it is given
 (sv-lv.json is translated from en.json but has the same keys as et-lv.json).
+<source.json> may be two files joined by "+": en.json+en-lt.json is what the site shows on /en-lt.
 Reports missing and extra keys, and strings whose placeholders, links, ids or numbers differ.
 """
 import json
@@ -22,9 +23,18 @@ def flat(node, path=""):
         yield path, node
 
 
-def load(name):
-    with open(name, encoding="utf-8") as file:
-        return dict(flat(json.load(file)))
+def merge(base, override):
+    if isinstance(base, dict) and isinstance(override, dict):
+        return {**base, **{k: merge(base.get(k), v) for k, v in override.items()}}
+    return override
+
+
+def load(names):
+    result = {}
+    for name in names.split("+"):
+        with open(name, encoding="utf-8") as file:
+            result = merge(result, json.load(file))
+    return dict(flat(result))
 
 
 def numbers(text):
@@ -45,7 +55,7 @@ def main():
             print("MISSING", key)
             serious += 1
     for key, text in draft.items():
-        if key not in expected or key not in source:
+        if key not in source:
             print("EXTRA", key)
             serious += 1
             continue

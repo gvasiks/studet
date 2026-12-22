@@ -1,0 +1,500 @@
+{
+  "meta": {
+    "title": "Hjälp att välja högskola i Litauen"
+  },
+  "home": {
+    "description": "En katalog över utbildningsprogram på ett ställe: utbildning på första nivån och sammanhållen utbildning med antagning genom Litauens gemensamma antagning."
+  },
+  "coverage": {
+    "notice": "Här finns programmen i Litauens gemensamma antagning för den som gått ut skolan i Litauen. För internationella sökande finns en guide om uppehållstillstånd och dokumentlistor; kostnaden för ett år är inte klar ännu."
+  },
+  "catalog": {
+    "funding": {
+      "budget": "Statligt finansierade platser",
+      "both": "Statligt finansierade och avgiftsbelagda platser"
+    }
+  },
+  "programme": {
+    "applyTypes": {
+      "unified_portal": "Programmet finns på listan för den gemensamma antagningen: ansökan görs i LAMA BPO:s gemensamma antagningssystem – en ansökan till flera lärosäten."
+    },
+    "applyNote": "Gäller sökande med litauisk utbildning; för internationella sökande kan andra regler gälla.",
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Före resan till Litauen"
+      },
+      "conditions": {
+        "visa_required": "om du behöver visering för att resa in i Litauen"
+      }
+    }
+  },
+  "match": {
+    "intro": "Ange dina resultat i de statliga studentproven (VBE) så visar vi konkurrenspoängen för programmen i Litauens gemensamma antagning och vilka prov som saknas."
+  },
+  "rights": {
+    "title": "Dina rättigheter när du söker till högskolan",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Källor",
+    "glossaryLink": "Obekanta ord? Se ordlistan",
+    "intro": "Vad litauisk lag och ordningen för den gemensamma antagningen ger en sökande: när kraven publiceras, hur ansökan lämnas in och ändras, hur ett fel angrips, när avtalet skrivs och vad som händer med den statliga finansieringen.",
+    "checkedNote": "Sammanställt automatiskt utifrån de rättsliga texter vi läste den 13 december 2026: den konsoliderade lydelsen av lagen om forskning och studier som gäller från den 1 januari 2027 och LAMA BPO:s ordning för den gemensamma antagningen 2026, fastställd den 17 april 2026. Ingen jurist har granskat texten. Ordningen för antagningen 2027 är inte publicerad ännu, så siffror och tidsfrister från 2026 års ordning kan ändras. Detta är inte juridisk rådgivning: det är de rättsliga texterna och varje lärosätes antagningsregler som gäller. Detta är en översättning: om texterna skiljer sig åt gäller den litauiska.",
+    "items": [
+      {
+        "id": "principles-published",
+        "title": "Principerna för poängen publiceras senast den 1 december",
+        "text": "Lärosätena fastställer och publicerar principerna för hur konkurrenspoängen byggs upp och övriga kriterier varje år senast den 1 december, och senast 6 månader innan antagningen börjar. Den lägsta konkurrenspoängen publiceras senast den 1 juni. Den gäller inte den som återupptar avbrutna studier vid samma lärosäte inom samma grupp av studieområden.",
+        "source": "Lagen om forskning och studier, artikel 59.5"
+      },
+      {
+        "id": "subjects-three-years",
+        "title": "Konkurrensämnena är kända tre år i förväg",
+        "text": "Lärosätena publicerar, efter överenskommelse med ministeriet, listan över konkurrensämnen för varje studieområde senast 3 år före den 1 september det aktuella året. Listorna för 2027 finns redan på LAMA BPO:s webbplats.",
+        "source": "Lagen om forskning och studier, artikel 59.3"
+      },
+      {
+        "id": "who-can-apply",
+        "title": "Vem som kan delta i konkurrensen",
+        "text": "Till utbildning på första nivån och sammanhållen utbildning antas i konkurrens den som har minst gymnasieutbildning och har klarat minst tre statliga studentprov med ett genomsnitt som når den fastställda nivån. Provkravet gäller inte den som har gått ett utländskt eller internationellt program, den som avslutade gymnasieutbildningen i Litauen senast den 31 december 2023 eller den som på grund av sjukdom har befriats från ett eller flera prov.",
+        "source": "Lagen om forskning och studier, artikel 59.1 och 59.2"
+      },
+      {
+        "id": "no-fee",
+        "title": "Ingen anmälningsavgift 2026",
+        "text": "Den gemensamma antagningen 2026 hade ingen anmälningsavgift, och det var också gratis att ändra sina önskemål. Lärosätena får ta ut en egen registreringsavgift när studieavtalet skrivs.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 10 och 70"
+      },
+      {
+        "id": "change-preferences",
+        "title": "Du kan ändra önskemålen fram till tidsfristen",
+        "text": "Du kan ändra listan med önskemål och deras ordning tills ansökningstiden går ut. Ordningen avgör var du erbjuds plats: du får bara ett erbjudande, så önskemålen ska stå från det mest till det minst önskade.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 23, 74 och 79"
+      },
+      {
+        "id": "check-score",
+        "title": "Du kan kontrollera poängen och angripa ett fel",
+        "text": "I BPIS kan du för varje önskemål kontrollera din konkurrenspoäng och den lägsta poäng som gäller för dig. Om du upptäcker ett fel kan du lämna ett skriftligt överklagande till LAMA BPO senast 24 timmar före den sista ansökningsdagens tidsfrist.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 64"
+      },
+      {
+        "id": "one-invitation",
+        "title": "Ett erbjudande och en tidsfrist för avtalet",
+        "text": "Om du klarar konkurrensen får du ett erbjudande om en studieplats; annars ett nekande svar. Den som erbjuds plats måste skriva studieavtal med lärosätet inom den tid som anges i erbjudandet; om avtalet inte skrivs i tid upphävs erbjudandet.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 71 och 79"
+      },
+      {
+        "id": "additional-admission",
+        "title": "Du kan delta i den kompletterande antagningen även om du hoppade över huvudantagningen",
+        "text": "Även den som inte registrerade sig under huvudantagningen kan delta i den kompletterande antagningen. Om du redan har skrivit avtal om statligt finansierade studier eller fått studiestipendium kan du i den kompletterande antagningen bara konkurrera om en plats utan statlig finansiering.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 81"
+      },
+      {
+        "id": "programme-withdrawn",
+        "title": "Ett program kan dras tillbaka – du ska få veta det",
+        "text": "Ett lärosäte får dra tillbaka ett program från årets antagning, men senast 3 dagar innan ansökningstiden går ut, så att de sökande som valt det informeras och hinner välja andra önskemål. Antagning till ett program vid ett statligt lärosäte sker inte om färre personer kan erbjudas plats än det lägsta antal platser som ministern har fastställt.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 19 och 66"
+      },
+      {
+        "id": "results-published",
+        "title": "Antagningens resultat offentliggörs",
+        "text": "Varje år senast den 1 oktober publicerar lärosätena på sina webbplatser hur många som antagits till varje utbildningsprogram. Senast samma dag publicerar ministeriet antalet antagna per lärosäte, studieområde, program och finansieringsform.",
+        "source": "Lagen om forskning och studier, artikel 59.8"
+      },
+      {
+        "id": "contract-and-price",
+        "title": "Studieavtalet och priset",
+        "text": "Förhållandet mellan studenten och lärosätet regleras i ett studieavtal; standardvillkoren fastställs av ministern. Studiepriset ska anges i lärosätets antagningsregler. Avtalet kan undertecknas elektroniskt eller på plats; du rekommenderas att läsa texten innan du skriver under.",
+        "source": "Lagen om forskning och studier, artikel 61.2 och artikel 83.1; LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 68 och 69"
+      },
+      {
+        "id": "funding-kept",
+        "title": "Den statliga finansieringen finns kvar om studierna går bra",
+        "text": "En student på en statligt finansierad plats behåller finansieringen om studenten efter den bedömningsperiod som lärosätet har fastställt (högst ett studieår) uppfyller kriterierna för goda studier: inga släpande prov och en utmärkt eller typisk prestationsnivå. Den som inte uppfyller dem förlorar finansieringen och betalar därefter lärosätets studiepris; ett undantag anges i artikel 78.6 i lagen.",
+        "source": "Lagen om forskning och studier, artikel 78.4, 78.5 och 78.6"
+      },
+      {
+        "id": "no-extra-payments",
+        "title": "Inga extra avgifter på en statligt finansierad plats",
+        "text": "Den som studerar på en statligt finansierad plats behöver inte betala ett statligt lärosäte några avgifter som direkt hör till genomförandet av utbildningsprogrammet, utom i de fall som anges i artikel 80.3 i lagen.",
+        "source": "Lagen om forskning och studier, artikel 83.5"
+      },
+      {
+        "id": "complaints",
+        "title": "En students klagomål prövas inom 15 dagar",
+        "text": "När du är student kan du skriva till lärosätets ledare om dina rättigheter eller berättigade intressen har kränkts: ledaren eller behöriga personer ska pröva begäran eller klagomålet inom 15 kalenderdagar och svara skriftligt. Lärosätet har också en tvistlösningskommission som avgör tvister mellan studenter och ledningen.",
+        "source": "Lagen om forskning och studier, artikel 62.7 och 62.8"
+      },
+      {
+        "id": "your-data",
+        "title": "Dina uppgifter i antagningssystemet",
+        "text": "På begäran ska LAMA BPO eller lärosätet utan dröjsmål meddela exakt vilka av dina personuppgifter som behandlas och för vilka ändamål. Om du begär att uppgifterna raderas ska de raderas, om inte ändamålet med behandlingen eller lagen kräver att de sparas.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 96 och 97"
+      },
+      {
+        "id": "education-abroad",
+        "title": "Om du är utbildad utomlands",
+        "text": "Om du har fått din utbildning vid ett utländskt lärosäte eller enligt en internationell organisations program behöver du en handling som erkänner den i Litauen; erkännandet görs av centrumet för kvalitetsbedömning av högre utbildning (SKVC) eller av ett lärosäte som har rätt till det. Gymnasieutbildning från Lettland och Estland sedan 2019 erkänns automatiskt. Om studierna är på litauiska och du inte har läst litauiska måste du klara ett språkprov i litauiska. Utlänningar som inte har rätt till statligt finansierade platser ansöker direkt till lärosätet.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 24, 25 och 37"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Republiken Litauens lag om forskning och studier (nr XI-242), konsoliderad lydelse (på litauiska)",
+        "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.343430/asr"
+      },
+      {
+        "label": "LAMA BPO: Ordning för den gemensamma antagningen till korta utbildningar, utbildning på första nivån, sammanhållna utbildningar och yrkesstudier vid litauiska lärosäten 2026 (på litauiska)",
+        "url": "https://lamabpo.lt/wp-content/uploads/2026/04/Bendrojo-priemimo-i-Lietuvos-aukstuju-mokyklu-trumposios-pakopos-pirmosios-pakopos-vientisasias-ir-profesines-studijas-2026-metu-tvarkos-aprasas.pdf"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordlista för antagningen",
+    "sourceLabel": "Källa",
+    "rightsLink": "Dina rättigheter när du söker",
+    "intro": "Ord som du möter i litauiska antagningsregler och på den här webbplatsen. Inom parentes står den litauiska termen så som den skrivs i dokumenten. Definitionerna kommer från lagen om forskning och studier och LAMA BPO:s ordning för den gemensamma antagningen; vid varje ord anges källan. Siffror märkta 2026 kommer från 2026 års ordning; ordningen för 2027 är inte publicerad ännu. Detta är en översättning: om texterna skiljer sig åt gäller den litauiska.",
+    "items": [
+      {
+        "id": "general-admission",
+        "term": "Gemensam antagning (bendrasis priėmimas)",
+        "definition": "Central antagning till korta utbildningar, utbildning på första nivån och sammanhållna utbildningar vid litauiska universitet och college. Den sker i ett särskilt statligt informationssystem och organiseras av LAMA BPO.",
+        "source": "Lagen om forskning och studier, artikel 59.8; LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 2 och 4"
+      },
+      {
+        "id": "lama-bpo",
+        "term": "LAMA BPO",
+        "definition": "De litauiska lärosätenas förening för att organisera den gemensamma antagningen. Den organiserar och genomför antagningen, behandlar de sökandes uppgifter, upprättar konkurrensköerna och meddelar erbjudanden om studieplats.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 2"
+      },
+      {
+        "id": "bpis",
+        "term": "BPIS, informationssystemet för den gemensamma antagningen (Bendrojo priėmimo informacinė sistema)",
+        "definition": "Systemet där den sökande registrerar sig, lämnar in ansökan och ser sina uppgifter, sin konkurrenspoäng och erbjudandet om studieplats. Inloggningen sker via lamabpo.lt.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 8 och 21"
+      },
+      {
+        "id": "application",
+        "term": "Ansökan (prašymas priimti studijuoti)",
+        "definition": "Uppgifterna i BPIS: den sökandes identitet och kontaktuppgifter, utbildning och andra meriter samt de valda önskemålen. Önskemålen kan ändras tills ansökningstiden går ut.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 23"
+      },
+      {
+        "id": "preference",
+        "term": "Önskemål (pageidavimas)",
+        "definition": "Ett utbildningsprogram vid ett visst lärosäte valt tillsammans med en finansieringsform: en statligt finansierad plats, en plats utan statlig finansiering med studiestipendium eller en plats utan statlig finansiering. År 2026 fick man ange högst 9 önskemål i huvudantagningen och högst 6 i den kompletterande. Önskemålen anges från det mest till det minst önskade.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 26"
+      },
+      {
+        "id": "state-exam",
+        "term": "Statligt studentprov, VBE (valstybinis brandos egzaminas)",
+        "definition": "Provet i slutet av gymnasieutbildningen. För att antas till utbildning på första nivån eller sammanhållen utbildning måste man ha klarat minst tre: litauiska språket och litteraturen, matematik och ett valfritt. För studieområdesgruppen konst krävs inte matematikprovet.",
+        "source": "Lagen om forskning och studier, artikel 59.1"
+      },
+      {
+        "id": "minimum-average",
+        "term": "Krav på genomsnitt av tre prov (trijų VBE vidurkis)",
+        "definition": "Genomsnittet av de tre statliga studentprov som krävs måste nå en fastställd nivå: grundnivån för universitetsstudier, den tillfredsställande nivån för collegestudier. I antagningen 2026 innebar det, för den som gått ut skolan 2025 eller senare, minst 50 poäng (universitetsstudier) och minst 41 poäng (collegestudier).",
+        "source": "Lagen om forskning och studier, artikel 59.1; LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 29"
+      },
+      {
+        "id": "competition-score",
+        "term": "Konkurrenspoäng (konkursinis balas)",
+        "definition": "Poängen som de sökande rangordnas efter i konkurrensen. Den beräknas utifrån resultat i studentprov, skolresultat och bedömningar av andra särskilda färdigheter. Lärosätena publicerar principerna för poängen varje år senast den 1 december.",
+        "source": "Lagen om forskning och studier, artikel 77.1 och artikel 59.5"
+      },
+      {
+        "id": "extra-points",
+        "term": "Extrapoäng (papildomi balai)",
+        "definition": "Poäng som läggs till konkurrenspoängen för ytterligare meriter, till exempel pristagarplatser i internationella och nationella olympiader och tävlingar. År 2026 fick extrapoängen sammanlagt vara högst 2,5.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 28 och 55"
+      },
+      {
+        "id": "minimum-score",
+        "term": "Lägsta konkurrenspoäng (mažiausias stojamasis konkursinis balas)",
+        "definition": "Den lägsta konkurrenspoäng som man kan konkurrera om en plats med vid ett visst lärosäte. Varje lärosäte bestämmer den självt och publicerar den senast den 1 juni; den kan skilja sig mellan lärosäten.",
+        "source": "Lagen om forskning och studier, artikel 59.5; LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 54"
+      },
+      {
+        "id": "competition-queue",
+        "term": "Konkurrenskö, första och andra (konkursinė eilė)",
+        "definition": "Rangordningen efter konkurrenspoäng av de sökande till statligt finansierade platser och studiestipendier. Det finns två köer: i den första ingår alla som uppfyller antagningskraven; i den andra de av dem som uppfyller ett ytterligare villkor, till exempel att ha avslutat en kort utbildning eller ha praktisk arbetserfarenhet av den längd som lagen anger.",
+        "source": "Lagen om forskning och studier, artikel 77.1 och 77.1¹"
+      },
+      {
+        "id": "state-funded-place",
+        "term": "Statligt finansierad plats (valstybės finansuojama studijų vieta)",
+        "definition": "En studieplats där staten betalar studiepriset. Den som studerar på en sådan plats behöver inte betala ett statligt lärosäte några avgifter som direkt hör till genomförandet av utbildningsprogrammet, utom i de fall som lagen anger.",
+        "source": "Lagen om forskning och studier, artikel 77.1 och artikel 83.5"
+      },
+      {
+        "id": "non-funded-place",
+        "term": "Plats utan statlig finansiering (valstybės nefinansuojama studijų vieta)",
+        "definition": "En studieplats där studenten själv betalar för studierna. Studiepriset bestäms av lärosätet och anges i dess antagningsregler.",
+        "source": "Lagen om forskning och studier, artikel 83.1; LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 6"
+      },
+      {
+        "id": "study-stipend",
+        "term": "Studiestipendium (studijų stipendija)",
+        "definition": "Ett stipendium till dem med högst konkurrenspoäng som antagits till platser utan statlig finansiering. Det motsvarar det normativa studiepriset (eller det faktiska priset, om det är lägre) och betalas ur statsbudgeten under studietiden.",
+        "source": "Lagen om forskning och studier, artikel 82.10"
+      },
+      {
+        "id": "normative-price",
+        "term": "Normativt studiepris (norminė studijų kaina)",
+        "definition": "Studiepriset för ett studieområde, en grupp av områden eller ett program, beräknat enligt den ordning som regeringen har fastställt. Ministern för utbildning, forskning och idrott fastställer det varje år senast den 31 januari. Om lärosätets eget pris är högre betalar staten bara det normativa priset.",
+        "source": "Lagen om forskning och studier, artikel 83.4"
+      },
+      {
+        "id": "invitation",
+        "term": "Erbjudande om studieplats (kvietimas studijuoti)",
+        "definition": "Den som klarar konkurrensen får ett erbjudande om en bestämd studieplats; den som inte gör det får ett nekande svar. Den som erbjuds plats måste skriva studieavtal inom den tid som anges i erbjudandet, annars upphävs erbjudandet.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 71 och 79"
+      },
+      {
+        "id": "study-contract",
+        "term": "Studieavtal (studijų sutartis)",
+        "definition": "Avtalet som reglerar förhållandet mellan studenten och lärosätet. Standardvillkoren fastställs av ministern. När avtalet är undertecknat anses den sökande vara antagen.",
+        "source": "Lagen om forskning och studier, artikel 61.2; LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 70"
+      },
+      {
+        "id": "main-additional",
+        "term": "Huvudantagning och kompletterande antagning (pagrindinis ir papildomas priėmimas)",
+        "definition": "Den gemensamma antagningen sker i steg. Efter huvudantagningen utlyses en kompletterande antagning till de platser som inte har fyllts; 2026 skedde den i två steg.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkterna 80 och 82"
+      },
+      {
+        "id": "direct-admission",
+        "term": "Direktantagning (tiesioginis priėmimas)",
+        "definition": "Antagning till platser utan statlig finansiering som ett lärosäte organiserar självt, utanför konkurrensen i den gemensamma antagningen. Lärosätet för in uppgifter om de direktantagna i BPIS.",
+        "source": "LAMA BPO:s ordning för den gemensamma antagningen 2026, punkt 86"
+      },
+      {
+        "id": "cycles",
+        "term": "Utbildningsnivåer (studijų pakopos)",
+        "definition": "Utbildningen delas in i kort utbildning, första nivån (leder till yrkesinriktad kandidatexamen eller kandidatexamen), andra nivån (masterexamen) och tredje nivån (doktorsexamen).",
+        "source": "Lagen om forskning och studier, artikel 52.2, 52.4 och 52.5"
+      },
+      {
+        "id": "integrated",
+        "term": "Sammanhållen utbildning (vientisosios studijos)",
+        "definition": "Utbildning som förenar första och andra nivån: den avslutas direkt med en masterexamen. Programmet omfattar 300 eller 360 studiepoäng. Man antas till den efter gymnasieutbildningen.",
+        "source": "Lagen om forskning och studier, artikel 52.7, artikel 53.7 och artikel 59.1"
+      },
+      {
+        "id": "university-college",
+        "term": "Universitets- och collegestudier (universitetinės ir koleginės studijos)",
+        "definition": "Ett universitet ger högre utbildning på universitetsnivå; universitetsstudier på första nivån leder till kandidatexamen. Ett college (kolegija) ger högre utbildning på collegenivå som bygger på tillämpad forskning och yrkespraktik; studierna leder till yrkesinriktad kandidatexamen.",
+        "source": "Lagen om forskning och studier, artikel 10.4, artikel 11.1 och artikel 52.4"
+      },
+      {
+        "id": "study-mode",
+        "term": "Heltids- och deltidsform (nuolatinė ir ištęstinė forma)",
+        "definition": "Heltidsstudier omfattar normalt 60 studiepoäng per år (minst 45). Deltidsstudier kan ha färre poäng per år men får inte ta mer än en och en halv gång så lång tid. Utbildning i de båda formerna är likvärdig.",
+        "source": "Lagen om forskning och studier, artikel 53.3 och 53.4"
+      },
+      {
+        "id": "credit",
+        "term": "Studiepoäng (studijų kreditas)",
+        "definition": "Måttet på studiernas omfattning, som anger den genomsnittliga arbetsinsats en student behöver för att nå lärandemålen. Ett program på första nivån kan omfatta 180, 210 eller 240 poäng.",
+        "source": "Lagen om forskning och studier, artikel 4.23 och artikel 53.6"
+      },
+      {
+        "id": "study-field",
+        "term": "Studieområde (studijų kryptis)",
+        "definition": "Ett område för studier, yrkesverksamhet och forskning som förenas av en gemensam idé, gemensamma lärandemål och sätt att nå dem. Områdena bildar grupper av studieområden; efter dem fördelas de statligt finansierade platserna och bestäms konkurrensämnena.",
+        "source": "Lagen om forskning och studier, artikel 4.24, artikel 59.3 och artikel 77.3"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Integritetspolicy",
+    "intro": "Så hanterar webbplatsen personuppgifter: vad vi sparar, vad vi inte sparar och vilka rättigheter du har. Detta är en översättning: om texterna skiljer sig åt gäller den litauiska.",
+    "updated": "Version: 22 november 2026",
+    "authorityLabel": "Litauens statliga dataskyddsinspektion (vdai.lrv.lt)",
+    "authorityUrl": "https://vdai.lrv.lt/en/",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "I korthet",
+        "body": [
+          "- Webbplatsen har inga användarkonton och kräver ingen registrering.",
+          "- Provresultat som du anger i kalkylatorn eller i ”Kontroll av antagningskrav” beräknas i din webbläsare. De skickas inte till vår server; för att de inte ska försvinna när du öppnar en programsida finns de bara i den webbläsarfliken tills du stänger den.",
+          "- Vi använder inga spårningskakor och visar ingen reklam.",
+          "- Dina sparade program (stjärnorna) lagras bara på din egen enhet."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Vem som är ansvarig",
+        "body": [
+          "Personuppgiftsansvarig är {controller}. Frågor om personuppgifter skickas till: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "När du besöker webbplatsen",
+        "body": [
+          "När du öppnar en sida registrerar vår webbserver automatiskt tekniska uppgifter: din IP-adress, tidpunkten, den begärda adressen och typen av webbläsare. Det görs för att webbplatsen ska fungera och vara säker. Vi använder inte uppgifterna för att identifiera någon.",
+          "Rättslig grund: vårt berättigade intresse av att webbplatsen är säker och fungerar (dataskyddsförordningen, artikel 6.1 f). Uppgifterna sparas i 14 dagar och raderas sedan automatiskt.",
+          "Vid första besöket väljer vi språk (lettiska, litauiska eller engelska) efter språkinställningen i din webbläsare, och engelska om den är inställd på något annat språk; detta sparas inte."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Frågorna och kalkylatorerna",
+        "body": [
+          "- Provresultaten i kalkylatorn och i ”Kontroll av antagningskrav” beräknas bara i din webbläsare. De skickas inte till någon server och läggs inte in i sidans adress. De finns i webbläsarens sessionslagring (sessionStorage) enbart för den fliken och raderas när du stänger fliken eller väljer ”Rensa resultat”.",
+          "- Filtren som du väljer i frågorna (intresseområde, utbildningsnivå, ort, språk och studieform) läggs in i sidans adress så att programlistan kan visas. Tillsammans med besöket hamnar de i de tekniska loggarna (se ovan), men vi kopplar dem inte till en person. Svaren om prov skickas inte till servern."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Sparade program",
+        "body": [
+          "Listan över program som du markerar med en stjärna finns bara i din webbläsare (localStorage). Du kan ta bort den genom att rensa webbplatsens data i webbläsarens inställningar. Lagringen behövs för en funktion som du själv väljer att använda. Markeringarna i dokumentlistan på en programsida sparas på samma sätt.",
+          "När du öppnar listan hämtar webbläsaren uppgifter om programmen från vår databas. Förfrågan innehåller programmens identifierare; som vid alla besök hamnar den i leverantörens tekniska loggar. Vi sparar inte listan och kopplar den inte till en person."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Kakor",
+        "body": [
+          "Vi använder inte kakor för spårning. I din webbläsare sparar webbplatsen bara listan över sparade program och, tills du stänger fliken, de provresultat du har angett och vilken sida av resultatlistan som är öppen (se ovan)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Användningsstatistik",
+        "body": [
+          "För att förstå vilka sidor som läses, hur snabbt de laddas och om frågorna och kalkylatorn används ända fram till ett resultat använder vi analystjänsten PostHog med servrar i Europeiska unionen. Den är inställd så här:",
+          "- inga kakor och inga uppgifter som sparas i webbläsaren;",
+          "- ingen identifiering av personer, inga inspelningar av besök och inget innehåll från ifyllda fält – provresultat når aldrig statistiken;",
+          "- IP-adresser sparas inte.",
+          "Rättslig grund: vårt berättigade intresse av att förbättra webbplatsen (artikel 6.1 f). Du kan invända – skriv till {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Skolelever och unga",
+        "body": [
+          "Webbplatsen riktar sig främst till skolelever och unga. I Litauen kan ett barn självt samtycka till en informationssamhällestjänst från 14 års ålder; för yngre barn krävs samtycke från en förälder eller vårdnadshavare (lagen om rättsligt skydd för personuppgifter, artikel 6; dataskyddsförordningen, artikel 8).",
+          "Vi sparar inte provresultaten som du anger på webbplatsen på vår server och skickar dem inte till någon: de finns bara i din webbläsarflik tills du stänger den."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Vilka vi delar uppgifter med",
+        "body": [
+          "Vi säljer inga uppgifter och visar ingen reklam. Uppgifterna behandlas bara av våra tjänsteleverantörer (personuppgiftsbiträden), och bara för vår räkning:",
+          "- webbhotellet Contabo GmbH, Tyskland (driften av webbplatsen; servern finns i Europeiska unionen);",
+          "- databasleverantören (servrar i Europeiska unionen);",
+          "- PostHog (användningsstatistik, servrar i Europeiska unionen);",
+          "Om du skriver till oss sparas korrespondensen i en brevlåda hos Gmail. Google tillhandahåller tjänsten enligt sina egna villkor och sin egen integritetspolicy (policies.google.com/privacy) som självständigt personuppgiftsansvarig, inte för vår räkning: vi har inget personuppgiftsbiträdesavtal med Google. Korrespondensen kan även lagras utanför Europeiska ekonomiska samarbetsområdet.",
+          "Om en leverantör överför uppgifter utanför Europeiska ekonomiska samarbetsområdet sker det med skyddsåtgärder som Europeiska kommissionen har godkänt, till exempel standardavtalsklausuler."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Dina rättigheter",
+        "body": [
+          "Du har rätt att:",
+          "- få information om dina uppgifter och tillgång till dem;",
+          "- begära att de rättas eller raderas;",
+          "- begränsa behandlingen och invända mot behandling som bygger på berättigat intresse;",
+          "- få ut dina uppgifter i ett format som kan flyttas;",
+          "- när som helst återkalla ett samtycke.",
+          "Skriv till {email} – vi svarar inom en månad. Om du anser att dina rättigheter har kränkts kan du klaga hos Litauens statliga dataskyddsinspektion (vdai.lrv.lt) eller hos tillsynsmyndigheten i den personuppgiftsansvariges land, Lettlands dataskyddsmyndighet (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Om du skriver till oss",
+        "body": [
+          "På programsidan och i kalkylatorn finns en länk för att anmäla fel. Den öppnar ditt eget e-postprogram – du skickar själv meddelandet; webbplatsen skickar inget åt dig.",
+          "Om du skriver till oss får vi din e-postadress och innehållet i meddelandet. Vi använder dem bara för att kontrollera och rätta uppgifterna och för att svara dig. Skicka inte med provresultat – vi behöver dem inte.",
+          "Rättslig grund: vårt berättigade intresse av att uppgifterna på webbplatsen är riktiga (artikel 6.1 f). Vi raderar korrespondensen senast 12 månader efter det sista meddelandet."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automatiserade beslut",
+        "body": [
+          "Vi fattar inga automatiserade beslut som påverkar dig och gör ingen profilering. Beräkningarna på webbplatsen är vägledande; det slutliga antagningsbeslutet fattas av lärosätet."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Ändringar",
+        "body": [
+          "Om policyn ändras uppdaterar vi den här sidan och versionsdatumet."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Uppehållstillstånd för studier i Litauen",
+    "sourceLabel": "Rättslig grund",
+    "sourcesTitle": "Rättsakter",
+    "intro": "Vad en student från ett annat land behöver för att bo i Litauen under studierna: vem som behöver uppehållstillstånd, vilka villkor som gäller, var man ansöker och vilka regler som gäller efter inskrivningen. Vid varje punkt anges den artikel i lagen som den bygger på.",
+    "checkedNote": "Varje punkt kontrollerades den 19 november 2026 mot den konsoliderade lydelsen av lagen som gäller från den 1 januari 2027. Migrationsdepartementet beslutar om varje ansökan; den här sidan ersätter inte dess anvisningar. Detta är en översättning: om texterna skiljer sig åt gäller den litauiska.",
+    "sources": [
+      {
+        "label": "Lagen om utlänningars rättsliga ställning (Įstatymas dėl užsieniečių teisinės padėties, nr IX-2206)",
+        "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.232378/asr"
+      }
+    ],
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Medborgare i EU- och Eftaländer behöver inget uppehållstillstånd",
+        "text": "En medborgare i en EU-medlemsstat får resa in i Litauen och vistas där i högst 3 månader. Den som kommer för att bo där längre än 3 månader inom ett halvår får ett intyg om tillfällig uppehållsrätt. En student har den rätten om studenten är antagen till studier, har tillräckliga medel för sitt uppehälle och en giltig sjukförsäkring. Ansökan avgörs inom en månad. Samma regler gäller medborgare i Eftaländerna (Island, Liechtenstein, Norge och Schweiz).",
+        "source": "Artikel 1.2¹, artikel 97.1, artikel 99.1, artikel 99¹ och artikel 101.1 led 3"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alla andra: tillfälligt uppehållstillstånd för studier",
+        "text": "Tillfälligt uppehållstillstånd kan beviljas en utlänning som antagits vid ett lärosäte till ett utbildningsprogram, en masterutbildning, specialisttjänstgöring (rezidentūra) eller doktorandutbildning. För studier utfärdas det för studietiden men för högst 2 år, och det kan förnyas; under det sista studieåret för upp till 6 månader längre. Sammanlagt högst 8 år, utom för specialisttjänstgöring och doktorandutbildning (för doktorandutbildning utfärdas det för 3 år). Resehandlingen ska gälla 3 månader längre än tillståndet; annars utfärdas tillståndet för kortare tid.",
+        "source": "Artikel 40.1 led 6 och 40.4, artikel 46.1 led 1 och 5, 46.2 och 46.4"
+      },
+      {
+        "id": "conditions",
+        "title": "Villkor: medel, sjukförsäkring, bostad och uppgifter om dig själv",
+        "text": "Sökanden ska uppfylla inresevillkoren i kodexen om Schengengränserna, ha en giltig sjukförsäkring och tillräckliga medel för att leva i Litauen; vilket belopp som anses tillräckligt bestäms av ministern för social trygghet och arbete. En student nekas också tillstånd om medlen inte räcker till studierna och återresan. Du ska lämna ett skriftligt åtagande att anmäla din bostadsort i en bostad med minst 4 m² boyta per person, en förteckning över resor och vistelser utomlands samt utförliga uppgifter om dig själv, bland annat om kontakter med personer som bor i Litauen och med utländska underrättelse-, säkerhets- eller militärorgan. Utan dessa uppgifter tas ansökan inte emot.",
+        "source": "Artikel 26.1, 26.3¹ och 26.4, artikel 27, artikel 35.1 led 5"
+      },
+      {
+        "id": "submitting",
+        "title": "Var du ansöker",
+        "text": "Från utlandet kan ansökan till Migrationsdepartementet lämnas in genom en extern tjänsteleverantör. En student som är lagligt i Litauen kan ansöka hos Migrationsdepartementet om studenten har en litauisk nationell visering, ett giltigt tillfälligt uppehållstillstånd eller ett uppehållstillstånd från en annan Schengen- eller EU-stat, eller är i Litauen viseringsfritt. Att ansökan har lämnats in ger inte i sig rätt att stanna i Litauen medan den prövas. Beslut om tillstånd för studier fattas inom 2 månader.",
+        "source": "Artikel 11.2, artikel 28.2, 28.2¹ och 28.4, artikel 33.1 led 2 c"
+      },
+      {
+        "id": "visa",
+        "title": "Nationell visering",
+        "text": "Nationell visering kan utfärdas till en utlänning som kommer till Litauen för en längre vistelse; den utfärdas för högst 12 månader. Vid ansökan tas en ansiktsbild och tio fingeravtryck. Sjukförsäkringen ska gälla i alla Schengenstater och täcka minst 30 000 euro.",
+        "source": "Artikel 17 och artikel 6¹"
+      },
+      {
+        "id": "work",
+        "title": "Arbete under studierna",
+        "text": "En student med tillfälligt uppehållstillstånd för studier har rätt att arbeta. Studenter på första nivån i årskurs 1 eller 2 får arbeta högst 20 timmar i veckan, utom under sommarlovet och de praktikperioder som lärosätet har fastställt. Att överskrida gränsen är en grund för att återkalla tillståndet.",
+        "source": "Artikel 46.6, artikel 50.1 led 9, artikel 58.1 led 1¹"
+      },
+      {
+        "id": "progress",
+        "title": "Studieresultaten påverkar tillståndet",
+        "text": "Tillståndet kan förnyas om studenten har tagit minst 40 studiepoäng under det senaste läsåret, eller färre av giltiga skäl, och inte har avbrutit studierna. Tillståndet återkallas om studierna avbryts, om studenten inte kom till studierna eller tog färre än 40 poäng utan giltiga skäl; innan dess samråder Migrationsdepartementet med lärosätet. En student som söker till ett likvärdigt program vid ett annat lärosäte måste inom 2 månader visa att studenten har antagits.",
+        "source": "Artikel 35.1 led 18 och 35.1¹, artikel 46.2 och 46.7, artikel 50.1 led 9 och 50.1¹"
+      },
+      {
+        "id": "after-studies",
+        "title": "Efter examen",
+        "text": "När studietiden är slut eller studierna avbryts måste utlänningen resa ut, om inte uppehållstillstånd beviljas på en annan grund. En utlänning som har tagit examen i Litauen kan få tillfälligt uppehållstillstånd i 12 månader för att söka och börja ett arbete eller starta egen verksamhet, om det har gått högst ett år sedan examen. En sådan ansökan avgörs inom en månad.",
+        "source": "Artikel 33.1 led 3 c, artikel 40.1 led 15, artikel 46.5, artikel 49⁴"
+      }
+    ]
+  },
+  "studentDocuments": {
+    "intro": "Vad litauiska lärosäten begär av internationella sökande till engelskspråkiga utbildningar på kandidatnivå och yrkesinriktad kandidatnivå: handlingar steg för steg. Listorna har samlats in automatiskt från lärosätenas sidor – kontrollera dem innan du ansöker. Dina markeringar sparas bara i den här webbläsaren och är desamma som på programsidorna.",
+    "empty": "Det finns inga dokumentlistor ännu."
+  }
+}

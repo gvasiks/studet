@@ -1,0 +1,482 @@
+{
+  "meta": {
+    "title": "Hjälp att välja högskola i Estland"
+  },
+  "home": {
+    "description": "En katalog över högskoleprogram i Estland på ett ställe, hämtad från den statliga utbildningsportalen."
+  },
+  "coverage": {
+    "notice": "Här finns katalogen över högskoleprogram i Estland med ansökningstider och antagningsvillkor från den statliga utbildningsportalen och SAIS. För internationella sökande finns en guide om uppehållstillstånd och dokumentlistor. Ännu inte klart: beräkning av poäng för enskilda program (”Kontroll av krav” omfattar bara program vid TalTech med gränser i statliga prov) och kostnaden för ett år."
+  },
+  "catalog": {
+    "degreeLevel": {
+      "college": "Yrkeshögskoleutbildning"
+    },
+    "tabs": {
+      "college": "Yrkeshögskola"
+    }
+  },
+  "rights": {
+    "title": "Dina rättigheter när du söker till högskolan",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Källor",
+    "glossaryLink": "Obekanta ord? Se ordlistan",
+    "intro": "Vad Estlands högskolelag ger sökande och studenter: vem som får söka, vem som bestämmer antagningsvillkoren, när studierna är avgiftsfria och hur ett beslut överklagas.",
+    "checkedNote": "Sammanställt automatiskt utifrån texten i Estlands högskolelag (Kõrgharidusseadus) så som vi läste den i Riigi Teataja den 13 december 2026: lydelsen som gäller från den 1 januari 2027 (RT I, 09.07.2026, 50). Ingen jurist har granskat texten. Detta är inte juridisk rådgivning: det är lagens estniska text och varje lärosätes antagningsvillkor som gäller. Detta är en översättning: om texterna skiljer sig åt gäller den estniska.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Vem som får söka",
+        "text": "Den som har gymnasieutbildning eller en likvärdig kvalifikation får söka till kandidatutbildning och yrkeshögskoleutbildning. För masterutbildning krävs kandidatexamen och för doktorandutbildning masterexamen, eller en likvärdig kvalifikation.",
+        "source": "Högskolelagen, 12 §"
+      },
+      {
+        "id": "apply-in-state-system",
+        "title": "Ansökan görs i det statliga systemet",
+        "text": "Från den 1 januari 2027 kräver lagen att ansökningar till offentligrättsliga universitet och statliga yrkeshögskolor görs i den elektroniska miljön i Estlands informationssystem för utbildning. För internationella studenter får lärosätena även använda andra elektroniska kanaler.",
+        "source": "Högskolelagen, 12 § 4 mom."
+      },
+      {
+        "id": "conditions-published",
+        "title": "Lärosätet bestämmer och publicerar sina antagningsvillkor",
+        "text": "Varje lärosäte bestämmer och publicerar sina antagningsvillkor, inklusive den lägsta nivån i undervisningsspråket. Villkoren är lärosätets egna.",
+        "source": "Högskolelagen, 13 § 1 mom."
+      },
+      {
+        "id": "threshold-or-ranking",
+        "title": "Antagning genom uppfyllda villkor eller rangordning",
+        "text": "Den som uppfyller lärosätets antagningsvillkor antas. När det är motiverat får lärosätet begränsa antalet studenter som antas till ett program och fylla platserna efter rangordning – då antas de som uppfyller villkoren och har en plats i rangordningen som ger antagning.",
+        "source": "Högskolelagen, 13 § 2 och 4 mom."
+      },
+      {
+        "id": "no-grouping-by-fee",
+        "title": "Betalande och icke-betalande sökande bedöms lika",
+        "text": "När det bedöms om antagningsvillkoren är uppfyllda delas sökande till första och andra nivån inte in i grupper efter om lärosätet får ta betalt för deras studier. Indelning är tillåten i motiverade fall som följer av programmets art eller de studerandes särskilda behov.",
+        "source": "Högskolelagen, 13 § 3 mom."
+      },
+      {
+        "id": "free-study",
+        "title": "Studier på estniska med full studietakt är avgiftsfria",
+        "text": "Studier enligt en estniskspråkig studieplan är avgiftsfria för en student som studerar med full studietakt och varje termin kumulativt fullgör den studieomfattning som krävs.",
+        "source": "Högskolelagen, 16 § 1 mom."
+      },
+      {
+        "id": "no-admission-fee",
+        "title": "Ingen antagningsavgift när studierna är avgiftsfria",
+        "text": "När studierna är avgiftsfria för studenten får lärosätet inte ta betalt för antagningen eller för prestationer som ingår i antagningsvillkoren.",
+        "source": "Högskolelagen, 16 § 5 mom."
+      },
+      {
+        "id": "when-fee-charged",
+        "title": "När lärosätet får ta betalt för studierna",
+        "text": "Avgift för hela studieplanen får bland annat tas ut av en student som studerar med delvis studietakt, inte studerar enligt en estniskspråkig studieplan, redan är immatrikulerad i avgiftsfri högskoleutbildning när studierna börjar, redan har studerat avgiftsfritt på samma nivå i minst 365 dagar och det har gått mindre än tio år sedan exmatrikuleringen, börjar en estniskspråkig masterutbildning på mindre än 120 högskolepoäng eller börjar en utbildning vid ett privat lärosäte vars kostnader inte täcks av statligt stöd. Hela listan finns i lagen.",
+        "source": "Högskolelagen, 16 § 6 mom."
+      },
+      {
+        "id": "fee-rates-in-advance",
+        "title": "Avgifterna bestäms fyra månader i förväg",
+        "text": "Lärosätet bestämmer sina avgifter samt belopp och villkor för ersättning av studiekostnader minst fyra månader innan läsåret börjar. För den som redan studerar får beloppet höjas med högst tio procent jämfört med föregående läsår.",
+        "source": "Högskolelagen, 16 § 8 mom."
+      },
+      {
+        "id": "load-choice",
+        "title": "Studenten väljer studietakt för det första året",
+        "text": "Vid studiestarten bestämmer studenten om det första läsåret ska läsas med full eller delvis studietakt, om inte studieplanen tillåter bara en av dem. Med full studietakt fullgör studenten kumulativt minst 75 procent av studieplanens omfattning vid slutet av varje läsår; med delvis studietakt 50 till 75 procent.",
+        "source": "Högskolelagen, 14 § 1, 2, 3 och 5 mom."
+      },
+      {
+        "id": "appeal",
+        "title": "Minst tre arbetsdagar för att överklaga ett antagningsbeslut",
+        "text": "Tiden för att överklaga ett beslut om antagning får inte vara kortare än tre arbetsdagar från att beslutet meddelades. Den exakta tiden bestäms av lärosätet; för andra beslut som gäller studierna får den inte vara kortare än tio arbetsdagar.",
+        "source": "Högskolelagen, 17¹ §"
+      },
+      {
+        "id": "student-rights",
+        "title": "Studentens rättigheter",
+        "text": "En student har bland annat rätt till den information som behövs för att slutföra studieplanen, till studie- och karriärvägledning, att lämna synpunkter och överklaga beslut som gäller studierna, till minst två månaders ledighet varje läsår och, på första och andra nivån, till studieuppehåll, i regel i högst ett år.",
+        "source": "Högskolelagen, 15 § 1 mom."
+      },
+      {
+        "id": "prior-learning",
+        "title": "Tidigare studier och arbetslivserfarenhet kan erkännas",
+        "text": "Enligt de villkor och det förfarande som lärosätet har bestämt har man rätt att ansöka om erkännande av tidigare studier och arbetslivserfarenhet.",
+        "source": "Högskolelagen, 15 § 5 mom."
+      },
+      {
+        "id": "diploma-free",
+        "title": "Examensbeviset och bilagan utfärdas avgiftsfritt",
+        "text": "När studieplanen är helt fullgjord utfärdar lärosätet ett examensbevis över den akademiska examen tillsammans med en bilaga på estniska och engelska. Handlingar som styrker högskoleutbildningen utfärdas avgiftsfritt till den som tagit examen.",
+        "source": "Högskolelagen, 19 § 1 mom."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Estlands högskolelag (Kõrgharidusseadus), på estniska",
+        "url": "https://www.riigiteataja.ee/akt/KHaS"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordlista för antagningen",
+    "sourceLabel": "Källa",
+    "rightsLink": "Dina rättigheter när du söker",
+    "intro": "Ord som du möter i estniska lärosätens antagningsvillkor och på den här webbplatsen. Inom parentes står den estniska termen så som den skrivs i dokumenten. Definitionerna kommer från Estlands högskolelag; vid varje ord anges källan. Detta är en översättning: om texterna skiljer sig åt gäller den estniska.",
+    "items": [
+      {
+        "id": "levels",
+        "term": "Högskoleutbildningens nivåer (kõrgharidusastmed)",
+        "definition": "Högskoleutbildningen har tre nivåer: den första är kandidatutbildning och yrkeshögskoleutbildning, den andra masterutbildning och den tredje doktorandutbildning.",
+        "source": "Högskolelagen, 3 § 1 mom."
+      },
+      {
+        "id": "curriculum",
+        "term": "Studieplan (õppekava)",
+        "definition": "Grunden för högskolestudierna: den anger mål och lärandemål, nominell studietid och omfattning, villkor för att börja, ämnesförteckning, möjligheter till inriktning och villkor för examen.",
+        "source": "Högskolelagen, 3 § 2 mom."
+      },
+      {
+        "id": "credit-point",
+        "term": "Högskolepoäng (ainepunkt, EAP)",
+        "definition": "Måttet på studiernas omfattning. Ett läsår är 60 poäng; en poäng motsvarar 26 timmars studiearbete.",
+        "source": "Högskolelagen, 4 § 1 mom."
+      },
+      {
+        "id": "bachelor",
+        "term": "Kandidatutbildning (bakalaureuseõpe)",
+        "definition": "Utbildning på första nivån där studenten får grundläggande kunskaper och färdigheter inom ett område och det som behövs för arbete och masterstudier. Omfattningen är 180–240 poäng och den nominella studietiden tre till fyra läsår; den avslutas med kandidatexamen.",
+        "source": "Högskolelagen, 5 § 1, 3 och 6 mom."
+      },
+      {
+        "id": "professional-higher",
+        "term": "Yrkeshögskoleutbildning (rakenduskõrgharidusõpe)",
+        "definition": "Utbildning på första nivån där studenten dessutom får de kunskaper, färdigheter och förhållningssätt som behövs i ett visst yrke. Omfattningen är 180–240 poäng (270 för barnmorskor, 210 för sjuksköterskor); den avslutas med kandidatexamen.",
+        "source": "Högskolelagen, 5 § 2, 3, 4 och 6 mom."
+      },
+      {
+        "id": "master",
+        "term": "Masterutbildning (magistriõpe)",
+        "definition": "Utbildning på andra nivån där studenten fördjupar sina kunskaper och färdigheter inom ämnet. Omfattningen är 60–120 poäng och den nominella studietiden ett till två läsår; den avslutas med masterexamen.",
+        "source": "Högskolelagen, 6 §"
+      },
+      {
+        "id": "integrated",
+        "term": "Sammanhållen kandidat- och masterutbildning (integreeritud õpe)",
+        "definition": "Utbildning som förenar de två första nivåerna: så utbildas läkare, veterinärer, tandläkare, arkitekter, civilingenjörer inom byggnad och klasslärare. Omfattningen är 300 poäng på fem läsår, eller 360 poäng på sex läsår i medicin och veterinärmedicin; den avslutas med masterexamen. Från den 1 januari 2027 ges farmaceututbildningen som separata studier på första och andra nivån.",
+        "source": "Högskolelagen, 7 § 1, 2 och 5 mom.; 6 § 4 mom."
+      },
+      {
+        "id": "doctoral",
+        "term": "Doktorandutbildning (doktoriõpe)",
+        "definition": "Utbildning på tredje nivån som ger kunskaper och färdigheter för självständig forskning, utveckling eller professionellt skapande arbete. Den nominella studietiden är tre till fyra läsår; den avslutas med doktorsexamen.",
+        "source": "Högskolelagen, 8 § 1, 2 och 4 mom."
+      },
+      {
+        "id": "student",
+        "term": "Student, immatrikulering och exmatrikulering (üliõpilane, immatrikuleerimine, eksmatrikuleerimine)",
+        "definition": "Student är den som studerar på högskolenivå från antagningen till studierna, det vill säga immatrikuleringen, till avskrivningen från studierna, det vill säga exmatrikuleringen.",
+        "source": "Högskolelagen, 2 § 2 mom."
+      },
+      {
+        "id": "institution",
+        "term": "Lärosäte: universitet och yrkeshögskola (kõrgkool, ülikool, rakenduskõrgkool)",
+        "definition": "Högskoleutbildning ges av universitet och yrkeshögskolor som har fått rätt till det enligt lagen. Lagen kallar dem gemensamt lärosäten (kõrgkool).",
+        "source": "Högskolelagen, 2 § 3 mom."
+      },
+      {
+        "id": "admission-conditions",
+        "term": "Antagningsvillkor (vastuvõtutingimused)",
+        "definition": "Villkoren som ett lärosäte bestämmer och publicerar för antagning till studier, inklusive den lägsta nivån i undervisningsspråket.",
+        "source": "Högskolelagen, 13 § 1 mom."
+      },
+      {
+        "id": "ranking",
+        "term": "Rangordning (paremusjärjestus)",
+        "definition": "De sökandes ordning efter hur de uppfyller antagningsvillkoren. När lärosätet har begränsat antalet antagna till ett program fylls platserna efter rangordning: de som har en plats som ger antagning antas.",
+        "source": "Högskolelagen, 13 § 2 och 4 mom."
+      },
+      {
+        "id": "full-load",
+        "term": "Full studietakt (täiskoormus)",
+        "definition": "Studietakt där studenten kumulativt fullgör minst 75 procent av studieplanens omfattning vid slutet av varje läsår.",
+        "source": "Högskolelagen, 14 § 2 mom."
+      },
+      {
+        "id": "partial-load",
+        "term": "Delvis studietakt (osakoormus)",
+        "definition": "Studietakt där studenten kumulativt fullgör 50 till 75 procent av studieplanens omfattning vid slutet av varje läsår. Lärosätet får ta ut avgift för hela studieplanen av en student med delvis studietakt.",
+        "source": "Högskolelagen, 14 § 3 mom.; 16 § 6 mom."
+      },
+      {
+        "id": "nominal-duration",
+        "term": "Nominell studietid (nominaalkestus)",
+        "definition": "Studietiden som anges i studieplanen. En students nominella studieperiod är i regel lika lång som studieplanens nominella tid och förlängs till exempel med tid för studieuppehåll.",
+        "source": "Högskolelagen, 3 § 2 mom.; 14 § 7 mom."
+      },
+      {
+        "id": "external-study",
+        "term": "Externa studier (eksternõpe)",
+        "definition": "Studier utan ställning som student: en extern studerande måste uppfylla studieplanens antagningsvillkor och har enligt lärosätets ordning rätt att försvara ett examensarbete eller göra slutprov. En extern studerande är inte student.",
+        "source": "Högskolelagen, 14 § 9 mom."
+      },
+      {
+        "id": "study-cost-reimbursement",
+        "term": "Ersättning av studiekostnader (õppekulude hüvitamine)",
+        "definition": "En avgift för hela studieplanen som lärosätet får kräva av en student i de fall som lagen räknar upp – till exempel vid delvis studietakt eller studier på ett annat språk än estniska.",
+        "source": "Högskolelagen, 16 § 6 mom."
+      },
+      {
+        "id": "academic-leave",
+        "term": "Studieuppehåll (akadeemiline puhkus)",
+        "definition": "Ett tillfälligt avbrott i studierna. På första och andra nivån har en student rätt till studieuppehåll enligt lärosätets ordning, i regel i högst ett år, och dessutom i högst två år av hälsoskäl, högst ett år för värnplikt eller vapenfri tjänst och, för vård av barn, tills barnet fyller tre år.",
+        "source": "Högskolelagen, 15 § 1 mom."
+      },
+      {
+        "id": "diploma-supplement",
+        "term": "Bilaga till examensbeviset (akadeemiline õiend)",
+        "definition": "En handling på estniska och engelska som utfärdas tillsammans med examensbeviset. För den som avslutat kandidatutbildning eller yrkeshögskoleutbildning får lärosätet utfärda den engelska bilagan enbart på begäran.",
+        "source": "Högskolelagen, 19 § 1 och 3 mom."
+      },
+      {
+        "id": "sais",
+        "term": "SAIS (sisseastumise infosüsteem)",
+        "definition": "Det statliga informationssystemet där ansökningar om antagning lämnas in. Antagningsomgångarnas sidor är offentliga; för att lämna in en ansökan krävs inloggning med statlig identifiering.",
+        "source": "sais.ee"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Integritetspolicy",
+    "intro": "Så hanterar webbplatsen personuppgifter: vad vi sparar, vad vi inte sparar och vilka rättigheter du har. Detta är en översättning: om texterna skiljer sig åt gäller den estniska.",
+    "updated": "Version: 22 november 2026",
+    "authorityLabel": "Estlands dataskyddsinspektion (aki.ee)",
+    "authorityUrl": "https://www.aki.ee",
+    "sections": [
+      {
+        "id": "summary",
+        "title": "I korthet",
+        "body": [
+          "- Webbplatsen har inga användarkonton och kräver ingen registrering.",
+          "- Provresultat som du anger i kalkylatorn eller i ”Kontroll av antagningskrav” beräknas i din webbläsare. De skickas inte till vår server; för att de inte ska försvinna när du öppnar en programsida finns de bara i den webbläsarfliken tills du stänger den.",
+          "- Vi använder inga spårningskakor och visar ingen reklam.",
+          "- Dina sparade program (stjärnorna) lagras bara på din egen enhet."
+        ]
+      },
+      {
+        "id": "controller",
+        "title": "Vem som är ansvarig",
+        "body": [
+          "Personuppgiftsansvarig är {controller}. Frågor om personuppgifter skickas till: {email}."
+        ]
+      },
+      {
+        "id": "visit",
+        "title": "När du besöker webbplatsen",
+        "body": [
+          "När du öppnar en sida registrerar vår webbserver automatiskt tekniska uppgifter: din IP-adress, tidpunkten, den begärda adressen och typen av webbläsare. Det görs för att webbplatsen ska fungera och vara säker. Vi använder inte uppgifterna för att identifiera någon.",
+          "Rättslig grund: vårt berättigade intresse av att webbplatsen är säker och fungerar (dataskyddsförordningen, artikel 6.1 f). Uppgifterna sparas i 14 dagar och raderas sedan automatiskt.",
+          "Vid första besöket väljer vi språk (lettiska, litauiska eller engelska) efter språkinställningen i din webbläsare, och engelska om den är inställd på något annat språk; detta sparas inte."
+        ]
+      },
+      {
+        "id": "survey",
+        "title": "Frågorna och kalkylatorerna",
+        "body": [
+          "- Provresultaten i kalkylatorn och i ”Kontroll av antagningskrav” beräknas bara i din webbläsare. De skickas inte till någon server och läggs inte in i sidans adress. De finns i webbläsarens sessionslagring (sessionStorage) enbart för den fliken och raderas när du stänger fliken eller väljer ”Rensa resultat”.",
+          "- Filtren som du väljer i frågorna (intresseområde, utbildningsnivå, ort, undervisningsspråk) läggs in i sidans adress så att programlistan kan visas. Tillsammans med besöket hamnar de i de tekniska loggarna (se ovan), men vi kopplar dem inte till en person. Svaren om prov skickas inte till servern."
+        ]
+      },
+      {
+        "id": "favorites",
+        "title": "Sparade program",
+        "body": [
+          "Listan över program som du markerar med en stjärna finns bara i din webbläsare (localStorage). Du kan ta bort den genom att rensa webbplatsens data i webbläsarens inställningar. Lagringen behövs för en funktion som du själv väljer att använda. Markeringarna i dokumentlistan på en programsida sparas på samma sätt.",
+          "När du öppnar listan hämtar webbläsaren uppgifter om programmen från vår databas. Förfrågan innehåller programmens identifierare; som vid alla besök hamnar den i leverantörens tekniska loggar. Vi sparar inte listan och kopplar den inte till en person."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Kakor",
+        "body": [
+          "Vi använder inte kakor för spårning. I din webbläsare sparar webbplatsen bara listan över sparade program och, tills du stänger fliken, de provresultat du har angett och vilken sida av resultatlistan som är öppen (se ovan)."
+        ]
+      },
+      {
+        "id": "analytics",
+        "title": "Användningsstatistik",
+        "body": [
+          "För att förstå vilka sidor som läses, hur snabbt de laddas och om frågorna och kalkylatorn används ända fram till ett resultat använder vi analystjänsten PostHog med servrar i Europeiska unionen. Den är inställd så här:",
+          "- inga kakor och inga uppgifter som sparas i webbläsaren;",
+          "- ingen identifiering av personer, inga inspelningar av besök och inget innehåll från ifyllda fält – provresultat når aldrig statistiken;",
+          "- IP-adresser sparas inte.",
+          "Rättslig grund: vårt berättigade intresse av att förbättra webbplatsen (artikel 6.1 f). Du kan invända – skriv till {email}."
+        ]
+      },
+      {
+        "id": "minors",
+        "title": "Skolelever och unga",
+        "body": [
+          "Webbplatsen riktar sig främst till skolelever och unga. I Estland kan ett barn självt samtycka till en informationssamhällestjänst från 13 års ålder; för yngre barn krävs samtycke från barnets lagliga företrädare (lagen om skydd för personuppgifter, 8 §; dataskyddsförordningen, artikel 8).",
+          "Vi sparar inte provresultaten som du anger på webbplatsen på vår server och skickar dem inte till någon: de finns bara i din webbläsarflik tills du stänger den."
+        ]
+      },
+      {
+        "id": "recipients",
+        "title": "Vilka vi delar uppgifter med",
+        "body": [
+          "Vi säljer inga uppgifter och visar ingen reklam. Uppgifterna behandlas bara av våra tjänsteleverantörer (personuppgiftsbiträden), och bara för vår räkning:",
+          "- webbhotellet Contabo GmbH, Tyskland (driften av webbplatsen; servern finns i Europeiska unionen);",
+          "- databasleverantören (servrar i Europeiska unionen);",
+          "- PostHog (användningsstatistik, servrar i Europeiska unionen);",
+          "Om du skriver till oss sparas korrespondensen i en brevlåda hos Gmail. Google tillhandahåller tjänsten enligt sina egna villkor och sin egen integritetspolicy (policies.google.com/privacy) som självständigt personuppgiftsansvarig, inte för vår räkning: vi har inget personuppgiftsbiträdesavtal med Google. Korrespondensen kan även lagras utanför Europeiska ekonomiska samarbetsområdet.",
+          "Om en leverantör överför uppgifter utanför Europeiska ekonomiska samarbetsområdet sker det med skyddsåtgärder som Europeiska kommissionen har godkänt, till exempel standardavtalsklausuler."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "Dina rättigheter",
+        "body": [
+          "Du har rätt att:",
+          "- få information om dina uppgifter och tillgång till dem;",
+          "- begära att de rättas eller raderas;",
+          "- begränsa behandlingen och invända mot behandling som bygger på berättigat intresse;",
+          "- få ut dina uppgifter i ett format som kan flyttas;",
+          "- när som helst återkalla ett samtycke.",
+          "Skriv till {email} – vi svarar inom en månad. Om du anser att dina rättigheter har kränkts kan du klaga hos Estlands dataskyddsinspektion (Andmekaitse Inspektsioon, aki.ee) eller hos tillsynsmyndigheten i den personuppgiftsansvariges land, Lettlands dataskyddsmyndighet (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Om du skriver till oss",
+        "body": [
+          "På programsidan och i kalkylatorn finns en länk för att anmäla fel. Den öppnar ditt eget e-postprogram – du skickar själv meddelandet; webbplatsen skickar inget åt dig.",
+          "Om du skriver till oss får vi din e-postadress och innehållet i meddelandet. Vi använder dem bara för att kontrollera och rätta uppgifterna och för att svara dig. Skicka inte med provresultat – vi behöver dem inte.",
+          "Rättslig grund: vårt berättigade intresse av att uppgifterna på webbplatsen är riktiga (artikel 6.1 f). Vi raderar korrespondensen senast 12 månader efter det sista meddelandet."
+        ]
+      },
+      {
+        "id": "decisions",
+        "title": "Automatiserade beslut",
+        "body": [
+          "Vi fattar inga automatiserade beslut som påverkar dig och gör ingen profilering. Beräkningarna på webbplatsen är vägledande; det slutliga antagningsbeslutet fattas av lärosätet."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Ändringar",
+        "body": [
+          "Om policyn ändras uppdaterar vi den här sidan och versionsdatumet."
+        ]
+      }
+    ]
+  },
+  "studentPermit": {
+    "title": "Uppehållstillstånd för studier i Estland",
+    "sourceLabel": "Rättslig grund",
+    "sourcesTitle": "Rättsakter",
+    "intro": "Vad en student från ett annat land behöver för att bo i Estland under studierna: vem som behöver uppehållstillstånd, vem som skickar inbjudan och var man ansöker samt vilka regler som gäller efter inskrivningen. Vid varje punkt anges den bestämmelse som den bygger på.",
+    "checkedNote": "Varje punkt kontrollerades mot den gällande texten i Riigi Teataja den 19 november 2026 och jämfördes på nytt den 13 december 2026 med de lydelser av utlänningslagen och lagen om medborgare i Europeiska unionen som gäller från den 1 januari 2027. Punkterna om sanktioner kontrollerades den 27 november 2026: Ryssland och Belarus mot förordning nr 42 i Riigi Teataja, Iran mot TalTechs antagningsvillkor. Polis- och gränsbevakningsstyrelsen (PPA) beslutar om varje ansökan; den här sidan ersätter inte dess anvisningar. Detta är en översättning: om texterna skiljer sig åt gäller den estniska.",
+    "sources": [
+      {
+        "label": "Utlänningslagen (Välismaalaste seadus)",
+        "url": "https://www.riigiteataja.ee/akt/VMS"
+      },
+      {
+        "label": "Lagen om medborgare i Europeiska unionen (Euroopa Liidu kodaniku seadus)",
+        "url": "https://www.riigiteataja.ee/akt/ELKS"
+      },
+      {
+        "label": "Regeringens sanktion mot Ryssland och Belarus (förordning nr 42)",
+        "url": "https://www.riigiteataja.ee/akt/120052023004"
+      },
+      {
+        "label": "TalTechs antagningsvillkor 2027/2028 (senatens beslut nr 40)",
+        "url": "https://oigusaktid.taltech.ee/i-ja-ii-korgharidusastme-uliopilaste-oppeaasta-vastuvotutingimused/"
+      }
+    ],
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Medborgare i EU, EES och Schweiz behöver inget uppehållstillstånd",
+        "text": "De får vistas i Estland med en giltig resehandling eller ett id-kort. Senast tre månader efter inresan i Estland registrerar de sin bostadsort enligt folkbokföringslagen. Registreringen ger tillfällig uppehållsrätt i fem år.",
+        "source": "Utlänningslagen, 1 § 2 mom.; lagen om medborgare i Europeiska unionen, 7 § 1–2 mom. och 13 § 1 mom."
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alla andra: tillfälligt uppehållstillstånd för studier",
+        "text": "Tillfälligt uppehållstillstånd kan beviljas för studier. I högskoleutbildning beviljas det för heltidsstudier i ett program på första eller andra nivån, eller för doktorandutbildning, vid ett institutionellt ackrediterat lärosäte. Det gäller till slutet av programmets nominella studietid, men inte längre än studierna väntas pågå, och det kan förlängas.",
+        "source": "Utlänningslagen, 118 § 3 mom., 162 § 2 mom. och 170 § 1–2 mom."
+      },
+      {
+        "id": "invitation",
+        "title": "Lärosätet skickar en inbjudan till PPA",
+        "text": "När uppehållstillstånd för studier söks lämnar lärosätet in en inbjudan till Polis- och gränsbevakningsstyrelsen. Kunskaperna i undervisningsspråket måste uppfylla de minimikrav som lärosätet har bestämt.",
+        "source": "Utlänningslagen, 163 § och 168 § 1–2 mom."
+      },
+      {
+        "id": "conditions",
+        "title": "Allmänna villkor: syfte, bostad, inkomst och sjukförsäkring",
+        "text": "För varje tillfälligt uppehållstillstånd ska syftet med ansökan motiveras, och sökanden behöver en faktisk bostad i Estland, tillräcklig laglig inkomst för sitt uppehälle och ett sjukförsäkringsavtal som uppfyller lagens krav. För tillstånd för studier kan inkomstkravet även uppfyllas med inkomster av slag som inte räknas upp i 9 § i lagen.",
+        "source": "Utlänningslagen, 117 § 1 mom., 120 § och 168¹ §"
+      },
+      {
+        "id": "submitting",
+        "title": "Var du ansöker",
+        "text": "Ansökan lämnas in personligen vid en estnisk utlandsmyndighet, som skickar den vidare till Polis- och gränsbevakningsstyrelsen. Den som redan har laglig grund att vistas i Estland kan ansöka hos styrelsen. Man behöver inte komma personligen om fingeravtryck har tagits i ett tidigare ärende och fortfarande gör det möjligt att fastställa identiteten. En minderårig som har fyllt 15 år får ansöka på egen hand bara med ett notariebestyrkt samtycke från en laglig företrädare.",
+        "source": "Utlänningslagen, 213 § 1, 1¹ och 2 mom., 215 § och 216 § 1 mom. 1 punkten"
+      },
+      {
+        "id": "visa",
+        "title": "Visering för att börja studera",
+        "text": "En utlänning som har antagits till ett lärosäte kan få visering för kortare eller längre vistelse för att börja studera; för högskoleutbildning bara om lärosätet är institutionellt ackrediterat. Visering för längre vistelse söks personligen vid en estnisk utlandsmyndighet.",
+        "source": "Utlänningslagen, 62² § 1–2 mom. och 90 § 2 mom."
+      },
+      {
+        "id": "russia-belarus",
+        "title": "Medborgare i Ryssland och Belarus: sanktioner",
+        "text": "Medborgare i Ryssland beviljas inte tillfälligt uppehållstillstånd för studier och, bortsett från de undantag som sanktionen räknar upp (till exempel besök hos nära anhöriga eller rätt till fri rörlighet i EU), inte heller visering. Ett uppehållstillstånd för studier som man redan har kan förlängas en gång, med högst ett år. Sanktionen gäller inte den medborgare i Ryssland eller Belarus som har visering för längre vistelse eller uppehållstillstånd för studier och har tagit examen från en estniskspråkig utbildning eller kan estniska på minst nivå B2. För medborgare i Belarus begränsar den visering och uppehållstillstånd för arbete och företagande, inte för studier.",
+        "source": "Regeringens förordning av den 08.04.2022 nr 42, 2 § 1¹ mom. 2 punkten samt 1², 6, 7 och 8 mom."
+      },
+      {
+        "id": "iran",
+        "title": "Medborgare i Iran: stängda områden vid TalTech",
+        "text": "Enligt TalTechs antagningsvillkor för 2027/28 kan medborgare i Iran inte söka till program i fysikaliska vetenskaper, informatik och informationsteknik samt teknik, tillverkning och teknologi, med stöd av regeringens förordning av den 2 oktober 2026 nr 94 om restriktiva åtgärder mot Iran.",
+        "source": "TalTechs senatsbeslut av den 24.11.2026 nr 40, punkt 5"
+      },
+      {
+        "id": "work",
+        "title": "Arbete under studierna",
+        "text": "En utlänning med uppehållstillstånd för studier får arbeta i Estland utan särskilt tillstånd, förutsatt att arbetet inte hindrar studierna.",
+        "source": "Utlänningslagen, 175 §"
+      },
+      {
+        "id": "progress",
+        "title": "Att hålla jämna steg med studierna",
+        "text": "Om programmet inte fullgörs i den omfattning som krävs för tillståndet, eller om studierna avbryts, upphör tillståndet efter 30 dagar. Tillståndet återkallas om en skyldighet enligt den här eller en annan lag i väsentlig grad inte har fullgjorts; för doktorander är det inte en grund för återkallelse att programmet inte har fullgjorts i den omfattning som krävs.",
+        "source": "Utlänningslagen, 173 § och 173¹ §"
+      },
+      {
+        "id": "after-permit",
+        "title": "När tillståndet löper ut",
+        "text": "Om ett uppehållstillstånd för studier upphör för att giltighetstiden har gått ut får personen vistas lagligt i Estland i ytterligare 270 dagar.",
+        "source": "Utlänningslagen, 43 § 1 mom. 8 punkten och 43 § 5 mom."
+      }
+    ]
+  },
+  "programme": {
+    "foreignDocuments": {
+      "stages": {
+        "before_arrival": "Före resan till Estland"
+      },
+      "conditions": {
+        "visa_required": "om du behöver visering för att resa in i Estland"
+      }
+    }
+  },
+  "studentDocuments": {
+    "intro": "Vad estniska lärosäten begär av internationella sökande till engelskspråkig kandidatutbildning och yrkeshögskoleutbildning: handlingar steg för steg. Listorna har samlats in automatiskt från lärosätenas sidor – kontrollera dem innan du ansöker. Dina markeringar sparas bara i den här webbläsaren och är desamma som på programsidorna.",
+    "empty": "Det finns inga dokumentlistor ännu."
+  },
+  "match": {
+    "intro": "Ange dina resultat i de statliga proven för att jämföra dem med gränserna i universitetens antagningsregler för nästa läsår. Hittills bara TalTech."
+  }
+}
