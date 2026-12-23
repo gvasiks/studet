@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Jūsų teisės stojant į aukštąją mokyklą",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Šaltiniai",
+    "glossaryLink": "Nežinomi žodžiai? Žiūrėkite žodynėlį",
+    "intro": "Ką Danijos taisyklės numato stojančiajam ir studentui: iki kada pateikti užsienio atestatą, kaip skirstomos vietos, kas studijuoja nemokamai ir kaip skųstis dėl priėmimo sprendimo ar egzamino. Universitetams galioja vienos taisyklės, verslo akademijoms ir profesinėms aukštosioms mokykloms — kitos; jei norma taikoma tik vieniems, tai nurodyta.",
+    "checkedNote": "Parengta automatiškai pagal įstatymų ir ministerijos įsakymų tekstus, kuriuos skaitėme retsinformation.dk 2026 m. gruodžio 23 d., atsižvelgiant į tą dieną galiojusius pakeitimus. Teisininkas šio teksto netikrino. Priėmimo įsakymai dažnai išleidžiami iš naujo, todėl 2027 m. vasaros tvarka dar gali keistis. Tai nėra teisinė konsultacija: lemia tekstai danų kalba ir kiekvienos aukštosios mokyklos reikalavimai.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Užsienio atestatas gali suteikti teisę stoti",
+        "text": "Priėmimui reikia vidurinio išsilavinimo egzamino. Užsienio išsilavinimas tinka, jei jis palyginamas su Danijos. Daugumai programų dar reikia tam tikrų dalykų tam tikru lygiu, o aukštoji mokykla gali nustatyti pažymių reikalavimą, kalbos reikalavimą ar stojamąjį egzaminą.",
+        "source": "Įsakymas 871/2026, 8, 9 ir 10 straipsniai; Įsakymas 310/2026, 5, 6 ir 7 straipsniai"
+      },
+      {
+        "id": "english-level",
+        "title": "Programoms anglų kalba reikia danų B lygio anglų kalbos",
+        "text": "Jei programa patvirtinta dėstyti anglų kalba, anglų kalbą reikia mokėti bent Danijos vidurinės mokyklos B lygiu. Aukštoji mokykla vietoj to gali pripažinti kalbos testą; jos svetainėje turi būti nurodyta, kokius testus ir rezultatus ji pripažįsta.",
+        "source": "Įsakymas 871/2026, 50 straipsnis; Įsakymas 310/2026, 32 straipsnis"
+      },
+      {
+        "id": "deadline",
+        "title": "Su užsienio atestatu galioja kovo terminas",
+        "text": "Turėdami užsienio vidurinio išsilavinimo dokumentą, prašymą turite pateikti iki kovo 15 d. 12.00 val., kad ir į kurią kvotą taikytumėte. Vėlesnis terminas, liepos 5 d. 12.00 val., skirtas 1 kvotos stojantiesiems su Danijos atestatu. Iki kovo 15 d. pateiktas prašymas svarstomas 2 kvotoje ir, jei iš atestato galima gauti tinkamą vidurkį, taip pat 1 kvotoje.",
+        "source": "Įsakymas 871/2026, 17, 19 ir 20 straipsniai; Įsakymas 310/2026, 15 ir 17 straipsniai"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Iki aštuonių programų pagal prioritetą",
+        "text": "Galite stoti į ne daugiau kaip aštuonias programas ir surikiuoti jas pagal prioritetą. Eiliškumą galite keisti iki liepos 5 d. 12.00 val.",
+        "source": "Įsakymas 871/2026, 16 ir 17 straipsniai; Įsakymas 310/2026, 14 ir 15 straipsniai"
+      },
+      {
+        "id": "missing-documents",
+        "title": "Prašymą galima pateikti dar neturint atestato",
+        "text": "Jei iki termino dokumento negavote, galite atsiųsti vėliau; aukštoji mokykla tam nustato trumpą terminą. Ji gali ir priimti su sąlyga, kad reikalavimus įvykdysite prieš studijų pradžią arba iškart po jos.",
+        "source": "Įsakymas 871/2026, 13 ir 16 straipsniai; Įsakymas 310/2026, 11 ir 14 straipsniai"
+      },
+      {
+        "id": "eu-average",
+        "title": "1 kvotoje ES atestato vidurkis perskaičiuojamas",
+        "text": "Jei tinkamų stojančiųjų daugiau nei vietų, vietos dalijamos į 1 kvotą ir 2 kvotą. 1 kvotos vietos skiriamos aukščiausiems vidurkiams. ES ar EEE valstybės atestato vidurkis perskaičiuojamas į Danijos 7 pakopų skalę. Kitų šalių atestatai vertinami 2 kvotoje.",
+        "source": "Įsakymas 871/2026, 15, 19 ir 20 straipsniai; Įsakymas 310/2026, 13, 17 ir 18 straipsniai"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "2 kvotos kriterijai turi būti paskelbti",
+        "text": "2 kvotoje aukštoji mokykla kiekvieną stojantįjį vertina pagal objektyvius ir akademinius kriterijus, kuriuos nustato pati ir skelbia savo svetainėje. Darbas ir kita veikla iš viso gali būti įskaityti ne daugiau kaip už 12 mėnesių.",
+        "source": "Įsakymas 871/2026, 20 straipsnis; Įsakymas 310/2026, 18 straipsnis"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Pažymių reikalavimų negalima griežtinti paskutinę akimirką",
+        "text": "Naujas ar griežtesnis pažymių reikalavimas turi būti paskelbtas optagelse.dk ne vėliau kaip metų, einančių prieš jo įsigaliojimą, vasario 1 d.",
+        "source": "Įsakymas 871/2026, 12 straipsnis; Įsakymas 310/2026, 9 straipsnis"
+      },
+      {
+        "id": "answer-date",
+        "title": "Atsakymas gaunamas liepos 28 d.",
+        "text": "Atsakymą stojantieji gauna liepos 28 d. arba prieš tai buvusį penktadienį, jei ta diena tenka savaitgaliui. Tie, kuriems studijoms reikia leidimo gyventi, pasiūlymą gali gauti anksčiau. Jei per aukštosios mokyklos nustatytą terminą vietos nepriimsite, ją prarasite.",
+        "source": "Įsakymas 871/2026, 23 straipsnis; Įsakymas 310/2026, 21 straipsnis"
+      },
+      {
+        "id": "free-study",
+        "title": "Universitetuose nemoka prilyginti Danijos piliečiams",
+        "text": "Universitetas neima studijų mokesčio iš užsienio studentų, kurie pagal ES teisę, įskaitant EEE susitarimą, ar kitus tarptautinius susitarimus turi teisę į vienodą traktavimą su Danijos piliečiais. Tas pats galioja turintiems Danijos nuolatinį leidimą gyventi ir kelioms kitoms įsakyme išvardytoms grupėms. Iš visų kitų užsienio studentų universitetas privalo imti visą kainą, pradžioje — bent už visus pirmuosius metus.",
+        "source": "Įsakymas 874/2026, 4 ir 20 straipsniai"
+      },
+      {
+        "id": "application-fee",
+        "title": "Kas moka už prašymo nagrinėjimą",
+        "text": "Universitetas ima prašymo mokestį iš užsienio stojančiojo, kuris neturi Danijos vidurinio išsilavinimo dokumento ir už studijas turi mokėti pats. Verslo akademijos ir profesinės aukštosios mokyklos iš tam tikrų užsienio stojančiųjų gali imti užstatą; jis grąžinamas tik priimtiesiems.",
+        "source": "Įsakymas 874/2026, 19 straipsnis; Akademijų ir profesinio bakalauro programų įstatymas (396/2024, su pakeitimais), 10 b straipsnis"
+      },
+      {
+        "id": "false-documents",
+        "title": "Netikri dokumentai užkerta kelią metams",
+        "text": "Jei aukštoji mokykla nustato, kad stojančiojo dokumentai netikri ar neteisingi, ji panaikina visus šio asmens prašymus toje mokykloje ir nustato nuo 1 iki 5 metų laikotarpį, per kurį naujų nenagrinėja. Tas pats galioja, kai stojamajame egzamine naudojamos draudžiamos priemonės.",
+        "source": "Įsakymas 871/2026, 7 straipsnis; Įsakymas 310/2026, 4 a straipsnis"
+      },
+      {
+        "id": "complain-admission",
+        "title": "Dvi savaitės skundui dėl priėmimo sprendimo",
+        "text": "Skųstis galite dėl teisinės sprendimo pusės, pavyzdžiui, ar laikytasi taisyklių, bet ne dėl paties akademinio vertinimo. Terminas — dvi savaitės nuo dienos, kai jums pranešta apie sprendimą. Skundas siunčiamas aukštajai mokyklai, o ji kartu su savo pastabomis perduoda jį Danijos aukštojo mokslo ir mokslo agentūrai; atsakyti į pastabas jums turi būti duota bent viena savaitė.",
+        "source": "Įsakymas 871/2026, 66 straipsnis; Įsakymas 310/2026, 50 straipsnis"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Trys bandymai kiekvienam egzaminui",
+        "text": "Egzaminui išlaikyti paprastai turite tris bandymus. Daugiau aukštoji mokykla gali leisti tik neįprastomis aplinkybėmis. Išlaikyto egzamino perlaikyti negalima.",
+        "source": "Įsakymas 873/2026, 4 straipsnis; Įsakymas 624/2025, 4 straipsnis"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "Pirmųjų metų egzaminas lemia, ar tęsite",
+        "text": "Bakalauro ar akademijos programoje pirmųjų metų egzaminą turite išlaikyti iki antrųjų metų pabaigos; aukštoji mokykla gali reikalauti tai padaryti iki pirmųjų metų pabaigos. Prieš pašalinant turi būti suteikti bent du bandymai.",
+        "source": "Įsakymas 873/2026, 31 straipsnis; Įsakymas 624/2025, 31 straipsnis"
+      },
+      {
+        "id": "grading-time",
+        "title": "Rašto egzaminai įvertinami per keturias savaites",
+        "text": "Rašto egzamino rezultatas turi būti ne vėliau kaip po keturių savaičių. Verslo akademijose ir profesinėse aukštosiose mokyklose baigiamajam projektui galima skirti šešias savaites, o liepa neskaičiuojama. Universitetas ypatingomis aplinkybėmis terminą gali viršyti, bet turi pranešti priežastį.",
+        "source": "Įsakymas 873/2026, 27 straipsnis; Įsakymas 624/2025, 29 straipsnis"
+      },
+      {
+        "id": "contest-exam",
+        "title": "Kaip skųstis dėl egzamino",
+        "text": "Raštišką skundą aukštajai mokyklai siųskite per dvi savaites nuo rezultato paskelbimo. Jis gali būti dėl įvertinimo, egzamino eigos ar taisyklių. Jei su atsakymu nesutinkate, turite dar dvi savaites: akademinius klausimus nagrinėja apeliacinė komisija, teisinius — Danijos aukštojo mokslo ir mokslo agentūra.",
+        "source": "Įsakymas 873/2026, 39 ir 42 straipsniai; Įsakymas 624/2025, 40 ir 43 straipsniai"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Ypatingos egzamino sąlygos",
+        "text": "Aukštoji mokykla gali pasiūlyti ypatingas egzamino sąlygas studentams, turintiems fizinę ar psichinę negalią, ir tiems, kurių gimtoji kalba ne danų, jei to reikia lygioms galimybėms užtikrinti. Akademinis egzamino lygis lieka tas pats.",
+        "source": "Įsakymas 873/2026, 6 straipsnis; Įsakymas 624/2025, 8 straipsnis"
+      },
+      {
+        "id": "internship",
+        "title": "Akademijose ir profesinėse aukštosiose mokyklose — vienas praktikos vietos pasiūlymas",
+        "text": "Kiekvienam programoje numatytam praktikos laikotarpiui turite teisę į vieną vietos pasiūlymą.",
+        "source": "Įsakymas 624/2025, 5 straipsnis"
+      },
+      {
+        "id": "leave",
+        "title": "Universitetuose — akademinės atostogos",
+        "text": "Bakalauro studentas akademinių atostogų gali išeiti baigęs pirmuosius metus. Dėl vaiko gimimo, įvaikinimo ar šaukimo į karo tarnybą jos privalo būti suteiktos. Atostogų metu negalite lankyti užsiėmimų, o egzaminus laikyti galite tik tada, kai tai leidžia universiteto taisyklės.",
+        "source": "Įsakymas 875/2026, 66 ir 67 straipsniai"
+      },
+      {
+        "id": "delay-help",
+        "title": "Universitetuose — pagalba atsilikus",
+        "text": "Jei atsiliekate daugiau kaip 6 mėnesiais ir yra rizika, kad nutrauksite studijas, turite teisę į specialią konsultaciją. Jei atsiliekate daugiau kaip 12 mėnesių, universitetas pats turi su jumis susisiekti ir pasiūlyti individualų pokalbį.",
+        "source": "Įsakymas 875/2026, 65 straipsnis"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Įsakymas 871/2026 dėl priėmimo į universitetus, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Įsakymas 310/2026 dėl priėmimo į verslo akademijas ir profesines aukštąsias mokyklas, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Įsakymas 512/2026, keičiantis Įsakymą 310/2026, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Įsakymas 878/2026, keičiantis Įsakymą 310/2026, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Įsakymas 873/2026 dėl egzaminų universitetuose, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Įsakymas 624/2025 dėl egzaminų verslo akademijose ir profesinėse aukštosiose mokyklose, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Įsakymas 874/2026 dėl universitetų finansavimo ir mokesčių, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Įsakymas 875/2026 dėl universitetų programų, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Universitetų įstatymas (universitetsloven, 391/2024), danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Akademijų ir profesinio bakalauro programų įstatymas (396/2024), danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Įstatymas 1647/2025, keičiantis Įstatymą 396/2024, danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Priėmimo žodynėlis",
+    "sourceLabel": "Šaltinis",
+    "rightsLink": "Jūsų teisės stojant",
+    "intro": "Žodžiai, kuriuos sutiksite Danijos priėmimo taisyklėse ir šioje svetainėje. Skliausteliuose — terminas danų kalba, kaip jis rašomas dokumentuose. Apibrėžtys paimtos iš aukštojo mokslo įstatymų ir įsakymų, skaitytų 2026 m. gruodžio 23 d.; prie kiekvienos nurodytas šaltinis.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitetas (universitet)",
+        "definition": "Aukštoji mokykla, siūlanti moksliniais tyrimais grindžiamas programas: bakalauro, magistrantūros ir doktorantūros.",
+        "source": "Universitetų įstatymas (391/2024), 4 straipsnis"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "Bakalauro programa universitete (bacheloruddannelse)",
+        "definition": "Pirmasis laipsnis universitete, paprastai 180 ECTS kreditų, tai yra treji metai nuolatinių studijų.",
+        "source": "Universitetų įstatymas (391/2024), 4 straipsnis; Įsakymas 875/2026, 3 straipsnis"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Akademijos profesinė programa (erhvervsakademiuddannelse)",
+        "definition": "Trumpesnė, į praktiką orientuota 90–150 ECTS kreditų programa, kurioje teorija derinama su praktika darbo vietoje.",
+        "source": "Akademijų ir profesinio bakalauro programų įstatymas (396/2024, su pakeitimais), 2 ir 4 straipsniai"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Profesinio bakalauro programa (professionsbacheloruddannelse)",
+        "definition": "Į praktiką orientuota bakalauro programa, paprastai 180–195, daugiausia apie 240 ECTS kreditų, su bent 30 kreditų praktika.",
+        "source": "Akademijų ir profesinio bakalauro programų įstatymas (396/2024, su pakeitimais), 3 ir 5 straipsniai"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS kreditas (ECTS-point)",
+        "definition": "Studijų apimties vienetas. 60 kreditų atitinka vienus nuolatinių studijų metus.",
+        "source": "Universitetų įstatymas (391/2024), 4 straipsnis"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "Nacionalinis portalas, kuriame teikiami prašymai į 1 kvotą ir 2 kvotą, nebent aukštoji mokykla sutiko juos priimti kitaip.",
+        "source": "Įsakymas 871/2026, 16 straipsnis; Įsakymas 310/2026, 14 straipsnis"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Koordinuotas priėmimas (Den Koordinerede Tilmelding, KOT)",
+        "definition": "Institucija, koordinuojanti vasaros priėmimą į universitetus, verslo akademijas ir profesines aukštąsias mokyklas.",
+        "source": "Įsakymas 871/2026, 22 straipsnis; Įsakymas 310/2026, 20 straipsnis"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Teisę stoti suteikiantis egzaminas (adgangsgivende eksamen)",
+        "definition": "Vidurinio išsilavinimo egzaminas, atveriantis kelią į aukštąjį mokslą. Užsienio egzaminas tinka, jei jis palyginamas su Danijos.",
+        "source": "Įsakymas 871/2026, 9 straipsnis; Įsakymas 310/2026, 6 straipsnis"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Specialieji priėmimo reikalavimai (specifikke adgangskrav)",
+        "definition": "Tam tikri vidurinės mokyklos dalykai tam tikru lygiu, pavyzdžiui, matematika A ar anglų kalba B, kurių reikalauja programa.",
+        "source": "Įsakymas 871/2026, 10 straipsnis; Įsakymas 310/2026, 7 straipsnis"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Pažymių reikalavimas (karakterkrav)",
+        "definition": "Mažiausias vidurkis arba mažiausias tam tikro dalyko pažymys, kurio gali reikalauti aukštoji mokykla. Jis gali būti taikomas tik vienai kvotai.",
+        "source": "Įsakymas 871/2026, 12 straipsnis; Įsakymas 310/2026, 9 straipsnis"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Stojamasis egzaminas (adgangsprøve)",
+        "definition": "Egzaminas, kurį išlaikyti gali pareikalauti aukštoji mokykla. Kam jį reikia laikyti, prašymą teikia iki kovo 15 d.; universitetas gali surengti dar vieną etapą su terminu liepos 5 d.",
+        "source": "Įsakymas 871/2026, 11 ir 17 straipsniai; Įsakymas 310/2026, 8 ir 15 straipsniai"
+      },
+      {
+        "id": "quota-1",
+        "term": "1 kvota (kvote 1)",
+        "definition": "Vietos, skiriamos stojantiesiems, kurių teisę stoti suteikiančio egzamino vidurkis aukščiausias.",
+        "source": "Įsakymas 871/2026, 19 straipsnis; Įsakymas 310/2026, 17 straipsnis"
+      },
+      {
+        "id": "quota-2",
+        "term": "2 kvota (kvote 2)",
+        "definition": "Vietos, skiriamos po individualaus vertinimo pagal aukštosios mokyklos paskelbtus kriterijus. Terminas — kovo 15 d. 12.00 val.",
+        "source": "Įsakymas 871/2026, 17 ir 20 straipsniai; Įsakymas 310/2026, 15 ir 18 straipsniai"
+      },
+      {
+        "id": "admission-average",
+        "term": "Priėmimo vidurkis (optagelseskvotient)",
+        "definition": "Vidurkis, pagal kurį stojantieji rikiuojami 1 kvotoje. ES ar EEE valstybės atestato vidurkis perskaičiuojamas į 7 pakopų skalę. Jei teisę stoti suteikia keli egzaminai, skaičiuojamas pirmasis.",
+        "source": "Įsakymas 871/2026, 19 straipsnis; Įsakymas 310/2026, 17 straipsnis"
+      },
+      {
+        "id": "cut-off",
+        "term": "Ribinis vidurkis (grænsekvotient, taip pat adgangskvotient)",
+        "definition": "Mažiausias priėmimo vidurkis, su kuriuo tais metais pasiūlyta vieta. Likusios vietos paskirstomos burtais tarp tų, kurių vidurkis 0,1 mažesnis. Jis žinomas tik po priėmimo ir kasmet susidaro iš naujo.",
+        "source": "Įsakymas 871/2026, 19 straipsnis; Įsakymas 310/2026, 17 straipsnis"
+      },
+      {
+        "id": "standby",
+        "term": "Laukiančiojo vieta (standby-plads)",
+        "definition": "Vieta laukiančiųjų sąraše, į kurią stojama kartu su įprastu prašymu. Jei vieta neatsilaisvina, ji virsta pažadu priimti vėliausiai per kitą įprastą priėmimą, jei prašymą pateiksite iš naujo ir atitiksite tų metų reikalavimus. Gavus laukiančiojo vietą aukštesniu prioritetu, žemesnio prioriteto vieta nebesiūloma.",
+        "source": "Įsakymas 871/2026, 21 straipsnis; Įsakymas 310/2026, 19 straipsnis"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Laisvos vietos (ledige studiepladser, efteroptag)",
+        "definition": "Vietos, likusios po vasaros priėmimo. Jų tvarką ir terminus nustato kiekviena aukštoji mokykla.",
+        "source": "Įsakymas 871/2026, 24 straipsnis; Įsakymas 310/2026, 22 straipsnis"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Žiemos priėmimas (vinteroptag)",
+        "definition": "Priėmimas į studijas, prasidedančias pavasario semestrą. Programas ir terminą nustato aukštoji mokykla; koordinuotas priėmimas jo neapima.",
+        "source": "Įsakymas 871/2026, 18 straipsnis; Įsakymas 310/2026, 16 straipsnis"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "Pirmųjų metų egzaminas (førsteårsprøve)",
+        "definition": "Egzaminai, kurie programos studijų plane pirmaisiais metais nurodyti kaip privalomi. Jų neišlaikius studijų tęsti negalima.",
+        "source": "Įsakymas 873/2026, 31 straipsnis; Įsakymas 624/2025, 31 straipsnis"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studijų mokestis (deltagerbetaling)",
+        "definition": "Visa studijų kaina, kurią universitetas ima iš užsienio studentų, neturinčių teisės į vienodą traktavimą su Danijos piliečiais ir nepriklausančių kitai atleistai grupei.",
+        "source": "Įsakymas 874/2026, 4 ir 20 straipsniai"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Studijų rezultatų įskaitymas (merit)",
+        "definition": "Anksčiau išlaikytų dalykų pripažinimas naujos programos dalimi. Stodami į universitetą turite nurodyti dalykus, išlaikytus nebaigtose to paties lygio studijose, ir prašyti juos įskaityti.",
+        "source": "Įsakymas 871/2026, 51 straipsnis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Dine rettigheder, når du søger en videregående uddannelse",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukendte ord? Se ordlisten",
+    "intro": "Hvad de danske regler giver ansøgere og studerende: hvornår et udenlandsk eksamensbevis skal være indsendt, hvordan pladserne fordeles, hvem der studerer uden betaling, og hvordan man klager over en afgørelse om optagelse eller en eksamen. Universiteterne har ét sæt regler, og erhvervsakademier og professionshøjskoler et andet; hvor kun det ene gælder, står det der.",
+    "checkedNote": "Udarbejdet automatisk ud fra lovene og bekendtgørelserne, som vi læste dem på retsinformation.dk den 23. december 2026, med de ændringer, der gjaldt den dag. Ingen jurist har gennemgået teksten. Adgangsbekendtgørelserne udstedes ofte på ny, så reglerne for sommeren 2027 kan stadig ændre sig. Dette er ikke juridisk rådgivning: det er regelteksterne og den enkelte institutions egne krav, der gælder.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Et udenlandsk eksamensbevis kan give adgang",
+        "text": "Optagelse kræver en gymnasial eksamen. En udenlandsk eksamen tæller, hvis den er sammenlignelig med en dansk. De fleste uddannelser kræver også bestemte fag på et bestemt niveau, og institutionen kan stille karakterkrav, sprogkrav eller krav om en adgangsprøve.",
+        "source": "Bekendtgørelse 871/2026, §§ 8, 9 og 10; Bekendtgørelse 310/2026, §§ 5, 6 og 7"
+      },
+      {
+        "id": "english-level",
+        "title": "Uddannelser på engelsk kræver engelsk på dansk B-niveau",
+        "text": "Hvis en uddannelse er godkendt til at blive udbudt på engelsk, skal du have engelsk på mindst gymnasialt B-niveau. Institutionen kan i stedet godtage en sprogtest; det skal fremgå af dens hjemmeside, hvilke test og resultater den anerkender.",
+        "source": "Bekendtgørelse 871/2026, § 50; Bekendtgørelse 310/2026, § 32"
+      },
+      {
+        "id": "deadline",
+        "title": "Med et udenlandsk bevis gælder fristen i marts",
+        "text": "Med et udenlandsk gymnasialt eksamensbevis skal du søge senest den 15. marts kl. 12.00, uanset hvilken kvote du går efter. Den senere frist, 5. juli kl. 12.00, er for kvote 1-ansøgere med dansk bevis. En ansøgning, der er indgivet senest den 15. marts, bliver vurderet i kvote 2 og, hvis dit bevis giver et gennemsnit, der kan bruges, også i kvote 1.",
+        "source": "Bekendtgørelse 871/2026, §§ 17, 19 og 20; Bekendtgørelse 310/2026, §§ 15 og 17"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Op til otte uddannelser i prioriteret rækkefølge",
+        "text": "Du kan søge op til otte uddannelser og prioritere dem. Du kan ændre rækkefølgen indtil den 5. juli kl. 12.00.",
+        "source": "Bekendtgørelse 871/2026, §§ 16 og 17; Bekendtgørelse 310/2026, §§ 14 og 15"
+      },
+      {
+        "id": "missing-documents",
+        "title": "Du kan søge, før du har dit bevis",
+        "text": "Hvis du ikke har fået et dokument inden fristen, kan du sende det bagefter; institutionen fastsætter en kort frist for det. Den kan også optage dig på betingelse af, at du opfylder kravene inden studiestart eller umiddelbart derefter.",
+        "source": "Bekendtgørelse 871/2026, §§ 13 og 16; Bekendtgørelse 310/2026, §§ 11 og 14"
+      },
+      {
+        "id": "eu-average",
+        "title": "I kvote 1 bliver gennemsnittet fra et EU-bevis omregnet",
+        "text": "Hvis der er flere kvalificerede ansøgere end pladser, deles pladserne i kvote 1 og kvote 2. Pladserne i kvote 1 går til de højeste gennemsnit. Gennemsnittet fra et bevis fra et EU- eller EØS-land omregnes til 7-trins-skalaen. Beviser fra andre lande vurderes i kvote 2.",
+        "source": "Bekendtgørelse 871/2026, §§ 15, 19 og 20; Bekendtgørelse 310/2026, §§ 13, 17 og 18"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "Kriterierne i kvote 2 skal offentliggøres",
+        "text": "I kvote 2 vurderer institutionen hver ansøger efter objektive og faglige kriterier, som den selv fastsætter og offentliggør på sin hjemmeside. Arbejde og andre aktiviteter kan højst tælle med for 12 måneder i alt.",
+        "source": "Bekendtgørelse 871/2026, § 20; Bekendtgørelse 310/2026, § 18"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Karakterkrav kan ikke skærpes i sidste øjeblik",
+        "text": "Et nyt eller skærpet karakterkrav skal varsles på optagelse.dk senest den 1. februar året før, det træder i kraft.",
+        "source": "Bekendtgørelse 871/2026, § 12; Bekendtgørelse 310/2026, § 9"
+      },
+      {
+        "id": "answer-date",
+        "title": "Svaret kommer den 28. juli",
+        "text": "Ansøgerne får svar den 28. juli eller fredagen før, hvis dagen falder i en weekend. Ansøgere, der har brug for opholdstilladelse for at studere, kan få et tilbud tidligere. Hvis du ikke accepterer pladsen inden for institutionens frist, mister du den.",
+        "source": "Bekendtgørelse 871/2026, § 23; Bekendtgørelse 310/2026, § 21"
+      },
+      {
+        "id": "free-study",
+        "title": "Universiteter: den, der er ligestillet med danske statsborgere, betaler ikke",
+        "text": "Et universitet opkræver ikke deltagerbetaling af udenlandske studerende, der efter EU-retten, herunder EØS-aftalen, eller andre internationale aftaler har krav på ligestilling med danske statsborgere. Det samme gælder dem, der har tidsubegrænset dansk opholdstilladelse, og flere andre grupper i bekendtgørelsen. Alle andre udenlandske studerende skal universitetet opkræve fuld pris af, i starten for mindst hele det første år.",
+        "source": "Bekendtgørelse 874/2026, §§ 4 og 20"
+      },
+      {
+        "id": "application-fee",
+        "title": "Hvem der betaler for at få en ansøgning behandlet",
+        "text": "Et universitet opkræver et ansøgningsgebyr af en udenlandsk ansøger, der ikke har en dansk adgangsgivende eksamen, og som selv skal betale for sin uddannelse. Erhvervsakademier og professionshøjskoler kan opkræve et depositum af visse udenlandske ansøgere; det betales kun tilbage til dem, der bliver optaget.",
+        "source": "Bekendtgørelse 874/2026, § 19; Lov om erhvervsakademiuddannelser og professionsbacheloruddannelser (396/2024, med ændringer), § 10 b"
+      },
+      {
+        "id": "false-documents",
+        "title": "Falske dokumenter spærrer i årevis",
+        "text": "Hvis en institution konstaterer, at en ansøgers dokumenter ikke er ægte eller retvisende, annullerer den alle personens ansøgninger til institutionen og fastsætter en periode på 1 til 5 år, hvor nye ikke bliver vurderet. Det samme gælder brug af ikke tilladte hjælpemidler ved en adgangsprøve.",
+        "source": "Bekendtgørelse 871/2026, § 7; Bekendtgørelse 310/2026, § 4 a"
+      },
+      {
+        "id": "complain-admission",
+        "title": "To uger til at klage over en afgørelse om optagelse",
+        "text": "Du kan klage over de retlige spørgsmål i en afgørelse, for eksempel om reglerne er fulgt, men ikke over selve den faglige vurdering. Fristen er to uger fra den dag, du fik afgørelsen. Klagen sendes til institutionen, som sender den videre til Uddannelses- og Forskningsstyrelsen med sin udtalelse; du skal have mindst én uge til at kommentere udtalelsen.",
+        "source": "Bekendtgørelse 871/2026, § 66; Bekendtgørelse 310/2026, § 50"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Tre forsøg til hver eksamen",
+        "text": "Du har normalt tre forsøg til at bestå en eksamen. Institutionen kan kun give flere, hvis der foreligger usædvanlige forhold. En bestået eksamen kan ikke tages om.",
+        "source": "Bekendtgørelse 873/2026, § 4; Bekendtgørelse 624/2025, § 4"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "Førsteårsprøven afgør, om du kan fortsætte",
+        "text": "På en bachelor- eller erhvervsakademiuddannelse skal du bestå førsteårsprøven inden udgangen af dit andet år; institutionen kan kræve det inden udgangen af det første. Du skal have mindst to forsøg, før du kan blive udskrevet.",
+        "source": "Bekendtgørelse 873/2026, § 31; Bekendtgørelse 624/2025, § 31"
+      },
+      {
+        "id": "grading-time",
+        "title": "Skriftlige eksamener bedømmes inden for fire uger",
+        "text": "Resultatet af en skriftlig eksamen skal foreligge senest fire uger efter eksamen. På erhvervsakademier og professionshøjskoler må et afsluttende projekt tage seks uger, og juli tæller ikke med. Et universitet kan overskride fristen ved særlige omstændigheder, men skal fortælle dig hvorfor.",
+        "source": "Bekendtgørelse 873/2026, § 27; Bekendtgørelse 624/2025, § 29"
+      },
+      {
+        "id": "contest-exam",
+        "title": "Sådan klager du over en eksamen",
+        "text": "Send en skriftlig klage til institutionen inden for to uger efter, at du har fået resultatet. Klagen kan handle om karakteren, eksamensforløbet eller reglerne. Er du uenig i svaret, har du yderligere to uger: faglige spørgsmål går til et ankenævn og retlige til Uddannelses- og Forskningsstyrelsen.",
+        "source": "Bekendtgørelse 873/2026, §§ 39 og 42; Bekendtgørelse 624/2025, §§ 40 og 43"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Særlige prøvevilkår",
+        "text": "Institutionen kan tilbyde særlige prøvevilkår til studerende med fysisk eller psykisk funktionsnedsættelse og til studerende med et andet modersmål end dansk, hvis det er nødvendigt for at ligestille dem med andre. Eksamenens faglige niveau er det samme.",
+        "source": "Bekendtgørelse 873/2026, § 6; Bekendtgørelse 624/2025, § 8"
+      },
+      {
+        "id": "internship",
+        "title": "Erhvervsakademier og professionshøjskoler: ét tilbud om praktikplads",
+        "text": "For hvert praktikforløb i uddannelsen har du ret til ét tilbud om en plads.",
+        "source": "Bekendtgørelse 624/2025, § 5"
+      },
+      {
+        "id": "leave",
+        "title": "Universiteter: orlov",
+        "text": "En bachelorstuderende kan få orlov efter at have gennemført første studieår. Orlov på grund af barsel, adoption eller indkaldelse til værnepligt skal gives. Under orloven kan du ikke deltage i undervisning, og du kan kun gå til eksamen, hvis universitetets regler tillader det.",
+        "source": "Bekendtgørelse 875/2026, §§ 66 og 67"
+      },
+      {
+        "id": "delay-help",
+        "title": "Universiteter: vejledning, hvis du kommer bagud",
+        "text": "Hvis du er mere end 6 måneder forsinket og i risiko for at falde fra, har du ret til særlig vejledning. Er du mere end 12 måneder forsinket, skal universitetet selv kontakte dig og tilbyde en individuel samtale.",
+        "source": "Bekendtgørelse 875/2026, § 65"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bekendtgørelse 871/2026 om adgang til universitetsuddannelser",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Bekendtgørelse 310/2026 om adgang til erhvervsakademier og professionshøjskoler",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Bekendtgørelse 512/2026 om ændring af bekendtgørelse 310/2026",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Bekendtgørelse 878/2026 om ændring af bekendtgørelse 310/2026",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Bekendtgørelse 873/2026 om eksamener ved universiteter",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Bekendtgørelse 624/2025 om eksamener ved erhvervsakademier og professionshøjskoler",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Bekendtgørelse 874/2026 om universiteternes tilskud og betaling",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Bekendtgørelse 875/2026 om universitetsuddannelser",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Universitetsloven (391/2024)",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Lov om erhvervsakademiuddannelser og professionsbacheloruddannelser (396/2024)",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Lov 1647/2025 om ændring af lov 396/2024",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om optagelse",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheder, når du søger",
+    "intro": "Ord, du møder i de danske adgangsregler og på dette websted. Definitionerne kommer fra lovene og bekendtgørelserne om videregående uddannelse, læst den 23. december 2026; ved hvert ord står kilden.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet",
+        "definition": "En institution, der udbyder forskningsbaserede uddannelser: bachelor-, kandidat- og ph.d.-uddannelser.",
+        "source": "Universitetsloven (391/2024), § 4"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "Bacheloruddannelse på et universitet",
+        "definition": "Den første grad på et universitet, normalt 180 ECTS-point, som er tre års fuldtidsstudier.",
+        "source": "Universitetsloven (391/2024), § 4; Bekendtgørelse 875/2026, § 3"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Erhvervsakademiuddannelse",
+        "definition": "En kortere, praksisnær uddannelse på 90 til 150 ECTS-point, der kombinerer teori med praktik.",
+        "source": "Lov om erhvervsakademiuddannelser og professionsbacheloruddannelser (396/2024, med ændringer), §§ 2 og 4"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Professionsbacheloruddannelse",
+        "definition": "En praksisnær bacheloruddannelse, som regel på 180 til 195 og højst omkring 240 ECTS-point, med praktik på mindst 30 point.",
+        "source": "Lov om erhvervsakademiuddannelser og professionsbacheloruddannelser (396/2024, med ændringer), §§ 3 og 5"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS-point",
+        "definition": "Måleenheden for studiernes omfang. 60 point svarer til ét års fuldtidsstudier.",
+        "source": "Universitetsloven (391/2024), § 4"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "Den landsdækkende portal, hvor man indgiver ansøgninger i kvote 1 og kvote 2, medmindre en institution har accepteret, at det sker på en anden måde.",
+        "source": "Bekendtgørelse 871/2026, § 16; Bekendtgørelse 310/2026, § 14"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Den Koordinerede Tilmelding (KOT)",
+        "definition": "Den instans, der koordinerer sommeroptaget på universiteter, erhvervsakademier og professionshøjskoler.",
+        "source": "Bekendtgørelse 871/2026, § 22; Bekendtgørelse 310/2026, § 20"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Adgangsgivende eksamen",
+        "definition": "Den gymnasiale eksamen, der giver adgang til videregående uddannelse. En udenlandsk eksamen godtages, hvis den er sammenlignelig med en dansk.",
+        "source": "Bekendtgørelse 871/2026, § 9; Bekendtgørelse 310/2026, § 6"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Specifikke adgangskrav",
+        "definition": "Bestemte gymnasiale fag på et bestemt niveau, for eksempel matematik A eller engelsk B, som en uddannelse kræver.",
+        "source": "Bekendtgørelse 871/2026, § 10; Bekendtgørelse 310/2026, § 7"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Karakterkrav",
+        "definition": "Det laveste gennemsnit eller den laveste karakter i et bestemt fag, som en institution kan kræve. Det kan gælde kun den ene kvote.",
+        "source": "Bekendtgørelse 871/2026, § 12; Bekendtgørelse 310/2026, § 9"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Adgangsprøve",
+        "definition": "En prøve, som en institution kan kræve, at ansøgerne består. Den, der skal til prøven, skal søge senest den 15. marts; et universitet kan holde en runde mere med frist den 5. juli.",
+        "source": "Bekendtgørelse 871/2026, §§ 11 og 17; Bekendtgørelse 310/2026, §§ 8 og 15"
+      },
+      {
+        "id": "quota-1",
+        "term": "Kvote 1",
+        "definition": "De pladser, der gives til ansøgere med det højeste gennemsnit i den adgangsgivende eksamen.",
+        "source": "Bekendtgørelse 871/2026, § 19; Bekendtgørelse 310/2026, § 17"
+      },
+      {
+        "id": "quota-2",
+        "term": "Kvote 2",
+        "definition": "De pladser, der gives efter en individuel vurdering ud fra kriterier, som institutionen offentliggør. Fristen er den 15. marts kl. 12.00.",
+        "source": "Bekendtgørelse 871/2026, §§ 17 og 20; Bekendtgørelse 310/2026, §§ 15 og 18"
+      },
+      {
+        "id": "admission-average",
+        "term": "Optagelseskvotient",
+        "definition": "Det gennemsnit, som ansøgerne rangeres efter i kvote 1. For et bevis fra et EU- eller EØS-land omregnes det til 7-trins-skalaen. Har du flere adgangsgivende eksamener, tæller den første.",
+        "source": "Bekendtgørelse 871/2026, § 19; Bekendtgørelse 310/2026, § 17"
+      },
+      {
+        "id": "cut-off",
+        "term": "Grænsekvotient (også adgangskvotient)",
+        "definition": "Den laveste optagelseskvotient, der det år gav tilbud om en plads. Eventuelle resterende pladser fordeles ved lodtrækning mellem dem, hvis kvotient er 0,1 lavere. Den kendes først efter optagelsen og fastsættes på ny hvert år.",
+        "source": "Bekendtgørelse 871/2026, § 19; Bekendtgørelse 310/2026, § 17"
+      },
+      {
+        "id": "standby",
+        "term": "Standby-plads",
+        "definition": "En plads på en venteliste, som du søger samtidig med den almindelige ansøgning. Bliver ingen plads ledig, bliver den til et tilsagn om optagelse senest ved næste ordinære optag, hvis du søger igen og opfylder det års krav. Får du en standby-plads på en højere prioritet, får du ikke tilbud om en plads på en lavere.",
+        "source": "Bekendtgørelse 871/2026, § 21; Bekendtgørelse 310/2026, § 19"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Ledige studiepladser (efteroptag)",
+        "definition": "Pladser, der er tilbage efter sommeroptaget. Hver institution fastsætter selv procedure og frister for dem.",
+        "source": "Bekendtgørelse 871/2026, § 24; Bekendtgørelse 310/2026, § 22"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Vinteroptag",
+        "definition": "Optagelse til studier, der begynder i forårssemesteret. Institutionen bestemmer, hvilke uddannelser den udbyder, og fastsætter fristen; Den Koordinerede Tilmelding dækker det ikke.",
+        "source": "Bekendtgørelse 871/2026, § 18; Bekendtgørelse 310/2026, § 16"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "Førsteårsprøve",
+        "definition": "De eksamener, som studieordningen fastsætter som obligatoriske i første studieår. Uden at bestå dem kan du ikke fortsætte.",
+        "source": "Bekendtgørelse 873/2026, § 31; Bekendtgørelse 624/2025, § 31"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Deltagerbetaling",
+        "definition": "Den fulde pris for studierne, som et universitet opkræver af udenlandske studerende, der ikke har krav på ligestilling med danske statsborgere og ikke hører til en anden fritaget gruppe.",
+        "source": "Bekendtgørelse 874/2026, §§ 4 og 20"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Merit",
+        "definition": "Godkendelse af tidligere beståede fag som en del af en ny uddannelse. Når du søger ind på et universitet, skal du oplyse om fag, du har bestået i uafsluttede studier på samme niveau, og søge merit for dem.",
+        "source": "Bekendtgørelse 871/2026, § 51"
+      }
+    ]
+  }
+}

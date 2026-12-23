@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Oikeutesi, kun haet korkeakouluun",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lähteet",
+    "glossaryLink": "Outoja sanoja? Katso sanasto",
+    "intro": "Mitä Tanskan säännöt antavat hakijalle ja opiskelijalle: mihin mennessä ulkomainen todistus on toimitettava, miten paikat jaetaan, kuka opiskelee maksutta ja miten valintapäätöksestä tai tentistä valitetaan. Yliopistoilla on yhdet säännöt, ammattiakatemioilla ja ammattikorkeakouluilla toiset; jos sääntö koskee vain toisia, se on mainittu.",
+    "checkedNote": "Laadittu automaattisesti lakien ja asetusten teksteistä, jotka luimme retsinformation.dk-sivustolta 23. joulukuuta 2026, sinä päivänä voimassa olleet muutokset mukaan lukien. Juristi ei ole tarkistanut tekstiä. Valinta-asetukset annetaan usein uudelleen, joten kesän 2027 säännöt voivat vielä muuttua. Tämä ei ole oikeudellista neuvontaa: ratkaisevia ovat tanskankieliset tekstit ja kunkin korkeakoulun omat vaatimukset.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ulkomainen todistus voi antaa kelpoisuuden",
+        "text": "Opiskelijaksi pääsy edellyttää toisen asteen päättötutkintoa. Ulkomainen tutkinto kelpaa, jos se on verrattavissa tanskalaiseen. Useimmat koulutukset vaativat myös tiettyjä aineita tietyllä tasolla, ja korkeakoulu voi asettaa arvosanavaatimuksen, kielivaatimuksen tai pääsykokeen.",
+        "source": "Asetus 871/2026, 8, 9 ja 10 §; Asetus 310/2026, 5, 6 ja 7 §"
+      },
+      {
+        "id": "english-level",
+        "title": "Englanninkielinen koulutus vaatii englantia Tanskan B-tasolla",
+        "text": "Jos koulutus on hyväksytty englanninkieliseksi, tarvitset englantia vähintään Tanskan lukion B-tasolla. Korkeakoulu voi hyväksyä sen sijaan kielitestin; sen verkkosivuilla on kerrottava, mitkä testit ja tulokset se tunnustaa.",
+        "source": "Asetus 871/2026, 50 §; Asetus 310/2026, 32 §"
+      },
+      {
+        "id": "deadline",
+        "title": "Ulkomaisella todistuksella määräaika on maaliskuussa",
+        "text": "Ulkomaisella toisen asteen todistuksella on haettava viimeistään 15. maaliskuuta klo 12.00 riippumatta siitä, kumpaa kiintiötä tavoittelet. Myöhempi määräaika, 5. heinäkuuta klo 12.00, koskee kiintiön 1 hakijoita, joilla on tanskalainen todistus. Viimeistään 15. maaliskuuta jätetty hakemus arvioidaan kiintiössä 2 ja, jos todistuksestasi saadaan käyttökelpoinen keskiarvo, myös kiintiössä 1.",
+        "source": "Asetus 871/2026, 17, 19 ja 20 §; Asetus 310/2026, 15 ja 17 §"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Enintään kahdeksan koulutusta ensisijaisuusjärjestyksessä",
+        "text": "Voit hakea enintään kahdeksaan koulutukseen ja asettaa ne järjestykseen. Järjestystä voi muuttaa 5. heinäkuuta klo 12.00 asti.",
+        "source": "Asetus 871/2026, 16 ja 17 §; Asetus 310/2026, 14 ja 15 §"
+      },
+      {
+        "id": "missing-documents",
+        "title": "Voit hakea ennen kuin saat todistuksen",
+        "text": "Jos et ole saanut asiakirjaa määräaikaan mennessä, voit lähettää sen jälkikäteen; korkeakoulu asettaa siihen lyhyen määräajan. Se voi myös ottaa sinut opiskelijaksi ehdolla, että täytät vaatimukset ennen opintojen alkua tai heti sen jälkeen.",
+        "source": "Asetus 871/2026, 13 ja 16 §; Asetus 310/2026, 11 ja 14 §"
+      },
+      {
+        "id": "eu-average",
+        "title": "Kiintiössä 1 EU-maan todistuksen keskiarvo muunnetaan",
+        "text": "Jos kelpoisia hakijoita on enemmän kuin paikkoja, paikat jaetaan kiintiöihin 1 ja 2. Kiintiön 1 paikat saavat ne, joilla on korkein keskiarvo. EU- tai ETA-maan todistuksen keskiarvo muunnetaan Tanskan 7-portaiselle asteikolle. Muiden maiden todistukset arvioidaan kiintiössä 2.",
+        "source": "Asetus 871/2026, 15, 19 ja 20 §; Asetus 310/2026, 13, 17 ja 18 §"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "Kiintiön 2 perusteet on julkaistava",
+        "text": "Kiintiössä 2 korkeakoulu arvioi jokaisen hakijan objektiivisilla ja akateemisilla perusteilla, jotka se itse määrää ja julkaisee verkkosivuillaan. Työ ja muu toiminta voidaan ottaa huomioon yhteensä enintään 12 kuukauden ajalta.",
+        "source": "Asetus 871/2026, 20 §; Asetus 310/2026, 18 §"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Arvosanavaatimusta ei voi kiristää viime hetkellä",
+        "text": "Uudesta tai tiukemmasta arvosanavaatimuksesta on ilmoitettava optagelse.dk-sivustolla viimeistään voimaantuloa edeltävän vuoden 1. helmikuuta.",
+        "source": "Asetus 871/2026, 12 §; Asetus 310/2026, 9 §"
+      },
+      {
+        "id": "answer-date",
+        "title": "Vastaus tulee 28. heinäkuuta",
+        "text": "Hakijat saavat vastauksen 28. heinäkuuta tai sitä edeltävänä perjantaina, jos päivä osuu viikonloppuun. Hakijat, jotka tarvitsevat oleskeluluvan opiskelua varten, voivat saada tarjouksen aiemmin. Jos et ota paikkaa vastaan korkeakoulun asettamassa määräajassa, menetät sen.",
+        "source": "Asetus 871/2026, 23 §; Asetus 310/2026, 21 §"
+      },
+      {
+        "id": "free-study",
+        "title": "Yliopistot: Tanskan kansalaisiin rinnastettavat eivät maksa",
+        "text": "Yliopisto ei peri lukukausimaksua ulkomaisilta opiskelijoilta, joilla on EU-oikeuden, myös ETA-sopimuksen, tai muiden kansainvälisten sopimusten nojalla oikeus yhdenvertaiseen kohteluun Tanskan kansalaisten kanssa. Sama koskee niitä, joilla on Tanskan pysyvä oleskelulupa, ja useita muita asetuksessa lueteltuja ryhmiä. Kaikilta muilta ulkomaisilta opiskelijoilta yliopiston on perittävä täysi hinta, aluksi vähintään koko ensimmäiseltä vuodelta.",
+        "source": "Asetus 874/2026, 4 ja 20 §"
+      },
+      {
+        "id": "application-fee",
+        "title": "Kuka maksaa hakemuksen käsittelystä",
+        "text": "Yliopisto perii hakemusmaksun ulkomaiselta hakijalta, jolla ei ole tanskalaista toisen asteen todistusta ja jonka on itse maksettava opinnoistaan. Ammattiakatemiat ja ammattikorkeakoulut voivat periä tietyiltä ulkomaisilta hakijoilta talletuksen; se palautetaan vain opiskelijaksi otetuille.",
+        "source": "Asetus 874/2026, 19 §; Laki ammattiakatemia- ja ammattikandidaattikoulutuksista (396/2024, muutoksineen), 10 b §"
+      },
+      {
+        "id": "false-documents",
+        "title": "Väärät asiakirjat sulkevat oven vuosiksi",
+        "text": "Jos korkeakoulu toteaa, etteivät hakijan asiakirjat ole aitoja tai oikeita, se mitätöi kaikki tämän hakemukset kyseiseen korkeakouluun ja määrää 1–5 vuoden ajan, jona uusia ei käsitellä. Sama koskee kiellettyjen apuvälineiden käyttöä pääsykokeessa.",
+        "source": "Asetus 871/2026, 7 §; Asetus 310/2026, 4 a §"
+      },
+      {
+        "id": "complain-admission",
+        "title": "Kaksi viikkoa aikaa valittaa valintapäätöksestä",
+        "text": "Voit valittaa päätöksen oikeudellisesta puolesta, esimerkiksi siitä, onko sääntöjä noudatettu, mutta et itse akateemisesta arviosta. Määräaika on kaksi viikkoa siitä päivästä, jona sait päätöksen. Valitus lähetetään korkeakoululle, joka toimittaa sen lausuntonsa kanssa Tanskan korkeakoulutuksen ja tutkimuksen virastolle; sinulle on annettava vähintään viikko aikaa vastata lausuntoon.",
+        "source": "Asetus 871/2026, 66 §; Asetus 310/2026, 50 §"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Kolme yritystä jokaisessa tentissä",
+        "text": "Sinulla on yleensä kolme yritystä suorittaa tentti. Korkeakoulu voi sallia useampia vain poikkeuksellisissa oloissa. Hyväksyttyä tenttiä ei voi uusia.",
+        "source": "Asetus 873/2026, 4 §; Asetus 624/2025, 4 §"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "Ensimmäisen vuoden koe ratkaisee, voitko jatkaa",
+        "text": "Kandidaatti- tai ammattiakatemiakoulutuksessa sinun on läpäistävä ensimmäisen vuoden koe toisen vuoden loppuun mennessä; korkeakoulu voi vaatia sitä ensimmäisen vuoden loppuun mennessä. Sinulle on annettava vähintään kaksi yritystä ennen kuin opinto-oikeutesi voidaan lopettaa.",
+        "source": "Asetus 873/2026, 31 §; Asetus 624/2025, 31 §"
+      },
+      {
+        "id": "grading-time",
+        "title": "Kirjalliset tentit arvostellaan neljässä viikossa",
+        "text": "Kirjallisen tentin tuloksen on oltava valmis viimeistään neljän viikon kuluttua tentistä. Ammattiakatemioissa ja ammattikorkeakouluissa päättöprojektin arvostelu voi kestää kuusi viikkoa, eikä heinäkuuta lasketa mukaan. Yliopisto voi ylittää määräajan erityisissä olosuhteissa, mutta sen on kerrottava syy.",
+        "source": "Asetus 873/2026, 27 §; Asetus 624/2025, 29 §"
+      },
+      {
+        "id": "contest-exam",
+        "title": "Miten tentistä valitetaan",
+        "text": "Lähetä korkeakoululle kirjallinen valitus kahden viikon kuluessa siitä, kun sait tuloksen. Se voi koskea arvosanaa, tentin kulkua tai sääntöjä. Jos olet eri mieltä vastauksesta, sinulla on vielä kaksi viikkoa: akateemiset kysymykset käsittelee muutoksenhakulautakunta ja oikeudelliset Tanskan korkeakoulutuksen ja tutkimuksen virasto.",
+        "source": "Asetus 873/2026, 39 ja 42 §; Asetus 624/2025, 40 ja 43 §"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Tentin erityisjärjestelyt",
+        "text": "Korkeakoulu voi tarjota tentissä erityisjärjestelyjä opiskelijoille, joilla on fyysinen tai psyykkinen toimintarajoite, ja niille, joiden äidinkieli ei ole tanska, jos se on tarpeen yhdenvertaisuuden vuoksi. Tentin akateeminen taso pysyy samana.",
+        "source": "Asetus 873/2026, 6 §; Asetus 624/2025, 8 §"
+      },
+      {
+        "id": "internship",
+        "title": "Ammattiakatemiat ja ammattikorkeakoulut: yksi harjoittelupaikan tarjous",
+        "text": "Jokaista koulutukseen kuuluvaa harjoittelujaksoa kohti sinulla on oikeus yhteen paikkatarjoukseen.",
+        "source": "Asetus 624/2025, 5 §"
+      },
+      {
+        "id": "leave",
+        "title": "Yliopistot: opintovapaa",
+        "text": "Kandidaattiopiskelija voi jäädä opintovapaalle suoritettuaan ensimmäisen vuoden. Vapaa on myönnettävä lapsen syntymän, adoption tai asepalvelukseen kutsumisen vuoksi. Vapaan aikana et voi osallistua opetukseen, ja tenttejä voit suorittaa vain, jos yliopiston säännöt sallivat sen.",
+        "source": "Asetus 875/2026, 66 ja 67 §"
+      },
+      {
+        "id": "delay-help",
+        "title": "Yliopistot: ohjausta, jos jäät jälkeen",
+        "text": "Jos olet yli 6 kuukautta myöhässä ja vaarassa keskeyttää, sinulla on oikeus erityiseen ohjaukseen. Jos olet yli 12 kuukautta myöhässä, yliopiston on itse otettava sinuun yhteyttä ja tarjottava henkilökohtaista keskustelua.",
+        "source": "Asetus 875/2026, 65 §"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Asetus 871/2026 yliopistojen opiskelijavalinnasta, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Asetus 310/2026 ammattiakatemioiden ja ammattikorkeakoulujen opiskelijavalinnasta, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Asetus 512/2026 asetuksen 310/2026 muuttamisesta, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Asetus 878/2026 asetuksen 310/2026 muuttamisesta, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Asetus 873/2026 yliopistojen tenteistä, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Asetus 624/2025 ammattiakatemioiden ja ammattikorkeakoulujen tenteistä, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Asetus 874/2026 yliopistojen rahoituksesta ja maksuista, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Asetus 875/2026 yliopistokoulutuksista, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Yliopistolaki (universitetsloven, 391/2024), tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Laki ammattiakatemia- ja ammattikandidaattikoulutuksista (396/2024), tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Laki 1647/2025 lain 396/2024 muuttamisesta, tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Hakusanasto",
+    "sourceLabel": "Lähde",
+    "rightsLink": "Oikeutesi, kun haet",
+    "intro": "Sanoja, joita kohtaat Tanskan hakusäännöissä ja tällä sivustolla. Suluissa on tanskankielinen termi niin kuin se kirjoitetaan asiakirjoissa. Määritelmät ovat korkeakoulutusta koskevista laeista ja asetuksista, jotka luimme 23. joulukuuta 2026; jokaisen kohdalla on lähde.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Yliopisto (universitet)",
+        "definition": "Korkeakoulu, joka tarjoaa tutkimukseen perustuvaa koulutusta: kandidaatti-, maisteri- ja tohtorikoulutusta.",
+        "source": "Yliopistolaki (391/2024), 4 §"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "Yliopiston kandidaattikoulutus (bacheloruddannelse)",
+        "definition": "Yliopiston ensimmäinen tutkinto, yleensä 180 ECTS-opintopistettä eli kolme vuotta päätoimista opiskelua.",
+        "source": "Yliopistolaki (391/2024), 4 §; Asetus 875/2026, 3 §"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Ammattiakatemiakoulutus (erhvervsakademiuddannelse)",
+        "definition": "Lyhyempi käytännönläheinen koulutus, laajuudeltaan 90–150 ECTS-opintopistettä, jossa teoria yhdistyy harjoitteluun.",
+        "source": "Laki ammattiakatemia- ja ammattikandidaattikoulutuksista (396/2024, muutoksineen), 2 ja 4 §"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Ammattikandidaattikoulutus (professionsbacheloruddannelse)",
+        "definition": "Käytännönläheinen kandidaattikoulutus, yleensä 180–195 ja enintään noin 240 ECTS-opintopistettä, harjoittelua vähintään 30 opintopistettä.",
+        "source": "Laki ammattiakatemia- ja ammattikandidaattikoulutuksista (396/2024, muutoksineen), 3 ja 5 §"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS-opintopiste (ECTS-point)",
+        "definition": "Opintojen laajuuden yksikkö. 60 opintopistettä vastaa yhtä vuotta päätoimista opiskelua.",
+        "source": "Yliopistolaki (391/2024), 4 §"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "Valtakunnallinen portaali, jossa hakemukset kiintiöihin 1 ja 2 jätetään, ellei korkeakoulu ole suostunut ottamaan niitä vastaan muulla tavalla.",
+        "source": "Asetus 871/2026, 16 §; Asetus 310/2026, 14 §"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Koordinoitu haku (Den Koordinerede Tilmelding, KOT)",
+        "definition": "Elin, joka koordinoi yliopistojen, ammattiakatemioiden ja ammattikorkeakoulujen kesän opiskelijavalintaa.",
+        "source": "Asetus 871/2026, 22 §; Asetus 310/2026, 20 §"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Kelpoisuuden antava tutkinto (adgangsgivende eksamen)",
+        "definition": "Toisen asteen päättötutkinto, joka antaa pääsyn korkeakoulutukseen. Ulkomainen tutkinto hyväksytään, jos se on verrattavissa tanskalaiseen.",
+        "source": "Asetus 871/2026, 9 §; Asetus 310/2026, 6 §"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Erityiset kelpoisuusvaatimukset (specifikke adgangskrav)",
+        "definition": "Tietyt lukioaineet tietyllä tasolla, esimerkiksi matematiikka A tai englanti B, joita koulutus vaatii.",
+        "source": "Asetus 871/2026, 10 §; Asetus 310/2026, 7 §"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Arvosanavaatimus (karakterkrav)",
+        "definition": "Alin keskiarvo tai alin arvosana tietyssä aineessa, jonka korkeakoulu voi vaatia. Se voi koskea vain toista kiintiötä.",
+        "source": "Asetus 871/2026, 12 §; Asetus 310/2026, 9 §"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Pääsykoe (adgangsprøve)",
+        "definition": "Koe, jonka läpäisemistä korkeakoulu voi vaatia hakijoilta. Kokeeseen osallistuvan on haettava viimeistään 15. maaliskuuta; yliopisto voi järjestää vielä toisen kierroksen, jonka määräaika on 5. heinäkuuta.",
+        "source": "Asetus 871/2026, 11 ja 17 §; Asetus 310/2026, 8 ja 15 §"
+      },
+      {
+        "id": "quota-1",
+        "term": "Kiintiö 1 (kvote 1)",
+        "definition": "Paikat, jotka annetaan hakijoille, joilla on korkein keskiarvo kelpoisuuden antavassa tutkinnossa.",
+        "source": "Asetus 871/2026, 19 §; Asetus 310/2026, 17 §"
+      },
+      {
+        "id": "quota-2",
+        "term": "Kiintiö 2 (kvote 2)",
+        "definition": "Paikat, jotka annetaan yksilöllisen arvion perusteella korkeakoulun julkaisemin perustein. Määräaika on 15. maaliskuuta klo 12.00.",
+        "source": "Asetus 871/2026, 17 ja 20 §; Asetus 310/2026, 15 ja 18 §"
+      },
+      {
+        "id": "admission-average",
+        "term": "Hakukeskiarvo (optagelseskvotient)",
+        "definition": "Keskiarvo, jonka mukaan hakijat järjestetään kiintiössä 1. EU- tai ETA-maan todistuksessa se muunnetaan 7-portaiselle asteikolle. Jos sinulla on useita kelpoisuuden antavia tutkintoja, ensimmäinen ratkaisee.",
+        "source": "Asetus 871/2026, 19 §; Asetus 310/2026, 17 §"
+      },
+      {
+        "id": "cut-off",
+        "term": "Rajakeskiarvo (grænsekvotient, myös adgangskvotient)",
+        "definition": "Alin hakukeskiarvo, jolla sinä vuonna tarjottiin paikka. Mahdolliset jäljelle jääneet paikat arvotaan niiden kesken, joiden keskiarvo on 0,1 alempi. Se tiedetään vasta valinnan jälkeen ja muodostuu joka vuosi uudelleen.",
+        "source": "Asetus 871/2026, 19 §; Asetus 310/2026, 17 §"
+      },
+      {
+        "id": "standby",
+        "term": "Varapaikka (standby-plads)",
+        "definition": "Paikka jonotuslistalla, jota haetaan samalla kertaa kuin varsinaista paikkaa. Jos paikkaa ei vapaudu, siitä tulee lupaus opiskelupaikasta viimeistään seuraavassa varsinaisessa haussa, kunhan haet uudelleen ja täytät sen vuoden vaatimukset. Jos saat varapaikan ylemmästä hakutoiveesta, sinulle ei tarjota paikkaa alemmasta.",
+        "source": "Asetus 871/2026, 21 §; Asetus 310/2026, 19 §"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Vapaat paikat (ledige studiepladser, efteroptag)",
+        "definition": "Paikat, jotka jäävät jäljelle kesän valinnan jälkeen. Kukin korkeakoulu määrää niiden menettelyn ja määräajat itse.",
+        "source": "Asetus 871/2026, 24 §; Asetus 310/2026, 22 §"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Talvihaku (vinteroptag)",
+        "definition": "Valinta kevätlukukaudella alkaviin opintoihin. Korkeakoulu päättää, mitä koulutuksia se tarjoaa, ja asettaa määräajan; koordinoitu haku ei koske sitä.",
+        "source": "Asetus 871/2026, 18 §; Asetus 310/2026, 16 §"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "Ensimmäisen vuoden koe (førsteårsprøve)",
+        "definition": "Tentit, jotka koulutuksen opetussuunnitelma määrää pakollisiksi ensimmäisenä vuonna. Ilman niiden läpäisemistä et voi jatkaa.",
+        "source": "Asetus 873/2026, 31 §; Asetus 624/2025, 31 §"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Lukukausimaksu (deltagerbetaling)",
+        "definition": "Opintojen täysi hinta, jonka yliopisto perii ulkomaisilta opiskelijoilta, joilla ei ole oikeutta yhdenvertaiseen kohteluun Tanskan kansalaisten kanssa ja jotka eivät kuulu muuhun vapautettuun ryhmään.",
+        "source": "Asetus 874/2026, 4 ja 20 §"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Aiempien opintojen hyväksilukeminen (merit)",
+        "definition": "Aiemmin suoritettujen kurssien tunnustaminen osaksi uutta koulutusta. Kun haet yliopistoon, sinun on ilmoitettava kurssit, jotka olet suorittanut saman tason keskeneräisissä opinnoissa, ja haettava niiden hyväksilukemista.",
+        "source": "Asetus 871/2026, 51 §"
+      }
+    ]
+  }
+}

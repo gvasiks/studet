@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Reflektanta tiesības, iestājoties augstskolā",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Avoti",
+    "glossaryLink": "Terminu skaidrojumi — vārdnīcā",
+    "intro": "Ko Dānijas noteikumi paredz reflektantam un studentam: līdz kad jāiesniedz ārvalstu atestāts, kā sadala vietas, kas studē bez maksas un kā sūdzēties par uzņemšanas lēmumu vai eksāmenu. Universitātēm ir vieni noteikumi, biznesa akadēmijām un profesionālajām augstskolām — citi; ja norma attiecas tikai uz vieniem, tas ir norādīts.",
+    "checkedNote": "Sagatavots automātiski pēc likumu un ministrijas noteikumu tekstiem, ko lasījām retsinformation.dk 2026. gada 23. decembrī, ņemot vērā tajā dienā spēkā esošos grozījumus. Jurists šo tekstu nav pārbaudījis. Uzņemšanas noteikumus bieži izdod no jauna, tāpēc 2027. gada vasaras kārtība vēl var mainīties. Tas nav juridisks padoms: noteicošie ir teksti dāņu valodā un katras augstskolas prasības.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ārvalstu atestāts var dot tiesības pretendēt",
+        "text": "Uzņemšanai vajadzīgs vidējās izglītības eksāmens. Ārvalstu izglītību atzīst, ja tā ir salīdzināma ar Dānijas vidējo izglītību. Vairumam programmu vajadzīgi arī noteikti priekšmeti noteiktā līmenī, un augstskola var prasīt minimālo vērtējumu, valodas zināšanas vai iestājpārbaudījumu.",
+        "source": "Noteikumi 871/2026, 8., 9. un 10. pants; Noteikumi 310/2026, 5., 6. un 7. pants"
+      },
+      {
+        "id": "english-level",
+        "title": "Programmām angļu valodā vajadzīga angļu valoda Dānijas B līmenī",
+        "text": "Ja programma apstiprināta mācīšanai angļu valodā, angļu valoda jāzina vismaz Dānijas vidusskolas B līmenī. Augstskola tās vietā var pieņemt valodas testu; tās vietnē jābūt norādītam, kādus testus un rezultātus tā atzīst.",
+        "source": "Noteikumi 871/2026, 50. pants; Noteikumi 310/2026, 32. pants"
+      },
+      {
+        "id": "deadline",
+        "title": "Ar ārvalstu atestātu jāpiesakās līdz marta termiņam",
+        "text": "Ar ārvalstu vidējās izglītības dokumentu jāpiesakās līdz 15. martam plkst. 12.00 neatkarīgi no kvotas. Vēlākais termiņš, 5. jūlijs plkst. 12.00, ir 1. kvotas reflektantiem ar Dānijas atestātu. Līdz 15. martam iesniegtu pieteikumu izskata 2. kvotā un, ja no atestāta var iegūt izmantojamu vidējo atzīmi, arī 1. kvotā.",
+        "source": "Noteikumi 871/2026, 17., 19. un 20. pants; Noteikumi 310/2026, 15. un 17. pants"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Līdz astoņām programmām prioritārā secībā",
+        "text": "Var pieteikties līdz astoņām programmām un sakārtot tās pēc prioritātes. Secību var mainīt līdz 5. jūlijam plkst. 12.00.",
+        "source": "Noteikumi 871/2026, 16. un 17. pants; Noteikumi 310/2026, 14. un 15. pants"
+      },
+      {
+        "id": "missing-documents",
+        "title": "Pieteikties var pirms atestāta saņemšanas",
+        "text": "Ja dokuments līdz termiņam nav saņemts, to var nosūtīt vēlāk; augstskola tam nosaka īsu termiņu. Tā var arī uzņemt ar nosacījumu, ka prasības tiek izpildītas pirms studiju sākuma vai uzreiz pēc tā.",
+        "source": "Noteikumi 871/2026, 13. un 16. pants; Noteikumi 310/2026, 11. un 14. pants"
+      },
+      {
+        "id": "eu-average",
+        "title": "1. kvotā ES atestāta vidējo atzīmi pārrēķina",
+        "text": "Ja kvalificētu reflektantu ir vairāk nekā vietu, vietas sadala 1. un 2. kvotā. 1. kvotas vietas piešķir augstākajām vidējām atzīmēm. ES vai EEZ valsts atestāta vidējo atzīmi pārrēķina Dānijas 7 pakāpju skalā. Citu valstu atestātus vērtē 2. kvotā.",
+        "source": "Noteikumi 871/2026, 15., 19. un 20. pants; Noteikumi 310/2026, 13., 17. un 18. pants"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "2. kvotas kritērijiem jābūt publicētiem",
+        "text": "2. kvotā augstskola katru reflektantu vērtē pēc objektīviem un akadēmiskiem kritērijiem, ko nosaka pati un publicē savā vietnē. Darbs un citas aktivitātes kopā var dot ne vairāk kā 12 mēnešus.",
+        "source": "Noteikumi 871/2026, 20. pants; Noteikumi 310/2026, 18. pants"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Vērtējuma prasības nevar paaugstināt pēdējā brīdī",
+        "text": "Jauna vai stingrāka vērtējuma prasība jāizziņo optagelse.dk ne vēlāk kā 1. februārī tajā gadā, kas ir pirms tās stāšanās spēkā.",
+        "source": "Noteikumi 871/2026, 12. pants; Noteikumi 310/2026, 9. pants"
+      },
+      {
+        "id": "answer-date",
+        "title": "Atbilde ir 28. jūlijā",
+        "text": "Atbildi reflektanti saņem 28. jūlijā vai iepriekšējā piektdienā, ja šis datums ir brīvdienās. Tie, kuriem studijām vajadzīga uzturēšanās atļauja, piedāvājumu var saņemt agrāk. Ja vieta netiek pieņemta augstskolas noteiktajā termiņā, tā zūd.",
+        "source": "Noteikumi 871/2026, 23. pants; Noteikumi 310/2026, 21. pants"
+      },
+      {
+        "id": "free-study",
+        "title": "Universitātēs nemaksā tie, kas pielīdzināti Dānijas pilsoņiem",
+        "text": "Universitāte neprasa studiju maksu no ārvalstu studentiem, kuriem pēc ES tiesībām, arī EEZ līguma, vai citiem starptautiskiem līgumiem ir tiesības uz vienlīdzīgu attieksmi ar Dānijas pilsoņiem. Tāpat nemaksā personas ar Dānijas pastāvīgās uzturēšanās atļauju un vairākas citas noteikumos uzskaitītas grupas. No visiem pārējiem ārvalstu studentiem universitātei jāprasa pilna cena, sākumā vismaz par visu pirmo gadu.",
+        "source": "Noteikumi 874/2026, 4. un 20. pants"
+      },
+      {
+        "id": "application-fee",
+        "title": "Kas maksā par pieteikuma izskatīšanu",
+        "text": "Universitāte pieteikuma maksu iekasē no ārvalstu reflektanta, kuram nav Dānijas vidējās izglītības dokumenta un kuram pašam jāmaksā par studijām. Biznesa akadēmijas un profesionālās augstskolas noteiktiem ārvalstu reflektantiem var prasīt depozītu; to atdod tikai uzņemtajiem.",
+        "source": "Noteikumi 874/2026, 19. pants; Akadēmiju un profesionālā bakalaura programmu likums (396/2024, ar grozījumiem), 10.b pants"
+      },
+      {
+        "id": "false-documents",
+        "title": "Nepatiesi dokumenti slēdz ceļu uz gadiem",
+        "text": "Ja augstskola konstatē, ka reflektanta dokumenti nav īsti vai patiesi, tā anulē visus šīs personas pieteikumus šai augstskolai un nosaka 1 līdz 5 gadu laiku, kurā jaunus neizskata. Tas pats attiecas uz aizliegtu palīglīdzekļu izmantošanu iestājpārbaudījumā.",
+        "source": "Noteikumi 871/2026, 7. pants; Noteikumi 310/2026, 4.a pants"
+      },
+      {
+        "id": "complain-admission",
+        "title": "Divas nedēļas sūdzībai par uzņemšanas lēmumu",
+        "text": "Sūdzēties var par lēmuma juridisko pusi, piemēram, vai ievēroti noteikumi, bet ne par pašu akadēmisko vērtējumu. Termiņš ir divas nedēļas no dienas, kad lēmums paziņots. Sūdzību iesniedz augstskolai, un tā to ar savu viedokli nodod Dānijas Augstākās izglītības un zinātnes aģentūrai; atbildei uz šo viedokli jādod vismaz viena nedēļa.",
+        "source": "Noteikumi 871/2026, 66. pants; Noteikumi 310/2026, 50. pants"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Trīs mēģinājumi katrā eksāmenā",
+        "text": "Eksāmena nokārtošanai parasti ir trīs mēģinājumi. Vairāk augstskola var atļaut tikai neparastos apstākļos. Nokārtotu eksāmenu atkārtot nevar.",
+        "source": "Noteikumi 873/2026, 4. pants; Noteikumi 624/2025, 4. pants"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "Pirmā gada eksāmens izšķir, vai var turpināt",
+        "text": "Bakalaura vai akadēmijas programmā pirmā gada eksāmens jānokārto līdz otrā gada beigām; augstskola var prasīt to izdarīt līdz pirmā gada beigām. Pirms atskaitīšanas jādod vismaz divi mēģinājumi.",
+        "source": "Noteikumi 873/2026, 31. pants; Noteikumi 624/2025, 31. pants"
+      },
+      {
+        "id": "grading-time",
+        "title": "Rakstiskos eksāmenus vērtē četru nedēļu laikā",
+        "text": "Rakstiska eksāmena rezultātam jābūt ne vēlāk kā četras nedēļas pēc eksāmena. Biznesa akadēmijās un profesionālajās augstskolās noslēguma projektu var vērtēt sešas nedēļas, un jūliju neskaita. Universitāte īpašos apstākļos var termiņu pārsniegt, bet iemesls jāpaziņo.",
+        "source": "Noteikumi 873/2026, 27. pants; Noteikumi 624/2025, 29. pants"
+      },
+      {
+        "id": "contest-exam",
+        "title": "Kā sūdzēties par eksāmenu",
+        "text": "Rakstiska sūdzība augstskolai jāiesniedz divu nedēļu laikā pēc rezultāta paziņošanas. Tā var attiekties uz vērtējumu, eksāmena norisi vai noteikumiem. Ja atbilde neapmierina, ir vēl divas nedēļas: akadēmiskus jautājumus izskata apelācijas komisija, juridiskus — Dānijas Augstākās izglītības un zinātnes aģentūra.",
+        "source": "Noteikumi 873/2026, 39. un 42. pants; Noteikumi 624/2025, 40. un 43. pants"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Īpaši eksāmena apstākļi",
+        "text": "Augstskola var piedāvāt īpašus eksāmena apstākļus studentiem ar fiziskiem vai psihiskiem funkcionāliem traucējumiem un tiem, kuru dzimtā valoda nav dāņu, ja tas vajadzīgs vienlīdzīgām iespējām. Eksāmena akadēmiskais līmenis paliek tāds pats.",
+        "source": "Noteikumi 873/2026, 6. pants; Noteikumi 624/2025, 8. pants"
+      },
+      {
+        "id": "internship",
+        "title": "Akadēmijās un profesionālajās augstskolās — viens prakses vietas piedāvājums",
+        "text": "Par katru programmā paredzēto prakses periodu studentam ir tiesības uz vienu vietas piedāvājumu.",
+        "source": "Noteikumi 624/2025, 5. pants"
+      },
+      {
+        "id": "leave",
+        "title": "Universitātēs — studiju pārtraukums",
+        "text": "Bakalaura students studiju pārtraukumu var ņemt pēc pirmā gada pabeigšanas. Pārtraukums jāpiešķir bērna piedzimšanas, adopcijas vai iesaukšanas militārajā dienestā dēļ. Pārtraukuma laikā nevar apmeklēt nodarbības, bet eksāmenus var kārtot tikai tad, ja to atļauj universitātes noteikumi.",
+        "source": "Noteikumi 875/2026, 66. un 67. pants"
+      },
+      {
+        "id": "delay-help",
+        "title": "Universitātēs — palīdzība, ja studijas kavējas",
+        "text": "Ja students atpaliek vairāk nekā par 6 mēnešiem un ir risks pārtraukt studijas, viņam ir tiesības uz īpašu konsultāciju. Ja atpaliek vairāk nekā par 12 mēnešiem, universitātei pašai jāsazinās ar studentu un jāpiedāvā individuāla saruna.",
+        "source": "Noteikumi 875/2026, 65. pants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Noteikumi 871/2026 par uzņemšanu universitātēs, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Noteikumi 310/2026 par uzņemšanu biznesa akadēmijās un profesionālajās augstskolās, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Noteikumi 512/2026, ar ko groza Noteikumus 310/2026, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Noteikumi 878/2026, ar ko groza Noteikumus 310/2026, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Noteikumi 873/2026 par eksāmeniem universitātēs, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Noteikumi 624/2025 par eksāmeniem biznesa akadēmijās un profesionālajās augstskolās, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Noteikumi 874/2026 par universitāšu finansējumu un maksām, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Noteikumi 875/2026 par universitāšu programmām, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Universitāšu likums (universitetsloven, 391/2024), dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Akadēmiju un profesionālā bakalaura programmu likums (396/2024), dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Likums 1647/2025, ar ko groza Likumu 396/2024, dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Uzņemšanas vārdnīca",
+    "sourceLabel": "Avots",
+    "rightsLink": "Reflektanta tiesības uzņemšanā",
+    "intro": "Vārdi, kas sastopami Dānijas uzņemšanas noteikumos un šajā vietnē. Iekavās — termins dāņu valodā, kā to raksta dokumentos. Definīcijas ņemtas no augstākās izglītības likumiem un noteikumiem, kas lasīti 2026. gada 23. decembrī; pie katras norādīts avots.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitāte (universitet)",
+        "definition": "Augstskola, kas piedāvā pētniecībā balstītas programmas: bakalaura, maģistra un doktora studijas.",
+        "source": "Universitāšu likums (391/2024), 4. pants"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "Bakalaura programma universitātē (bacheloruddannelse)",
+        "definition": "Pirmais grāds universitātē, parasti 180 ECTS kredītpunkti jeb trīs gadi pilna laika studiju.",
+        "source": "Universitāšu likums (391/2024), 4. pants; Noteikumi 875/2026, 3. pants"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Akadēmijas profesionālā programma (erhvervsakademiuddannelse)",
+        "definition": "Īsāka, uz praksi vērsta programma ar 90 līdz 150 ECTS kredītpunktiem, kurā teorija apvienota ar praksi uzņēmumā vai iestādē.",
+        "source": "Akadēmiju un profesionālā bakalaura programmu likums (396/2024, ar grozījumiem), 2. un 4. pants"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Profesionālā bakalaura programma (professionsbacheloruddannelse)",
+        "definition": "Uz praksi vērsta bakalaura programma, parasti 180 līdz 195, augstākais ap 240 ECTS kredītpunktiem, ar praksi vismaz 30 kredītpunktu apjomā.",
+        "source": "Akadēmiju un profesionālā bakalaura programmu likums (396/2024, ar grozījumiem), 3. un 5. pants"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS kredītpunkts (ECTS-point)",
+        "definition": "Studiju apjoma vienība. 60 kredītpunkti atbilst vienam pilna laika studiju gadam.",
+        "source": "Universitāšu likums (391/2024), 4. pants"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "Valsts portāls, kurā iesniedz pieteikumus 1. un 2. kvotai, ja vien augstskola nav piekritusi tos pieņemt citādi.",
+        "source": "Noteikumi 871/2026, 16. pants; Noteikumi 310/2026, 14. pants"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Koordinētā uzņemšana (Den Koordinerede Tilmelding, KOT)",
+        "definition": "Struktūra, kas koordinē vasaras uzņemšanu universitātēs, biznesa akadēmijās un profesionālajās augstskolās.",
+        "source": "Noteikumi 871/2026, 22. pants; Noteikumi 310/2026, 20. pants"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Eksāmens, kas dod tiesības studēt (adgangsgivende eksamen)",
+        "definition": "Vidējās izglītības eksāmens, kas dod pieeju augstākajai izglītībai. Ārvalstu eksāmenu atzīst, ja tas ir salīdzināms ar Dānijas eksāmenu.",
+        "source": "Noteikumi 871/2026, 9. pants; Noteikumi 310/2026, 6. pants"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Īpašās uzņemšanas prasības (specifikke adgangskrav)",
+        "definition": "Noteikti vidusskolas priekšmeti noteiktā līmenī, piemēram, matemātika A vai angļu valoda B, ko prasa programma.",
+        "source": "Noteikumi 871/2026, 10. pants; Noteikumi 310/2026, 7. pants"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Vērtējuma prasība (karakterkrav)",
+        "definition": "Zemākā vidējā atzīme vai zemākā atzīme noteiktā priekšmetā, ko augstskola var prasīt. Tā var attiekties tikai uz vienu kvotu.",
+        "source": "Noteikumi 871/2026, 12. pants; Noteikumi 310/2026, 9. pants"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Iestājpārbaudījums (adgangsprøve)",
+        "definition": "Pārbaudījums, kura nokārtošanu augstskola var prasīt. Ja tas jākārto, jāpiesakās līdz 15. martam; universitāte var rīkot vēl vienu kārtu ar termiņu 5. jūlijā.",
+        "source": "Noteikumi 871/2026, 11. un 17. pants; Noteikumi 310/2026, 8. un 15. pants"
+      },
+      {
+        "id": "quota-1",
+        "term": "1. kvota (kvote 1)",
+        "definition": "Vietas, ko piešķir reflektantiem ar augstāko vidējo atzīmi eksāmenā, kas dod tiesības studēt.",
+        "source": "Noteikumi 871/2026, 19. pants; Noteikumi 310/2026, 17. pants"
+      },
+      {
+        "id": "quota-2",
+        "term": "2. kvota (kvote 2)",
+        "definition": "Vietas, ko piešķir pēc individuāla izvērtējuma pēc augstskolas publicētiem kritērijiem. Termiņš ir 15. marts plkst. 12.00.",
+        "source": "Noteikumi 871/2026, 17. un 20. pants; Noteikumi 310/2026, 15. un 18. pants"
+      },
+      {
+        "id": "admission-average",
+        "term": "Uzņemšanas vidējā atzīme (optagelseskvotient)",
+        "definition": "Vidējā atzīme, pēc kuras reflektantus sarindo 1. kvotā. ES vai EEZ valsts atestātam to pārrēķina 7 pakāpju skalā. Ja ir vairāki eksāmeni, kas dod tiesības studēt, skaitās pirmais.",
+        "source": "Noteikumi 871/2026, 19. pants; Noteikumi 310/2026, 17. pants"
+      },
+      {
+        "id": "cut-off",
+        "term": "Robežatzīme (grænsekvotient, arī adgangskvotient)",
+        "definition": "Zemākā uzņemšanas vidējā atzīme, ar kuru tajā gadā piedāvāta vieta. Atlikušās vietas izlozē starp tiem, kuru vidējā atzīme ir par 0,1 zemāka. Tā zināma tikai pēc uzņemšanas un katru gadu veidojas no jauna.",
+        "source": "Noteikumi 871/2026, 19. pants; Noteikumi 310/2026, 17. pants"
+      },
+      {
+        "id": "standby",
+        "term": "Standby vieta (standby-plads)",
+        "definition": "Vieta gaidīšanas sarakstā, uz kuru piesakās kopā ar parasto pieteikumu. Ja neviena vieta neatbrīvojas, tā kļūst par solījumu uzņemt vēlākais nākamajā kārtējā uzņemšanā, ja piesakās vēlreiz un atbilst tā gada prasībām. Ja standby vieta piešķirta augstākā prioritātē, vietu zemākā prioritātē vairs nepiedāvā.",
+        "source": "Noteikumi 871/2026, 21. pants; Noteikumi 310/2026, 19. pants"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Brīvās vietas (ledige studiepladser, efteroptag)",
+        "definition": "Vietas, kas paliek pēc vasaras uzņemšanas. Kārtību un termiņus tām nosaka katra augstskola pati.",
+        "source": "Noteikumi 871/2026, 24. pants; Noteikumi 310/2026, 22. pants"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Ziemas uzņemšana (vinteroptag)",
+        "definition": "Uzņemšana studijām, kas sākas pavasara semestrī. Programmas un termiņu nosaka augstskola; koordinētā uzņemšana uz to neattiecas.",
+        "source": "Noteikumi 871/2026, 18. pants; Noteikumi 310/2026, 16. pants"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "Pirmā gada eksāmens (førsteårsprøve)",
+        "definition": "Eksāmeni, kas programmas studiju plānā pirmajā gadā noteikti kā obligāti. Ja tos nenokārto, studijas turpināt nevar.",
+        "source": "Noteikumi 873/2026, 31. pants; Noteikumi 624/2025, 31. pants"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studiju maksa (deltagerbetaling)",
+        "definition": "Pilna studiju cena, ko universitāte prasa no ārvalstu studentiem, kuriem nav tiesību uz vienlīdzīgu attieksmi ar Dānijas pilsoņiem un kuri nepieder citai atbrīvotai grupai.",
+        "source": "Noteikumi 874/2026, 4. un 20. pants"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Studiju rezultātu ieskaitīšana (merit)",
+        "definition": "Agrāk nokārtotu kursu atzīšana par jaunās programmas daļu. Piesakoties universitātē, jānorāda kursi, kas nokārtoti nepabeigtās tā paša līmeņa studijās, un jālūdz tos ieskaitīt.",
+        "source": "Noteikumi 871/2026, 51. pants"
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Dine rettigheter når du søker høyere utdanning",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukjente ord? Se ordlisten",
+    "intro": "Hva danske regler gir søkere og studenter: når et utenlandsk vitnemål må være sendt inn, hvordan plassene fordeles, hvem som studerer uten å betale, og hvordan du klager på en opptaksavgjørelse eller en eksamen. Universitetene har ett sett regler, og yrkesakademier og profesjonshøyskoler et annet; der bare det ene gjelder, står det oppgitt.",
+    "checkedNote": "Utarbeidet automatisk fra lovene og forskriftene slik vi leste dem på retsinformation.dk 23. desember 2026, med endringene som gjaldt den dagen. Ingen jurist har kontrollert teksten. Opptaksforskriftene gis ofte ut på nytt, så reglene for sommeren 2027 kan fortsatt endres. Dette er ikke juridisk rådgivning: det er de danske tekstene og det enkelte lærestedets egne krav som gjelder.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Et utenlandsk vitnemål kan gi adgang",
+        "text": "Opptak krever eksamen fra videregående opplæring. En utenlandsk eksamen teller hvis den kan sammenlignes med en dansk. De fleste studier krever også bestemte fag på et bestemt nivå, og lærestedet kan stille karakterkrav, språkkrav eller krav om opptaksprøve.",
+        "source": "Forskrift 871/2026, §§ 8, 9 og 10; Forskrift 310/2026, §§ 5, 6 og 7"
+      },
+      {
+        "id": "english-level",
+        "title": "Studier på engelsk krever engelsk på dansk B-nivå",
+        "text": "Hvis et studium er godkjent for undervisning på engelsk, trenger du engelsk på minst B-nivå i dansk videregående skole. Lærestedet kan i stedet godta en språktest; det skal stå på nettsiden hvilke tester og resultater det godkjenner.",
+        "source": "Forskrift 871/2026, § 50; Forskrift 310/2026, § 32"
+      },
+      {
+        "id": "deadline",
+        "title": "Med utenlandsk vitnemål gjelder fristen i mars",
+        "text": "Med et utenlandsk vitnemål fra videregående må du søke innen 15. mars kl. 12.00, uansett hvilken kvote du sikter mot. Den senere fristen, 5. juli kl. 12.00, er for kvote 1-søkere med dansk vitnemål. En søknad som er sendt innen 15. mars, vurderes i kvote 2 og, hvis vitnemålet gir et gjennomsnitt som kan brukes, også i kvote 1.",
+        "source": "Forskrift 871/2026, §§ 17, 19 og 20; Forskrift 310/2026, §§ 15 og 17"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Opptil åtte studier i prioritert rekkefølge",
+        "text": "Du kan søke opptil åtte studier og prioritere dem. Du kan endre rekkefølgen fram til 5. juli kl. 12.00.",
+        "source": "Forskrift 871/2026, §§ 16 og 17; Forskrift 310/2026, §§ 14 og 15"
+      },
+      {
+        "id": "missing-documents",
+        "title": "Du kan søke før du har vitnemålet",
+        "text": "Hvis du ikke har fått et dokument innen fristen, kan du ettersende det; lærestedet setter en kort frist for dette. Det kan også ta deg opp på vilkår av at du oppfyller kravene før studiestart eller rett etterpå.",
+        "source": "Forskrift 871/2026, §§ 13 og 16; Forskrift 310/2026, §§ 11 og 14"
+      },
+      {
+        "id": "eu-average",
+        "title": "I kvote 1 regnes gjennomsnittet fra et EU-vitnemål om",
+        "text": "Hvis det er flere kvalifiserte søkere enn plasser, deles plassene i kvote 1 og kvote 2. Plassene i kvote 1 går til de høyeste gjennomsnittene. Gjennomsnittet på et vitnemål fra et EU- eller EØS-land regnes om til den danske 7-trinnsskalaen. Vitnemål fra andre land vurderes i kvote 2.",
+        "source": "Forskrift 871/2026, §§ 15, 19 og 20; Forskrift 310/2026, §§ 13, 17 og 18"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "Kriteriene i kvote 2 skal være publisert",
+        "text": "I kvote 2 vurderer lærestedet hver søker etter objektive og faglige kriterier som det selv fastsetter og publiserer på nettsiden sin. Arbeid og andre aktiviteter kan telle for høyst 12 måneder til sammen.",
+        "source": "Forskrift 871/2026, § 20; Forskrift 310/2026, § 18"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Karakterkrav kan ikke skjerpes i siste øyeblikk",
+        "text": "Et nytt eller strengere karakterkrav skal varsles på optagelse.dk senest 1. februar året før det trer i kraft.",
+        "source": "Forskrift 871/2026, § 12; Forskrift 310/2026, § 9"
+      },
+      {
+        "id": "answer-date",
+        "title": "Svaret kommer 28. juli",
+        "text": "Søkerne får svar 28. juli, eller fredagen før hvis dagen faller i en helg. Søkere som trenger oppholdstillatelse for å studere, kan få et tilbud tidligere. Hvis du ikke takker ja til plassen innen lærestedets frist, mister du den.",
+        "source": "Forskrift 871/2026, § 23; Forskrift 310/2026, § 21"
+      },
+      {
+        "id": "free-study",
+        "title": "Universiteter: den som er likestilt med danske statsborgere, betaler ikke",
+        "text": "Et universitet krever ikke studieavgift av utenlandske studenter som etter EU-retten, inkludert EØS-avtalen, eller andre internasjonale avtaler har krav på likebehandling med danske statsborgere. Det samme gjelder dem som har permanent dansk oppholdstillatelse, og flere andre grupper som er listet opp i forskriften. Alle andre utenlandske studenter må universitetet kreve full pris av, i starten for minst hele det første året.",
+        "source": "Forskrift 874/2026, §§ 4 og 20"
+      },
+      {
+        "id": "application-fee",
+        "title": "Hvem som betaler for å få en søknad behandlet",
+        "text": "Et universitet krever søknadsgebyr av en utenlandsk søker som ikke har dansk vitnemål fra videregående, og som selv må betale for studiene. Yrkesakademier og profesjonshøyskoler kan kreve et depositum av visse utenlandske søkere; det betales bare tilbake til dem som blir tatt opp.",
+        "source": "Forskrift 874/2026, § 19; Loven om yrkesakademiutdanninger og profesjonsbachelorutdanninger (396/2024, med endringer), § 10 b"
+      },
+      {
+        "id": "false-documents",
+        "title": "Falske dokumenter stenger døren i årevis",
+        "text": "Hvis et lærested finner at dokumentene til en søker ikke er ekte eller riktige, annullerer det alle søknadene fra personen til lærestedet og fastsetter en periode på 1 til 5 år da nye ikke blir vurdert. Det samme gjelder bruk av ulovlige hjelpemidler på en opptaksprøve.",
+        "source": "Forskrift 871/2026, § 7; Forskrift 310/2026, § 4 a"
+      },
+      {
+        "id": "complain-admission",
+        "title": "To uker til å klage på en opptaksavgjørelse",
+        "text": "Du kan klage på den rettslige siden av en avgjørelse, for eksempel om reglene er fulgt, men ikke på selve den faglige vurderingen. Fristen er to uker fra dagen du fikk avgjørelsen. Klagen sendes til lærestedet, som sender den videre til det danske direktoratet for høyere utdanning og forskning (Uddannelses- og Forskningsstyrelsen) med sin uttalelse; du skal få minst én uke til å kommentere uttalelsen.",
+        "source": "Forskrift 871/2026, § 66; Forskrift 310/2026, § 50"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Tre forsøk på hver eksamen",
+        "text": "Du har normalt tre forsøk på å bestå en eksamen. Lærestedet kan bare gi flere under uvanlige omstendigheter. En eksamen du har bestått, kan ikke tas om igjen.",
+        "source": "Forskrift 873/2026, § 4; Forskrift 624/2025, § 4"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "Førsteårsprøven avgjør om du kan fortsette",
+        "text": "På en bachelor- eller yrkesakademiutdanning må du bestå førsteårsprøven innen utgangen av det andre året; lærestedet kan kreve det innen utgangen av det første. Du skal ha minst to forsøk før du kan bli skrevet ut.",
+        "source": "Forskrift 873/2026, § 31; Forskrift 624/2025, § 31"
+      },
+      {
+        "id": "grading-time",
+        "title": "Skriftlige eksamener vurderes innen fire uker",
+        "text": "Resultatet av en skriftlig eksamen skal foreligge senest fire uker etter eksamen. Ved yrkesakademier og profesjonshøyskoler kan et avsluttende prosjekt ta seks uker, og juli regnes ikke med. Et universitet kan overskride fristen i særlige tilfeller, men må fortelle deg hvorfor.",
+        "source": "Forskrift 873/2026, § 27; Forskrift 624/2025, § 29"
+      },
+      {
+        "id": "contest-exam",
+        "title": "Slik klager du på en eksamen",
+        "text": "Send en skriftlig klage til lærestedet innen to uker etter at du fikk resultatet. Den kan gjelde karakteren, gjennomføringen av eksamen eller reglene. Er du uenig i svaret, har du to uker til: faglige spørsmål går til en klagenemnd og rettslige til det danske direktoratet for høyere utdanning og forskning.",
+        "source": "Forskrift 873/2026, §§ 39 og 42; Forskrift 624/2025, §§ 40 og 43"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Særlige eksamensvilkår",
+        "text": "Lærestedet kan tilby særlige eksamensvilkår til studenter med fysisk eller psykisk funksjonsnedsettelse og til dem som har et annet morsmål enn dansk, hvis det er nødvendig for å likestille dem med andre. Det faglige nivået på eksamen er det samme.",
+        "source": "Forskrift 873/2026, § 6; Forskrift 624/2025, § 8"
+      },
+      {
+        "id": "internship",
+        "title": "Yrkesakademier og profesjonshøyskoler: ett tilbud om praksisplass",
+        "text": "For hver praksisperiode i studiet har du rett til ett tilbud om plass.",
+        "source": "Forskrift 624/2025, § 5"
+      },
+      {
+        "id": "leave",
+        "title": "Universiteter: permisjon",
+        "text": "En bachelorstudent kan få permisjon etter å ha fullført det første året. Permisjon på grunn av fødsel, adopsjon eller innkalling til militærtjeneste skal innvilges. I permisjonen kan du ikke delta i undervisning, og du kan ta eksamen bare hvis universitetets regler tillater det.",
+        "source": "Forskrift 875/2026, §§ 66 og 67"
+      },
+      {
+        "id": "delay-help",
+        "title": "Universiteter: veiledning hvis du blir forsinket",
+        "text": "Hvis du er mer enn 6 måneder forsinket og står i fare for å falle fra, har du rett til særlig veiledning. Er du mer enn 12 måneder forsinket, må universitetet selv kontakte deg og tilby en individuell samtale.",
+        "source": "Forskrift 875/2026, § 65"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Forskrift 871/2026 om opptak til universiteter, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Forskrift 310/2026 om opptak til yrkesakademier og profesjonshøyskoler, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Forskrift 512/2026 om endring av forskrift 310/2026, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Forskrift 878/2026 om endring av forskrift 310/2026, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Forskrift 873/2026 om eksamener ved universiteter, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Forskrift 624/2025 om eksamener ved yrkesakademier og profesjonshøyskoler, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Forskrift 874/2026 om universitetenes finansiering og avgifter, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Forskrift 875/2026 om universitetsutdanninger, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Universitetsloven (universitetsloven, 391/2024), på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Loven om yrkesakademiutdanninger og profesjonsbachelorutdanninger (396/2024), på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Lov 1647/2025 om endring av lov 396/2024, på dansk",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om opptak",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheter når du søker",
+    "intro": "Ord du møter i danske opptaksregler og på dette nettstedet. I parentes står det danske begrepet slik det skrives i dokumentene. Definisjonene kommer fra lovene og forskriftene om høyere utdanning, lest 23. desember 2026; ved hvert ord står kilden.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet (universitet)",
+        "definition": "Et lærested som tilbyr forskningsbaserte studier: bachelor-, master- og doktorgradsstudier.",
+        "source": "Universitetsloven (391/2024), § 4"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "Bachelorstudium ved universitet (bacheloruddannelse)",
+        "definition": "Den første graden ved et universitet, normalt 180 ECTS-studiepoeng, som er tre år på heltid.",
+        "source": "Universitetsloven (391/2024), § 4; Forskrift 875/2026, § 3"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Yrkesakademiutdanning (erhvervsakademiuddannelse)",
+        "definition": "Et kortere, praksisrettet studium på 90 til 150 ECTS-studiepoeng som kombinerer teori med praksis.",
+        "source": "Loven om yrkesakademiutdanninger og profesjonsbachelorutdanninger (396/2024, med endringer), §§ 2 og 4"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Profesjonsbachelorutdanning (professionsbacheloruddannelse)",
+        "definition": "Et praksisrettet bachelorstudium, vanligvis på 180 til 195 og høyst rundt 240 ECTS-studiepoeng, med praksis på minst 30 studiepoeng.",
+        "source": "Loven om yrkesakademiutdanninger og profesjonsbachelorutdanninger (396/2024, med endringer), §§ 3 og 5"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS-studiepoeng (ECTS-point)",
+        "definition": "Måleenheten for omfanget av studiene. 60 studiepoeng tilsvarer ett år på heltid.",
+        "source": "Universitetsloven (391/2024), § 4"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "Den nasjonale portalen der søknader i kvote 1 og kvote 2 leveres, med mindre et lærested har godtatt å ta imot dem på en annen måte.",
+        "source": "Forskrift 871/2026, § 16; Forskrift 310/2026, § 14"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Samordnet opptak i Danmark (Den Koordinerede Tilmelding, KOT)",
+        "definition": "Instansen som samordner sommeropptaket til universiteter, yrkesakademier og profesjonshøyskoler.",
+        "source": "Forskrift 871/2026, § 22; Forskrift 310/2026, § 20"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Eksamen som gir adgang (adgangsgivende eksamen)",
+        "definition": "Eksamen fra videregående opplæring som gir adgang til høyere utdanning. En utenlandsk eksamen godtas hvis den kan sammenlignes med en dansk.",
+        "source": "Forskrift 871/2026, § 9; Forskrift 310/2026, § 6"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Spesielle opptakskrav (specifikke adgangskrav)",
+        "definition": "Bestemte fag fra videregående på et bestemt nivå, for eksempel matematikk A eller engelsk B, som et studium krever.",
+        "source": "Forskrift 871/2026, § 10; Forskrift 310/2026, § 7"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Karakterkrav (karakterkrav)",
+        "definition": "Det laveste gjennomsnittet eller den laveste karakteren i et bestemt fag som et lærested kan kreve. Det kan gjelde bare den ene kvoten.",
+        "source": "Forskrift 871/2026, § 12; Forskrift 310/2026, § 9"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Opptaksprøve (adgangsprøve)",
+        "definition": "En prøve som et lærested kan kreve at søkerne består. Den som må ta prøven, må søke innen 15. mars; et universitet kan holde en runde til med frist 5. juli.",
+        "source": "Forskrift 871/2026, §§ 11 og 17; Forskrift 310/2026, §§ 8 og 15"
+      },
+      {
+        "id": "quota-1",
+        "term": "Kvote 1 (kvote 1)",
+        "definition": "Plassene som går til søkere med det høyeste gjennomsnittet i eksamenen som gir adgang.",
+        "source": "Forskrift 871/2026, § 19; Forskrift 310/2026, § 17"
+      },
+      {
+        "id": "quota-2",
+        "term": "Kvote 2 (kvote 2)",
+        "definition": "Plassene som gis etter en individuell vurdering ut fra kriterier lærestedet publiserer. Fristen er 15. mars kl. 12.00.",
+        "source": "Forskrift 871/2026, §§ 17 og 20; Forskrift 310/2026, §§ 15 og 18"
+      },
+      {
+        "id": "admission-average",
+        "term": "Opptaksgjennomsnitt (optagelseskvotient)",
+        "definition": "Gjennomsnittet som søkerne rangeres etter i kvote 1. For et vitnemål fra et EU- eller EØS-land regnes det om til 7-trinnsskalaen. Har du flere eksamener som gir adgang, teller den første.",
+        "source": "Forskrift 871/2026, § 19; Forskrift 310/2026, § 17"
+      },
+      {
+        "id": "cut-off",
+        "term": "Poenggrense (grænsekvotient, også adgangskvotient)",
+        "definition": "Det laveste opptaksgjennomsnittet som ga tilbud om plass det året. Plasser som eventuelt er til overs, trekkes ut blant dem som har et gjennomsnitt som er 0,1 lavere. Den er kjent først etter opptaket og blir til på nytt hvert år.",
+        "source": "Forskrift 871/2026, § 19; Forskrift 310/2026, § 17"
+      },
+      {
+        "id": "standby",
+        "term": "Standby-plass (standby-plads)",
+        "definition": "En plass på en venteliste som du søker samtidig med den vanlige søknaden. Hvis ingen plass blir ledig, blir den til et løfte om opptak senest ved neste ordinære opptak, forutsatt at du søker på nytt og oppfyller det årets krav. Får du en standby-plass på en høyere prioritet, får du ikke tilbud om plass på en lavere.",
+        "source": "Forskrift 871/2026, § 21; Forskrift 310/2026, § 19"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Ledige plasser (ledige studiepladser, efteroptag)",
+        "definition": "Plasser som er igjen etter sommeropptaket. Hvert lærested fastsetter selv framgangsmåte og frister for dem.",
+        "source": "Forskrift 871/2026, § 24; Forskrift 310/2026, § 22"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Vinteropptak (vinteroptag)",
+        "definition": "Opptak til studier som begynner i vårsemesteret. Lærestedet bestemmer hvilke studier som tilbys, og fastsetter fristen; det samordnede opptaket omfatter det ikke.",
+        "source": "Forskrift 871/2026, § 18; Forskrift 310/2026, § 16"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "Førsteårsprøve (førsteårsprøve)",
+        "definition": "Eksamenene som studieplanen fastsetter som obligatoriske det første året. Uten å bestå dem kan du ikke fortsette.",
+        "source": "Forskrift 873/2026, § 31; Forskrift 624/2025, § 31"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studieavgift (deltagerbetaling)",
+        "definition": "Den fulle prisen for studiene, som et universitet krever av utenlandske studenter som ikke har krav på likebehandling med danske statsborgere og ikke tilhører en annen fritatt gruppe.",
+        "source": "Forskrift 874/2026, §§ 4 og 20"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Godskriving av tidligere studier (merit)",
+        "definition": "Godkjenning av emner du har bestått tidligere, som del av et nytt studium. Når du søker til et universitet, må du oppgi emner du har bestått i ufullførte studier på samme nivå, og søke om å få dem godskrevet.",
+        "source": "Forskrift 871/2026, § 51"
+      }
+    ]
+  }
+}

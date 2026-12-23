@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Kandidaadi õigused kõrgkooli astumisel",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Allikad",
+    "glossaryLink": "Mõistete selgitused — sõnastikus",
+    "intro": "Mida Taani eeskirjad kandidaadile ja üliõpilasele ette näevad: mis ajaks tuleb esitada välisriigi tunnistus, kuidas kohti jagatakse, kes õpib tasuta ning kuidas kaevata vastuvõtuotsuse või eksami peale. Ülikoolidel on ühed reeglid, kutseakadeemiatel ja rakenduskõrgkoolidel teised; kui norm kehtib ainult ühtede kohta, on see märgitud.",
+    "checkedNote": "Koostatud automaatselt seaduste ja määruste tekstide põhjal, mida lugesime saidil retsinformation.dk 23. detsembril 2026, arvestades sel päeval kehtinud muudatusi. Jurist ei ole seda teksti kontrollinud. Vastuvõtumäärusi antakse sageli uuesti välja, seetõttu võib 2027. aasta suvine kord veel muutuda. See ei ole õigusnõu: määravad on taanikeelsed tekstid ja iga kõrgkooli enda nõuded.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Välisriigi tunnistus võib anda õiguse kandideerida",
+        "text": "Vastuvõtuks on vaja keskhariduse lõpueksamit. Välisriigi oma sobib, kui see on Taani omaga võrreldav. Enamik õppekavu nõuab ka kindlaid aineid kindlal tasemel ning kõrgkool võib kehtestada hindenõude, keelenõude või sisseastumiskatse.",
+        "source": "Määrus 871/2026, §-d 8, 9 ja 10; Määrus 310/2026, §-d 5, 6 ja 7"
+      },
+      {
+        "id": "english-level",
+        "title": "Ingliskeelsed õppekavad nõuavad inglise keelt Taani B-tasemel",
+        "text": "Kui õppekava on kinnitatud ingliskeelsena, on vaja inglise keelt vähemalt Taani gümnaasiumi B-tasemel. Kõrgkool võib selle asemel tunnustada keeletesti; tema veebilehel peab olema kirjas, milliseid teste ja tulemusi ta tunnustab.",
+        "source": "Määrus 871/2026, § 50; Määrus 310/2026, § 32"
+      },
+      {
+        "id": "deadline",
+        "title": "Välisriigi tunnistusega kehtib märtsi tähtaeg",
+        "text": "Välisriigi keskharidust tõendava dokumendiga tuleb avaldus esitada 15. märtsiks kell 12.00, ükskõik kumba kvooti silmas peetakse. Hilisem tähtaeg, 5. juuli kell 12.00, on Taani tunnistusega 1. kvoodi kandidaatidele. 15. märtsiks esitatud avaldust kaalutakse 2. kvoodis ja, kui tunnistusest saab kasutatava keskmise, ka 1. kvoodis.",
+        "source": "Määrus 871/2026, §-d 17, 19 ja 20; Määrus 310/2026, §-d 15 ja 17"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Kuni kaheksa õppekava eelistuse järjekorras",
+        "text": "Kandideerida saab kuni kaheksale õppekavale ja need tuleb järjestada. Järjekorda saab muuta 5. juulini kell 12.00.",
+        "source": "Määrus 871/2026, §-d 16 ja 17; Määrus 310/2026, §-d 14 ja 15"
+      },
+      {
+        "id": "missing-documents",
+        "title": "Avalduse saab esitada enne tunnistuse saamist",
+        "text": "Kui dokumenti tähtajaks ei ole, saab selle saata hiljem; kõrgkool määrab selleks lühikese aja. Kõrgkool võib ka vastu võtta tingimusel, et nõuded täidetakse enne õpingute algust või kohe pärast seda.",
+        "source": "Määrus 871/2026, §-d 13 ja 16; Määrus 310/2026, §-d 11 ja 14"
+      },
+      {
+        "id": "eu-average",
+        "title": "1. kvoodis arvutatakse EL-i tunnistuse keskmine ümber",
+        "text": "Kui nõuetele vastavaid kandidaate on rohkem kui kohti, jagatakse kohad 1. ja 2. kvooti. 1. kvoodi kohad saavad kõrgeima keskmisega kandidaadid. EL-i või EMP riigi tunnistuse keskmine arvutatakse ümber Taani 7-astmelisse skaalasse. Teiste riikide tunnistusi hinnatakse 2. kvoodis.",
+        "source": "Määrus 871/2026, §-d 15, 19 ja 20; Määrus 310/2026, §-d 13, 17 ja 18"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "2. kvoodi kriteeriumid peavad olema avaldatud",
+        "text": "2. kvoodis hindab kõrgkool iga kandidaati objektiivsete ja akadeemiliste kriteeriumide järgi, mille ta ise kehtestab ja oma veebilehel avaldab. Töö ja muu tegevus võib arvesse minna kokku kuni 12 kuu ulatuses.",
+        "source": "Määrus 871/2026, § 20; Määrus 310/2026, § 18"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Hindenõuet ei saa viimasel hetkel karmistada",
+        "text": "Uus või karmim hindenõue tuleb optagelse.dk-s teatavaks teha hiljemalt selle jõustumisele eelneva aasta 1. veebruaril.",
+        "source": "Määrus 871/2026, § 12; Määrus 310/2026, § 9"
+      },
+      {
+        "id": "answer-date",
+        "title": "Vastus tuleb 28. juulil",
+        "text": "Kandidaadid saavad vastuse 28. juulil või sellele eelneval reedel, kui see päev langeb nädalavahetusele. Kandidaadid, kes vajavad õppimiseks elamisluba, võivad pakkumise saada varem. Kui kohta kõrgkooli määratud tähtajaks vastu ei võeta, läheb see kaotsi.",
+        "source": "Määrus 871/2026, § 23; Määrus 310/2026, § 21"
+      },
+      {
+        "id": "free-study",
+        "title": "Ülikoolides ei maksa need, kes on Taani kodanikega võrdsustatud",
+        "text": "Ülikool ei võta õppemaksu välisüliõpilastelt, kellel on EL-i õiguse, sealhulgas EMP lepingu, või muu rahvusvahelise lepingu järgi õigus võrdsele kohtlemisele Taani kodanikega. Sama kehtib Taani alalise elamisloaga isikute ja mitme muu määruses loetletud rühma kohta. Kõigilt teistelt välisüliõpilastelt peab ülikool võtma täishinna, alguses vähemalt kogu esimese aasta eest.",
+        "source": "Määrus 874/2026, §-d 4 ja 20"
+      },
+      {
+        "id": "application-fee",
+        "title": "Kes maksab avalduse menetlemise eest",
+        "text": "Ülikool võtab avaldustasu välisriigi kandidaadilt, kellel ei ole Taani keskhariduse tunnistust ja kes peab õpingute eest ise maksma. Kutseakadeemiad ja rakenduskõrgkoolid võivad teatud väliskandidaatidelt küsida tagatisraha; see tagastatakse ainult vastuvõetutele.",
+        "source": "Määrus 874/2026, § 19; Akadeemiaõppe ja kutsebakalaureuseõppe seadus (396/2024, koos muudatustega), § 10 b"
+      },
+      {
+        "id": "false-documents",
+        "title": "Valed dokumendid sulgevad tee aastateks",
+        "text": "Kui kõrgkool leiab, et kandidaadi dokumendid ei ole ehtsad või õiged, tühistab ta kõik selle isiku avaldused oma kõrgkooli ja määrab 1 kuni 5 aasta pikkuse aja, mil uusi ei menetleta. Sama kehtib keelatud abivahendite kasutamisel sisseastumiskatsel.",
+        "source": "Määrus 871/2026, § 7; Määrus 310/2026, § 4 a"
+      },
+      {
+        "id": "complain-admission",
+        "title": "Kaks nädalat vastuvõtuotsuse peale kaebamiseks",
+        "text": "Kaevata saab otsuse õigusliku külje peale, näiteks kas reegleid järgiti, kuid mitte akadeemilise hinnangu enda peale. Tähtaeg on kaks nädalat otsuse teatavakstegemise päevast. Kaebus saadetakse kõrgkoolile, kes edastab selle koos oma seisukohaga Taani kõrghariduse ja teaduse ametile; seisukohale vastamiseks tuleb anda vähemalt üks nädal.",
+        "source": "Määrus 871/2026, § 66; Määrus 310/2026, § 50"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Igal eksamil kolm katset",
+        "text": "Eksami sooritamiseks on tavaliselt kolm katset. Rohkem võib kõrgkool lubada ainult erandlikel asjaoludel. Sooritatud eksamit uuesti teha ei saa.",
+        "source": "Määrus 873/2026, § 4; Määrus 624/2025, § 4"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "Esimese aasta eksam otsustab, kas saab jätkata",
+        "text": "Bakalaureuse- või akadeemiaõppes tuleb esimese aasta eksam sooritada teise aasta lõpuks; kõrgkool võib nõuda seda esimese aasta lõpuks. Enne väljaarvamist tuleb anda vähemalt kaks katset.",
+        "source": "Määrus 873/2026, § 31; Määrus 624/2025, § 31"
+      },
+      {
+        "id": "grading-time",
+        "title": "Kirjalikud eksamid hinnatakse nelja nädala jooksul",
+        "text": "Kirjaliku eksami tulemus peab olema valmis hiljemalt neli nädalat pärast eksamit. Kutseakadeemiates ja rakenduskõrgkoolides võib lõpuprojekti hindamine kesta kuus nädalat ja juulikuud ei arvestata. Ülikool võib erilistel asjaoludel tähtaega ületada, kuid peab põhjusest teatama.",
+        "source": "Määrus 873/2026, § 27; Määrus 624/2025, § 29"
+      },
+      {
+        "id": "contest-exam",
+        "title": "Kuidas eksami peale kaevata",
+        "text": "Kirjalik kaebus tuleb kõrgkoolile esitada kahe nädala jooksul pärast tulemuse teatamist. See võib puudutada hinnet, eksami käiku või reegleid. Kui vastus ei rahulda, on veel kaks nädalat: akadeemilisi küsimusi lahendab apellatsioonikomisjon, õiguslikke Taani kõrghariduse ja teaduse amet.",
+        "source": "Määrus 873/2026, §-d 39 ja 42; Määrus 624/2025, §-d 40 ja 43"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Eksami eritingimused",
+        "text": "Kõrgkool võib pakkuda eksamil eritingimusi füüsilise või psüühilise puudega üliõpilastele ja neile, kelle emakeel ei ole taani keel, kui see on vajalik võrdsete võimaluste tagamiseks. Eksami akadeemiline tase jääb samaks.",
+        "source": "Määrus 873/2026, § 6; Määrus 624/2025, § 8"
+      },
+      {
+        "id": "internship",
+        "title": "Kutseakadeemiates ja rakenduskõrgkoolides üks praktikakoha pakkumine",
+        "text": "Iga õppekavas ette nähtud praktikaperioodi kohta on üliõpilasel õigus ühele koha pakkumisele.",
+        "source": "Määrus 624/2025, § 5"
+      },
+      {
+        "id": "leave",
+        "title": "Ülikoolides akadeemiline puhkus",
+        "text": "Bakalaureuseõppe üliõpilane saab akadeemilisele puhkusele jääda pärast esimese aasta läbimist. Lapse sünni, lapsendamise või ajateenistusse kutsumise tõttu tuleb puhkust anda. Puhkuse ajal ei saa õppetöös osaleda ja eksameid saab teha ainult siis, kui ülikooli reeglid seda lubavad.",
+        "source": "Määrus 875/2026, §-d 66 ja 67"
+      },
+      {
+        "id": "delay-help",
+        "title": "Ülikoolides nõustamine mahajäämuse korral",
+        "text": "Kui üliõpilane on graafikust maas üle 6 kuu ja õpingute katkemise ohus, on tal õigus erinõustamisele. Kui mahajäämus on üle 12 kuu, peab ülikool ise ühendust võtma ja pakkuma individuaalset vestlust.",
+        "source": "Määrus 875/2026, § 65"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Määrus 871/2026 ülikoolidesse vastuvõtu kohta, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Määrus 310/2026 kutseakadeemiatesse ja rakenduskõrgkoolidesse vastuvõtu kohta, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Määrus 512/2026, millega muudetakse määrust 310/2026, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Määrus 878/2026, millega muudetakse määrust 310/2026, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Määrus 873/2026 ülikoolide eksamite kohta, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Määrus 624/2025 kutseakadeemiate ja rakenduskõrgkoolide eksamite kohta, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Määrus 874/2026 ülikoolide rahastamise ja tasude kohta, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Määrus 875/2026 ülikoolide õppekavade kohta, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Ülikooliseadus (universitetsloven, 391/2024), taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Akadeemiaõppe ja kutsebakalaureuseõppe seadus (396/2024), taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Seadus 1647/2025, millega muudetakse seadust 396/2024, taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Vastuvõtu sõnastik",
+    "sourceLabel": "Allikas",
+    "rightsLink": "Kandidaadi õigused vastuvõtul",
+    "intro": "Sõnad, mis esinevad Taani vastuvõtueeskirjades ja sellel saidil. Sulgudes on taanikeelne termin nii, nagu see dokumentides kirjas on. Määratlused on võetud kõrghariduse seadustest ja määrustest, mida lugesime 23. detsembril 2026; iga juures on allikas.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Ülikool (universitet)",
+        "definition": "Kõrgkool, mis pakub teadustööl põhinevaid õppekavu: bakalaureuse-, magistri- ja doktoriõpet.",
+        "source": "Ülikooliseadus (391/2024), § 4"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "Ülikooli bakalaureuseõpe (bacheloruddannelse)",
+        "definition": "Esimene kraad ülikoolis, tavaliselt 180 ECTS-i ainepunkti ehk kolm aastat täiskoormusega õpet.",
+        "source": "Ülikooliseadus (391/2024), § 4; Määrus 875/2026, § 3"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Akadeemia kutseõppekava (erhvervsakademiuddannelse)",
+        "definition": "Lühem praktilise suunaga õppekava mahus 90 kuni 150 ECTS-i ainepunkti, mis ühendab teooria praktikaga töökohal.",
+        "source": "Akadeemiaõppe ja kutsebakalaureuseõppe seadus (396/2024, koos muudatustega), §-d 2 ja 4"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Kutsebakalaureuseõpe (professionsbacheloruddannelse)",
+        "definition": "Praktilise suunaga bakalaureuseõpe, tavaliselt 180 kuni 195 ja kõige rohkem umbes 240 ECTS-i ainepunkti, praktika vähemalt 30 ainepunkti.",
+        "source": "Akadeemiaõppe ja kutsebakalaureuseõppe seadus (396/2024, koos muudatustega), §-d 3 ja 5"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS-i ainepunkt (ECTS-point)",
+        "definition": "Õpingute mahu ühik. 60 ainepunkti vastab ühele aastale täiskoormusega õppele.",
+        "source": "Ülikooliseadus (391/2024), § 4"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "Üleriigiline portaal, mille kaudu esitatakse avaldused 1. ja 2. kvooti, kui kõrgkool ei ole nõustunud neid muul viisil vastu võtma.",
+        "source": "Määrus 871/2026, § 16; Määrus 310/2026, § 14"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Koordineeritud vastuvõtt (Den Koordinerede Tilmelding, KOT)",
+        "definition": "Asutus, mis koordineerib suvist vastuvõttu ülikoolidesse, kutseakadeemiatesse ja rakenduskõrgkoolidesse.",
+        "source": "Määrus 871/2026, § 22; Määrus 310/2026, § 20"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Kõrgharidusele pääsu andev eksam (adgangsgivende eksamen)",
+        "definition": "Keskhariduse lõpueksam, mis annab õiguse astuda kõrgkooli. Välisriigi eksam sobib, kui see on Taani omaga võrreldav.",
+        "source": "Määrus 871/2026, § 9; Määrus 310/2026, § 6"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Erinõuded vastuvõtul (specifikke adgangskrav)",
+        "definition": "Kindlad gümnaasiumiained kindlal tasemel, näiteks matemaatika A või inglise keel B, mida õppekava nõuab.",
+        "source": "Määrus 871/2026, § 10; Määrus 310/2026, § 7"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Hindenõue (karakterkrav)",
+        "definition": "Madalaim keskmine või madalaim hinne kindlas aines, mida kõrgkool võib nõuda. See võib kehtida ainult ühe kvoodi kohta.",
+        "source": "Määrus 871/2026, § 12; Määrus 310/2026, § 9"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Sisseastumiskatse (adgangsprøve)",
+        "definition": "Katse, mille sooritamist kõrgkool võib nõuda. Kes peab seda tegema, esitab avalduse 15. märtsiks; ülikool võib korraldada veel ühe vooru tähtajaga 5. juuli.",
+        "source": "Määrus 871/2026, §-d 11 ja 17; Määrus 310/2026, §-d 8 ja 15"
+      },
+      {
+        "id": "quota-1",
+        "term": "1. kvoot (kvote 1)",
+        "definition": "Kohad, mis antakse kõrgharidusele pääsu andva eksami kõrgeima keskmisega kandidaatidele.",
+        "source": "Määrus 871/2026, § 19; Määrus 310/2026, § 17"
+      },
+      {
+        "id": "quota-2",
+        "term": "2. kvoot (kvote 2)",
+        "definition": "Kohad, mis antakse individuaalse hindamise järel kõrgkooli avaldatud kriteeriumide järgi. Tähtaeg on 15. märts kell 12.00.",
+        "source": "Määrus 871/2026, §-d 17 ja 20; Määrus 310/2026, §-d 15 ja 18"
+      },
+      {
+        "id": "admission-average",
+        "term": "Vastuvõtukeskmine (optagelseskvotient)",
+        "definition": "Keskmine, mille järgi kandidaadid 1. kvoodis järjestatakse. EL-i või EMP riigi tunnistuse puhul arvutatakse see ümber 7-astmelisse skaalasse. Kui kõrgharidusele pääsu annab mitu eksamit, loeb esimene.",
+        "source": "Määrus 871/2026, § 19; Määrus 310/2026, § 17"
+      },
+      {
+        "id": "cut-off",
+        "term": "Piirkeskmine (grænsekvotient, ka adgangskvotient)",
+        "definition": "Madalaim vastuvõtukeskmine, millega sel aastal koht pakuti. Ülejäänud kohad loositakse nende vahel, kelle keskmine on 0,1 võrra madalam. See selgub alles pärast vastuvõttu ja kujuneb igal aastal uuesti.",
+        "source": "Määrus 871/2026, § 19; Määrus 310/2026, § 17"
+      },
+      {
+        "id": "standby",
+        "term": "Ootekoht (standby-plads)",
+        "definition": "Koht ootenimekirjas, mida taotletakse koos tavalise avaldusega. Kui kohta ei vabane, muutub see lubaduseks võtta vastu hiljemalt järgmisel korralisel vastuvõtul, kui esitatakse uus avaldus ja täidetakse selle aasta nõuded. Kui ootekoht on antud kõrgema eelistusega õppekaval, siis madalama eelistusega kohta enam ei pakuta.",
+        "source": "Määrus 871/2026, § 21; Määrus 310/2026, § 19"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Vabad kohad (ledige studiepladser, efteroptag)",
+        "definition": "Kohad, mis jäävad üle pärast suvist vastuvõttu. Nende korra ja tähtajad määrab iga kõrgkool ise.",
+        "source": "Määrus 871/2026, § 24; Määrus 310/2026, § 22"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Talvine vastuvõtt (vinteroptag)",
+        "definition": "Vastuvõtt õpingutele, mis algavad kevadsemestril. Õppekavad ja tähtaja määrab kõrgkool; koordineeritud vastuvõtt seda ei hõlma.",
+        "source": "Määrus 871/2026, § 18; Määrus 310/2026, § 16"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "Esimese aasta eksam (førsteårsprøve)",
+        "definition": "Eksamid, mis on õppekavas märgitud esimesel aastal kohustuslikuks. Neid sooritamata jätkata ei saa.",
+        "source": "Määrus 873/2026, § 31; Määrus 624/2025, § 31"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Õppemaks (deltagerbetaling)",
+        "definition": "Õpingute täishind, mida ülikool võtab välisüliõpilastelt, kellel ei ole õigust võrdsele kohtlemisele Taani kodanikega ja kes ei kuulu muusse vabastatud rühma.",
+        "source": "Määrus 874/2026, §-d 4 ja 20"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Varasemate õpingute arvestamine (merit)",
+        "definition": "Varem sooritatud ainete tunnustamine uue õppekava osana. Ülikooli kandideerides tuleb märkida ained, mis on sooritatud sama taseme lõpetamata õpingutes, ja taotleda nende arvestamist.",
+        "source": "Määrus 871/2026, § 51"
+      }
+    ]
+  }
+}

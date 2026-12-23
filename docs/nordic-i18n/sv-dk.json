@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Dina rättigheter när du söker till högskolan",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Källor",
+    "glossaryLink": "Obekanta ord? Se ordlistan",
+    "intro": "Vad de danska reglerna ger sökande och studenter: när ett utländskt betyg måste vara inskickat, hur platserna fördelas, vem som studerar utan avgift och hur man klagar på ett antagningsbeslut eller en examination. Universiteten har en uppsättning regler, och yrkesakademier och professionshögskolor en annan; där bara den ena gäller står det angivet.",
+    "checkedNote": "Sammanställt automatiskt utifrån lagarna och förordningarna så som vi läste dem på retsinformation.dk den 23 december 2026, med de ändringar som gällde den dagen. Ingen jurist har granskat texten. Antagningsförordningarna ges ofta ut på nytt, så reglerna för sommaren 2027 kan fortfarande ändras. Detta är inte juridisk rådgivning: det är de danska texterna och varje lärosätes egna krav som gäller.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ett utländskt betyg kan ge behörighet",
+        "text": "För antagning krävs en gymnasieexamen. En utländsk examen räknas om den är jämförbar med en dansk. De flesta utbildningar kräver också vissa ämnen på en viss nivå, och lärosätet kan ställa betygskrav, språkkrav eller krav på ett inträdesprov.",
+        "source": "Förordning 871/2026, 8, 9 och 10 §; Förordning 310/2026, 5, 6 och 7 §"
+      },
+      {
+        "id": "english-level",
+        "title": "Utbildningar på engelska kräver engelska på dansk B-nivå",
+        "text": "Om en utbildning är godkänd för undervisning på engelska behöver du engelska på minst B-nivå i den danska gymnasieskolan. Lärosätet kan i stället godta ett språktest; på dess webbplats ska det stå vilka test och resultat som erkänns.",
+        "source": "Förordning 871/2026, 50 §; Förordning 310/2026, 32 §"
+      },
+      {
+        "id": "deadline",
+        "title": "Med ett utländskt betyg gäller tidsfristen i mars",
+        "text": "Med ett utländskt gymnasiebetyg måste du söka senast den 15 mars kl. 12.00, oavsett vilken kvot du siktar på. Den senare tidsfristen, 5 juli kl. 12.00, gäller sökande i kvot 1 med danskt betyg. En ansökan som lämnats in senast den 15 mars bedöms i kvot 2 och, om ditt betyg ger ett medelvärde som kan användas, även i kvot 1.",
+        "source": "Förordning 871/2026, 17, 19 och 20 §; Förordning 310/2026, 15 och 17 §"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Upp till åtta utbildningar i prioritetsordning",
+        "text": "Du kan söka upp till åtta utbildningar och rangordna dem. Du kan ändra ordningen fram till den 5 juli kl. 12.00.",
+        "source": "Förordning 871/2026, 16 och 17 §; Förordning 310/2026, 14 och 15 §"
+      },
+      {
+        "id": "missing-documents",
+        "title": "Du kan söka innan du har fått ditt betyg",
+        "text": "Om du inte har fått en handling inom tidsfristen kan du skicka den i efterhand; lärosätet bestämmer en kort frist för det. Det kan också anta dig på villkor att du uppfyller kraven före studiestarten eller omedelbart därefter.",
+        "source": "Förordning 871/2026, 13 och 16 §; Förordning 310/2026, 11 och 14 §"
+      },
+      {
+        "id": "eu-average",
+        "title": "I kvot 1 räknas medelbetyget från ett EU-land om",
+        "text": "Om det finns fler behöriga sökande än platser delas platserna in i kvot 1 och kvot 2. Platserna i kvot 1 går till de högsta medelbetygen. Medelbetyget från ett EU- eller EES-land räknas om till den danska 7-gradiga skalan. Betyg från andra länder bedöms i kvot 2.",
+        "source": "Förordning 871/2026, 15, 19 och 20 §; Förordning 310/2026, 13, 17 och 18 §"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "Kriterierna i kvot 2 ska vara publicerade",
+        "text": "I kvot 2 bedömer lärosätet varje sökande efter objektiva och ämnesmässiga kriterier som det själv bestämmer och publicerar på sin webbplats. Arbete och andra aktiviteter kan räknas för högst 12 månader sammanlagt.",
+        "source": "Förordning 871/2026, 20 §; Förordning 310/2026, 18 §"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Betygskrav kan inte skärpas i sista stund",
+        "text": "Ett nytt eller skärpt betygskrav ska meddelas på optagelse.dk senast den 1 februari året innan det börjar gälla.",
+        "source": "Förordning 871/2026, 12 §; Förordning 310/2026, 9 §"
+      },
+      {
+        "id": "answer-date",
+        "title": "Svaret kommer den 28 juli",
+        "text": "De sökande får svar den 28 juli, eller fredagen före om dagen infaller på en helg. Sökande som behöver uppehållstillstånd för att studera kan få ett erbjudande tidigare. Om du inte tackar ja till platsen inom den tid som lärosätet bestämt förlorar du den.",
+        "source": "Förordning 871/2026, 23 §; Förordning 310/2026, 21 §"
+      },
+      {
+        "id": "free-study",
+        "title": "Universitet: den som likställs med danska medborgare betalar inte",
+        "text": "Ett universitet tar inte ut studieavgift av utländska studenter som enligt EU-rätten, inklusive EES-avtalet, eller andra internationella avtal har rätt till likabehandling med danska medborgare. Detsamma gäller den som har permanent danskt uppehållstillstånd och flera andra grupper som räknas upp i förordningen. Av alla andra utländska studenter måste universitetet ta ut full avgift, till att börja med för minst hela det första året.",
+        "source": "Förordning 874/2026, 4 och 20 §"
+      },
+      {
+        "id": "application-fee",
+        "title": "Vem som betalar för att få en ansökan behandlad",
+        "text": "Ett universitet tar ut en ansökningsavgift av en utländsk sökande som saknar danskt gymnasiebetyg och själv ska betala för studierna. Yrkesakademier och professionshögskolor får ta ut en deposition av vissa utländska sökande; den betalas bara tillbaka till dem som antas.",
+        "source": "Förordning 874/2026, 19 §; Lagen om yrkesakademiutbildningar och professionskandidatutbildningar (396/2024, med ändringar), 10 b §"
+      },
+      {
+        "id": "false-documents",
+        "title": "Falska handlingar stänger dörren i flera år",
+        "text": "Om ett lärosäte konstaterar att en sökandes handlingar inte är äkta eller riktiga annullerar det alla personens ansökningar dit och bestämmer en period på 1 till 5 år då nya inte prövas. Detsamma gäller om otillåtna hjälpmedel används vid ett inträdesprov.",
+        "source": "Förordning 871/2026, 7 §; Förordning 310/2026, 4 a §"
+      },
+      {
+        "id": "complain-admission",
+        "title": "Två veckor att klaga på ett antagningsbeslut",
+        "text": "Du kan klaga på den rättsliga sidan av ett beslut, till exempel om reglerna har följts, men inte på själva den ämnesmässiga bedömningen. Tidsfristen är två veckor från den dag du fick beslutet. Klagomålet skickas till lärosätet, som lämnar det vidare till Danmarks styrelse för högre utbildning och forskning med sitt yttrande; du ska få minst en vecka på dig att kommentera yttrandet.",
+        "source": "Förordning 871/2026, 66 §; Förordning 310/2026, 50 §"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Tre försök på varje examination",
+        "text": "Du har normalt tre försök att klara en examination. Lärosätet kan bara tillåta fler under ovanliga omständigheter. En examination som du har klarat kan inte göras om.",
+        "source": "Förordning 873/2026, 4 §; Förordning 624/2025, 4 §"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "Förstaårsprovet avgör om du får fortsätta",
+        "text": "På en kandidat- eller yrkesakademiutbildning måste du klara förstaårsprovet före utgången av ditt andra år; lärosätet kan kräva att det sker före utgången av det första. Du ska få minst två försök innan du kan skrivas ut.",
+        "source": "Förordning 873/2026, 31 §; Förordning 624/2025, 31 §"
+      },
+      {
+        "id": "grading-time",
+        "title": "Skriftliga examinationer bedöms inom fyra veckor",
+        "text": "Resultatet av en skriftlig examination ska vara klart senast fyra veckor efter examinationen. Vid yrkesakademier och professionshögskolor får ett avslutande projekt ta sex veckor, och juli räknas inte. Ett universitet får överskrida tidsfristen under särskilda omständigheter men måste berätta varför.",
+        "source": "Förordning 873/2026, 27 §; Förordning 624/2025, 29 §"
+      },
+      {
+        "id": "contest-exam",
+        "title": "Så klagar du på en examination",
+        "text": "Skicka ett skriftligt klagomål till lärosätet inom två veckor från det att du fick resultatet. Det kan gälla betyget, hur examinationen gick till eller reglerna. Om du inte håller med om svaret har du ytterligare två veckor: ämnesfrågor går till en överklagandenämnd och rättsliga frågor till Danmarks styrelse för högre utbildning och forskning.",
+        "source": "Förordning 873/2026, 39 och 42 §; Förordning 624/2025, 40 och 43 §"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Särskilda villkor vid examination",
+        "text": "Lärosätet kan erbjuda särskilda villkor till studenter med fysisk eller psykisk funktionsnedsättning och till dem som har ett annat modersmål än danska, om det behövs för att ge dem samma förutsättningar som andra. Examinationens ämnesmässiga nivå är densamma.",
+        "source": "Förordning 873/2026, 6 §; Förordning 624/2025, 8 §"
+      },
+      {
+        "id": "internship",
+        "title": "Yrkesakademier och professionshögskolor: ett erbjudande om praktikplats",
+        "text": "För varje praktikperiod i utbildningen har du rätt till ett erbjudande om en plats.",
+        "source": "Förordning 624/2025, 5 §"
+      },
+      {
+        "id": "leave",
+        "title": "Universitet: studieuppehåll",
+        "text": "En kandidatstudent kan få studieuppehåll efter det första året. Uppehåll för barns födelse, adoption eller inkallelse till militärtjänst måste beviljas. Under uppehållet får du inte delta i undervisningen, och du får bara göra examinationer om universitetets regler tillåter det.",
+        "source": "Förordning 875/2026, 66 och 67 §"
+      },
+      {
+        "id": "delay-help",
+        "title": "Universitet: vägledning om du hamnar efter",
+        "text": "Om du är mer än 6 månader försenad och riskerar att avbryta studierna har du rätt till särskild vägledning. Om du är mer än 12 månader försenad ska universitetet självt kontakta dig och erbjuda ett individuellt samtal.",
+        "source": "Förordning 875/2026, 65 §"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Förordning 871/2026 om antagning till universitet, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Förordning 310/2026 om antagning till yrkesakademier och professionshögskolor, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Förordning 512/2026 om ändring av förordning 310/2026, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Förordning 878/2026 om ändring av förordning 310/2026, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Förordning 873/2026 om examinationer vid universitet, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Förordning 624/2025 om examinationer vid yrkesakademier och professionshögskolor, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Förordning 874/2026 om universitetens finansiering och avgifter, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Förordning 875/2026 om universitetsutbildningar, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Universitetslagen (universitetsloven, 391/2024), på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Lagen om yrkesakademiutbildningar och professionskandidatutbildningar (396/2024), på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Lag 1647/2025 om ändring av lag 396/2024, på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordlista för antagningen",
+    "sourceLabel": "Källa",
+    "rightsLink": "Dina rättigheter när du söker",
+    "intro": "Ord som du möter i danska antagningsregler och på den här webbplatsen. Inom parentes står den danska termen så som den skrivs i dokumenten. Definitionerna kommer från lagarna och förordningarna om högre utbildning, lästa den 23 december 2026; vid varje ord anges källan.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet (universitet)",
+        "definition": "Ett lärosäte som ger forskningsbaserade utbildningar: kandidat-, master- och doktorandutbildning.",
+        "source": "Universitetslagen (391/2024), 4 §"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "Kandidatutbildning vid universitet (bacheloruddannelse)",
+        "definition": "Den första examen vid ett universitet, normalt 180 ECTS-poäng, vilket är tre års heltidsstudier.",
+        "source": "Universitetslagen (391/2024), 4 §; Förordning 875/2026, 3 §"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Yrkesakademiutbildning (erhvervsakademiuddannelse)",
+        "definition": "En kortare praktiskt inriktad utbildning på 90 till 150 ECTS-poäng som kombinerar teori med praktik.",
+        "source": "Lagen om yrkesakademiutbildningar och professionskandidatutbildningar (396/2024, med ändringar), 2 och 4 §"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Professionskandidatutbildning (professionsbacheloruddannelse)",
+        "definition": "En praktiskt inriktad kandidatutbildning, vanligen på 180 till 195 och högst omkring 240 ECTS-poäng, med praktik på minst 30 poäng.",
+        "source": "Lagen om yrkesakademiutbildningar och professionskandidatutbildningar (396/2024, med ändringar), 3 och 5 §"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS-poäng (ECTS-point)",
+        "definition": "Måttet på studiernas omfattning. 60 poäng motsvarar ett års heltidsstudier.",
+        "source": "Universitetslagen (391/2024), 4 §"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "Den nationella portalen där ansökningar i kvot 1 och kvot 2 lämnas in, om inte ett lärosäte har gått med på att ta emot dem på annat sätt.",
+        "source": "Förordning 871/2026, 16 §; Förordning 310/2026, 14 §"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Samordnad antagning (Den Koordinerede Tilmelding, KOT)",
+        "definition": "Det organ som samordnar sommarantagningen till universitet, yrkesakademier och professionshögskolor.",
+        "source": "Förordning 871/2026, 22 §; Förordning 310/2026, 20 §"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Behörighetsgivande examen (adgangsgivende eksamen)",
+        "definition": "Den gymnasieexamen som ger tillträde till högre utbildning. En utländsk examen godtas om den är jämförbar med en dansk.",
+        "source": "Förordning 871/2026, 9 §; Förordning 310/2026, 6 §"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Särskilda behörighetskrav (specifikke adgangskrav)",
+        "definition": "Vissa gymnasieämnen på en viss nivå, till exempel matematik A eller engelska B, som en utbildning kräver.",
+        "source": "Förordning 871/2026, 10 §; Förordning 310/2026, 7 §"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Betygskrav (karakterkrav)",
+        "definition": "Det lägsta medelbetyg eller det lägsta betyg i ett visst ämne som ett lärosäte får kräva. Det kan gälla bara den ena kvoten.",
+        "source": "Förordning 871/2026, 12 §; Förordning 310/2026, 9 §"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Inträdesprov (adgangsprøve)",
+        "definition": "Ett prov som ett lärosäte kan kräva att de sökande klarar. Den som ska göra provet måste söka senast den 15 mars; ett universitet kan ordna en omgång till med tidsfrist den 5 juli.",
+        "source": "Förordning 871/2026, 11 och 17 §; Förordning 310/2026, 8 och 15 §"
+      },
+      {
+        "id": "quota-1",
+        "term": "Kvot 1 (kvote 1)",
+        "definition": "De platser som ges till sökande med högst medelbetyg i den behörighetsgivande examen.",
+        "source": "Förordning 871/2026, 19 §; Förordning 310/2026, 17 §"
+      },
+      {
+        "id": "quota-2",
+        "term": "Kvot 2 (kvote 2)",
+        "definition": "De platser som ges efter en individuell bedömning enligt kriterier som lärosätet publicerar. Tidsfristen är den 15 mars kl. 12.00.",
+        "source": "Förordning 871/2026, 17 och 20 §; Förordning 310/2026, 15 och 18 §"
+      },
+      {
+        "id": "admission-average",
+        "term": "Antagningsmedelvärde (optagelseskvotient)",
+        "definition": "Det medelbetyg som de sökande rangordnas efter i kvot 1. För ett betyg från ett EU- eller EES-land räknas det om till den 7-gradiga skalan. Om du har flera behörighetsgivande examina räknas den första.",
+        "source": "Förordning 871/2026, 19 §; Förordning 310/2026, 17 §"
+      },
+      {
+        "id": "cut-off",
+        "term": "Gränsvärde (grænsekvotient, även adgangskvotient)",
+        "definition": "Det lägsta antagningsmedelvärde som det året gav ett erbjudande om plats. Eventuella kvarvarande platser lottas ut bland dem vars medelvärde är 0,1 lägre. Det är känt först efter antagningen och bestäms på nytt varje år.",
+        "source": "Förordning 871/2026, 19 §; Förordning 310/2026, 17 §"
+      },
+      {
+        "id": "standby",
+        "term": "Reservplats (standby-plads)",
+        "definition": "En plats på en väntelista som du söker samtidigt med den vanliga ansökan. Om ingen plats blir ledig övergår den i ett löfte om antagning senast vid nästa ordinarie omgång, förutsatt att du söker igen och uppfyller det årets krav. Om du får en reservplats på en högre prioritet erbjuds du inte en plats på en lägre.",
+        "source": "Förordning 871/2026, 21 §; Förordning 310/2026, 19 §"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Lediga platser (ledige studiepladser, efteroptag)",
+        "definition": "Platser som finns kvar efter sommarantagningen. Varje lärosäte bestämmer självt förfarande och tidsfrister för dem.",
+        "source": "Förordning 871/2026, 24 §; Förordning 310/2026, 22 §"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Vinterantagning (vinteroptag)",
+        "definition": "Antagning till studier som börjar på vårterminen. Lärosätet bestämmer vilka utbildningar som erbjuds och vilken tidsfrist som gäller; den samordnade antagningen omfattar den inte.",
+        "source": "Förordning 871/2026, 18 §; Förordning 310/2026, 16 §"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "Förstaårsprov (førsteårsprøve)",
+        "definition": "De examinationer som utbildningens studieplan anger som obligatoriska under första året. Utan att klara dem kan du inte fortsätta.",
+        "source": "Förordning 873/2026, 31 §; Förordning 624/2025, 31 §"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studieavgift (deltagerbetaling)",
+        "definition": "Det fulla priset för studierna, som ett universitet tar ut av utländska studenter som inte har rätt till likabehandling med danska medborgare och inte hör till någon annan befriad grupp.",
+        "source": "Förordning 874/2026, 4 och 20 §"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Tillgodoräknande (merit)",
+        "definition": "Erkännande av tidigare avklarade kurser som en del av en ny utbildning. När du söker till ett universitet måste du uppge kurser som du har klarat i oavslutade studier på samma nivå och ansöka om att få dem tillgodoräknade.",
+        "source": "Förordning 871/2026, 51 §"
+      }
+    ]
+  }
+}
