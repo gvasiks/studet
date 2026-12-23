@@ -1,0 +1,358 @@
+{
+  "rights": {
+    "title": "Your rights when applying to university",
+    "sourceLabel": "Source",
+    "sourcesTitle": "Sources",
+    "glossaryLink": "Unfamiliar words? See the glossary",
+    "intro": "What Swedish rules provide for applicants and students: how places are shared out, who studies without paying, when to reply to an offer, and what can be appealed. The laws cited here apply to state universities. Private ones, such as Chalmers, the Stockholm School of Economics and Jönköping University, follow their own rules; the last entry explains this.",
+    "checkedNote": "Prepared automatically from the texts of the laws on riksdagen.se and the pages of the national admissions service, as we read them on 23 December 2026. A lawyer has not checked this text. The dates are for the autumn semester of 2027. This is not legal advice: the Swedish texts and each university's own requirements are what count.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "A foreign certificate can qualify you",
+        "text": "You need general eligibility: a completed upper secondary education, Swedish or foreign, that meets the Swedish requirements. If you received your final grades after 2009, this includes mathematics equal to the Swedish course Mathematics 1. Most programmes add specific requirements, usually particular subjects at a particular level. The specific requirements must be strictly necessary for the studies.",
+        "source": "Higher Education Ordinance, chapter 7, §§ 5 a and 8; universityadmissions.se, bachelor's requirements"
+      },
+      {
+        "id": "language",
+        "title": "Programmes in English require English 6",
+        "text": "For bachelor's studies you need English equal to the Swedish upper secondary course English 6 (English Level 2 under the new names). School grades from some countries are enough; otherwise a recognised test is needed. For programmes taught in Swedish you also need a sufficient knowledge of Swedish.",
+        "source": "universityadmissions.se, English language requirements; Higher Education Ordinance, chapter 7, § 6"
+      },
+      {
+        "id": "exception",
+        "title": "The university must make an exception if you can manage the studies",
+        "text": "If you are able to follow the programme without meeting some entry requirement, the university must waive that requirement. You can appeal if it refuses.",
+        "source": "Higher Education Ordinance, chapter 7, § 3; Higher Education Ordinance, chapter 12, § 2"
+      },
+      {
+        "id": "two-rounds",
+        "title": "Two rounds for autumn 2027",
+        "text": "The first round is meant for international students and closes on 15 January 2027. The second round is open from 15 March to 15 April 2027; many programmes in English are no longer available in it.",
+        "source": "universityadmissions.se, autumn semester dates"
+      },
+      {
+        "id": "certificate-later",
+        "title": "If you finish school in 2027",
+        "text": "In the second round, documents are due by 21 June. If you complete upper secondary school this spring under the curriculum of another EU or EEA country or Switzerland, or in an IB or EB programme, you have until 5 July to send the documents on completing it.",
+        "source": "universityadmissions.se, autumn semester dates"
+      },
+      {
+        "id": "ranking",
+        "title": "Up to eight choices, and the order matters",
+        "text": "At bachelor's level you can choose up to eight courses and programmes. You can be offered places for at most 45 credits, starting from the top of your list; choices further down are then deleted. The order can be changed only until the application deadline.",
+        "source": "universityadmissions.se, ranking your selections"
+      },
+      {
+        "id": "selection",
+        "title": "How places are shared out",
+        "text": "If there are more eligible applicants than places, at least one third of the places go by grades, at least one third by the Swedish university admission test, and at most one third by criteria that the university sets. Those criteria must be objective and relevant to the studies. There are exceptions, for example for artistic programmes.",
+        "source": "Higher Education Ordinance, chapter 7, §§ 13, 14 and 23"
+      },
+      {
+        "id": "reply",
+        "title": "In the second round you must reply to the offer",
+        "text": "The first results of the second round come on 9 July 2027. Reply by 16 July: without a reply you lose both an offered place and a place on the waiting list. The second results come on 22 July. In the first round no reply is needed on the admissions site, but the university may ask for one.",
+        "source": "universityadmissions.se, autumn semester dates; universityadmissions.se, replying to your offer; universityadmissions.se, admissions results"
+      },
+      {
+        "id": "free-study",
+        "title": "Citizens of the EU, the EEA and Switzerland do not pay",
+        "text": "At state universities, bachelor's and master's studies are free of charge for citizens of EEA countries and Switzerland. Citizenship decides this, not where you live.",
+        "source": "Higher Education Act, chapter 4, § 4"
+      },
+      {
+        "id": "who-pays",
+        "title": "Who pays tuition and application fees",
+        "text": "Citizens of other countries pay an application fee of 900 kronor and a tuition fee. Several groups are exempt, for example holders of a Swedish permanent residence permit and family members of EEA citizens with the right of residence in Sweden. Without the application fee an application is not considered, and without the tuition fee or its first instalment you are not admitted.",
+        "source": "Ordinance on Fees (2010:543), §§ 2, 3, 5 and 8"
+      },
+      {
+        "id": "reasons",
+        "title": "A decision must give reasons",
+        "text": "A decision that affects you noticeably must state which rules were applied and which circumstances decided the matter, unless this is clearly unnecessary. If it can be appealed, you must be told how.",
+        "source": "Administrative Procedure Act, §§ 32 and 33"
+      },
+      {
+        "id": "appeal",
+        "title": "Three weeks to appeal",
+        "text": "You can appeal a decision that you do not meet the entry requirements. The appeal must arrive within three weeks of the day you received the decision. The university first reviews it itself, and then it goes to the Higher Education Appeals Board, whose decision is final.",
+        "source": "Higher Education Ordinance, chapter 12, § 2; Administrative Procedure Act, §§ 43 and 44; Higher Education Act, chapter 5, § 1; antagning.se, appeals"
+      },
+      {
+        "id": "no-appeal",
+        "title": "What cannot be appealed",
+        "text": "Your place in the ranking and an exam grade are not on the list of decisions that can be appealed to the Board. You can ask the examiner to reconsider a grade. If your application was registered with a mistake, for example a wrong grade, contact the admissions service instead of appealing.",
+        "source": "Higher Education Ordinance, chapter 12, §§ 2 and 4; uka.se, appealing decisions; antagning.se, appeals"
+      },
+      {
+        "id": "defer",
+        "title": "You can ask to start later",
+        "text": "If you have special reasons, the university may let you start later or return after a break in your studies. This is not automatic: explain your reasons. A refusal can be appealed.",
+        "source": "Higher Education Ordinance, chapter 7, § 33; Higher Education Ordinance, chapter 12, § 2; antagning.se, deferred start"
+      },
+      {
+        "id": "credit",
+        "title": "Earlier studies can be counted",
+        "text": "As a student you have the right to have earlier knowledge and skills credited, including studies abroad, unless they differ substantially from the goals of your programme. The university must examine your application, and its decision can be appealed.",
+        "source": "Higher Education Ordinance, chapter 6, §§ 7 and 8; Higher Education Ordinance, chapter 12, § 2"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "At least five attempts at an exam",
+        "text": "If a university limits the number of attempts, it must allow at least five. For a required work placement the minimum is two.",
+        "source": "Higher Education Ordinance, chapter 6, § 21"
+      },
+      {
+        "id": "another-examiner",
+        "title": "Another examiner after two failed attempts",
+        "text": "If you have failed the exam in the same course or part of a course twice, you have the right to another examiner, unless there are special reasons against it.",
+        "source": "Higher Education Ordinance, chapter 6, § 22"
+      },
+      {
+        "id": "grade-correction",
+        "title": "An obviously wrong grade must be corrected",
+        "text": "If the examiner finds that a grade is obviously wrong, they must change it when this can be done quickly and easily. The grade cannot be lowered in this way.",
+        "source": "Higher Education Ordinance, chapter 6, § 24"
+      },
+      {
+        "id": "support",
+        "title": "Guidance, health care and insurance",
+        "text": "The university must give students access to study and career guidance and to health care, above all preventive care. It must also insure them against personal injury in connection with their studies in Sweden.",
+        "source": "Higher Education Ordinance, chapter 6, § 3; Higher Education Ordinance, chapter 1, §§ 11 and 11 a"
+      },
+      {
+        "id": "discipline",
+        "title": "Cheating can lead to suspension",
+        "text": "For cheating, disrupting teaching or harassment a university can issue a warning or suspend a student for up to six months in total. The student must be given the opportunity to respond. Measures cannot be taken later than two years after the offence. Warnings and suspensions can be appealed to an administrative court.",
+        "source": "Higher Education Ordinance, chapter 10, §§ 1, 2 and 9; Higher Education Ordinance, chapter 12, § 3; uka.se, appealing decisions"
+      },
+      {
+        "id": "diploma",
+        "title": "A diploma on request",
+        "text": "Once you have met the requirements for a degree, the university must issue a diploma at your request. A refusal can be appealed.",
+        "source": "Higher Education Ordinance, chapter 6, § 9; Higher Education Ordinance, chapter 12, § 2"
+      },
+      {
+        "id": "private",
+        "title": "Private universities have their own rules",
+        "text": "Most of the rules listed here do not apply to private universities. Whether citizens of the EU study there free of charge and how to complain is stated on the university's own page. Their decisions cannot be appealed to the Higher Education Appeals Board.",
+        "source": "uka.se, private education providers; uka.se, appealing decisions; antagning.se, appeals"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Higher Education Act (högskolelagen, 1992:1434), in Swedish",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/"
+      },
+      {
+        "label": "Higher Education Ordinance (högskoleförordningen, 1993:100), in Swedish",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/"
+      },
+      {
+        "label": "Ordinance on Fees at universities (2010:543), in Swedish",
+        "url": "https://data.riksdagen.se/dokument/sfs-2010-543.html"
+      },
+      {
+        "label": "Administrative Procedure Act (förvaltningslagen, 2017:900), in Swedish",
+        "url": "https://data.riksdagen.se/dokument/sfs-2017-900.html"
+      },
+      {
+        "label": "universityadmissions.se, bachelor's requirements",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, English language requirements",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, autumn semester dates",
+        "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+      },
+      {
+        "label": "universityadmissions.se, ranking your selections",
+        "url": "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, selection process",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/selection-process-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, admissions results",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/admissions-results/"
+      },
+      {
+        "label": "universityadmissions.se, replying to your offer",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/replying-to-your-offer---second-round/"
+      },
+      {
+        "label": "antagning.se, order of choices, in Swedish",
+        "url": "https://www.antagning.se/sv/anmal-dig-sa-har/prioritera---tank-pa-ordningen/"
+      },
+      {
+        "label": "antagning.se, selection, in Swedish",
+        "url": "https://www.antagning.se/sv/efter-anmalan/platsfordelning-och-urval/"
+      },
+      {
+        "label": "antagning.se, results and replies, in Swedish",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/"
+      },
+      {
+        "label": "antagning.se, appeals, in Swedish",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/att-overklaga/"
+      },
+      {
+        "label": "antagning.se, deferred start, in Swedish",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/skjuta-upp-studiestarten/"
+      },
+      {
+        "label": "uka.se, private education providers, in Swedish",
+        "url": "https://www.uka.se/sa-fungerar-hogskolan/sa-styrs-hogskolesektorn/lagar-och-regler-som-styr-enskilda-utbildningsanordnare"
+      },
+      {
+        "label": "uka.se, appealing decisions, in Swedish",
+        "url": "https://www.uka.se/juridisk-tillsyn-och-studentratt/studenters-rattssakerhet/fragor-och-svar-om-studentratt/overklaga-beslut"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Admission glossary",
+    "sourceLabel": "Source",
+    "rightsLink": "Your rights when applying",
+    "intro": "Words you will meet in Swedish admission rules and on this site. The Swedish term, as written in documents, is in brackets. Definitions come from the laws on higher education and the pages of the national admissions service, read on 23 December 2026; each one names its source.",
+    "items": [
+      {
+        "id": "university",
+        "term": "University and university college (universitet, högskola)",
+        "definition": "Both offer higher education, and the laws call both högskola. The rules on admission and exams are the same for both when they are run by the state.",
+        "source": "Higher Education Act, chapter 1, § 1"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bachelor's degree (kandidatexamen)",
+        "definition": "A first degree of 180 credits, which is three years of full-time study.",
+        "source": "Higher Education Ordinance, annex 2; Higher Education Ordinance, chapter 6, § 2"
+      },
+      {
+        "id": "credits",
+        "term": "Credits (högskolepoäng, hp)",
+        "definition": "The unit of study volume. 60 credits correspond to one academic year of full-time study, 30 to one semester.",
+        "source": "Higher Education Ordinance, chapter 6, § 2; antagning.se, order of choices"
+      },
+      {
+        "id": "course-programme",
+        "term": "Course and programme (kurs, program)",
+        "definition": "All teaching is given as courses. A programme is several courses put together. You can apply for either.",
+        "source": "Higher Education Ordinance, chapter 6, § 13; Higher Education Ordinance, chapter 7, § 1"
+      },
+      {
+        "id": "syllabus",
+        "term": "Course syllabus (kursplan)",
+        "definition": "The document that sets a course's level, credits, goals, entry requirements and forms of assessment. Every course must have one.",
+        "source": "Higher Education Ordinance, chapter 6, §§ 14 and 15"
+      },
+      {
+        "id": "admissions-site",
+        "term": "antagning.se and universityadmissions.se",
+        "definition": "The national admissions service in Swedish and in English. Applications, results and replies go through your account there.",
+        "source": "universityadmissions.se, autumn semester dates; antagning.se, results and replies"
+      },
+      {
+        "id": "general-eligibility",
+        "term": "General eligibility (grundläggande behörighet)",
+        "definition": "The requirements that are the same for all bachelor's studies, above all a completed upper secondary education.",
+        "source": "Higher Education Ordinance, chapter 7, §§ 5 and 5 a"
+      },
+      {
+        "id": "specific-eligibility",
+        "term": "Specific eligibility (särskild behörighet)",
+        "definition": "Extra requirements of a particular programme, for example mathematics at a certain level.",
+        "source": "Higher Education Ordinance, chapter 7, § 8"
+      },
+      {
+        "id": "selection-term",
+        "term": "Selection (urval)",
+        "definition": "The ranking of eligible applicants when there are more of them than places.",
+        "source": "Higher Education Act, chapter 4, § 3; Higher Education Ordinance, chapter 7, § 12"
+      },
+      {
+        "id": "selection-group",
+        "term": "Selection group (urvalsgrupp)",
+        "definition": "Applicants with the same type of qualifications, who compete with each other. You can be in several groups at once, for example by grades and by the admission test.",
+        "source": "antagning.se, selection"
+      },
+      {
+        "id": "merit-rating",
+        "term": "Merit rating (meritvärde)",
+        "definition": "The number by which applicants are ranked on grades, on a scale from 10 to 22.5. The admissions service calculates it, and you can see it in your account.",
+        "source": "universityadmissions.se, selection process"
+      },
+      {
+        "id": "admission-test",
+        "term": "Swedish university admission test (högskoleprovet, HP)",
+        "definition": "A national test held at least once every half-year. It costs 550 kronor, and the result is valid for eight years. Taking it is voluntary; the result gives you one more selection group.",
+        "source": "Higher Education Ordinance, chapter 7, §§ 20 and 21; antagning.se, selection"
+      },
+      {
+        "id": "alternative-selection",
+        "term": "Alternative selection (alternativt urval)",
+        "definition": "Selection by criteria that the university sets itself, for at most one third of the places.",
+        "source": "Higher Education Ordinance, chapter 7, §§ 13 and 23; antagning.se, selection"
+      },
+      {
+        "id": "lottery",
+        "term": "Drawing lots (lottning)",
+        "definition": "The most common way to choose between applicants with the same merit rating.",
+        "source": "antagning.se, selection"
+      },
+      {
+        "id": "results-notice",
+        "term": "Notification of selection results (antagningsbesked)",
+        "definition": "The document in your account that shows whether you have been admitted, placed on a waiting list or deleted from each choice.",
+        "source": "universityadmissions.se, admissions results"
+      },
+      {
+        "id": "reserve",
+        "term": "Waiting list place (reservplats)",
+        "definition": "If someone gives up a place, it goes to those on the waiting list in turn. In the second round you must reply to keep your place on the list.",
+        "source": "antagning.se, results and replies; universityadmissions.se, replying to your offer"
+      },
+      {
+        "id": "late-application",
+        "term": "Late application (sen anmälan)",
+        "definition": "An application or an added choice after the deadline. It is considered only if places are left, and the university decides.",
+        "source": "universityadmissions.se, admissions results; universityadmissions.se, ranking your selections"
+      },
+      {
+        "id": "deferral",
+        "term": "Deferred start (anstånd)",
+        "definition": "Permission to begin the studies later than the semester you were admitted to.",
+        "source": "Higher Education Ordinance, chapter 7, § 33; antagning.se, deferred start"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Credit transfer (tillgodoräknande)",
+        "definition": "Recognition of earlier studies or skills as part of your degree.",
+        "source": "Higher Education Ordinance, chapter 6, §§ 7 and 8"
+      },
+      {
+        "id": "examiner",
+        "term": "Examiner (examinator)",
+        "definition": "The teacher appointed by the university who decides the grade.",
+        "source": "Higher Education Ordinance, chapter 6, § 18"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Tuition fee (studieavgift)",
+        "definition": "The fee that state universities charge citizens of countries outside the EEA and Switzerland who do not belong to an exempt group.",
+        "source": "Ordinance on Fees (2010:543), §§ 2 and 5"
+      },
+      {
+        "id": "appeals-board",
+        "term": "Higher Education Appeals Board (Överklagandenämnden för högskolan, ÖNH)",
+        "definition": "The authority that considers appeals against certain decisions by state universities, for example on entry requirements.",
+        "source": "Higher Education Act, chapter 5, § 1; Higher Education Ordinance, chapter 12, § 2"
+      }
+    ]
+  }
+}
