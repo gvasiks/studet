@@ -1,0 +1,318 @@
+{
+  "rights": {
+    "title": "Your rights when applying to university",
+    "sourceLabel": "Source",
+    "sourcesTitle": "Sources",
+    "glossaryLink": "Unfamiliar words? See the glossary",
+    "intro": "What Danish rules provide for applicants and students: when a foreign certificate must be submitted, how places are shared out, who studies without paying, and how to complain about an admission decision or an exam. Universities have one set of rules, and business academies and university colleges have another; where only one of them applies, this is stated.",
+    "checkedNote": "Prepared automatically from the texts of the acts and orders as we read them on retsinformation.dk on 23 December 2026, including the amendments in force on that day. A lawyer has not checked this text. The admission orders are reissued often, so the rules for summer 2027 may still change. This is not legal advice: the Danish texts and each institution's own requirements are what count.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "A foreign certificate can qualify you",
+        "text": "Admission requires an upper secondary examination. A foreign one counts if it is comparable to a Danish one. Most programmes also require particular subjects at a particular level, and the institution may add a grade requirement, a language requirement or an entrance test.",
+        "source": "Order 871/2026, §§ 8, 9 and 10; Order 310/2026, §§ 5, 6 and 7"
+      },
+      {
+        "id": "english-level",
+        "title": "Programmes in English require English at Danish level B",
+        "text": "If a programme is approved to be taught in English, you need English at least at level B of Danish upper secondary school. The institution may accept a language test instead; its website must say which tests and results it recognises.",
+        "source": "Order 871/2026, § 50; Order 310/2026, § 32"
+      },
+      {
+        "id": "deadline",
+        "title": "A foreign certificate means the March deadline",
+        "text": "With a foreign upper secondary certificate you must apply by 15 March at 12:00, whichever quota you are aiming for. The later deadline, 5 July at 12:00, is for quota 1 applicants with a Danish certificate. An application submitted by 15 March is considered in quota 2 and, if your certificate gives an average that can be used, also in quota 1.",
+        "source": "Order 871/2026, §§ 17, 19 and 20; Order 310/2026, §§ 15 and 17"
+      },
+      {
+        "id": "eight-programmes",
+        "title": "Up to eight programmes in order of priority",
+        "text": "You can apply for up to eight programmes and rank them. You can change the order until 5 July at 12:00.",
+        "source": "Order 871/2026, §§ 16 and 17; Order 310/2026, §§ 14 and 15"
+      },
+      {
+        "id": "missing-documents",
+        "title": "You can apply before you have your certificate",
+        "text": "If you have not received a document by the deadline, you can send it afterwards; the institution sets a short time limit for this. It may also admit you on condition that you meet the requirements before the studies start or immediately afterwards.",
+        "source": "Order 871/2026, §§ 13 and 16; Order 310/2026, §§ 11 and 14"
+      },
+      {
+        "id": "eu-average",
+        "title": "In quota 1 the average of an EU certificate is converted",
+        "text": "If there are more qualified applicants than places, the places are divided into quota 1 and quota 2. Quota 1 places go to the highest averages. The average of a certificate from an EU or EEA country is converted to the Danish 7-point scale. Certificates from other countries are assessed in quota 2.",
+        "source": "Order 871/2026, §§ 15, 19 and 20; Order 310/2026, §§ 13, 17 and 18"
+      },
+      {
+        "id": "quota-2-criteria",
+        "title": "Quota 2 criteria must be published",
+        "text": "In quota 2 the institution assesses each applicant by objective and academic criteria that it sets itself and publishes on its website. Work and other activities can count for at most 12 months in total.",
+        "source": "Order 871/2026, § 20; Order 310/2026, § 18"
+      },
+      {
+        "id": "advance-notice",
+        "title": "Grade requirements cannot be tightened at the last moment",
+        "text": "A new or stricter grade requirement must be announced on optagelse.dk no later than 1 February of the year before it takes effect.",
+        "source": "Order 871/2026, § 12; Order 310/2026, § 9"
+      },
+      {
+        "id": "answer-date",
+        "title": "The answer comes on 28 July",
+        "text": "Applicants receive an answer on 28 July, or on the Friday before if that day falls on a weekend. Applicants who need a residence permit to study may receive an offer earlier. If you do not accept the place within the time limit set by the institution, you lose it.",
+        "source": "Order 871/2026, § 23; Order 310/2026, § 21"
+      },
+      {
+        "id": "free-study",
+        "title": "Universities: those treated as Danish citizens do not pay",
+        "text": "A university charges no tuition fee to foreign students who are entitled to equal treatment with Danish citizens under EU law, including the EEA Agreement, or under other international agreements. The same goes for holders of a Danish permanent residence permit and several other groups listed in the order. The university must charge all other foreign students the full price, at first for at least the whole first year.",
+        "source": "Order 874/2026, §§ 4 and 20"
+      },
+      {
+        "id": "application-fee",
+        "title": "Who pays for having an application processed",
+        "text": "A university charges an application fee to a foreign applicant who has no Danish upper secondary certificate and has to pay for the studies themselves. Business academies and university colleges may charge a deposit to certain foreign applicants; it is returned only to those who are admitted.",
+        "source": "Order 874/2026, § 19; Act on Academy Profession and Professional Bachelor Programmes (396/2024, as amended), § 10 b"
+      },
+      {
+        "id": "false-documents",
+        "title": "False documents block you for years",
+        "text": "If an institution finds that an applicant's documents are not genuine or correct, it cancels all of that person's applications to it and sets a period of 1 to 5 years in which it will not consider new ones. The same applies to using prohibited aids in an entrance test.",
+        "source": "Order 871/2026, § 7; Order 310/2026, § 4 a"
+      },
+      {
+        "id": "complain-admission",
+        "title": "Two weeks to complain about an admission decision",
+        "text": "You can complain about the legal side of a decision, for example whether the rules were followed, but not about the academic assessment itself. The time limit is two weeks from the day you were told of the decision. The complaint is sent to the institution, which passes it on to the Danish Agency for Higher Education and Science with its comments; you must be given at least one week to reply to them.",
+        "source": "Order 871/2026, § 66; Order 310/2026, § 50"
+      },
+      {
+        "id": "three-attempts",
+        "title": "Three attempts at each exam",
+        "text": "You normally have three attempts to pass an exam. The institution can allow more only in unusual circumstances. An exam you have passed cannot be taken again.",
+        "source": "Order 873/2026, § 4; Order 624/2025, § 4"
+      },
+      {
+        "id": "first-year-exam",
+        "title": "The first-year exam decides whether you continue",
+        "text": "On a bachelor's or academy programme you must pass the first-year exam by the end of your second year; the institution may require this by the end of the first. You must be given at least two attempts before you can be excluded.",
+        "source": "Order 873/2026, § 31; Order 624/2025, § 31"
+      },
+      {
+        "id": "grading-time",
+        "title": "Written exams are graded within four weeks",
+        "text": "The result of a written exam must be ready no later than four weeks after the exam. At business academies and university colleges a final project may take six weeks, and July does not count. A university may exceed the time limit in special circumstances, but must tell you why.",
+        "source": "Order 873/2026, § 27; Order 624/2025, § 29"
+      },
+      {
+        "id": "contest-exam",
+        "title": "How to complain about an exam",
+        "text": "Send a written complaint to the institution within two weeks of being told the result. It may concern the grade, the way the exam was held or the rules. If you disagree with the reply, you have another two weeks: academic questions go to an appeals board and legal ones to the Danish Agency for Higher Education and Science.",
+        "source": "Order 873/2026, §§ 39 and 42; Order 624/2025, §§ 40 and 43"
+      },
+      {
+        "id": "special-conditions",
+        "title": "Special exam conditions",
+        "text": "The institution can offer special exam conditions to students with a physical or mental disability and to those whose mother tongue is not Danish, if this is needed to put them on an equal footing with others. The academic level of the exam stays the same.",
+        "source": "Order 873/2026, § 6; Order 624/2025, § 8"
+      },
+      {
+        "id": "internship",
+        "title": "Academies and university colleges: one offer of an internship",
+        "text": "For each internship period in the programme you are entitled to one offer of a place.",
+        "source": "Order 624/2025, § 5"
+      },
+      {
+        "id": "leave",
+        "title": "Universities: leave of absence",
+        "text": "A bachelor's student can take leave after completing the first year. Leave for childbirth, adoption or being called up for military service must be granted. During leave you cannot attend classes, and you can take exams only if the university's rules allow it.",
+        "source": "Order 875/2026, §§ 66 and 67"
+      },
+      {
+        "id": "delay-help",
+        "title": "Universities: guidance if you fall behind",
+        "text": "If you are more than 6 months behind and at risk of dropping out, you have the right to special guidance. If you are more than 12 months behind, the university must itself contact you and offer an individual conversation.",
+        "source": "Order 875/2026, § 65"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Order 871/2026 on admission to universities, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/871"
+      },
+      {
+        "label": "Order 310/2026 on admission to business academies and university colleges, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/310"
+      },
+      {
+        "label": "Order 512/2026 amending Order 310/2026, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/512"
+      },
+      {
+        "label": "Order 878/2026 amending Order 310/2026, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/878"
+      },
+      {
+        "label": "Order 873/2026 on exams at universities, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/873"
+      },
+      {
+        "label": "Order 624/2025 on exams at business academies and university colleges, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/624"
+      },
+      {
+        "label": "Order 874/2026 on university funding and fees, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/874"
+      },
+      {
+        "label": "Order 875/2026 on university programmes, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/875"
+      },
+      {
+        "label": "Act on Universities (universitetsloven, 391/2024), in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/391"
+      },
+      {
+        "label": "Act on Academy Profession and Professional Bachelor Programmes (396/2024), in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2024/396"
+      },
+      {
+        "label": "Act 1647/2025 amending Act 396/2024, in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1647"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Admission glossary",
+    "sourceLabel": "Source",
+    "rightsLink": "Your rights when applying",
+    "intro": "Words you will meet in Danish admission rules and on this site. The Danish term, as written in documents, is in brackets. Definitions come from the acts and orders on higher education, read on 23 December 2026; each one names its source.",
+    "items": [
+      {
+        "id": "university",
+        "term": "University (universitet)",
+        "definition": "An institution that offers research-based programmes: bachelor's, master's and PhD degrees.",
+        "source": "Act on Universities (391/2024), § 4"
+      },
+      {
+        "id": "university-bachelor",
+        "term": "University bachelor's programme (bacheloruddannelse)",
+        "definition": "The first degree at a university, normally 180 ECTS credits, which is three years of full-time study.",
+        "source": "Act on Universities (391/2024), § 4; Order 875/2026, § 3"
+      },
+      {
+        "id": "academy-programme",
+        "term": "Academy profession programme (erhvervsakademiuddannelse)",
+        "definition": "A shorter practice-oriented programme of 90 to 150 ECTS credits that combines theory with an internship.",
+        "source": "Act on Academy Profession and Professional Bachelor Programmes (396/2024, as amended), §§ 2 and 4"
+      },
+      {
+        "id": "professional-bachelor",
+        "term": "Professional bachelor's programme (professionsbacheloruddannelse)",
+        "definition": "A practice-oriented bachelor's programme, usually of 180 to 195 and at most about 240 ECTS credits, with an internship of at least 30 credits.",
+        "source": "Act on Academy Profession and Professional Bachelor Programmes (396/2024, as amended), §§ 3 and 5"
+      },
+      {
+        "id": "ects",
+        "term": "ECTS credit (ECTS-point)",
+        "definition": "The unit of study volume. 60 credits correspond to one year of full-time study.",
+        "source": "Act on Universities (391/2024), § 4"
+      },
+      {
+        "id": "optagelse-dk",
+        "term": "optagelse.dk",
+        "definition": "The national portal through which applications for quota 1 and quota 2 are submitted, unless an institution has agreed to accept them in another way.",
+        "source": "Order 871/2026, § 16; Order 310/2026, § 14"
+      },
+      {
+        "id": "coordinated-admission",
+        "term": "Coordinated admission (Den Koordinerede Tilmelding, KOT)",
+        "definition": "The body that coordinates the summer admission of universities, business academies and university colleges.",
+        "source": "Order 871/2026, § 22; Order 310/2026, § 20"
+      },
+      {
+        "id": "general-requirement",
+        "term": "Qualifying examination (adgangsgivende eksamen)",
+        "definition": "The upper secondary examination that gives access to higher education. A foreign one is accepted if it is comparable to a Danish one.",
+        "source": "Order 871/2026, § 9; Order 310/2026, § 6"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Specific admission requirements (specifikke adgangskrav)",
+        "definition": "Particular upper secondary subjects at a particular level, for example mathematics A or English B, that a programme requires.",
+        "source": "Order 871/2026, § 10; Order 310/2026, § 7"
+      },
+      {
+        "id": "grade-requirement",
+        "term": "Grade requirement (karakterkrav)",
+        "definition": "The lowest average, or the lowest grade in a particular subject, that an institution may require. It can apply to one quota only.",
+        "source": "Order 871/2026, § 12; Order 310/2026, § 9"
+      },
+      {
+        "id": "entrance-test",
+        "term": "Entrance test (adgangsprøve)",
+        "definition": "A test that an institution may require applicants to pass. Applicants who have to take one must apply by 15 March; a university may add another round with a deadline on 5 July.",
+        "source": "Order 871/2026, §§ 11 and 17; Order 310/2026, §§ 8 and 15"
+      },
+      {
+        "id": "quota-1",
+        "term": "Quota 1 (kvote 1)",
+        "definition": "The places given to applicants with the highest average in their qualifying examination.",
+        "source": "Order 871/2026, § 19; Order 310/2026, § 17"
+      },
+      {
+        "id": "quota-2",
+        "term": "Quota 2 (kvote 2)",
+        "definition": "The places given after an individual assessment by criteria that the institution publishes. The deadline is 15 March at 12:00.",
+        "source": "Order 871/2026, §§ 17 and 20; Order 310/2026, §§ 15 and 18"
+      },
+      {
+        "id": "admission-average",
+        "term": "Admission average (optagelseskvotient)",
+        "definition": "The average used to rank applicants in quota 1. For a certificate from an EU or EEA country it is converted to the 7-point scale. If you have several qualifying examinations, the first one counts.",
+        "source": "Order 871/2026, § 19; Order 310/2026, § 17"
+      },
+      {
+        "id": "cut-off",
+        "term": "Cut-off average (grænsekvotient, also adgangskvotient)",
+        "definition": "The lowest admission average that brought an offer of a place that year. Any places left over are drawn by lot among those whose average is 0.1 lower. It is known only after admission and is set anew each year.",
+        "source": "Order 871/2026, § 19; Order 310/2026, § 17"
+      },
+      {
+        "id": "standby",
+        "term": "Standby place (standby-plads)",
+        "definition": "A place on a waiting list that you apply for together with the ordinary application. If no place becomes free, it turns into a promise of admission at the next ordinary round at the latest, provided that you apply again and meet that year's requirements. If you are given a standby place on a higher priority, you will not be offered a place on a lower one.",
+        "source": "Order 871/2026, § 21; Order 310/2026, § 19"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Vacant places (ledige studiepladser, efteroptag)",
+        "definition": "Places left after the summer admission. Each institution sets its own procedure and time limits for them.",
+        "source": "Order 871/2026, § 24; Order 310/2026, § 22"
+      },
+      {
+        "id": "winter-admission",
+        "term": "Winter admission (vinteroptag)",
+        "definition": "Admission for studies that start in the spring semester. The institution decides which programmes to offer and sets the deadline; coordinated admission does not cover it.",
+        "source": "Order 871/2026, § 18; Order 310/2026, § 16"
+      },
+      {
+        "id": "first-year-exam",
+        "term": "First-year exam (førsteårsprøve)",
+        "definition": "The exams that the programme's curriculum lists as compulsory in the first year. Without passing them you cannot continue.",
+        "source": "Order 873/2026, § 31; Order 624/2025, § 31"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Tuition fee (deltagerbetaling)",
+        "definition": "The full price of the studies, which a university charges foreign students who are not entitled to equal treatment with Danish citizens and do not belong to another exempt group.",
+        "source": "Order 874/2026, §§ 4 and 20"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Credit transfer (merit)",
+        "definition": "Recognition of courses passed earlier as part of a new programme. When applying to a university you must state the courses you have passed in unfinished studies at the same level and apply for credit for them.",
+        "source": "Order 871/2026, § 51"
+      }
+    ]
+  }
+}
