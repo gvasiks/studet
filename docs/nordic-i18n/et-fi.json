@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Kandidaadi õigused kõrgkooli astumisel",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Allikad",
+    "glossaryLink": "Mõistete selgitused — sõnastikus",
+    "intro": "Mida Soome seadused kandidaadile ja üliõpilasele ette näevad: kes võib kandideerida, millal on õpe tasuta, mitu õppekohta tohib vastu võtta ning kuidas vaidlustada vastuvõtuotsust või hinnet. Soomes on kaht liiki kõrgkoole ja kummalgi on oma seadus; allpool kirjeldatud reeglid on mõlemas peaaegu ühesugused.",
+    "checkedNote": "Koostatud automaatselt ülikooliseaduse (yliopistolaki 558/2009) ja rakenduskõrgkoolide seaduse (ammattikorkeakoululaki 932/2014) teksti põhjal, mida lugesime saidil finlex.fi 22. detsembril 2026. Jurist ei ole seda teksti kontrollinud. Teise seaduse muudatusi, mis jõustuvad 1. augustil 2028, siin ei ole. See ei ole õigusnõu: määravad on seaduste soome- ja rootsikeelne tekst ning iga kõrgkooli vastuvõtukriteeriumid.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Välisriigis omandatud keskharidus võib anda õiguse kandideerida",
+        "text": "Soome kvalifikatsioonide kõrval tunnustatakse ka välisriigis omandatud haridust, kui see annab omandamise riigis õiguse kõrgharidusõppele; ülikoolide puhul õiguse vastavatele õpingutele. Kõrgkool võib vastu võtta ka isiku, kelle teadmised ja oskused ta muul viisil piisavaks tunnistab.",
+        "source": "Ülikooliseadus, § 37; Rakenduskõrgkoolide seadus, § 25"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "Ühes kandidaatide rühmas kehtivad ühed kriteeriumid",
+        "text": "Vastuvõtukriteeriumid kehtestab kõrgkool ise. Kandidaate võib jagada rühmadesse varasema hariduse järgi, kuid kõigile sama rühma kandidaatidele tuleb kohaldada ühtseid kriteeriume. Ülikool võib sellest piiratult kõrvale kalduda, et tagada mõne keelerühma haridusvajadus.",
+        "source": "Ülikooliseadus, § 36; Rakenduskõrgkoolide seadus, § 28"
+      },
+      {
+        "id": "health",
+        "title": "Tervis ei ole iseenesest keeldumise põhjus",
+        "text": "Tervise või toimetulekuvõimega seotud asjaolu ei tohi olla vastuvõtu takistuseks. Erand on erialad, millel kehtivad erilised ohutusnõuded: seal võib keelduda isikust, kes ei suuda täita õpingute praktilisi ülesandeid või praktikat, kui takistust ei saa mõistlike meetmetega kõrvaldada. Sellistest nõuetest peab kõrgkool kandidaate teavitama.",
+        "source": "Ülikooliseadus, § 37 a; Rakenduskõrgkoolide seadus, § 26"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Tavaline tee on ühiskandideerimine, eraldi vastuvõtt on erand",
+        "text": "Kraadini viivasse õppesse võetakse vastu üleriigilise ühiskandideerimise kaudu. Seadustes loetletud juhtudel võib kõrgkool selle asemel korraldada eraldi vastuvõtu, näiteks võõrkeelsetele õppekavadele või täitmata kohtadele. Eraldi vastuvõtt võib olla paindlik: iga avalduse kohta otsustatakse eraldi ja vastuvõtt lõpeb, kui valitud on piisav arv üliõpilasi.",
+        "source": "Ülikooliseadus, § 36 a; Rakenduskõrgkoolide seadus, § 28 a"
+      },
+      {
+        "id": "one-place",
+        "title": "Ühel semestril ainult üks õppekoht",
+        "text": "Samal semestril algavatest õppekavadest tohib vastu võtta ainult ühe kõrghariduskraadini viiva õppekoha. See kehtib kõigi Soome kõrgkoolide kohta kokku. Ülemineku korras saadud kohtadele reegel ei laiene.",
+        "source": "Ülikooliseadus, § 38; Rakenduskõrgkoolide seadus, § 28 c"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "Õigel ajal kinnitamata koht läheb kaotsi",
+        "text": "Vastuvõtuteates on tähtaeg, mille jooksul tuleb koht vastu võtta. Kui kõrgkoolile selle aja jooksul koha vastuvõtmisest ei teatata, läheb koht kaotsi.",
+        "source": "Ülikooliseadus, § 38; Rakenduskõrgkoolide seadus, § 28 c"
+      },
+      {
+        "id": "first-time-places",
+        "title": "Osa kohti on esmakordsetele kandidaatidele",
+        "text": "Ühiskandideerimisel peavad kõrgkoolid jätma osa kohti isikutele, kes ei ole omandanud Soome kõrghariduskraadi ega vastu võtnud selleni viivat õppekohta. Seda ei pea tegema võõrkeelsetel õppekavadel ega seal, kus valitakse väga vähe üliõpilasi. Asjakohane võimalus sisse saada peab jääma ka kõigile teistele.",
+        "source": "Ülikooliseadus, § 36 b; Rakenduskõrgkoolide seadus, § 28 b"
+      },
+      {
+        "id": "free-study",
+        "title": "Õpe ja sisseastumiseksamid on tasuta, kui seadus ei sätesta teisiti",
+        "text": "Kraadini viiv õpe ja vastuvõtuks kasutatavad sisseastumiseksamid on tasuta. Erand on õppemaks õppekavadel, mille keel ei ole soome ega rootsi keel. Sellistele õppekavadele kandideerijatelt võib nõuda ka tasulist rahvusvahelist testi.",
+        "source": "Ülikooliseadus, §-d 8 ja 10; Rakenduskõrgkoolide seadus, §-d 12 ja 13 a"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Kes õppemaksu ei maksa",
+        "text": "Õppekavadel, mille keel ei ole soome ega rootsi keel, peab kõrgkool võtma aastatasu, mis katab vähemalt õppe kulud. Seda ei võeta Euroopa Majanduspiirkonna riikide kodanikelt, isikutelt, kes on EL-iga sõlmitud lepingu alusel EL-i kodanikega võrdsustatud, ega nende pereliikmetelt. Ei maksa ka EL-i sinise kaardi omanikud, Soome välismaalaste seaduse järgi alalise elamisloa või EL-i pikaajalise elaniku loaga isikud ning mitu muud seadustes loetletud rühma.",
+        "source": "Ülikooliseadus, § 10; Rakenduskõrgkoolide seadus, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "title": "Avaldustasu EMP kodanikke ei puuduta",
+        "text": "Soome Haridusamet võtab avaldustasu iga semestri eest ja avaldust ei menetleta enne tasumist. Euroopa Majanduspiirkonna riikide kodanikud ja nende pereliikmed seda ei maksa; teised vabastatud rühmad on loetletud seadustes.",
+        "source": "Ülikooliseadus, § 8 a; Rakenduskõrgkoolide seadus, § 12 a"
+      },
+      {
+        "id": "contest-admission",
+        "title": "Vastuvõtuotsuse vaidlustamiseks on 14 päeva",
+        "text": "Kõrgkoolilt saab taotleda vastuvõtuotsuse läbivaatamist 14 päeva jooksul pärast tulemuste avaldamist. Tulemuste avaldamisel tuleb teatada, kuidas kandidaat saab teada, kuidas kriteeriume tema suhtes kohaldati. Parandus ei tohi halvendada ühegi juba vastuvõetu olukorda.",
+        "source": "Ülikooliseadus, § 82; Rakenduskõrgkoolide seadus, § 57"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "Millal saab esimesel aastal õpinguid edasi lükata",
+        "text": "Pärast koha vastuvõtmist tuleb end kõrgkoolis registreerida ja seejärel igal õppeaastal märkida, kas õpitakse või ollakse eemal. Esimesel õppeaastal saab eemal olla ainult seaduses nimetatud põhjusel: ajateenistus või asendusteenistus Soome seaduse järgi, lapse hooldamine seoses sünni või lapsendamisega või enda haigus või vigastus, mis ei lase õpinguid alustada.",
+        "source": "Ülikooliseadus, § 39; Rakenduskõrgkoolide seadus, § 29"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "Kui kaua tohib õppida",
+        "text": "Ülikoolis võib ainult bakalaureuseõpe kesta ühe aasta ettenähtust kauem, bakalaureuse- ja magistriõppesse korraga vastuvõetul kaks aastat kauem kui mõlema ettenähtud aeg kokku. Rakenduskõrgkoolis on täiskoormusega üliõpilasel üks lisa-aasta. Teatud eemalolekut, näiteks seoses lapse sünniga, ei arvestata.",
+        "source": "Ülikooliseadus, § 41; Rakenduskõrgkoolide seadus, § 30"
+      },
+      {
+        "id": "more-time",
+        "title": "Lisaaega saab taotleda",
+        "text": "Kui õpingud ei ole õigeks ajaks lõpetatud, annab kõrgkool avalduse alusel lisaaega, kui esitatakse eesmärgipärane ja teostatav lõpetamise kava ja õpingud on võimalik lõpetada mõistliku aja jooksul. Kõrgkool peab arvestama üliõpilase elusituatsiooni. Ilma lisaajata või iga-aastase registreerimiseta õppimisõigus lõpeb.",
+        "source": "Ülikooliseadus, §-d 42 ja 43; Rakenduskõrgkoolide seadus, §-d 30 a ja 32"
+      },
+      {
+        "id": "see-your-work",
+        "title": "Hinnatud tööga saab tutvuda",
+        "text": "Üliõpilasel on õigus teada, kuidas hindamiskriteeriume tema tööle kohaldati, ja talle tuleb anda võimalus tutvuda hinnatud kirjaliku või muul viisil salvestatud tööga. Selliseid töid säilitatakse vähemalt kuus kuud pärast tulemuste avaldamist.",
+        "source": "Ülikooliseadus, § 44; Rakenduskõrgkoolide seadus, § 37"
+      },
+      {
+        "id": "contest-grade",
+        "title": "Kuidas hinnet vaidlustada",
+        "text": "Kõigepealt tuleb parandust taotleda hinde pannud õppejõult, suuliselt või kirjalikult, 14 päeva jooksul alates ajast, mil oli võimalik teada saada tulemus ja kriteeriumide kohaldamine. Kui vastus ei rahulda, saab veel 14 päeva jooksul pöörduda eksamikomisjoni või muu sarnase organi poole. Ülikoolis vaidlustatakse magistritöö hinne otse ülikooli määratud organis. Hinde kohta tehtud otsust edasi kaevata ei saa.",
+        "source": "Ülikooliseadus, §-d 82 ja 84; Rakenduskõrgkoolide seadus, §-d 57 ja 60"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Varasemaid õpinguid ja oskusi saab arvestada",
+        "text": "Kõrgkooli otsusel saab mujal Soomes või välisriigis läbitud õpinguid arvestada kraadi osana või asendada nendega osa õpingutest. Tunnustada saab ka muul viisil tõendatud oskusi.",
+        "source": "Ülikooliseadus, § 44; Rakenduskõrgkoolide seadus, § 37"
+      },
+      {
+        "id": "safe-environment",
+        "title": "Õigus turvalisele õpikeskkonnale",
+        "text": "Üliõpilasel on õigus turvalisele õpikeskkonnale. Selleks võib kõrgkool kehtestada sisekorraeeskirja.",
+        "source": "Ülikooliseadus, § 41 a; Rakenduskõrgkoolide seadus, § 31"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ülikooliseadus (yliopistolaki 558/2009), soome keeles",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/558"
+      },
+      {
+        "label": "Rakenduskõrgkoolide seadus (ammattikorkeakoululaki 932/2014), soome keeles",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Vastuvõtu sõnastik",
+    "sourceLabel": "Allikas",
+    "rightsLink": "Kandidaadi õigused vastuvõtul",
+    "intro": "Sõnad, mis esinevad Soome kõrgkoolide vastuvõtukriteeriumides ja sellel saidil. Sulgudes on soomekeelne termin nii, nagu see dokumentides kirjas on. Määratlused on võetud ülikoolide ja rakenduskõrgkoolide seadustest ning kõrgkoolide ühistelt vastuvõtusaitidelt, mida lugesime 22. detsembril 2026; iga juures on allikas.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Ülikool (yliopisto)",
+        "definition": "Kõrgkool, kus saab omandada bakalaureuse- ja magistrikraadi ning teadus- või kunstialase järelkraadi. Bakalaureuseõpe põhineb teadustööl või kunstilisel tegevusel ja eriala kutsepraktikal.",
+        "source": "Ülikooliseadus, § 7; Valitsuse määrus 794/2004, § 7"
+      },
+      {
+        "id": "uas",
+        "term": "Rakenduskõrgkool (ammattikorkeakoulu, AMK)",
+        "definition": "Kõrgkool, mis valmistab tööelu vajadustest lähtudes ette erialaseks spetsialistitööks. Esimese kraadi õpingud vastavad kolmele kuni neljale õppeaastale täiskoormusega õppele, erilisel põhjusel rohkemale.",
+        "source": "Rakenduskõrgkoolide seadus, §-d 4 ja 14"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bakalaureusekraad ülikoolis (alempi korkeakoulututkinto)",
+        "definition": "Esimene kraad ülikoolis: 180 ainepunkti ehk kolm õppeaastat täiskoormusega õpet. Kujutava kunsti bakalaureusel 210 ainepunkti ja kolm ja pool aastat.",
+        "source": "Valitsuse määrus 794/2004, § 8; Ülikooliseadus, § 40"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Vastuvõtt bakalaureuse- ja magistriõppesse korraga (alempi ja ylempi korkeakoulututkinto)",
+        "definition": "Ülikool võib üliõpilase vastu võtta bakalaureuseõppesse, magistriõppesse või mõlemasse korraga. Mõlemasse vastuvõetu magistriõppesse eraldi ei kandideeri. Enamiku magistrikraadide ettenähtud aeg on kaks õppeaastat.",
+        "source": "Ülikooliseadus, §-d 36, 40 ja 41"
+      },
+      {
+        "id": "credit",
+        "term": "Ainepunkt (opintopiste, op)",
+        "definition": "Õpingute mahu ühik. Ülikoolides vastab 1600 töötundi, mida üks õppeaasta keskmiselt nõuab, 60 ainepunktile.",
+        "source": "Valitsuse määrus 794/2004, § 5"
+      },
+      {
+        "id": "joint-application",
+        "term": "Ühiskandideerimine (yhteishaku)",
+        "definition": "Kõrgkoolide üleriigiline vastuvõtuvoor, mille kaudu valitakse üliõpilased kraadini viivasse õppesse. Avaldus täidetakse teenuses Opintopolku (inglise keeles Studyinfo).",
+        "source": "Ülikooliseadus, § 36 a; Rakenduskõrgkoolide seadus, § 28 a; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Eraldi vastuvõtt (erillisvalinta)",
+        "definition": "Vastuvõtt, mille kõrgkool korraldab ühiskandideerimise asemel ise, näiteks võõrkeelsetele õppekavadele. Ingliskeelsetel lehtedel nimetatakse seda ka separate application, direct application või rolling admission.",
+        "source": "Ülikooliseadus, § 36 a; Rakenduskõrgkoolide seadus, § 28 a"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Vastuvõtt tunnistuse alusel (todistusvalinta)",
+        "definition": "Valik keskharidust tõendava dokumendi hinnete järgi, ilma sisseastumiseksamita. Ühiskandideerimisel annavad rakenduskõrgkoolid punkte Soome gümnaasiumi lõpueksami, EB, IB ja RP/DIA diplomi ning Soome kutsekvalifikatsiooni eest. Läti, Leedu ja Eesti tunnistust selles loetelus ei ole, kuid mõni kõrgkool arvestab neid oma eraldi vastuvõtul.",
+        "source": "uasinfo.fi, vastuvõtt tunnistuse alusel; LAB-i, Centria ja Arcada vastuvõtulehed, loetud 13. detsembril 2026"
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Sisseastumiseksam (valintakoe)",
+        "definition": "Eksam, mille järgi üliõpilasi valitakse. Kandidaadile on see tasuta.",
+        "source": "Ülikooliseadus, § 8; Rakenduskõrgkoolide seadus, § 12"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "Rakenduskõrgkoolide ühine digitaalne sisseastumiseksam ingliskeelsetele õppekavadele. Seda tehakse kaugteel oma arvutis ja ainult üks kord, ükskõik mitu õppekava on valitud. Kõik õppekavad seda ei kasuta.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Soome gümnaasiumi lõpueksam (ylioppilastutkinto)",
+        "definition": "Soome gümnaasiumi lõpetamisel tehtav eksam, mis annab õiguse kõrgharidusõppele. Selle hinnete eest antakse punkte vastuvõtul tunnistuse alusel.",
+        "source": "Ülikooliseadus, § 37; Rakenduskõrgkoolide seadus, § 25; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Vastuvõtukriteeriumid (valintaperusteet)",
+        "definition": "Reeglid, mille järgi kõrgkool üliõpilasi valib. Need kehtestab iga kõrgkool ise; sama rühma kandidaatidele tuleb kohaldada ühtseid kriteeriume.",
+        "source": "Ülikooliseadus, § 36; Rakenduskõrgkoolide seadus, § 28"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "Esmakordne kandidaat (ensikertalainen)",
+        "definition": "Isik, kes ei ole omandanud Soome süsteemis kõrghariduskraadi ega vastu võtnud selleni viivat õppekohta. Siia kuulub ka isik, kes võttis vastu koha 2014. aasta kevadel või varem alanud õppes, kuid kraadi ei omandanud. Sellele rühmale jäetakse osa ühiskandideerimise kohtadest.",
+        "source": "Ülikooliseadus, § 36 b; Rakenduskõrgkoolide seadus, § 28 b"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "Õppekoha vastuvõtmine (opiskelupaikan vastaanottaminen)",
+        "definition": "Teade kõrgkoolile vastuvõtuteates märgitud tähtaja jooksul, et koht võetakse vastu. Samal semestril algavatest õppekavadest tohib vastu võtta ainult ühe koha.",
+        "source": "Ülikooliseadus, § 38; Rakenduskõrgkoolide seadus, § 28 c"
+      },
+      {
+        "id": "enrolment",
+        "term": "Registreerimine kohalolijaks või eemalolijaks (ilmoittautuminen läsnä olevaksi tai poissa olevaksi)",
+        "definition": "Registreerimine, mille üliõpilane teeb igal õppeaastal. Registreerimata üliõpilane kaotab õppimisõiguse.",
+        "source": "Ülikooliseadus, §-d 39 ja 43; Rakenduskõrgkoolide seadus, §-d 29 ja 32"
+      },
+      {
+        "id": "academic-year",
+        "term": "Õppeaasta ja semestrid (lukuvuosi, syyslukukausi, kevätlukukausi)",
+        "definition": "Õppeaasta kestab 1. augustist 31. juulini. Sügissemester lõpeb 31. detsembril ja kevadsemester algab 1. jaanuaril; õppetöö perioodid määrab kõrgkool.",
+        "source": "Ülikooliseadus, § 39; Rakenduskõrgkoolide seadus, § 29"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Õppemaks (lukuvuosimaksu)",
+        "definition": "Aastatasu õppekavadel, mille keel ei ole soome ega rootsi keel. Seda ei võeta Euroopa Majanduspiirkonna riikide kodanikelt ega mitmelt muult rühmalt.",
+        "source": "Ülikooliseadus, § 10; Rakenduskõrgkoolide seadus, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "term": "Avaldustasu (hakemusmaksu)",
+        "definition": "Tasu, mida Soome Haridusamet võtab iga kandideerimissemestri eest. Kui tasu tuleb maksta, menetletakse avaldust alles pärast tasumist. Euroopa Majanduspiirkonna riikide kodanikud seda ei maksa.",
+        "source": "Ülikooliseadus, § 8 a; Rakenduskõrgkoolide seadus, § 12 a"
+      },
+      {
+        "id": "correction-request",
+        "term": "Läbivaatamise taotlus (oikaisuvaatimus)",
+        "definition": "Taotlus, et kõrgkool vaataks läbi omaenda otsuse, näiteks vastuvõtu kohta. Vastuvõtuotsuse puhul on tähtaeg 14 päeva tulemuste avaldamisest.",
+        "source": "Ülikooliseadus, § 82; Rakenduskõrgkoolide seadus, § 57"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Üleminev üliõpilane (siirto-opiskelija)",
+        "definition": "Juba kraadini viivasse õppesse vastu võetud üliõpilane, kelle õppimisõigus läheb üle ühest kõrgkoolist teise või kõrgkooli sees ühelt kraadilt teisele. Üleminekuks mõeldud vastuvõtt ei ole gümnaasiumilõpetajatele.",
+        "source": "Ülikooliseadus, § 36; Rakenduskõrgkoolide seadus, § 28"
+      }
+    ]
+  }
+}

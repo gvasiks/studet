@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Jūsų teisės stojant į aukštąją mokyklą",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Šaltiniai",
+    "glossaryLink": "Nežinomi žodžiai? Žiūrėkite žodynėlį",
+    "intro": "Ką Suomijos įstatymai numato stojančiajam ir studentui: kas gali stoti, kada studijos nemokamos, kiek studijų vietų galima priimti ir kaip ginčyti priėmimo sprendimą ar įvertinimą. Suomijoje yra dviejų tipų aukštosios mokyklos, kiekvienam tipui skirtas atskiras įstatymas; toliau aprašytos taisyklės abiejuose beveik vienodos.",
+    "checkedNote": "Parengta automatiškai pagal Universitetų įstatymo (yliopistolaki 558/2009) ir Taikomųjų mokslų universitetų įstatymo (ammattikorkeakoululaki 932/2014) tekstus, kuriuos skaitėme finlex.fi 2026 m. gruodžio 22 d. Teisininkas šio teksto netikrino. Antrojo įstatymo pakeitimai, įsigaliosiantys 2028 m. rugpjūčio 1 d., neįtraukti. Tai nėra teisinė konsultacija: lemia įstatymų tekstai suomių ir švedų kalbomis ir kiekvienos aukštosios mokyklos priėmimo kriterijai.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Užsienyje įgytas vidurinis išsilavinimas gali suteikti teisę stoti",
+        "text": "Be suomiškų kvalifikacijų, pripažįstamas ir užsienyje įgytas išsilavinimas, jei šalyje, kurioje jis įgytas, jis suteikia teisę į aukštojo mokslo studijas; universitetams — į atitinkamas studijas. Aukštoji mokykla gali priimti ir asmenį, kurio žinias ir gebėjimus ji kitaip pripažįsta pakankamais.",
+        "source": "Universitetų įstatymas, 37 straipsnis; Taikomųjų mokslų universitetų įstatymas, 25 straipsnis"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "Vienoje stojančiųjų grupėje — vienodi kriterijai",
+        "text": "Priėmimo kriterijus nustato pati aukštoji mokykla. Stojančiuosius ji gali skirstyti į grupes pagal ankstesnį išsilavinimą, bet visiems vienos grupės stojantiesiems turi taikyti vienodus kriterijus. Universitetas gali ribotai nuo to nukrypti, kad užtikrintų kurios nors kalbinės grupės švietimo poreikius.",
+        "source": "Universitetų įstatymas, 36 straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 straipsnis"
+      },
+      {
+        "id": "health",
+        "title": "Sveikatos būklė pati savaime nėra priežastis nepriimti",
+        "text": "Su sveikata ar funkciniais gebėjimais susijusi aplinkybė neturi trukdyti priimti. Išimtis — sritys, kurioms taikomi ypatingi saugos reikalavimai: ten galima nepriimti asmens, kuris nepajėgia atlikti praktinių studijų užduočių ar praktikos, jei kliūties neįmanoma pašalinti pagrįstomis priemonėmis. Apie tokius reikalavimus aukštoji mokykla turi informuoti stojančiuosius.",
+        "source": "Universitetų įstatymas, 37 a straipsnis; Taikomųjų mokslų universitetų įstatymas, 26 straipsnis"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Įprasta tvarka — bendrasis priėmimas, atskiras priėmimas — išimtis",
+        "text": "Į laipsnį suteikiančias studijas priimama per nacionalinį bendrąjį priėmimą. Įstatymuose išvardytais atvejais aukštoji mokykla vietoj jo gali rengti atskirą priėmimą, pavyzdžiui, į programas užsienio kalba arba į neužpildytas vietas. Atskiras priėmimas gali būti lankstus: dėl kiekvieno prašymo sprendžiama atskirai, o priėmimas baigiasi, kai atrinkta pakankamai studentų.",
+        "source": "Universitetų įstatymas, 36 a straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 a straipsnis"
+      },
+      {
+        "id": "one-place",
+        "title": "Vienam semestrui — tik viena studijų vieta",
+        "text": "Iš tą patį semestrą prasidedančių programų galite priimti tik vieną vietą studijose, suteikiančiose aukštojo mokslo laipsnį. Tai galioja visoms Suomijos aukštosioms mokykloms kartu. Perėjimo iš kitos programos ar mokyklos vietoms ši taisyklė netaikoma.",
+        "source": "Universitetų įstatymas, 38 straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 c straipsnis"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "Laiku nepatvirtinta vieta prarandama",
+        "text": "Pranešime apie priėmimą nurodytas terminas, iki kurio reikia priimti vietą. Jei per jį aukštajai mokyklai nepranešite, kad vietą priimate, ją prarasite.",
+        "source": "Universitetų įstatymas, 38 straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 c straipsnis"
+      },
+      {
+        "id": "first-time-places",
+        "title": "Dalis vietų skirta stojantiesiems pirmą kartą",
+        "text": "Bendrajame priėmime aukštosios mokyklos dalį vietų turi rezervuoti asmenims, kurie nėra įgiję Suomijos aukštojo mokslo laipsnio ir nėra priėmę vietos tokiose studijose. To daryti nereikia programoms užsienio kalba ir ten, kur atrenkama labai mažai studentų. Tinkama galimybė įstoti turi likti ir visiems kitiems.",
+        "source": "Universitetų įstatymas, 36 b straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 b straipsnis"
+      },
+      {
+        "id": "free-study",
+        "title": "Studijos ir stojamieji egzaminai nemokami, jei įstatymas nenumato kitaip",
+        "text": "Laipsnį suteikiančios studijos ir priėmimui skirti stojamieji egzaminai yra nemokami. Išimtis — studijų mokestis programose, dėstomose ne suomių ir ne švedų kalba. Iš stojančiųjų į tokias programas gali būti reikalaujama ir mokamo tarptautinio testo.",
+        "source": "Universitetų įstatymas, 8 ir 10 straipsniai; Taikomųjų mokslų universitetų įstatymas, 12 ir 13 a straipsniai"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Kas nemoka studijų mokesčio",
+        "text": "Už programas, dėstomas ne suomių ir ne švedų kalba, aukštoji mokykla privalo imti metinį mokestį, padengiantį bent studijų sąnaudas. Jis neimamas iš Europos ekonominės erdvės valstybių piliečių, iš asmenų, pagal susitarimą su ES prilygintų ES piliečiams, ir iš jų šeimos narių. Nemoka ir ES mėlynosios kortelės turėtojai, asmenys, pagal Suomijos užsieniečių įstatymą turintys nuolatinį leidimą gyventi arba ES ilgalaikio gyventojo leidimą, ir kelios kitos įstatymuose išvardytos grupės.",
+        "source": "Universitetų įstatymas, 10 straipsnis; Taikomųjų mokslų universitetų įstatymas, 13 a straipsnis"
+      },
+      {
+        "id": "application-fee",
+        "title": "Prašymo mokestis netaikomas EEE piliečiams",
+        "text": "Suomijos nacionalinė švietimo agentūra ima prašymo mokestį už kiekvieną semestrą, ir nesumokėjus prašymas nenagrinėjamas. Europos ekonominės erdvės valstybių piliečiai ir jų šeimos nariai jo nemoka; kitos atleistos grupės išvardytos įstatymuose.",
+        "source": "Universitetų įstatymas, 8 a straipsnis; Taikomųjų mokslų universitetų įstatymas, 12 a straipsnis"
+      },
+      {
+        "id": "contest-admission",
+        "title": "Priėmimo sprendimui ginčyti — 14 dienų",
+        "text": "Prašyti aukštosios mokyklos peržiūrėti priėmimo sprendimą galite per 14 dienų nuo rezultatų paskelbimo. Skelbiant rezultatus turi būti nurodyta, kaip sužinoti, kaip kriterijai pritaikyti jums. Pataisymas negali pabloginti nė vieno jau priimto asmens padėties.",
+        "source": "Universitetų įstatymas, 82 straipsnis; Taikomųjų mokslų universitetų įstatymas, 57 straipsnis"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "Kada pirmaisiais metais studijas galima atidėti",
+        "text": "Priėmę vietą turite užsiregistruoti, o paskui kasmet registruotis kaip studijuojantis arba nestudijuojantis. Pirmaisiais mokslo metais registruotis kaip nestudijuojantis galite tik dėl įstatyme nurodytos priežasties: karo ar civilinė tarnyba pagal Suomijos įstatymus, vaiko priežiūra dėl gimimo ar įvaikinimo arba jūsų liga ar trauma, neleidžianti pradėti studijų.",
+        "source": "Universitetų įstatymas, 39 straipsnis; Taikomųjų mokslų universitetų įstatymas, 29 straipsnis"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "Kiek laiko galima studijuoti",
+        "text": "Universitete vien bakalauro studijos gali trukti vienais metais ilgiau už numatytą trukmę, o priimtiems iš karto į bakalauro ir magistrantūros studijas — dvejais metais ilgiau už bendrą jų trukmę. Taikomųjų mokslų universitete nuolatinių studijų studentas turi vienus papildomus metus. Tam tikros pertraukos, pavyzdžiui, dėl vaiko gimimo, neįskaitomos.",
+        "source": "Universitetų įstatymas, 41 straipsnis; Taikomųjų mokslų universitetų įstatymas, 30 straipsnis"
+      },
+      {
+        "id": "more-time",
+        "title": "Galima prašyti papildomo laiko",
+        "text": "Jei nebaigėte laiku, aukštoji mokykla pagal prašymą suteikia papildomo laiko, kai pateikiate tikslingą ir įgyvendinamą studijų baigimo planą ir galite baigti per pagrįstą laiką. Ji turi atsižvelgti į jūsų gyvenimo aplinkybes. Negavę papildomo laiko arba neužsiregistravę, teisę studijuoti prarandate.",
+        "source": "Universitetų įstatymas, 42 ir 43 straipsniai; Taikomųjų mokslų universitetų įstatymas, 30 a ir 32 straipsniai"
+      },
+      {
+        "id": "see-your-work",
+        "title": "Galite pamatyti įvertintą darbą",
+        "text": "Turite teisę sužinoti, kaip jūsų darbui pritaikyti vertinimo kriterijai, ir gauti galimybę susipažinti su įvertintu rašto ar kitaip išsaugotu darbu. Tokie darbai saugomi bent šešis mėnesius nuo rezultatų paskelbimo.",
+        "source": "Universitetų įstatymas, 44 straipsnis; Taikomųjų mokslų universitetų įstatymas, 37 straipsnis"
+      },
+      {
+        "id": "contest-grade",
+        "title": "Kaip ginčyti įvertinimą",
+        "text": "Pirmiausia žodžiu arba raštu prašykite pataisymo įvertinusio dėstytojo — per 14 dienų nuo tada, kai galėjote sužinoti rezultatą ir kaip pritaikyti kriterijai. Jei su atsakymu nesutinkate, dar per 14 dienų galite kreiptis į egzaminų komisiją ar panašią instituciją. Universitete magistro darbo įvertinimas ginčijamas iš karto universiteto paskirtoje institucijoje. Sprendimo dėl įvertinimo toliau apskųsti negalima.",
+        "source": "Universitetų įstatymas, 82 ir 84 straipsniai; Taikomųjų mokslų universitetų įstatymas, 57 ir 60 straipsniai"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Gali būti įskaitytos ankstesnės studijos ir gebėjimai",
+        "text": "Aukštosios mokyklos sprendimu kitoje mokykloje Suomijoje ar užsienyje baigtos studijos gali būti įskaitytos į laipsnį arba pakeisti jo dalį. Gali būti pripažinti ir kitaip įrodyti gebėjimai.",
+        "source": "Universitetų įstatymas, 44 straipsnis; Taikomųjų mokslų universitetų įstatymas, 37 straipsnis"
+      },
+      {
+        "id": "safe-environment",
+        "title": "Teisė į saugią studijų aplinką",
+        "text": "Studentas turi teisę į saugią studijų aplinką. Tam aukštoji mokykla gali patvirtinti vidaus tvarkos taisykles.",
+        "source": "Universitetų įstatymas, 41 a straipsnis; Taikomųjų mokslų universitetų įstatymas, 31 straipsnis"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universitetų įstatymas (yliopistolaki 558/2009), suomių kalba",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/558"
+      },
+      {
+        "label": "Taikomųjų mokslų universitetų įstatymas (ammattikorkeakoululaki 932/2014), suomių kalba",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Priėmimo žodynėlis",
+    "sourceLabel": "Šaltinis",
+    "rightsLink": "Jūsų teisės stojant",
+    "intro": "Žodžiai, kuriuos sutiksite Suomijos aukštųjų mokyklų priėmimo kriterijuose ir šioje svetainėje. Skliausteliuose — terminas suomių kalba, kaip jis rašomas dokumentuose. Apibrėžtys paimtos iš universitetų ir taikomųjų mokslų universitetų įstatymų ir iš bendrų aukštųjų mokyklų priėmimo svetainių, skaitytų 2026 m. gruodžio 22 d.; prie kiekvienos nurodytas šaltinis.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitetas (yliopisto)",
+        "definition": "Aukštoji mokykla, kurioje galima įgyti bakalauro, magistro ir aukštesnius mokslo ar meno laipsnius. Bakalauro studijos grindžiamos moksliniais tyrimais arba menine veikla ir srities profesine praktika.",
+        "source": "Universitetų įstatymas, 7 straipsnis; Vyriausybės nutarimas 794/2004, 7 straipsnis"
+      },
+      {
+        "id": "uas",
+        "term": "Taikomųjų mokslų universitetas (ammattikorkeakoulu, AMK)",
+        "definition": "Aukštoji mokykla, kuri, remdamasi darbo rinkos poreikiais, rengia profesiniam specialisto darbui. Pirmojo laipsnio studijos atitinka trejus–ketverius mokslo metus nuolatinių studijų, dėl ypatingos priežasties — daugiau.",
+        "source": "Taikomųjų mokslų universitetų įstatymas, 4 ir 14 straipsniai"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bakalauro laipsnis universitete (alempi korkeakoulututkinto)",
+        "definition": "Pirmasis laipsnis universitete: 180 kreditų, arba treji mokslo metai nuolatinių studijų. Dailės bakalaurui — 210 kreditų ir treji su puse metų.",
+        "source": "Vyriausybės nutarimas 794/2004, 8 straipsnis; Universitetų įstatymas, 40 straipsnis"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Priėmimas iš karto į bakalauro ir magistrantūros studijas (alempi ja ylempi korkeakoulututkinto)",
+        "definition": "Universitetas gali priimti studentą į bakalauro studijas, į magistrantūrą arba iš karto į abi. Priimtas į abi studentas dėl magistrantūros atskirai nestoja. Daugumos magistro laipsnių numatyta trukmė — dveji mokslo metai.",
+        "source": "Universitetų įstatymas, 36, 40 ir 41 straipsniai"
+      },
+      {
+        "id": "credit",
+        "term": "Studijų kreditas (opintopiste, op)",
+        "definition": "Studijų apimties vienetas. Universitetuose 1600 darbo valandų, kurių vidutiniškai reikia vieniems mokslo metams, atitinka 60 kreditų.",
+        "source": "Vyriausybės nutarimas 794/2004, 5 straipsnis"
+      },
+      {
+        "id": "joint-application",
+        "term": "Bendrasis priėmimas (yhteishaku)",
+        "definition": "Nacionalinis aukštųjų mokyklų priėmimas, per kurį atrenkami studentai į laipsnį suteikiančias studijas. Prašymas pildomas sistemoje „Opintopolku“ (angliškai — „Studyinfo“).",
+        "source": "Universitetų įstatymas, 36 a straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 a straipsnis; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Atskiras priėmimas (erillisvalinta)",
+        "definition": "Priėmimas, kurį vietoj bendrojo rengia pati aukštoji mokykla, pavyzdžiui, į programas užsienio kalba. Angliškuose puslapiuose jis dar vadinamas separate application, direct application arba rolling admission.",
+        "source": "Universitetų įstatymas, 36 a straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 a straipsnis"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Atranka pagal atestatą (todistusvalinta)",
+        "definition": "Atranka pagal vidurinio išsilavinimo dokumento pažymius, be stojamojo egzamino. Bendrajame priėmime taikomųjų mokslų universitetai balus skiria už Suomijos brandos egzaminą, EB, IB ir RP/DIA diplomus ir Suomijos profesinę kvalifikaciją. Latvijos, Lietuvos ir Estijos atestatų šiame sąraše nėra, tačiau kai kurios mokyklos juos priima per savo atskirą priėmimą.",
+        "source": "uasinfo.fi, atranka pagal atestatą; LAB, Centria ir Arcada priėmimo puslapiai, skaityti 2026 m. gruodžio 13 d."
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Stojamasis egzaminas (valintakoe)",
+        "definition": "Egzaminas, pagal kurį atrenkami studentai. Stojančiajam jis nemokamas.",
+        "source": "Universitetų įstatymas, 8 straipsnis; Taikomųjų mokslų universitetų įstatymas, 12 straipsnis"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "Bendras skaitmeninis taikomųjų mokslų universitetų stojamasis egzaminas į programas anglų kalba. Jis laikomas nuotoliniu būdu savo kompiuteriu ir tik vieną kartą, kad ir kiek programų pasirinkta. Jį naudoja ne visos programos.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Suomijos brandos egzaminas (ylioppilastutkinto)",
+        "definition": "Suomijos vidurinės mokyklos baigimo egzaminas, suteikiantis teisę į aukštojo mokslo studijas. Už jo pažymius skiriami balai atrankoje pagal atestatą.",
+        "source": "Universitetų įstatymas, 37 straipsnis; Taikomųjų mokslų universitetų įstatymas, 25 straipsnis; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Priėmimo kriterijai (valintaperusteet)",
+        "definition": "Taisyklės, pagal kurias aukštoji mokykla atrenka studentus. Jas nustato kiekviena mokykla pati; vienos grupės stojantiesiems turi būti taikomi vienodi kriterijai.",
+        "source": "Universitetų įstatymas, 36 straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 straipsnis"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "Stojantysis pirmą kartą (ensikertalainen)",
+        "definition": "Asmuo, kuris nėra įgijęs aukštojo mokslo laipsnio Suomijos sistemoje ir nėra priėmęs vietos tokiose studijose. Čia priskiriamas ir tas, kuris priėmė vietą studijose, prasidėjusiose 2014 m. pavasarį ar anksčiau, bet laipsnio neįgijo. Šiai grupei rezervuojama dalis bendrojo priėmimo vietų.",
+        "source": "Universitetų įstatymas, 36 b straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 b straipsnis"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "Studijų vietos priėmimas (opiskelupaikan vastaanottaminen)",
+        "definition": "Pranešimas aukštajai mokyklai per priėmimo pranešime nurodytą terminą, kad vietą priimate. Iš tą patį semestrą prasidedančių programų galima priimti tik vieną vietą.",
+        "source": "Universitetų įstatymas, 38 straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 c straipsnis"
+      },
+      {
+        "id": "enrolment",
+        "term": "Registravimasis kaip studijuojančio arba nestudijuojančio (ilmoittautuminen läsnä olevaksi tai poissa olevaksi)",
+        "definition": "Registracija, kurią studentas atlieka kiekvienais mokslo metais. Neužsiregistravęs studentas praranda teisę studijuoti.",
+        "source": "Universitetų įstatymas, 39 ir 43 straipsniai; Taikomųjų mokslų universitetų įstatymas, 29 ir 32 straipsniai"
+      },
+      {
+        "id": "academic-year",
+        "term": "Mokslo metai ir semestrai (lukuvuosi, syyslukukausi, kevätlukukausi)",
+        "definition": "Mokslo metai trunka nuo rugpjūčio 1 d. iki liepos 31 d. Rudens semestras baigiasi gruodžio 31 d., pavasario semestras prasideda sausio 1 d.; mokymo laikotarpius nustato aukštoji mokykla.",
+        "source": "Universitetų įstatymas, 39 straipsnis; Taikomųjų mokslų universitetų įstatymas, 29 straipsnis"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studijų mokestis (lukuvuosimaksu)",
+        "definition": "Metinis mokestis už programas, dėstomas ne suomių ir ne švedų kalba. Jis neimamas iš Europos ekonominės erdvės valstybių piliečių ir kelių kitų grupių.",
+        "source": "Universitetų įstatymas, 10 straipsnis; Taikomųjų mokslų universitetų įstatymas, 13 a straipsnis"
+      },
+      {
+        "id": "application-fee",
+        "term": "Prašymo mokestis (hakemusmaksu)",
+        "definition": "Mokestis, kurį Suomijos nacionalinė švietimo agentūra ima už kiekvieną stojimo semestrą. Jei mokėti privaloma, prašymas nagrinėjamas tik sumokėjus. Europos ekonominės erdvės valstybių piliečiai jo nemoka.",
+        "source": "Universitetų įstatymas, 8 a straipsnis; Taikomųjų mokslų universitetų įstatymas, 12 a straipsnis"
+      },
+      {
+        "id": "correction-request",
+        "term": "Prašymas peržiūrėti sprendimą (oikaisuvaatimus)",
+        "definition": "Prašymas, kad aukštoji mokykla peržiūrėtų savo pačios sprendimą, pavyzdžiui, dėl priėmimo. Priėmimo sprendimui terminas — 14 dienų nuo rezultatų paskelbimo.",
+        "source": "Universitetų įstatymas, 82 straipsnis; Taikomųjų mokslų universitetų įstatymas, 57 straipsnis"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Pereinantis studentas (siirto-opiskelija)",
+        "definition": "Jau į studijas priimtas studentas, kurio teisė studijuoti pereina iš vienos aukštosios mokyklos į kitą arba mokyklos viduje iš vieno laipsnio į kitą. Perėjimui skirtas priėmimas vidurinių mokyklų absolventams neskirtas.",
+        "source": "Universitetų įstatymas, 36 straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 straipsnis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Dine rettigheter når du søker høyere utdanning",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukjente ord? Se ordlisten",
+    "intro": "Hva finsk lov gir søkere og studenter: hvem som kan søke, når studiene er gratis, hvor mange studieplasser du kan ta imot, og hvordan du klager på en opptaksavgjørelse eller en karakter. Finland har to typer læresteder i høyere utdanning, med hver sin lov; reglene nedenfor er nesten de samme i begge.",
+    "checkedNote": "Utarbeidet automatisk fra tekstene i universitetsloven (yliopistolaki 558/2009) og loven om yrkeshøyskoler (ammattikorkeakoululaki 932/2014) slik vi leste dem på finlex.fi 22. desember 2026. Ingen jurist har kontrollert teksten. Endringer i den andre loven som trer i kraft 1. august 2028, er ikke med. Dette er ikke juridisk rådgivning: det er lovenes finske og svenske tekster og det enkelte lærestedets opptakskriterier som gjelder.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Utenlandsk videregående opplæring kan gi adgang",
+        "text": "I tillegg til finske kvalifikasjoner godtas utdanning fra utlandet hvis den gir adgang til høyere utdanning i landet der den er fullført; for universiteter gjelder det adgang til tilsvarende studier. Et lærested kan også ta opp en person som det på annen måte mener har tilstrekkelige kunnskaper og ferdigheter.",
+        "source": "Universitetsloven, § 37; Loven om yrkeshøyskoler, § 25"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "Samme kriterier innenfor en søkergruppe",
+        "text": "Lærestedet fastsetter selv opptakskriteriene sine. Det kan dele søkerne i grupper etter utdanningsbakgrunn, men må bruke ensartede kriterier for alle i samme gruppe. Et universitet kan gjøre begrensede unntak for å sikre utdanningsbehovet til en språkgruppe.",
+        "source": "Universitetsloven, § 36; Loven om yrkeshøyskoler, § 28"
+      },
+      {
+        "id": "health",
+        "title": "Helsen din er ikke i seg selv en grunn til avslag",
+        "text": "Et forhold som gjelder helsen eller funksjonsevnen din, skal ikke hindre opptak. Unntaket er fagområder med særlige sikkerhetskrav: Der kan den som ikke klarer de praktiske oppgavene eller praksisen i studiet, få avslag hvis hindringen ikke kan fjernes med rimelige tiltak. Lærestedet skal informere søkerne om slike krav.",
+        "source": "Universitetsloven, § 37 a; Loven om yrkeshøyskoler, § 26"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Fellessøknad er hovedregelen, separat opptak er unntaket",
+        "text": "Opptak til gradsstudier skjer gjennom den nasjonale fellessøknaden. I tilfellene som er listet opp i lovene, kan lærestedet i stedet holde sitt eget separate opptak, for eksempel til studier på et fremmedspråk eller til ledige plasser. Et separat opptak kan være fleksibelt: Hver søknad avgjøres for seg, og opptaket avsluttes når nok studenter er valgt ut.",
+        "source": "Universitetsloven, § 36 a; Loven om yrkeshøyskoler, § 28 a"
+      },
+      {
+        "id": "one-place",
+        "title": "Bare én studieplass per semester",
+        "text": "Du kan ta imot bare én plass som fører til en grad i høyere utdanning, blant studiene som starter i samme semester. Dette gjelder alle læresteder i Finland samlet. Plasser for studenter som bytter, omfattes ikke av regelen.",
+        "source": "Universitetsloven, § 38; Loven om yrkeshøyskoler, § 28 c"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "En plass som ikke bekreftes i tide, går tapt",
+        "text": "I opptaksbrevet står det en frist for å ta imot plassen. Hvis du ikke innen fristen gir lærestedet beskjed om at du tar imot, mister du plassen.",
+        "source": "Universitetsloven, § 38; Loven om yrkeshøyskoler, § 28 c"
+      },
+      {
+        "id": "first-time-places",
+        "title": "En del av plassene er for førstegangssøkere",
+        "text": "I fellessøknaden må lærestedene holde av en del av plassene til personer som verken har fullført en finsk grad i høyere utdanning eller tatt imot en plass som fører til en slik grad. Det kreves ikke for studier på et fremmedspråk eller der svært få studenter tas opp. Også alle andre skal ha en rimelig mulighet til å komme inn.",
+        "source": "Universitetsloven, § 36 b; Loven om yrkeshøyskoler, § 28 b"
+      },
+      {
+        "id": "free-study",
+        "title": "Undervisning og opptaksprøver er gratis hvis ikke loven sier noe annet",
+        "text": "Undervisning som fører til en grad, og opptaksprøvene som brukes ved opptak, er gratis. Unntaket er studieavgiften for studier på andre språk enn finsk og svensk. Søkere til slike studier kan også få krav om en internasjonal test som koster penger.",
+        "source": "Universitetsloven, §§ 8 og 10; Loven om yrkeshøyskoler, §§ 12 og 13 a"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Hvem som ikke betaler studieavgift",
+        "text": "For studier på andre språk enn finsk og svensk må lærestedet kreve en årlig avgift som minst dekker kostnadene ved utdanningen. Den kreves ikke av borgere av land i Det europeiske økonomiske samarbeidsområdet, av personer som etter en avtale med EU er likestilt med EU-borgere, eller av familiemedlemmene deres. Innehavere av EUs blå kort, av permanent oppholdstillatelse eller av EU-oppholdstillatelse for langvarig bosatte etter den finske utlendingsloven og flere andre grupper som er listet opp i lovene, betaler heller ikke.",
+        "source": "Universitetsloven, § 10; Loven om yrkeshøyskoler, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "title": "Søknadsgebyret gjelder ikke EØS-borgere",
+        "text": "Den finske utdanningsstyrelsen (Opetushallitus) krever et søknadsgebyr for hvert semester, og søknaden behandles ikke før gebyret er betalt. Borgere av land i Det europeiske økonomiske samarbeidsområdet og familiemedlemmene deres betaler det ikke; de andre fritatte gruppene er listet opp i lovene.",
+        "source": "Universitetsloven, § 8 a; Loven om yrkeshøyskoler, § 12 a"
+      },
+      {
+        "id": "contest-admission",
+        "title": "14 dager til å klage på en opptaksavgjørelse",
+        "text": "Du kan be lærestedet om å endre en opptaksavgjørelse innen 14 dager etter at resultatene er offentliggjort. Når resultatene offentliggjøres, skal det opplyses hvordan du kan få vite hvordan kriteriene er brukt på deg. En endring kan ikke stille noen som allerede er tatt opp, dårligere.",
+        "source": "Universitetsloven, § 82; Loven om yrkeshøyskoler, § 57"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "Når du kan utsette studiene det første året",
+        "text": "Når du har tatt imot en plass, må du registrere deg og deretter hvert studieår melde deg som aktiv eller fraværende. Det første studieåret kan du melde deg som fraværende bare av en grunn som er nevnt i loven: militær- eller siviltjeneste etter finsk lov, permisjon for å ta hånd om barnet ditt i forbindelse med fødsel eller adopsjon, eller egen sykdom eller skade som hindrer deg i å begynne.",
+        "source": "Universitetsloven, § 39; Loven om yrkeshøyskoler, § 29"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "Hvor lenge du kan studere",
+        "text": "Ved et universitet kan du bruke ett år mer enn normert tid på en bachelorgrad alene, og to år mer enn den samlede normerte tiden hvis du er tatt opp til både bachelor- og mastergrad. Ved en yrkeshøyskole har en heltidsstudent ett ekstra år. Visse typer fravær, for eksempel permisjon i forbindelse med et barns fødsel, regnes ikke med.",
+        "source": "Universitetsloven, § 41; Loven om yrkeshøyskoler, § 30"
+      },
+      {
+        "id": "more-time",
+        "title": "Du kan søke om mer tid",
+        "text": "Hvis du ikke er ferdig i tide, gir lærestedet ekstra tid etter søknad, hvis du legger fram en målrettet og gjennomførbar plan for å fullføre og kan bli ferdig innen rimelig tid. Det må ta hensyn til livssituasjonen din. Uten ekstra tid, eller hvis du ikke melder deg, mister du studieretten.",
+        "source": "Universitetsloven, §§ 42 og 43; Loven om yrkeshøyskoler, §§ 30 a og 32"
+      },
+      {
+        "id": "see-your-work",
+        "title": "Du kan se det vurderte arbeidet ditt",
+        "text": "Du har rett til å få vite hvordan vurderingskriteriene er brukt på arbeidet ditt, og skal få anledning til å se et vurdert skriftlig eller på annen måte lagret arbeid. Slike arbeider oppbevares i minst seks måneder etter at resultatene er offentliggjort.",
+        "source": "Universitetsloven, § 44; Loven om yrkeshøyskoler, § 37"
+      },
+      {
+        "id": "contest-grade",
+        "title": "Slik klager du på en karakter",
+        "text": "Be først læreren som ga karakteren, om å rette den, muntlig eller skriftlig, innen 14 dager etter at du har hatt anledning til å få vite resultatet og hvordan kriteriene er brukt. Er du uenig i svaret, kan du gå til eksamensnemnda eller et lignende organ innen ytterligere 14 dager. Ved et universitet klager du på karakteren for en masteroppgave direkte til organet universitetet har utpekt. En avgjørelse om en karakter kan ikke påklages videre.",
+        "source": "Universitetsloven, §§ 82 og 84; Loven om yrkeshøyskoler, §§ 57 og 60"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Tidligere studier og ferdigheter kan telle",
+        "text": "Etter lærestedets avgjørelse kan studier som er fullført ved en annen institusjon i Finland eller i utlandet, regnes med i graden eller erstatte en del av den. Ferdigheter som er dokumentert på annen måte, kan også godkjennes.",
+        "source": "Universitetsloven, § 44; Loven om yrkeshøyskoler, § 37"
+      },
+      {
+        "id": "safe-environment",
+        "title": "Retten til et trygt studiemiljø",
+        "text": "En student har rett til et trygt studiemiljø. Til det formålet kan lærestedet vedta ordensregler.",
+        "source": "Universitetsloven, § 41 a; Loven om yrkeshøyskoler, § 31"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universitetsloven (yliopistolaki 558/2009), på finsk",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/558"
+      },
+      {
+        "label": "Loven om yrkeshøyskoler (ammattikorkeakoululaki 932/2014), på finsk",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om opptak",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheter når du søker",
+    "intro": "Ord du møter i finske læresteders opptakskriterier og på dette nettstedet. I parentes står det finske begrepet slik det skrives i dokumentene. Definisjonene kommer fra lovene om universiteter og yrkeshøyskoler og fra lærestedenes felles nettsteder om opptak, lest 22. desember 2026; ved hvert ord står kilden.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet (yliopisto)",
+        "definition": "Et lærested der du kan ta bachelor- og mastergrader og vitenskapelige eller kunstneriske grader på høyere nivå. Undervisningen til en bachelorgrad bygger på forskning eller kunstnerisk virksomhet og på yrkespraksis i fagområdet.",
+        "source": "Universitetsloven, § 7; Regjeringens forordning 794/2004, § 7"
+      },
+      {
+        "id": "uas",
+        "term": "Yrkeshøyskole (ammattikorkeakoulu, AMK)",
+        "definition": "Et lærested i høyere utdanning som ut fra arbeidslivets behov utdanner til yrkesrettet ekspertarbeid. Studiene til den første graden tilsvarer tre til fire studieår på heltid, av særlige grunner mer.",
+        "source": "Loven om yrkeshøyskoler, §§ 4 og 14"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bachelorgrad ved et universitet (alempi korkeakoulututkinto)",
+        "definition": "Den første graden ved et universitet: 180 studiepoeng eller tre studieår på heltid. En bachelorgrad i billedkunst er på 210 studiepoeng og tre og et halvt år.",
+        "source": "Regjeringens forordning 794/2004, § 8; Universitetsloven, § 40"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Opptak til både bachelor- og mastergrad (alempi ja ylempi korkeakoulututkinto)",
+        "definition": "Et universitet kan ta opp en student til en bachelorgrad, en mastergrad eller begge på én gang. Den som er tatt opp til begge, søker ikke særskilt om mastergraden. Normert tid for de fleste mastergrader er to studieår.",
+        "source": "Universitetsloven, §§ 36, 40 og 41"
+      },
+      {
+        "id": "credit",
+        "term": "Studiepoeng (opintopiste, op)",
+        "definition": "Måleenheten for omfanget av studiene. Ved universitetene tilsvarer de 1600 arbeidstimene som et studieår i gjennomsnitt krever, 60 studiepoeng.",
+        "source": "Regjeringens forordning 794/2004, § 5"
+      },
+      {
+        "id": "joint-application",
+        "term": "Fellessøknad (yhteishaku)",
+        "definition": "Lærestedenes nasjonale søknadsrunde, der studenter tas opp til gradsstudier. Søknaden fylles ut i tjenesten Opintopolku (Studyinfo på engelsk).",
+        "source": "Universitetsloven, § 36 a; Loven om yrkeshøyskoler, § 28 a; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Separat opptak (erillisvalinta)",
+        "definition": "Opptak som et lærested holder selv i stedet for fellessøknaden, for eksempel til studier på et fremmedspråk. På engelske sider kalles det også separate application, direct application eller rolling admission.",
+        "source": "Universitetsloven, § 36 a; Loven om yrkeshøyskoler, § 28 a"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Opptak på grunnlag av vitnemål (todistusvalinta)",
+        "definition": "Utvelgelse etter karakterene på et vitnemål fra videregående opplæring, uten opptaksprøve. I fellessøknaden gir yrkeshøyskolene poeng for den finske studenteksamenen, EB-, IB- og RP/DIA-eksamen og en finsk yrkeskvalifikasjon. Latviske, litauiske og estiske vitnemål står ikke på listen, men noen læresteder godtar dem i sitt eget separate opptak.",
+        "source": "uasinfo.fi, opptak på grunnlag av vitnemål; opptakssidene til LAB, Centria og Arcada, lest 13. desember 2026"
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Opptaksprøve (valintakoe)",
+        "definition": "En prøve som brukes til å velge ut studenter. Den er gratis for søkeren.",
+        "source": "Universitetsloven, § 8; Loven om yrkeshøyskoler, § 12"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "Yrkeshøyskolenes felles digitale opptaksprøve til studier på engelsk. Den tas hjemmefra på egen datamaskin og bare én gang, uansett hvor mange studier du har valgt. Ikke alle studier bruker den.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Finsk studenteksamen (ylioppilastutkinto)",
+        "definition": "Den finske avsluttende eksamenen i videregående skole, som gir adgang til høyere utdanning. Karakterene gjøres om til poeng ved opptak på grunnlag av vitnemål.",
+        "source": "Universitetsloven, § 37; Loven om yrkeshøyskoler, § 25; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Opptakskriterier (valintaperusteet)",
+        "definition": "Reglene for hvordan et lærested velger ut studentene sine. Hvert lærested fastsetter dem selv; søkere i samme gruppe skal behandles etter ensartede kriterier.",
+        "source": "Universitetsloven, § 36; Loven om yrkeshøyskoler, § 28"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "Førstegangssøker (ensikertalainen)",
+        "definition": "En person som verken har fullført en grad i høyere utdanning i det finske systemet eller tatt imot en plass som fører til en slik grad. Det gjelder også den som tok imot en plass på et studium som startet våren 2014 eller tidligere, men ikke fullførte graden. En del av plassene i fellessøknaden er holdt av til denne gruppen.",
+        "source": "Universitetsloven, § 36 b; Loven om yrkeshøyskoler, § 28 b"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "Å ta imot en studieplass (opiskelupaikan vastaanottaminen)",
+        "definition": "Å gi lærestedet beskjed innen fristen i opptaksbrevet om at du tar plassen. Du kan ta imot bare én gradsplass blant studiene som starter i samme semester.",
+        "source": "Universitetsloven, § 38; Loven om yrkeshøyskoler, § 28 c"
+      },
+      {
+        "id": "enrolment",
+        "term": "Registrering som aktiv eller fraværende (ilmoittautuminen läsnä olevaksi tai poissa olevaksi)",
+        "definition": "Registreringen en student gjør hvert studieår. En student som ikke registrerer seg, mister studieretten.",
+        "source": "Universitetsloven, §§ 39 og 43; Loven om yrkeshøyskoler, §§ 29 og 32"
+      },
+      {
+        "id": "academic-year",
+        "term": "Studieår og semestre (lukuvuosi, syyslukukausi, kevätlukukausi)",
+        "definition": "Studieåret varer fra 1. august til 31. juli. Høstsemesteret slutter 31. desember, og vårsemesteret begynner 1. januar; lærestedet fastsetter undervisningsperiodene.",
+        "source": "Universitetsloven, § 39; Loven om yrkeshøyskoler, § 29"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studieavgift (lukuvuosimaksu)",
+        "definition": "Den årlige avgiften for studier på andre språk enn finsk og svensk. Den kreves ikke av borgere av land i Det europeiske økonomiske samarbeidsområdet og flere andre grupper.",
+        "source": "Universitetsloven, § 10; Loven om yrkeshøyskoler, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "term": "Søknadsgebyr (hakemusmaksu)",
+        "definition": "Et gebyr som den finske utdanningsstyrelsen krever for hvert søknadssemester. Søknader fra dem som må betale, behandles først etter betaling. Borgere av land i Det europeiske økonomiske samarbeidsområdet betaler det ikke.",
+        "source": "Universitetsloven, § 8 a; Loven om yrkeshøyskoler, § 12 a"
+      },
+      {
+        "id": "correction-request",
+        "term": "Krav om omgjøring (oikaisuvaatimus)",
+        "definition": "Et krav om at lærestedet vurderer sin egen avgjørelse på nytt, for eksempel om opptak. For en opptaksavgjørelse er fristen 14 dager fra resultatene ble offentliggjort.",
+        "source": "Universitetsloven, § 82; Loven om yrkeshøyskoler, § 57"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Student som bytter (siirto-opiskelija)",
+        "definition": "En student som allerede er tatt opp til gradsstudier, og som får studieretten flyttet fra ett lærested til et annet eller fra én grad til en annen ved samme lærested. Opptak for studenter som bytter, er ikke åpne for den som kommer rett fra videregående.",
+        "source": "Universitetsloven, § 36; Loven om yrkeshøyskoler, § 28"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Dina rättigheter när du söker till högskolan",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Källor",
+    "glossaryLink": "Obekanta ord? Se ordlistan",
+    "intro": "Vad Finlands lagar ger sökande och studerande: vem som får söka, när studierna är avgiftsfria, hur många studieplatser man får ta emot och hur ett antagningsbeslut eller ett vitsord omprövas. Finland har två slags högskolor, och vardera har sin egen lag; reglerna nedan är nästan desamma i båda.",
+    "checkedNote": "Sammanställt automatiskt utifrån texterna i universitetslagen (yliopistolaki 558/2009) och yrkeshögskolelagen (ammattikorkeakoululaki 932/2014) så som vi läste dem på finlex.fi den 22 december 2026. Ingen jurist har granskat texten. Ändringar i den senare lagen som träder i kraft den 1 augusti 2028 ingår inte. Detta är inte juridisk rådgivning: det är lagarnas finska och svenska texter och varje högskolas antagningsgrunder som gäller.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Utländsk gymnasieutbildning kan ge behörighet",
+        "text": "Utöver finländska examina godkänns utbildning från utlandet, om den i det land där den genomförts ger behörighet för högskolestudier; för universitet gäller det behörighet för motsvarande studier. En högskola får också anta en person som den på annat sätt bedömer ha tillräckliga kunskaper och färdigheter.",
+        "source": "Universitetslagen, 37 §; Yrkeshögskolelagen, 25 §"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "Samma grunder inom en grupp av sökande",
+        "text": "Högskolan bestämmer själv sina antagningsgrunder. Den får dela in de sökande i grupper efter utbildningsbakgrund, men måste tillämpa likvärdiga grunder på alla i samma grupp. Ett universitet får göra begränsade undantag för att tillgodose en språkgrupps utbildningsbehov.",
+        "source": "Universitetslagen, 36 §; Yrkeshögskolelagen, 28 §"
+      },
+      {
+        "id": "health",
+        "title": "Din hälsa är inte i sig ett skäl till avslag",
+        "text": "En omständighet som gäller din hälsa eller funktionsförmåga får inte hindra antagning. Undantaget är områden med särskilda säkerhetskrav: där kan den som inte klarar studiernas praktiska uppgifter eller praktik nekas, om hindret inte kan undanröjas med rimliga åtgärder. Högskolan ska informera de sökande om sådana krav.",
+        "source": "Universitetslagen, 37 a §; Yrkeshögskolelagen, 26 §"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Gemensam ansökan är huvudregeln, separat antagning undantaget",
+        "text": "Antagningen till examensstudier sker genom den riksomfattande gemensamma ansökan. I de fall som räknas upp i lagarna får högskolan i stället ordna en egen separat antagning, till exempel till utbildning på främmande språk eller till platser som blivit över. En separat antagning kan vara flexibel: varje ansökan avgörs för sig, och antagningen slutar när tillräckligt många har antagits.",
+        "source": "Universitetslagen, 36 a §; Yrkeshögskolelagen, 28 a §"
+      },
+      {
+        "id": "one-place",
+        "title": "Bara en studieplats per termin",
+        "text": "Du får ta emot bara en studieplats som leder till högskoleexamen bland de utbildningar som börjar samma termin. Det gäller alla högskolor i Finland sammantaget. Platser för överflyttande studerande omfattas inte av regeln.",
+        "source": "Universitetslagen, 38 §; Yrkeshögskolelagen, 28 c §"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "En plats som inte tas emot i tid går förlorad",
+        "text": "I antagningsmeddelandet anges en tid inom vilken platsen ska tas emot. Om du inte inom den tiden meddelar högskolan att du tar emot platsen förlorar du den.",
+        "source": "Universitetslagen, 38 §; Yrkeshögskolelagen, 28 c §"
+      },
+      {
+        "id": "first-time-places",
+        "title": "En del av platserna är för förstagångssökande",
+        "text": "I den gemensamma ansökan ska högskolorna reservera en del av platserna för dem som varken har avlagt en finländsk högskoleexamen eller tagit emot en studieplats som leder till en sådan. Det krävs inte för utbildning på främmande språk eller när mycket få studerande antas. Även alla andra ska ha en ändamålsenlig möjlighet att bli antagna.",
+        "source": "Universitetslagen, 36 b §; Yrkeshögskolelagen, 28 b §"
+      },
+      {
+        "id": "free-study",
+        "title": "Undervisningen och urvalsproven är avgiftsfria om lagen inte säger något annat",
+        "text": "Undervisning som leder till examen och de urvalsprov som används vid antagningen är avgiftsfria. Undantaget är läsårsavgiften för utbildning på andra språk än finska och svenska. Av den som söker till en sådan utbildning kan det också krävas ett internationellt avgiftsbelagt test.",
+        "source": "Universitetslagen, 8 och 10 §; Yrkeshögskolelagen, 12 och 13 a §"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Vem som inte betalar läsårsavgift",
+        "text": "För utbildning på andra språk än finska och svenska ska högskolan ta ut en årlig avgift som åtminstone täcker kostnaderna för utbildningen. Den tas inte ut av medborgare i länder inom Europeiska ekonomiska samarbetsområdet, av personer som enligt ett avtal med EU jämställs med EU-medborgare eller av deras familjemedlemmar. Inte heller den som har EU-blåkort, permanent uppehållstillstånd eller EU-uppehållstillstånd för varaktigt bosatta enligt den finska utlänningslagen betalar, och inte heller flera andra grupper som räknas upp i lagarna.",
+        "source": "Universitetslagen, 10 §; Yrkeshögskolelagen, 13 a §"
+      },
+      {
+        "id": "application-fee",
+        "title": "Ansökningsavgiften gäller inte EES-medborgare",
+        "text": "Utbildningsstyrelsen tar ut en ansökningsavgift för varje termin, och ansökan behandlas inte förrän avgiften är betald. Medborgare i länder inom Europeiska ekonomiska samarbetsområdet och deras familjemedlemmar betalar den inte; övriga befriade grupper räknas upp i lagarna.",
+        "source": "Universitetslagen, 8 a §; Yrkeshögskolelagen, 12 a §"
+      },
+      {
+        "id": "contest-admission",
+        "title": "14 dagar att begära omprövning av antagningsbeslutet",
+        "text": "Du kan begära att högskolan omprövar ett antagningsbeslut inom 14 dagar från det att resultatet offentliggjordes. När resultatet offentliggörs ska det framgå hur du får veta hur grunderna har tillämpats på dig. En ändring får inte vara till nackdel för någon som redan har antagits.",
+        "source": "Universitetslagen, 82 §; Yrkeshögskolelagen, 57 §"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "När du kan skjuta upp studierna första året",
+        "text": "När du har tagit emot en plats ska du anmäla dig till högskolan och därefter varje läsår anmäla dig som närvarande eller frånvarande. Första läsåret får du anmäla dig som frånvarande bara av ett skäl som nämns i lagen: militär- eller civiltjänst enligt finsk lag, ledighet för att sköta ditt barn i samband med födelse eller adoption, eller en egen sjukdom eller skada som hindrar dig från att börja.",
+        "source": "Universitetslagen, 39 §; Yrkeshögskolelagen, 29 §"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "Hur länge du får studera",
+        "text": "Vid ett universitet får du överskrida den målsatta tiden med ett år om du har antagits enbart för kandidatexamen, och med två år utöver den sammanlagda målsatta tiden om du har antagits för både lägre och högre högskoleexamen. Vid en yrkeshögskola har en heltidsstuderande ett extra år. Viss frånvaro, till exempel ledighet i samband med ett barns födelse, räknas inte.",
+        "source": "Universitetslagen, 41 §; Yrkeshögskolelagen, 30 §"
+      },
+      {
+        "id": "more-time",
+        "title": "Du kan ansöka om extra tid",
+        "text": "Om du inte har blivit klar i tid beviljar högskolan på ansökan extra tid, om du lägger fram en målinriktad och genomförbar plan för slutförandet och kan slutföra studierna inom skälig tid. Den ska beakta din livssituation. Utan extra tid, eller om du inte anmäler dig, förlorar du studierätten.",
+        "source": "Universitetslagen, 42 och 43 §; Yrkeshögskolelagen, 30 a och 32 §"
+      },
+      {
+        "id": "see-your-work",
+        "title": "Du får se ditt bedömda arbete",
+        "text": "Du har rätt att få veta hur bedömningsgrunderna har tillämpats på ditt arbete och ska få tillfälle att ta del av en bedömd skriftlig eller på annat sätt bevarad studieprestation. Sådana prestationer förvaras minst sex månader efter att resultatet offentliggjordes.",
+        "source": "Universitetslagen, 44 §; Yrkeshögskolelagen, 37 §"
+      },
+      {
+        "id": "contest-grade",
+        "title": "Så begär du rättelse av ett vitsord",
+        "text": "Begär först rättelse muntligen eller skriftligen av den lärare som gjort bedömningen, inom 14 dagar från det att du haft möjlighet att ta del av resultatet och av hur grunderna tillämpats. Om du inte är nöjd med svaret kan du vända dig till examensnämnden eller ett liknande organ inom ytterligare 14 dagar. Vid ett universitet begärs omprövning av bedömningen av en pro gradu-avhandling direkt hos det organ som universitetet har utsett. Ett beslut om ett vitsord kan inte överklagas vidare.",
+        "source": "Universitetslagen, 82 och 84 §; Yrkeshögskolelagen, 57 och 60 §"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Tidigare studier och kunskaper kan tillgodoräknas",
+        "text": "Enligt högskolans beslut kan studier som genomförts vid en annan läroanstalt i Finland eller utomlands räknas till godo i examen eller ersätta en del av den. Även kunnande som visats på annat sätt kan erkännas.",
+        "source": "Universitetslagen, 44 §; Yrkeshögskolelagen, 37 §"
+      },
+      {
+        "id": "safe-environment",
+        "title": "Rätt till en trygg studiemiljö",
+        "text": "Den studerande har rätt till en trygg studiemiljö. För det ändamålet får högskolan anta ordningsregler.",
+        "source": "Universitetslagen, 41 a §; Yrkeshögskolelagen, 31 §"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universitetslagen (yliopistolaki 558/2009), på svenska",
+        "url": "https://www.finlex.fi/sv/lagstiftning/2009/558"
+      },
+      {
+        "label": "Yrkeshögskolelagen (ammattikorkeakoululaki 932/2014), på svenska",
+        "url": "https://www.finlex.fi/sv/lagstiftning/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordlista för antagningen",
+    "sourceLabel": "Källa",
+    "rightsLink": "Dina rättigheter när du söker",
+    "intro": "Ord som du möter i finländska högskolors antagningsgrunder och på den här webbplatsen. Inom parentes står den finska termen så som den skrivs i dokumenten. Definitionerna kommer från lagarna om universitet och yrkeshögskolor och från högskolornas gemensamma antagningssajter, lästa den 22 december 2026; vid varje ord anges källan.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet (yliopisto)",
+        "definition": "En högskola där man kan avlägga lägre och högre högskoleexamina samt påbyggnadsexamina. Utbildningen för lägre högskoleexamen bygger på forskning eller konstnärlig verksamhet och på yrkespraxis inom området.",
+        "source": "Universitetslagen, 7 §; Statsrådets förordning 794/2004, 7 §"
+      },
+      {
+        "id": "uas",
+        "term": "Yrkeshögskola (ammattikorkeakoulu, AMK)",
+        "definition": "En högskola som utbildar för yrkesinriktade expertuppgifter utifrån arbetslivets behov. Studierna för den första examen motsvarar tre till fyra läsårs heltidsstudier, av särskilda skäl mer.",
+        "source": "Yrkeshögskolelagen, 4 och 14 §"
+      },
+      {
+        "id": "bachelor",
+        "term": "Lägre högskoleexamen, kandidatexamen (alempi korkeakoulututkinto)",
+        "definition": "Den första examen vid ett universitet: 180 studiepoäng eller tre läsårs heltidsstudier. Kandidatexamen i bildkonst omfattar 210 studiepoäng och tre och ett halvt år.",
+        "source": "Statsrådets förordning 794/2004, 8 §; Universitetslagen, 40 §"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Antagning till både lägre och högre högskoleexamen (alempi ja ylempi korkeakoulututkinto)",
+        "definition": "Ett universitet får anta en studerande för lägre högskoleexamen, högre högskoleexamen eller båda på en gång. Den som antagits för båda söker inte separat till den högre. Den målsatta tiden för de flesta högre högskoleexamina är två läsår.",
+        "source": "Universitetslagen, 36, 40 och 41 §"
+      },
+      {
+        "id": "credit",
+        "term": "Studiepoäng (opintopiste, op)",
+        "definition": "Måttet på studiernas omfattning. Vid universiteten motsvarar de 1 600 timmars arbete som ett läsår i genomsnitt kräver 60 studiepoäng.",
+        "source": "Statsrådets förordning 794/2004, 5 §"
+      },
+      {
+        "id": "joint-application",
+        "term": "Gemensam ansökan (yhteishaku)",
+        "definition": "Högskolornas riksomfattande ansökningsomgång, där studerande antas till examensstudier. Ansökan fylls i i tjänsten Opintopolku (Studyinfo på engelska).",
+        "source": "Universitetslagen, 36 a §; Yrkeshögskolelagen, 28 a §; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Separat antagning (erillisvalinta)",
+        "definition": "Antagning som en högskola ordnar själv i stället för genom den gemensamma ansökan, till exempel till utbildning på främmande språk. På engelska sidor kallas den också separate application, direct application eller rolling admission.",
+        "source": "Universitetslagen, 36 a §; Yrkeshögskolelagen, 28 a §"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Betygsbaserad antagning (todistusvalinta)",
+        "definition": "Antagning utifrån vitsorden i ett skolbetyg, utan urvalsprov. I den gemensamma ansökan poängsätter yrkeshögskolorna den finländska studentexamen, EB-, IB- och RP/DIA-examen och en finländsk yrkesinriktad examen. Lettiska, litauiska och estniska betyg finns inte på listan, men vissa högskolor godtar dem i sin egen separata antagning.",
+        "source": "uasinfo.fi, betygsbaserad antagning; antagningssidorna för LAB, Centria och Arcada, lästa den 13 december 2026"
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Urvalsprov (valintakoe)",
+        "definition": "Ett prov som används för att välja studerande. Det är avgiftsfritt för den sökande.",
+        "source": "Universitetslagen, 8 §; Yrkeshögskolelagen, 12 §"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "Yrkeshögskolornas gemensamma digitala urvalsprov för utbildningar på engelska. Det görs på distans på egen dator och bara en gång, oavsett hur många utbildningar du har valt. Alla utbildningar använder det inte.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Studentexamen i Finland (ylioppilastutkinto)",
+        "definition": "Den finländska gymnasieexamen som ger behörighet för högskolestudier. Vitsorden poängsätts i den betygsbaserade antagningen.",
+        "source": "Universitetslagen, 37 §; Yrkeshögskolelagen, 25 §; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Antagningsgrunder (valintaperusteet)",
+        "definition": "Reglerna för hur en högskola väljer sina studerande. Varje högskola bestämmer dem själv; likvärdiga grunder ska tillämpas på sökande i samma grupp.",
+        "source": "Universitetslagen, 36 §; Yrkeshögskolelagen, 28 §"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "Förstagångssökande (ensikertalainen)",
+        "definition": "En person som varken har avlagt högskoleexamen inom det finländska systemet eller tagit emot en studieplats som leder till en sådan. Hit räknas också den som tog emot en plats i en utbildning som började våren 2014 eller tidigare men inte har avlagt examen. En del av platserna i den gemensamma ansökan är reserverad för gruppen.",
+        "source": "Universitetslagen, 36 b §; Yrkeshögskolelagen, 28 b §"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "Mottagande av studieplats (opiskelupaikan vastaanottaminen)",
+        "definition": "Att inom den tid som anges i antagningsmeddelandet meddela högskolan att du tar emot platsen. Du får ta emot bara en examensplats bland de utbildningar som börjar samma termin.",
+        "source": "Universitetslagen, 38 §; Yrkeshögskolelagen, 28 c §"
+      },
+      {
+        "id": "enrolment",
+        "term": "Anmälan som närvarande eller frånvarande (ilmoittautuminen läsnä olevaksi tai poissa olevaksi)",
+        "definition": "Den anmälan som en studerande gör varje läsår. Den som inte anmäler sig förlorar studierätten.",
+        "source": "Universitetslagen, 39 och 43 §; Yrkeshögskolelagen, 29 och 32 §"
+      },
+      {
+        "id": "academic-year",
+        "term": "Läsår och terminer (lukuvuosi, syyslukukausi, kevätlukukausi)",
+        "definition": "Läsåret börjar den 1 augusti och slutar den 31 juli. Höstterminen slutar den 31 december och vårterminen börjar den 1 januari; högskolan bestämmer undervisningsperioderna.",
+        "source": "Universitetslagen, 39 §; Yrkeshögskolelagen, 29 §"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Läsårsavgift (lukuvuosimaksu)",
+        "definition": "Den årliga avgiften för utbildning på andra språk än finska och svenska. Den tas inte ut av medborgare i länder inom Europeiska ekonomiska samarbetsområdet eller av flera andra grupper.",
+        "source": "Universitetslagen, 10 §; Yrkeshögskolelagen, 13 a §"
+      },
+      {
+        "id": "application-fee",
+        "term": "Ansökningsavgift (hakemusmaksu)",
+        "definition": "En avgift som Utbildningsstyrelsen i Finland tar ut för varje ansökningstermin. Ansökan från den som är betalningsskyldig behandlas först efter betalning. Medborgare i länder inom Europeiska ekonomiska samarbetsområdet betalar den inte.",
+        "source": "Universitetslagen, 8 a §; Yrkeshögskolelagen, 12 a §"
+      },
+      {
+        "id": "correction-request",
+        "term": "Begäran om omprövning (oikaisuvaatimus)",
+        "definition": "En begäran om att högskolan ska ompröva sitt eget beslut, till exempel om antagning. För ett antagningsbeslut är tiden 14 dagar från det att resultatet offentliggjordes.",
+        "source": "Universitetslagen, 82 §; Yrkeshögskolelagen, 57 §"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Överflyttande studerande (siirto-opiskelija)",
+        "definition": "En studerande som redan har antagits till examensstudier och vars studierätt överförs från en högskola till en annan, eller från en examen till en annan inom högskolan. Antagningar för överflyttande är inte öppna för den som kommer direkt från gymnasiet.",
+        "source": "Universitetslagen, 36 §; Yrkeshögskolelagen, 28 §"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Dine rettigheder, når du søger en videregående uddannelse",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukendte ord? Se ordlisten",
+    "intro": "Hvad finsk lov giver ansøgere og studerende: hvem der kan søge, hvornår studierne er gratis, hvor mange studiepladser man må tage imod, og hvordan man klager over en afgørelse om optagelse eller en karakter. Finland har to slags videregående uddannelsesinstitutioner med hver sin lov; reglerne nedenfor er næsten de samme i begge.",
+    "checkedNote": "Udarbejdet automatisk ud fra teksterne i universitetsloven (yliopistolaki 558/2009) og loven om professionshøjskoler (ammattikorkeakoululaki 932/2014), som vi læste dem på finlex.fi den 22. december 2026. Ingen jurist har gennemgået teksten. Ændringer i den anden lov, der træder i kraft den 1. august 2028, er ikke med. Dette er ikke juridisk rådgivning: det er lovenes finske og svenske tekster og den enkelte institutions optagelseskriterier, der gælder.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "En udenlandsk gymnasial uddannelse kan give adgang",
+        "text": "Ud over finske eksaminer godkendes uddannelse fra udlandet, hvis den giver adgang til videregående uddannelse i det land, hvor den er gennemført; for universiteter gælder det adgang til tilsvarende studier. En institution kan også optage en person, som den på anden måde vurderer har tilstrækkelig viden og tilstrækkelige færdigheder.",
+        "source": "Universitetsloven, § 37; Loven om professionshøjskoler, § 25"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "Samme kriterier inden for en gruppe ansøgere",
+        "text": "Institutionen fastsætter selv sine optagelseskriterier. Den må inddele ansøgerne i grupper efter uddannelsesbaggrund, men skal bruge ensartede kriterier over for alle i samme gruppe. Et universitet må gøre begrænsede undtagelser for at sikre en sproggruppes uddannelsesbehov.",
+        "source": "Universitetsloven, § 36; Loven om professionshøjskoler, § 28"
+      },
+      {
+        "id": "health",
+        "title": "Dit helbred er ikke i sig selv en grund til afslag",
+        "text": "Et forhold, der vedrører dit helbred eller din funktionsevne, må ikke hindre optagelse. Undtagelsen er fagområder med særlige sikkerhedskrav: Her kan den, der ikke kan klare studiets praktiske opgaver eller praktik, afvises, hvis hindringen ikke kan fjernes med rimelige midler. Institutionen skal oplyse ansøgerne om sådanne krav.",
+        "source": "Universitetsloven, § 37 a; Loven om professionshøjskoler, § 26"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Fælles ansøgning er reglen, særskilt optagelse undtagelsen",
+        "text": "Optagelse på studier, der fører til en grad, sker gennem den landsdækkende fælles ansøgningsrunde. I de tilfælde, som lovene opregner, kan institutionen i stedet holde sin egen særskilte optagelse, for eksempel til uddannelser på et fremmedsprog eller til ubesatte pladser. En særskilt optagelse kan være fleksibel: Hver ansøgning afgøres for sig, og optagelsen slutter, når der er valgt nok studerende.",
+        "source": "Universitetsloven, § 36 a; Loven om professionshøjskoler, § 28 a"
+      },
+      {
+        "id": "one-place",
+        "title": "Kun én studieplads pr. semester",
+        "text": "Du må kun tage imod én plads, der fører til en videregående grad, blandt de uddannelser, der begynder i samme semester. Det gælder alle institutioner i Finland under ét. Pladser til studerende, der skifter, er ikke omfattet af reglen.",
+        "source": "Universitetsloven, § 38; Loven om professionshøjskoler, § 28 c"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "En plads, der ikke bekræftes i tide, går tabt",
+        "text": "I meddelelsen om optagelse står en frist for at tage imod pladsen. Hvis du ikke inden fristen meddeler institutionen, at du tager imod, mister du pladsen.",
+        "source": "Universitetsloven, § 38; Loven om professionshøjskoler, § 28 c"
+      },
+      {
+        "id": "first-time-places",
+        "title": "En del af pladserne er til førstegangsansøgere",
+        "text": "I den fælles ansøgningsrunde skal institutionerne reservere en del af pladserne til personer, der hverken har en finsk videregående grad eller har taget imod en plads, der fører til en. Det er ikke et krav for uddannelser på et fremmedsprog, eller hvor der optages meget få studerende. Alle andre skal også have en rimelig mulighed for at komme ind.",
+        "source": "Universitetsloven, § 36 b; Loven om professionshøjskoler, § 28 b"
+      },
+      {
+        "id": "free-study",
+        "title": "Undervisning og optagelsesprøver er gratis, medmindre loven siger andet",
+        "text": "Undervisning, der fører til en grad, og de optagelsesprøver, der bruges ved optagelsen, er gratis. Undtagelsen er studieafgiften for uddannelser på andre sprog end finsk og svensk. Ansøgere til sådanne uddannelser kan også blive mødt med krav om en international test, der koster penge.",
+        "source": "Universitetsloven, §§ 8 og 10; Loven om professionshøjskoler, §§ 12 og 13 a"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Hvem der ikke betaler studieafgift",
+        "text": "For uddannelser på andre sprog end finsk og svensk skal institutionen opkræve en årlig afgift, der mindst dækker omkostningerne ved uddannelsen. Den opkræves ikke hos statsborgere i lande i Det Europæiske Økonomiske Samarbejdsområde, hos personer, der efter en aftale med EU er ligestillet med EU-borgere, eller hos deres familiemedlemmer. Indehavere af EU's blå kort, af permanent opholdstilladelse eller af EU-opholdstilladelse som fastboende udlænding efter den finske udlændingelov og flere andre grupper, som lovene opregner, betaler heller ikke.",
+        "source": "Universitetsloven, § 10; Loven om professionshøjskoler, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "title": "Ansøgningsgebyret gælder ikke EØS-borgere",
+        "text": "Den finske uddannelsesstyrelse (Opetushallitus) opkræver et ansøgningsgebyr for hvert semester, og ansøgningen behandles først, når gebyret er betalt. Statsborgere i lande i Det Europæiske Økonomiske Samarbejdsområde og deres familiemedlemmer betaler det ikke; de øvrige fritagne grupper er opregnet i lovene.",
+        "source": "Universitetsloven, § 8 a; Loven om professionshøjskoler, § 12 a"
+      },
+      {
+        "id": "contest-admission",
+        "title": "14 dage til at anfægte en afgørelse om optagelse",
+        "text": "Du kan bede institutionen om at omgøre en afgørelse om optagelse inden for 14 dage efter, at resultaterne er offentliggjort. Når resultaterne offentliggøres, skal det oplyses, hvordan du kan få at vide, hvordan kriterierne er anvendt på dig. En ændring må ikke stille nogen, der allerede er optaget, dårligere.",
+        "source": "Universitetsloven, § 82; Loven om professionshøjskoler, § 57"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "Hvornår du kan udskyde studierne det første år",
+        "text": "Når du har taget imod en plads, skal du indskrive dig og derefter hvert studieår melde dig som aktiv eller fraværende. I det første studieår kan du kun melde dig som fraværende af en grund, som loven nævner: værnepligt eller civil tjeneste efter finsk lov, orlov for at passe dit barn i forbindelse med fødsel eller adoption, eller egen sygdom eller skade, der hindrer dig i at begynde.",
+        "source": "Universitetsloven, § 39; Loven om professionshøjskoler, § 29"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "Hvor længe du må studere",
+        "text": "På et universitet må du bruge et år mere end den fastsatte tid på en bachelorgrad alene, og to år mere end den samlede fastsatte tid, hvis du er optaget på både en bachelor- og en kandidatgrad. På en professionshøjskole har en fuldtidsstuderende ét ekstra år. Visse former for fravær, for eksempel orlov i forbindelse med et barns fødsel, tæller ikke med.",
+        "source": "Universitetsloven, § 41; Loven om professionshøjskoler, § 30"
+      },
+      {
+        "id": "more-time",
+        "title": "Du kan søge om mere tid",
+        "text": "Hvis du ikke er færdig til tiden, giver institutionen efter ansøgning ekstra tid, hvis du fremlægger en målrettet og gennemførlig plan for at afslutte studierne og kan blive færdig inden for rimelig tid. Den skal tage hensyn til din livssituation. Uden ekstra tid, eller hvis du ikke melder dig, mister du retten til at studere.",
+        "source": "Universitetsloven, §§ 42 og 43; Loven om professionshøjskoler, §§ 30 a og 32"
+      },
+      {
+        "id": "see-your-work",
+        "title": "Du kan se din bedømte opgave",
+        "text": "Du har ret til at få at vide, hvordan bedømmelseskriterierne er anvendt på din opgave, og skal have mulighed for at se en bedømt skriftlig eller på anden måde gemt opgave. Sådanne opgaver opbevares i mindst seks måneder efter offentliggørelsen af resultaterne.",
+        "source": "Universitetsloven, § 44; Loven om professionshøjskoler, § 37"
+      },
+      {
+        "id": "contest-grade",
+        "title": "Sådan anfægter du en karakter",
+        "text": "Bed først den underviser, der gav karakteren, om at rette den, mundtligt eller skriftligt, inden for 14 dage efter, at du har haft mulighed for at få resultatet og anvendelsen af kriterierne at vide. Er du uenig i svaret, kan du gå til eksamensnævnet eller et lignende organ inden for yderligere 14 dage. På et universitet anfægtes karakteren for et kandidatspeciale direkte hos det organ, som universitetet har udpeget. En afgørelse om en karakter kan ikke påklages yderligere.",
+        "source": "Universitetsloven, §§ 82 og 84; Loven om professionshøjskoler, §§ 57 og 60"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Tidligere studier og færdigheder kan tælle med",
+        "text": "Efter institutionens afgørelse kan studier gennemført på en anden institution i Finland eller i udlandet godskrives i din grad eller erstatte en del af den. Færdigheder, der er dokumenteret på anden måde, kan også anerkendes.",
+        "source": "Universitetsloven, § 44; Loven om professionshøjskoler, § 37"
+      },
+      {
+        "id": "safe-environment",
+        "title": "Retten til et trygt studiemiljø",
+        "text": "En studerende har ret til et trygt studiemiljø. Til det formål kan institutionen vedtage ordensregler.",
+        "source": "Universitetsloven, § 41 a; Loven om professionshøjskoler, § 31"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universitetsloven (yliopistolaki 558/2009), på finsk",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/558"
+      },
+      {
+        "label": "Loven om professionshøjskoler (ammattikorkeakoululaki 932/2014), på finsk",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om optagelse",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheder, når du søger",
+    "intro": "Ord, du møder i finske institutioners optagelseskriterier og på dette websted. I parentes står det finske begreb, som det skrives i dokumenterne. Definitionerne kommer fra lovene om universiteter og professionshøjskoler og fra institutionernes fælles websteder om optagelse, læst den 22. december 2026; ved hvert ord står kilden.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet (yliopisto)",
+        "definition": "En institution, hvor man kan tage bachelor-, kandidat- og forskeruddannelsesgrader og tilsvarende kunstneriske grader. Undervisningen til en bachelorgrad bygger på forskning eller kunstnerisk virksomhed og på faglig praksis i området.",
+        "source": "Universitetsloven, § 7; Regeringens forordning 794/2004, § 7"
+      },
+      {
+        "id": "uas",
+        "term": "Professionshøjskole (ammattikorkeakoulu, AMK)",
+        "definition": "En videregående uddannelsesinstitution, der ud fra arbejdslivets behov uddanner til fagligt specialistarbejde. Studierne til den første grad svarer til tre til fire studieårs fuldtidsstudier, af særlige grunde mere.",
+        "source": "Loven om professionshøjskoler, §§ 4 og 14"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bachelorgrad på et universitet (alempi korkeakoulututkinto)",
+        "definition": "Den første grad på et universitet: 180 studiepoint eller tre studieårs fuldtidsstudier. En bachelorgrad i billedkunst er på 210 studiepoint og tre et halvt år.",
+        "source": "Regeringens forordning 794/2004, § 8; Universitetsloven, § 40"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Optagelse på både bachelor- og kandidatgrad (alempi ja ylempi korkeakoulututkinto)",
+        "definition": "Et universitet kan optage en studerende på en bachelorgrad, en kandidatgrad eller begge på én gang. Den, der er optaget på begge, søger ikke særskilt om kandidatgraden. Den fastsatte tid for de fleste kandidatgrader er to studieår.",
+        "source": "Universitetsloven, §§ 36, 40 og 41"
+      },
+      {
+        "id": "credit",
+        "term": "Studiepoint (opintopiste, op)",
+        "definition": "Måleenheden for studiernes omfang. På universiteterne svarer de 1.600 timers arbejde, som et studieår i gennemsnit kræver, til 60 studiepoint.",
+        "source": "Regeringens forordning 794/2004, § 5"
+      },
+      {
+        "id": "joint-application",
+        "term": "Fælles ansøgning (yhteishaku)",
+        "definition": "Institutionernes landsdækkende ansøgningsrunde, hvor der optages studerende på studier, der fører til en grad. Ansøgningen udfyldes i tjenesten Opintopolku (Studyinfo på engelsk).",
+        "source": "Universitetsloven, § 36 a; Loven om professionshøjskoler, § 28 a; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Særskilt optagelse (erillisvalinta)",
+        "definition": "Optagelse, som en institution selv holder i stedet for den fælles ansøgningsrunde, for eksempel til uddannelser på et fremmedsprog. På engelske sider kaldes den også separate application, direct application eller rolling admission.",
+        "source": "Universitetsloven, § 36 a; Loven om professionshøjskoler, § 28 a"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Optagelse på eksamensbevis (todistusvalinta)",
+        "definition": "Udvælgelse efter karaktererne på et eksamensbevis fra en gymnasial uddannelse, uden optagelsesprøve. I den fælles ansøgningsrunde giver professionshøjskolerne point for den finske studentereksamen, EB-, IB- og RP/DIA-eksamen og en finsk erhvervsuddannelse. Lettiske, litauiske og estiske beviser er ikke på listen, men nogle institutioner godkender dem i deres egen særskilte optagelse.",
+        "source": "uasinfo.fi, optagelse på eksamensbevis; optagelsessiderne for LAB, Centria og Arcada, læst den 13. december 2026"
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Optagelsesprøve (valintakoe)",
+        "definition": "En prøve, der bruges til at udvælge studerende. Den er gratis for ansøgeren.",
+        "source": "Universitetsloven, § 8; Loven om professionshøjskoler, § 12"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "Professionshøjskolernes fælles digitale optagelsesprøve til uddannelser på engelsk. Den tages på afstand på egen computer og kun én gang, uanset hvor mange uddannelser man har valgt. Ikke alle uddannelser bruger den.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Finsk studentereksamen (ylioppilastutkinto)",
+        "definition": "Den finske gymnasiale afgangseksamen, der giver adgang til videregående uddannelse. Karaktererne omregnes til point ved optagelse på eksamensbevis.",
+        "source": "Universitetsloven, § 37; Loven om professionshøjskoler, § 25; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Optagelseskriterier (valintaperusteet)",
+        "definition": "Reglerne for, hvordan en institution udvælger sine studerende. Hver institution fastsætter dem selv; ansøgere i samme gruppe skal behandles efter ensartede kriterier.",
+        "source": "Universitetsloven, § 36; Loven om professionshøjskoler, § 28"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "Førstegangsansøger (ensikertalainen)",
+        "definition": "En person, der hverken har en videregående grad i det finske system eller har taget imod en plads, der fører til en. Det gælder også den, der tog imod en plads på en uddannelse, der begyndte i foråret 2014 eller tidligere, men ikke fik en grad. En del af pladserne i den fælles ansøgningsrunde er reserveret til denne gruppe.",
+        "source": "Universitetsloven, § 36 b; Loven om professionshøjskoler, § 28 b"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "At tage imod en studieplads (opiskelupaikan vastaanottaminen)",
+        "definition": "At meddele institutionen inden fristen i meddelelsen om optagelse, at du tager pladsen. Du må kun tage imod én plads blandt de uddannelser, der begynder i samme semester.",
+        "source": "Universitetsloven, § 38; Loven om professionshøjskoler, § 28 c"
+      },
+      {
+        "id": "enrolment",
+        "term": "Tilmelding som aktiv eller fraværende (ilmoittautuminen läsnä olevaksi tai poissa olevaksi)",
+        "definition": "Den tilmelding, en studerende foretager hvert studieår. En studerende, der ikke tilmelder sig, mister retten til at studere.",
+        "source": "Universitetsloven, §§ 39 og 43; Loven om professionshøjskoler, §§ 29 og 32"
+      },
+      {
+        "id": "academic-year",
+        "term": "Studieår og semestre (lukuvuosi, syyslukukausi, kevätlukukausi)",
+        "definition": "Studieåret løber fra den 1. august til den 31. juli. Efterårssemestret slutter den 31. december, og forårssemestret begynder den 1. januar; institutionen fastsætter undervisningsperioderne.",
+        "source": "Universitetsloven, § 39; Loven om professionshøjskoler, § 29"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studieafgift (lukuvuosimaksu)",
+        "definition": "Den årlige afgift for uddannelser på andre sprog end finsk og svensk. Den opkræves ikke hos statsborgere i lande i Det Europæiske Økonomiske Samarbejdsområde og flere andre grupper.",
+        "source": "Universitetsloven, § 10; Loven om professionshøjskoler, § 13 a"
+      },
+      {
+        "id": "application-fee",
+        "term": "Ansøgningsgebyr (hakemusmaksu)",
+        "definition": "Et gebyr, som den finske uddannelsesstyrelse opkræver for hvert ansøgningssemester. Ansøgninger fra dem, der skal betale, behandles først efter betaling. Statsborgere i lande i Det Europæiske Økonomiske Samarbejdsområde betaler det ikke.",
+        "source": "Universitetsloven, § 8 a; Loven om professionshøjskoler, § 12 a"
+      },
+      {
+        "id": "correction-request",
+        "term": "Anmodning om omgørelse (oikaisuvaatimus)",
+        "definition": "En anmodning om, at institutionen ser på sin egen afgørelse igen, for eksempel om optagelse. For en afgørelse om optagelse er fristen 14 dage fra offentliggørelsen af resultaterne.",
+        "source": "Universitetsloven, § 82; Loven om professionshøjskoler, § 57"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Studerende, der skifter (siirto-opiskelija)",
+        "definition": "En studerende, der allerede er optaget på et studium, og hvis ret til at studere flyttes fra én institution til en anden eller fra én grad til en anden på samme institution. Optagelser for studerende, der skifter, er ikke åbne for den, der kommer direkte fra gymnasiet.",
+        "source": "Universitetsloven, § 36; Loven om professionshøjskoler, § 28"
+      }
+    ]
+  }
+}

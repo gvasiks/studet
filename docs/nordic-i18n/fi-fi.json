@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Oikeutesi, kun haet korkeakouluun",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lähteet",
+    "glossaryLink": "Outoja sanoja? Katso sanasto",
+    "intro": "Mitä Suomen lait antavat hakijalle ja opiskelijalle: kuka voi hakea, milloin opiskelu on maksutonta, montako opiskelupaikkaa saa ottaa vastaan ja miten valintapäätös tai arvosana riitautetaan. Suomessa on kahdenlaisia korkeakouluja, ja kummallakin on oma lakinsa; alla olevat säännöt ovat molemmissa lähes samat.",
+    "checkedNote": "Laadittu automaattisesti yliopistolain (558/2009) ja ammattikorkeakoululain (932/2014) teksteistä, jotka luimme finlex.fi-sivustolta 22. joulukuuta 2026. Juristi ei ole tarkistanut tekstiä. Jälkimmäisen lain muutokset, jotka tulevat voimaan 1. elokuuta 2028, eivät ole mukana. Tämä ei ole oikeudellista neuvontaa: ratkaisevia ovat lakien suomen- ja ruotsinkieliset tekstit ja kunkin korkeakoulun valintaperusteet.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ulkomainen toisen asteen koulutus voi antaa kelpoisuuden",
+        "text": "Suomalaisten tutkintojen lisäksi hyväksytään ulkomailla suoritettu koulutus, jos se antaa suoritusmaassaan kelpoisuuden korkeakouluopintoihin; yliopistoissa kelpoisuuden vastaaviin opintoihin. Korkeakoulu voi ottaa opiskelijaksi myös henkilön, jolla se katsoo muuten olevan riittävät tiedot ja taidot.",
+        "source": "Yliopistolaki, 37 §; Ammattikorkeakoululaki, 25 §"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "Samassa hakijaryhmässä samat perusteet",
+        "text": "Korkeakoulu päättää itse valintaperusteistaan. Se voi jakaa hakijat ryhmiin koulutustaustan mukaan, mutta samaan ryhmään kuuluviin on sovellettava yhdenmukaisia perusteita. Yliopisto voi poiketa tästä rajoitetusti jonkin kieliryhmän koulutustarpeen turvaamiseksi.",
+        "source": "Yliopistolaki, 36 §; Ammattikorkeakoululaki, 28 §"
+      },
+      {
+        "id": "health",
+        "title": "Terveydentila ei sinänsä ole hylkäämisen syy",
+        "text": "Terveydentilaan tai toimintakykyyn liittyvä seikka ei saa olla esteenä opiskelijaksi ottamiselle. Poikkeuksena ovat alat, joilla on erityisiä turvallisuusvaatimuksia: niille voidaan jättää ottamatta henkilö, joka ei kykene opintojen käytännön tehtäviin tai harjoitteluun, jos estettä ei voida poistaa kohtuullisin toimin. Korkeakoulun on kerrottava hakijoille tällaisista vaatimuksista.",
+        "source": "Yliopistolaki, 37 a §; Ammattikorkeakoululaki, 26 §"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Yhteishaku on pääsääntö, erillisvalinta poikkeus",
+        "text": "Tutkinto-opiskelijat valitaan valtakunnallisessa yhteishaussa. Laeissa luetelluissa tapauksissa korkeakoulu voi järjestää sen sijaan oman erillisvalinnan, esimerkiksi vieraskieliseen koulutukseen tai täyttämättä jääneille paikoille. Erillisvalinta voi olla joustava: jokainen hakemus ratkaistaan erikseen, ja valinta päättyy, kun opiskelijoita on valittu riittävästi.",
+        "source": "Yliopistolaki, 36 a §; Ammattikorkeakoululaki, 28 a §"
+      },
+      {
+        "id": "one-place",
+        "title": "Vain yksi opiskelupaikka lukukaudessa",
+        "text": "Saat ottaa vastaan vain yhden korkeakoulututkintoon johtavan paikan samana lukukautena alkavasta koulutuksesta. Tämä koskee kaikkia Suomen korkeakouluja yhteensä. Sääntö ei koske siirto-opiskelupaikkoja.",
+        "source": "Yliopistolaki, 38 §; Ammattikorkeakoululaki, 28 c §"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "Paikka, jota ei vahvisteta ajoissa, menetetään",
+        "text": "Hyväksymisilmoituksessa on määräaika paikan vastaanottamiselle. Jos et sen kuluessa ilmoita korkeakoululle ottavasi paikan vastaan, menetät sen.",
+        "source": "Yliopistolaki, 38 §; Ammattikorkeakoululaki, 28 c §"
+      },
+      {
+        "id": "first-time-places",
+        "title": "Osa paikoista on ensikertalaisille",
+        "text": "Yhteishaussa korkeakoulujen on varattava osa paikoista niille, jotka eivät ole suorittaneet suomalaista korkeakoulututkintoa eivätkä ottaneet vastaan siihen johtavaa paikkaa. Tämä ei ole pakollista vieraskielisessä koulutuksessa eikä silloin, kun opiskelijoita valitaan hyvin vähän. Myös muilla on oltava asianmukainen mahdollisuus päästä opiskelemaan.",
+        "source": "Yliopistolaki, 36 b §; Ammattikorkeakoululaki, 28 b §"
+      },
+      {
+        "id": "free-study",
+        "title": "Opetus ja valintakokeet ovat maksuttomia, jollei laissa toisin säädetä",
+        "text": "Tutkintoon johtava opetus ja opiskelijavalinnan valintakokeet ovat maksuttomia. Poikkeus on lukuvuosimaksu muussa kuin suomen- tai ruotsinkielisessä koulutuksessa. Sellaiseen koulutukseen hakevalta voidaan edellyttää myös kansainvälistä maksullista testiä.",
+        "source": "Yliopistolaki, 8 ja 10 §; Ammattikorkeakoululaki, 12 ja 13 a §"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Kuka ei maksa lukuvuosimaksua",
+        "text": "Muussa kuin suomen- tai ruotsinkielisessä koulutuksessa korkeakoulun on perittävä vuosittainen maksu, joka kattaa vähintään koulutuksen kustannukset. Sitä ei peritä Euroopan talousalueen maiden kansalaisilta, EU:n kanssa tehdyn sopimuksen perusteella EU-kansalaiseen rinnastettavilta eikä heidän perheenjäseniltään. Maksua eivät maksa myöskään EU:n sinisen kortin haltijat, henkilöt, joilla on ulkomaalaislain mukainen pysyvä oleskelulupa tai pitkään oleskelleen EU-oleskelulupa, eivätkä useat muut laeissa luetellut ryhmät.",
+        "source": "Yliopistolaki, 10 §; Ammattikorkeakoululaki, 13 a §"
+      },
+      {
+        "id": "application-fee",
+        "title": "Hakemusmaksu ei koske ETA-maiden kansalaisia",
+        "text": "Opetushallitus perii hakemusmaksun jokaiselta lukukaudelta, eikä hakemusta käsitellä ennen kuin maksu on suoritettu. Euroopan talousalueen maiden kansalaiset ja heidän perheenjäsenensä eivät maksa sitä; muut vapautetut ryhmät luetellaan laeissa.",
+        "source": "Yliopistolaki, 8 a §; Ammattikorkeakoululaki, 12 a §"
+      },
+      {
+        "id": "contest-admission",
+        "title": "Valintapäätökseen voi vaatia oikaisua 14 päivän ajan",
+        "text": "Voit vaatia korkeakoululta oikaisua valintapäätökseen 14 päivän kuluessa tulosten julkistamisesta. Tuloksia julkistettaessa on kerrottava, miten saat tietää, kuinka perusteita sovellettiin sinuun. Oikaisu ei saa huonontaa kenenkään jo valitun asemaa.",
+        "source": "Yliopistolaki, 82 §; Ammattikorkeakoululaki, 57 §"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "Milloin opintojen aloitusta voi lykätä ensimmäisenä vuonna",
+        "text": "Kun olet ottanut paikan vastaan, sinun on ilmoittauduttava korkeakouluun ja sen jälkeen joka lukuvuosi läsnä olevaksi tai poissa olevaksi. Ensimmäisenä lukuvuonna voit ilmoittautua poissa olevaksi vain laissa mainitusta syystä: suorittaaksesi asevelvollisuutta, siviilipalvelusta tai naisten vapaaehtoista asepalvelusta, hoitaaksesi lastasi syntymän tai adoption yhteydessä tai siksi, että oma sairautesi tai vammasi estää aloittamisen.",
+        "source": "Yliopistolaki, 39 §; Ammattikorkeakoululaki, 29 §"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "Kuinka kauan saa opiskella",
+        "text": "Yliopistossa pelkkään kandidaatin tutkintoon saa käyttää vuoden yli tavoiteajan, ja jos sinut on otettu suorittamaan sekä alempaa että ylempää tutkintoa, kaksi vuotta yli niiden yhteenlasketun tavoiteajan. Ammattikorkeakoulussa kokopäiväopiskelijalla on yksi lisävuosi. Tiettyjä poissaoloja, kuten vapaata lapsen syntymän yhteydessä, ei lasketa mukaan.",
+        "source": "Yliopistolaki, 41 §; Ammattikorkeakoululaki, 30 §"
+      },
+      {
+        "id": "more-time",
+        "title": "Lisäaikaa voi hakea",
+        "text": "Jos et ole valmistunut ajoissa, korkeakoulu myöntää hakemuksesta lisäaikaa, kun esität tavoitteellisen ja toteuttamiskelpoisen suunnitelman ja voit saattaa opinnot loppuun kohtuullisessa ajassa. Sen on otettava huomioon elämäntilanteesi. Ilman lisäaikaa tai ilmoittautumista menetät opiskeluoikeuden.",
+        "source": "Yliopistolaki, 42 ja 43 §; Ammattikorkeakoululaki, 30 a ja 32 §"
+      },
+      {
+        "id": "see-your-work",
+        "title": "Voit nähdä arvostellun työsi",
+        "text": "Sinulla on oikeus saada tietää, miten arvosteluperusteita on sovellettu työhösi, ja sinulle on annettava tilaisuus tutustua arvosteltuun kirjalliseen tai muuten tallennettuun suoritukseen. Suoritukset säilytetään vähintään kuusi kuukautta tulosten julkistamisesta.",
+        "source": "Yliopistolaki, 44 §; Ammattikorkeakoululaki, 37 §"
+      },
+      {
+        "id": "contest-grade",
+        "title": "Miten arvosanaan haetaan oikaisua",
+        "text": "Pyydä ensin oikaisua arvostelun tehneeltä opettajalta suullisesti tai kirjallisesti 14 päivän kuluessa siitä, kun sinulla on ollut tilaisuus saada tietää tulos ja arvosteluperusteiden soveltaminen. Jos olet eri mieltä vastauksesta, voit vaatia oikaisua tutkintolautakunnalta tai vastaavalta toimielimeltä vielä 14 päivän kuluessa. Yliopistossa pro gradu -tutkielman arvosteluun vaaditaan oikaisua suoraan yliopiston määräämältä toimielimeltä. Arvosanaa koskevasta päätöksestä ei voi enää valittaa.",
+        "source": "Yliopistolaki, 82 ja 84 §; Ammattikorkeakoululaki, 57 ja 60 §"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Aiemmat opinnot ja osaaminen voidaan lukea hyväksi",
+        "text": "Korkeakoulun päätöksellä muussa oppilaitoksessa Suomessa tai ulkomailla suoritettuja opintoja voidaan lukea hyväksi tutkintoon tai niillä voidaan korvata osa siitä. Myös muulla tavoin osoitettu osaaminen voidaan tunnustaa.",
+        "source": "Yliopistolaki, 44 §; Ammattikorkeakoululaki, 37 §"
+      },
+      {
+        "id": "safe-environment",
+        "title": "Oikeus turvalliseen opiskeluympäristöön",
+        "text": "Opiskelijalla on oikeus turvalliseen opiskeluympäristöön. Sitä varten korkeakoulu voi hyväksyä järjestyssäännöt.",
+        "source": "Yliopistolaki, 41 a §; Ammattikorkeakoululaki, 31 §"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yliopistolaki (558/2009)",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/558"
+      },
+      {
+        "label": "Ammattikorkeakoululaki (932/2014)",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Hakusanasto",
+    "sourceLabel": "Lähde",
+    "rightsLink": "Oikeutesi, kun haet",
+    "intro": "Sanoja, joita kohtaat Suomen korkeakoulujen valintaperusteissa ja tällä sivustolla. Määritelmät ovat yliopisto- ja ammattikorkeakoululaista sekä korkeakoulujen yhteisiltä hakusivustoilta, jotka luimme 22. joulukuuta 2026; jokaisen kohdalla on lähde.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Yliopisto",
+        "definition": "Korkeakoulu, jossa voi suorittaa alempia ja ylempiä korkeakoulututkintoja sekä jatkotutkintoja. Alempaan tutkintoon johtava koulutus perustuu tutkimukseen tai taiteelliseen toimintaan ja alan ammatillisiin käytäntöihin.",
+        "source": "Yliopistolaki, 7 §; Valtioneuvoston asetus 794/2004, 7 §"
+      },
+      {
+        "id": "uas",
+        "term": "Ammattikorkeakoulu (AMK)",
+        "definition": "Korkeakoulu, joka valmistaa ammatillisiin asiantuntijatehtäviin työelämän tarpeiden pohjalta. Ensimmäiseen tutkintoon johtavat opinnot vastaavat kolmen tai neljän lukuvuoden päätoimisia opintoja, erityisestä syystä pidempiäkin.",
+        "source": "Ammattikorkeakoululaki, 4 ja 14 §"
+      },
+      {
+        "id": "bachelor",
+        "term": "Alempi korkeakoulututkinto (kandidaatin tutkinto)",
+        "definition": "Yliopiston ensimmäinen tutkinto: 180 opintopistettä eli kolme lukuvuotta päätoimista opiskelua. Kuvataiteen kandidaatin tutkinto on 210 opintopistettä ja kolme ja puoli vuotta.",
+        "source": "Valtioneuvoston asetus 794/2004, 8 §; Yliopistolaki, 40 §"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Valinta suorittamaan sekä alempaa että ylempää korkeakoulututkintoa",
+        "definition": "Yliopisto voi ottaa opiskelijan suorittamaan alempaa tutkintoa, ylempää tutkintoa tai molempia. Molempiin otettu ei hae ylempään tutkintoon erikseen. Useimpien ylempien tutkintojen tavoiteaika on kaksi lukuvuotta.",
+        "source": "Yliopistolaki, 36, 40 ja 41 §"
+      },
+      {
+        "id": "credit",
+        "term": "Opintopiste (op)",
+        "definition": "Opintojen laajuuden yksikkö. Yliopistoissa lukuvuoden keskimäärin vaatima 1 600 tunnin työ vastaa 60 opintopistettä.",
+        "source": "Valtioneuvoston asetus 794/2004, 5 §"
+      },
+      {
+        "id": "joint-application",
+        "term": "Yhteishaku",
+        "definition": "Korkeakoulujen valtakunnallinen haku, jossa valitaan opiskelijat tutkintoon johtavaan koulutukseen. Hakemus täytetään Opintopolussa (englanniksi Studyinfo).",
+        "source": "Yliopistolaki, 36 a §; Ammattikorkeakoululaki, 28 a §; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Erillisvalinta",
+        "definition": "Valinta, jonka korkeakoulu järjestää itse yhteishaun sijasta, esimerkiksi vieraskieliseen koulutukseen. Englanninkielisillä sivuilla siitä käytetään myös nimiä separate application, direct application ja rolling admission.",
+        "source": "Yliopistolaki, 36 a §; Ammattikorkeakoululaki, 28 a §"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Todistusvalinta",
+        "definition": "Valinta toisen asteen todistuksen arvosanojen perusteella ilman valintakoetta. Yhteishaussa ammattikorkeakoulut pisteyttävät ylioppilastutkinnon, EB-, IB- ja RP/DIA-tutkinnon sekä suomalaisen ammatillisen perustutkinnon. Latvian, Liettuan ja Viron todistukset eivät ole luettelossa, mutta jotkin korkeakoulut hyväksyvät ne omassa erillisvalinnassaan.",
+        "source": "uasinfo.fi, todistusvalinta; LABin, Centrian ja Arcadan hakusivut, luettu 13. joulukuuta 2026"
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Valintakoe",
+        "definition": "Koe, jonka perusteella opiskelijoita valitaan. Se on hakijalle maksuton.",
+        "source": "Yliopistolaki, 8 §; Ammattikorkeakoululaki, 12 §"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "Ammattikorkeakoulujen yhteinen digitaalinen valintakoe englanninkielisiin koulutuksiin. Se tehdään etänä omalla tietokoneella ja vain kerran, haettavien koulutusten määrästä riippumatta. Kaikki koulutukset eivät käytä sitä.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Ylioppilastutkinto",
+        "definition": "Suomalainen lukion päättötutkinto, joka antaa kelpoisuuden korkeakouluopintoihin. Sen arvosanat pisteytetään todistusvalinnassa.",
+        "source": "Yliopistolaki, 37 §; Ammattikorkeakoululaki, 25 §; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Valintaperusteet",
+        "definition": "Säännöt, joiden mukaan korkeakoulu valitsee opiskelijansa. Jokainen korkeakoulu päättää ne itse; samaan ryhmään kuuluviin hakijoihin on sovellettava yhdenmukaisia perusteita.",
+        "source": "Yliopistolaki, 36 §; Ammattikorkeakoululaki, 28 §"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "Ensikertalainen",
+        "definition": "Henkilö, joka ei ole suorittanut Suomen järjestelmän mukaista korkeakoulututkintoa eikä ottanut vastaan siihen johtavaa paikkaa. Ensikertalainen on myös se, joka otti vastaan paikan keväällä 2014 tai aiemmin alkaneesta koulutuksesta mutta ei ole suorittanut tutkintoa. Osa yhteishaun paikoista varataan tälle ryhmälle.",
+        "source": "Yliopistolaki, 36 b §; Ammattikorkeakoululaki, 28 b §"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "Opiskelupaikan vastaanottaminen",
+        "definition": "Ilmoitus korkeakoululle hyväksymisilmoituksen määräajassa, että otat paikan vastaan. Samana lukukautena alkavasta koulutuksesta saa ottaa vastaan vain yhden tutkintopaikan.",
+        "source": "Yliopistolaki, 38 §; Ammattikorkeakoululaki, 28 c §"
+      },
+      {
+        "id": "enrolment",
+        "term": "Ilmoittautuminen läsnä olevaksi tai poissa olevaksi",
+        "definition": "Ilmoittautuminen, jonka opiskelija tekee joka lukuvuosi. Opiskelija, joka ei ilmoittaudu, menettää opiskeluoikeutensa.",
+        "source": "Yliopistolaki, 39 ja 43 §; Ammattikorkeakoululaki, 29 ja 32 §"
+      },
+      {
+        "id": "academic-year",
+        "term": "Lukuvuosi, syyslukukausi ja kevätlukukausi",
+        "definition": "Lukuvuosi alkaa 1. elokuuta ja päättyy 31. heinäkuuta. Syyslukukausi päättyy 31. joulukuuta ja kevätlukukausi alkaa 1. tammikuuta; opetusjaksot määrää korkeakoulu.",
+        "source": "Yliopistolaki, 39 §; Ammattikorkeakoululaki, 29 §"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Lukuvuosimaksu",
+        "definition": "Vuosittainen maksu muussa kuin suomen- tai ruotsinkielisessä koulutuksessa. Sitä ei peritä Euroopan talousalueen maiden kansalaisilta eikä useilta muilta ryhmiltä.",
+        "source": "Yliopistolaki, 10 §; Ammattikorkeakoululaki, 13 a §"
+      },
+      {
+        "id": "application-fee",
+        "term": "Hakemusmaksu",
+        "definition": "Maksu, jonka Opetushallitus perii jokaiselta hakulukukaudelta. Maksuvelvollisen hakemus käsitellään vasta maksun jälkeen. Euroopan talousalueen maiden kansalaiset eivät maksa sitä.",
+        "source": "Yliopistolaki, 8 a §; Ammattikorkeakoululaki, 12 a §"
+      },
+      {
+        "id": "correction-request",
+        "term": "Oikaisuvaatimus",
+        "definition": "Pyyntö, että korkeakoulu tarkistaa oman päätöksensä, esimerkiksi opiskelijavalinnasta. Valintapäätöksessä määräaika on 14 päivää tulosten julkistamisesta.",
+        "source": "Yliopistolaki, 82 §; Ammattikorkeakoululaki, 57 §"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Siirto-opiskelija",
+        "definition": "Tutkinto-opintoihin jo otettu opiskelija, jonka opiskeluoikeus siirtyy korkeakoulusta toiseen tai korkeakoulun sisällä tutkinnosta toiseen. Siirtohaut eivät ole avoinna suoraan lukiosta hakeville.",
+        "source": "Yliopistolaki, 36 §; Ammattikorkeakoululaki, 28 §"
+      }
+    ]
+  }
+}

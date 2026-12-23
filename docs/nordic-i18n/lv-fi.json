@@ -1,0 +1,258 @@
+{
+  "rights": {
+    "title": "Reflektanta tiesības, iestājoties augstskolā",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Avoti",
+    "glossaryLink": "Terminu skaidrojumi — vārdnīcā",
+    "intro": "Ko Somijas likumi paredz reflektantam un studentam: kas var pretendēt, kad studijas ir bez maksas, cik studiju vietu drīkst pieņemt un kā apstrīdēt uzņemšanas lēmumu vai vērtējumu. Somijā ir divu veidu augstskolas, un katram veidam ir savs likums; turpmāk aprakstītās normas abos ir gandrīz vienādas.",
+    "checkedNote": "Sagatavots automātiski pēc Universitāšu likuma (yliopistolaki 558/2009) un Lietišķo zinātņu augstskolu likuma (ammattikorkeakoululaki 932/2014) teksta, ko lasījām finlex.fi 2026. gada 22. decembrī. Jurists šo tekstu nav pārbaudījis. Otrā likuma grozījumi, kas stājas spēkā 2028. gada 1. augustā, nav iekļauti. Tas nav juridisks padoms: noteicošie ir likumu teksti somu un zviedru valodā un katras augstskolas uzņemšanas kritēriji.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ārvalstīs iegūta vidējā izglītība var dot tiesības pretendēt",
+        "text": "Līdzās Somijas izglītības dokumentiem tiek atzīta arī ārvalstīs iegūta izglītība, ja tā valstī, kurā iegūta, dod tiesības studēt augstskolā; universitātēm — tiesības uz atbilstošām studijām. Augstskola var uzņemt arī personu, kurai tā citādi konstatē pietiekamas zināšanas un prasmes.",
+        "source": "Universitāšu likums, 37. pants; Lietišķo zinātņu augstskolu likums, 25. pants"
+      },
+      {
+        "id": "equal-criteria",
+        "title": "Vienā reflektantu grupā — vienādi kritēriji",
+        "text": "Uzņemšanas kritērijus nosaka pati augstskola. Reflektantus drīkst dalīt grupās pēc iepriekšējās izglītības, bet visiem vienas grupas reflektantiem jāpiemēro vienādi kritēriji. Universitāte var ierobežoti atkāpties no tā, lai nodrošinātu kādas valodas grupas izglītības vajadzības.",
+        "source": "Universitāšu likums, 36. pants; Lietišķo zinātņu augstskolu likums, 28. pants"
+      },
+      {
+        "id": "health",
+        "title": "Veselības stāvoklis pats par sevi nav atteikuma iemesls",
+        "text": "Ar veselību vai funkcionālajām spējām saistīts apstāklis nedrīkst būt šķērslis uzņemšanai. Izņēmums ir jomas ar īpašām drošības prasībām: tur var atteikt personai, kura nespēj veikt studiju praktiskos uzdevumus vai praksi, ja šķērsli nevar novērst ar samērīgiem pasākumiem. Par šādām prasībām augstskolai reflektanti jāinformē.",
+        "source": "Universitāšu likums, 37.a pants; Lietišķo zinātņu augstskolu likums, 26. pants"
+      },
+      {
+        "id": "joint-or-separate",
+        "title": "Pamatkārtība ir kopīgā pieteikšanās, atsevišķa uzņemšana — izņēmums",
+        "text": "Uzņemšana studijās, kas dod grādu, notiek valsts mēroga kopīgajā pieteikšanās kārtā. Likumos uzskaitītajos gadījumos augstskola tās vietā var rīkot atsevišķu uzņemšanu, piemēram, programmām svešvalodā vai neaizpildītajām vietām. Atsevišķā uzņemšana var būt elastīga: par katru pieteikumu lemj atsevišķi, un tā beidzas, kad uzņemts pietiekami daudz studentu.",
+        "source": "Universitāšu likums, 36.a pants; Lietišķo zinātņu augstskolu likums, 28.a pants"
+      },
+      {
+        "id": "one-place",
+        "title": "Vienā semestrī — tikai viena studiju vieta",
+        "text": "No programmām, kas sākas vienā un tajā pašā semestrī, drīkst pieņemt tikai vienu vietu studijām, kuras dod augstākās izglītības grādu. Tas attiecas uz visām Somijas augstskolām kopā. Uz vietām, ko piešķir, pārejot no citas programmas vai augstskolas, noteikums neattiecas.",
+        "source": "Universitāšu likums, 38. pants; Lietišķo zinātņu augstskolu likums, 28.c pants"
+      },
+      {
+        "id": "confirm-in-time",
+        "title": "Laikus neapstiprināta vieta zūd",
+        "text": "Paziņojumā par uzņemšanu norādīts termiņš, līdz kuram vieta jāpieņem. Ja augstskolai šajā termiņā netiek paziņots, ka vieta tiek pieņemta, tā zūd.",
+        "source": "Universitāšu likums, 38. pants; Lietišķo zinātņu augstskolu likums, 28.c pants"
+      },
+      {
+        "id": "first-time-places",
+        "title": "Daļa vietu paredzēta tiem, kas piesakās pirmoreiz",
+        "text": "Kopīgajā pieteikšanās kārtā augstskolām daļa vietu jārezervē personām, kuras nav ieguvušas Somijas augstākās izglītības grādu un nav pieņēmušas vietu šādās studijās. Tas nav jādara programmām svešvalodā un tur, kur uzņem ļoti maz studentu. Pienācīgai iespējai iestāties jāpaliek arī pārējiem.",
+        "source": "Universitāšu likums, 36.b pants; Lietišķo zinātņu augstskolu likums, 28.b pants"
+      },
+      {
+        "id": "free-study",
+        "title": "Studijas un iestājpārbaudījumi ir bez maksas, ja likums nenosaka citādi",
+        "text": "Studijas, kas dod grādu, un uzņemšanā izmantotie iestājpārbaudījumi ir bez maksas. Izņēmums ir studiju maksa programmās, kas nenotiek somu vai zviedru valodā. No šādu programmu reflektantiem var prasīt arī starptautisku maksas testu.",
+        "source": "Universitāšu likums, 8. un 10. pants; Lietišķo zinātņu augstskolu likums, 12. un 13.a pants"
+      },
+      {
+        "id": "tuition-fee",
+        "title": "Kam nav jāmaksā par studijām",
+        "text": "Programmās, kas nenotiek somu vai zviedru valodā, augstskolai jāprasa gada maksa, kura sedz vismaz studiju izmaksas. To neprasa no Eiropas Ekonomikas zonas valstu pilsoņiem, no personām, kuras saskaņā ar līgumu ar ES pielīdzinātas ES pilsoņiem, un no viņu ģimenes locekļiem. Nemaksā arī ES zilās kartes turētāji, personas ar pastāvīgās uzturēšanās atļauju vai ES pastāvīgā iedzīvotāja atļauju pēc Somijas Ārvalstnieku likuma un vairākas citas likumos uzskaitītas grupas.",
+        "source": "Universitāšu likums, 10. pants; Lietišķo zinātņu augstskolu likums, 13.a pants"
+      },
+      {
+        "id": "application-fee",
+        "title": "Pieteikuma maksa neattiecas uz EEZ pilsoņiem",
+        "text": "Somijas Nacionālā izglītības aģentūra iekasē pieteikuma maksu par katru semestri, un pieteikumu izskata tikai pēc samaksas. Eiropas Ekonomikas zonas valstu pilsoņi un viņu ģimenes locekļi to nemaksā; pārējās atbrīvotās grupas uzskaitītas likumos.",
+        "source": "Universitāšu likums, 8.a pants; Lietišķo zinātņu augstskolu likums, 12.a pants"
+      },
+      {
+        "id": "contest-admission",
+        "title": "Uzņemšanas lēmuma apstrīdēšanai ir 14 dienas",
+        "text": "Pārskatīt uzņemšanas lēmumu augstskolai var lūgt 14 dienu laikā pēc rezultātu publicēšanas. Publicējot rezultātus, jāpaziņo, kā reflektants var uzzināt, kā kritēriji piemēroti viņam. Lēmuma labojums nedrīkst pasliktināt neviena jau uzņemtā stāvokli.",
+        "source": "Universitāšu likums, 82. pants; Lietišķo zinātņu augstskolu likums, 57. pants"
+      },
+      {
+        "id": "absence-first-year",
+        "title": "Kad pirmajā gadā studijas var atlikt",
+        "text": "Pēc vietas pieņemšanas jāreģistrējas un pēc tam katru akadēmisko gadu jāpiesakās kā klātesošam vai prombūtnē esošam. Pirmajā gadā prombūtni var pieteikt tikai likumā nosaukta iemesla dēļ: militārais vai civilais dienests pēc Somijas likuma, bērna kopšana saistībā ar dzimšanu vai adopciju vai paša slimība vai trauma, kas neļauj sākt studijas.",
+        "source": "Universitāšu likums, 39. pants; Lietišķo zinātņu augstskolu likums, 29. pants"
+      },
+      {
+        "id": "time-to-graduate",
+        "title": "Cik ilgi drīkst studēt",
+        "text": "Universitātē bakalaura studijas vien var ilgt vienu gadu virs paredzētā laika, bet, ja students uzņemts bakalaura un maģistra studijās kopā, — divus gadus virs abu kopējā laika. Lietišķo zinātņu augstskolā pilna laika studentam ir viens papildu gads. Noteiktu prombūtni, piemēram, saistībā ar bērna piedzimšanu, neieskaita.",
+        "source": "Universitāšu likums, 41. pants; Lietišķo zinātņu augstskolu likums, 30. pants"
+      },
+      {
+        "id": "more-time",
+        "title": "Var lūgt papildu laiku",
+        "text": "Ja studijas nav pabeigtas laikā, augstskola pēc iesnieguma piešķir papildu laiku, ja tiek iesniegts mērķtiecīgs un īstenojams pabeigšanas plāns un studijas iespējams pabeigt saprātīgā laikā. Augstskolai jāņem vērā studenta dzīves situācija. Bez papildu laika vai bez ikgadējās pieteikšanās studiju tiesības zūd.",
+        "source": "Universitāšu likums, 42. un 43. pants; Lietišķo zinātņu augstskolu likums, 30.a un 32. pants"
+      },
+      {
+        "id": "see-your-work",
+        "title": "Novērtēto darbu var apskatīt",
+        "text": "Studentam ir tiesības uzzināt, kā vērtēšanas kritēriji piemēroti viņa darbam, un jādod iespēja iepazīties ar novērtēto rakstisko vai citādi saglabāto darbu. Šādus darbus glabā vismaz sešus mēnešus pēc rezultātu publicēšanas.",
+        "source": "Universitāšu likums, 44. pants; Lietišķo zinātņu augstskolu likums, 37. pants"
+      },
+      {
+        "id": "contest-grade",
+        "title": "Kā apstrīdēt vērtējumu",
+        "text": "Vispirms labojums mutiski vai rakstiski jālūdz pasniedzējam, kurš licis vērtējumu, — 14 dienu laikā no brīža, kad bija iespēja uzzināt rezultātu un kritēriju piemērošanu. Ja atbilde neapmierina, vēl 14 dienu laikā var vērsties eksāmenu komisijā vai līdzīgā institūcijā. Universitātē maģistra darba vērtējumu apstrīd uzreiz universitātes noteiktajā institūcijā. Lēmumu par vērtējumu tālāk pārsūdzēt nevar.",
+        "source": "Universitāšu likums, 82. un 84. pants; Lietišķo zinātņu augstskolu likums, 57. un 60. pants"
+      },
+      {
+        "id": "prior-learning",
+        "title": "Var ieskaitīt agrākas studijas un prasmes",
+        "text": "Ar augstskolas lēmumu studijas, kas pabeigtas citā izglītības iestādē Somijā vai ārvalstīs, var ieskaitīt grādam vai aizstāt ar tām daļu studiju. Var atzīt arī citādi apliecinātas prasmes.",
+        "source": "Universitāšu likums, 44. pants; Lietišķo zinātņu augstskolu likums, 37. pants"
+      },
+      {
+        "id": "safe-environment",
+        "title": "Tiesības uz drošu studiju vidi",
+        "text": "Studentam ir tiesības uz drošu studiju vidi. Šim nolūkam augstskola var apstiprināt iekšējās kārtības noteikumus.",
+        "source": "Universitāšu likums, 41.a pants; Lietišķo zinātņu augstskolu likums, 31. pants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Universitāšu likums (yliopistolaki 558/2009), somu valodā",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2009/558"
+      },
+      {
+        "label": "Lietišķo zinātņu augstskolu likums (ammattikorkeakoululaki 932/2014), somu valodā",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2014/932"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Uzņemšanas vārdnīca",
+    "sourceLabel": "Avots",
+    "rightsLink": "Reflektanta tiesības uzņemšanā",
+    "intro": "Vārdi, kas sastopami Somijas augstskolu uzņemšanas kritērijos un šajā vietnē. Iekavās — termins somu valodā, kā to raksta dokumentos. Definīcijas ņemtas no universitāšu un lietišķo zinātņu augstskolu likumiem un no augstskolu kopīgajām uzņemšanas vietnēm, kas lasītas 2026. gada 22. decembrī; pie katras norādīts avots.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitāte (yliopisto)",
+        "definition": "Augstskola, kurā var iegūt bakalaura, maģistra un zinātnisko vai māksliniecisko pēcdiploma grādu. Bakalaura studiju pamatā ir pētniecība vai mākslinieciskā darbība un nozares profesionālā prakse.",
+        "source": "Universitāšu likums, 7. pants; Valdības noteikumi 794/2004, 7. pants"
+      },
+      {
+        "id": "uas",
+        "term": "Lietišķo zinātņu augstskola (ammattikorkeakoulu, AMK)",
+        "definition": "Augstskola, kas gatavo profesionālam speciālista darbam, balstoties uz darba dzīves vajadzībām. Pirmā grāda studijas atbilst trim līdz četriem akadēmiskajiem gadiem pilna laika studiju, īpašu iemeslu dēļ — vairāk.",
+        "source": "Lietišķo zinātņu augstskolu likums, 4. un 14. pants"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bakalaura grāds universitātē (alempi korkeakoulututkinto)",
+        "definition": "Pirmais grāds universitātē: 180 kredītpunkti jeb trīs akadēmiskie gadi pilna laika studiju. Tēlotājmākslas bakalauram — 210 kredītpunkti un trīsarpus gadi.",
+        "source": "Valdības noteikumi 794/2004, 8. pants; Universitāšu likums, 40. pants"
+      },
+      {
+        "id": "bachelor-and-master",
+        "term": "Uzņemšana bakalaura un maģistra studijās kopā (alempi ja ylempi korkeakoulututkinto)",
+        "definition": "Universitāte var uzņemt studentu bakalaura studijās, maģistra studijās vai abās uzreiz. Students, kas uzņemts abās, uz maģistra studijām atsevišķi nepiesakās. Vairumam maģistra grādu paredzētais laiks ir divi akadēmiskie gadi.",
+        "source": "Universitāšu likums, 36., 40. un 41. pants"
+      },
+      {
+        "id": "credit",
+        "term": "Kredītpunkts (opintopiste, op)",
+        "definition": "Studiju apjoma vienība. Universitātēs 1600 darba stundas, kas vidēji vajadzīgas vienam akadēmiskajam gadam, atbilst 60 kredītpunktiem.",
+        "source": "Valdības noteikumi 794/2004, 5. pants"
+      },
+      {
+        "id": "joint-application",
+        "term": "Kopīgā pieteikšanās (yhteishaku)",
+        "definition": "Valsts mēroga uzņemšanas kārta, kurā augstskolas izraugās studentus studijām, kas dod grādu. Pieteikumu aizpilda pakalpojumā Opintopolku (angliski — Studyinfo).",
+        "source": "Universitāšu likums, 36.a pants; Lietišķo zinātņu augstskolu likums, 28.a pants; yliopistovalinnat.fi"
+      },
+      {
+        "id": "separate-admission",
+        "term": "Atsevišķa uzņemšana (erillisvalinta)",
+        "definition": "Uzņemšana, ko augstskola kopīgās pieteikšanās vietā rīko pati, piemēram, programmām svešvalodā. Angliskajās lapās to sauc arī par separate application, direct application vai rolling admission.",
+        "source": "Universitāšu likums, 36.a pants; Lietišķo zinātņu augstskolu likums, 28.a pants"
+      },
+      {
+        "id": "certificate-selection",
+        "term": "Uzņemšana pēc atestāta (todistusvalinta)",
+        "definition": "Atlase pēc vidējās izglītības dokumenta atzīmēm, bez iestājpārbaudījuma. Kopīgajā pieteikšanās kārtā lietišķo zinātņu augstskolas punktus piešķir par Somijas vidusskolas gala eksāmenu, EB, IB un RP/DIA diplomu un Somijas profesionālo kvalifikāciju. Latvijas, Lietuvas un Igaunijas atestātu šajā sarakstā nav, taču dažas augstskolas tos pieņem savā atsevišķajā uzņemšanā.",
+        "source": "uasinfo.fi, uzņemšana pēc atestāta; LAB, Centria un Arcada uzņemšanas lapas, lasītas 2026. gada 13. decembrī"
+      },
+      {
+        "id": "entrance-exam",
+        "term": "Iestājpārbaudījums (valintakoe)",
+        "definition": "Pārbaudījums, pēc kura izraugās studentus. Reflektantam tas ir bez maksas.",
+        "source": "Universitāšu likums, 8. pants; Lietišķo zinātņu augstskolu likums, 12. pants"
+      },
+      {
+        "id": "uas-exam",
+        "term": "International UAS Exam",
+        "definition": "Lietišķo zinātņu augstskolu kopīgais digitālais iestājpārbaudījums programmām angļu valodā. To kārto attālināti savā datorā un tikai vienreiz neatkarīgi no izvēlēto programmu skaita. To izmanto ne visas programmas.",
+        "source": "uasinfo.fi, International UAS Exam"
+      },
+      {
+        "id": "matriculation-exam",
+        "term": "Somijas vidusskolas gala eksāmens (ylioppilastutkinto)",
+        "definition": "Somijas eksāmens vidusskolas noslēgumā, kas dod tiesības studēt augstskolā. Par tā atzīmēm piešķir punktus uzņemšanā pēc atestāta.",
+        "source": "Universitāšu likums, 37. pants; Lietišķo zinātņu augstskolu likums, 25. pants; uasinfo.fi"
+      },
+      {
+        "id": "admission-criteria",
+        "term": "Uzņemšanas kritēriji (valintaperusteet)",
+        "definition": "Noteikumi, pēc kuriem augstskola izraugās studentus. Tos nosaka katra augstskola pati; vienas grupas reflektantiem jāpiemēro vienādi kritēriji.",
+        "source": "Universitāšu likums, 36. pants; Lietišķo zinātņu augstskolu likums, 28. pants"
+      },
+      {
+        "id": "first-time-applicant",
+        "term": "Reflektants, kas piesakās pirmoreiz (ensikertalainen)",
+        "definition": "Persona, kas nav ieguvusi augstākās izglītības grādu Somijas sistēmā un nav pieņēmusi vietu šādās studijās. Šeit pieder arī persona, kas pieņēmusi vietu studijās, kuras sākušās 2014. gada pavasarī vai agrāk, bet grādu nav ieguvusi. Šai grupai rezervēta daļa vietu kopīgajā pieteikšanās kārtā.",
+        "source": "Universitāšu likums, 36.b pants; Lietišķo zinātņu augstskolu likums, 28.b pants"
+      },
+      {
+        "id": "accepting-a-place",
+        "term": "Studiju vietas pieņemšana (opiskelupaikan vastaanottaminen)",
+        "definition": "Paziņojums augstskolai uzņemšanas vēstulē norādītajā termiņā, ka vieta tiek pieņemta. No programmām, kas sākas vienā semestrī, drīkst pieņemt tikai vienu vietu.",
+        "source": "Universitāšu likums, 38. pants; Lietišķo zinātņu augstskolu likums, 28.c pants"
+      },
+      {
+        "id": "enrolment",
+        "term": "Pieteikšanās kā klātesošam vai prombūtnē esošam (ilmoittautuminen läsnä olevaksi tai poissa olevaksi)",
+        "definition": "Reģistrēšanās, kas studentam jāveic katru akadēmisko gadu. Ja students nepiesakās, viņš zaudē studiju tiesības.",
+        "source": "Universitāšu likums, 39. un 43. pants; Lietišķo zinātņu augstskolu likums, 29. un 32. pants"
+      },
+      {
+        "id": "academic-year",
+        "term": "Akadēmiskais gads un semestri (lukuvuosi, syyslukukausi, kevätlukukausi)",
+        "definition": "Akadēmiskais gads ilgst no 1. augusta līdz 31. jūlijam. Rudens semestris beidzas 31. decembrī, pavasara semestris sākas 1. janvārī; mācību periodus nosaka augstskola.",
+        "source": "Universitāšu likums, 39. pants; Lietišķo zinātņu augstskolu likums, 29. pants"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studiju maksa (lukuvuosimaksu)",
+        "definition": "Gada maksa par programmām, kas nenotiek somu vai zviedru valodā. To neprasa no Eiropas Ekonomikas zonas valstu pilsoņiem un vairākām citām grupām.",
+        "source": "Universitāšu likums, 10. pants; Lietišķo zinātņu augstskolu likums, 13.a pants"
+      },
+      {
+        "id": "application-fee",
+        "term": "Pieteikuma maksa (hakemusmaksu)",
+        "definition": "Maksa, ko Somijas Nacionālā izglītības aģentūra iekasē par katru pieteikšanās semestri. Ja maksa jāmaksā, pieteikumu izskata tikai pēc samaksas. Eiropas Ekonomikas zonas valstu pilsoņi to nemaksā.",
+        "source": "Universitāšu likums, 8.a pants; Lietišķo zinātņu augstskolu likums, 12.a pants"
+      },
+      {
+        "id": "correction-request",
+        "term": "Pārskatīšanas pieprasījums (oikaisuvaatimus)",
+        "definition": "Lūgums augstskolai pārskatīt pašas lēmumu, piemēram, par uzņemšanu. Uzņemšanas lēmumam termiņš ir 14 dienas no rezultātu publicēšanas.",
+        "source": "Universitāšu likums, 82. pants; Lietišķo zinātņu augstskolu likums, 57. pants"
+      },
+      {
+        "id": "transfer-student",
+        "term": "Pārejošs students (siirto-opiskelija)",
+        "definition": "Students, kas jau uzņemts studijās un kura studiju tiesības pāriet no vienas augstskolas uz citu vai augstskolā no viena grāda uz citu. Uzņemšana ar norādi par pāreju nav paredzēta vidusskolu absolventiem.",
+        "source": "Universitāšu likums, 36. pants; Lietišķo zinātņu augstskolu likums, 28. pants"
+      }
+    ]
+  }
+}
