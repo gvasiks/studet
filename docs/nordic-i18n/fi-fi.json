@@ -356,23 +356,23 @@
       },
       {
         "label": "migri.fi, oleskelulupa opintoja varten",
-        "url": "https://migri.fi/en/residence-permit-for-studies"
+        "url": "https://migri.fi/opiskelijan-oleskelulupa"
       },
       {
         "label": "migri.fi, tietoa opiskelijalle",
-        "url": "https://migri.fi/en/information-for-students"
+        "url": "https://migri.fi/tietoa-opiskelijalle"
       },
       {
         "label": "migri.fi, EU-kansalaisen oleskeluoikeuden rekisteröinti",
-        "url": "https://migri.fi/en/registration-of-right-of-residence"
+        "url": "https://migri.fi/oleskeluoikeuden-rekisterointi"
       },
       {
         "label": "migri.fi, jatkolupa opintoja varten",
-        "url": "https://migri.fi/en/extended-permit-for-studies"
+        "url": "https://migri.fi/opiskelijan-jatkolupa"
       },
       {
         "label": "migri.fi, lupa työnhakuun opintojen jälkeen",
-        "url": "https://migri.fi/en/extended-permit-to-look-for-work-or-to-start-a-business-after-studies"
+        "url": "https://migri.fi/jatkolupa-tutkinnon-suorittaneelle-tyonhakua-varten"
       },
       {
         "label": "migri.fi, opiskelijoita koskevat muutokset vuonna 2027",
@@ -380,11 +380,11 @@
       },
       {
         "label": "Valtioneuvosto, maahanmuuton maksut vuonna 2027",
-        "url": "https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027"
+        "url": "https://valtioneuvosto.fi/-/1410869/maahanmuuttoviraston-maksuihin-muutoksia-vuonna-2027"
       },
       {
         "label": "dvv.fi, kotikunta",
-        "url": "https://dvv.fi/en/municipality-of-residence"
+        "url": "https://dvv.fi/kotikunta"
       }
     ]
   }

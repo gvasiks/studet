@@ -532,59 +532,59 @@
     "sources": [
       {
         "label": "UDI, EU/EØS-regelverket",
-        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+        "url": "https://www.udi.no/ord-og-begreper/eueos-borger/"
       },
       {
         "label": "UDI, registreringsordningen for EU/EØS-borgere",
-        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+        "url": "https://www.udi.no/ord-og-begreper/eueos-borger/hva-er-registreringsordningen-for-eueos-borgere/"
       },
       {
         "label": "UDI, sjekklister for registrering",
-        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+        "url": "https://www.udi.no/ord-og-begreper/sjekklister-som-forklarer-hvilke-dokumenter-du-ma-levere-med-soknaden/registreringsordningen-for-eueos-borgere/"
       },
       {
         "label": "UDI, gebyrer for EU/EØS-borgere",
-        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+        "url": "https://www.udi.no/ord-og-begreper/gebyr/eueos-borgere/"
       },
       {
         "label": "UDI, studietillatelse",
-        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+        "url": "https://www.udi.no/skal-soke/studier1/studier/"
       },
       {
         "label": "UDI, gebyrer for arbeids- og studietillatelser",
-        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+        "url": "https://www.udi.no/ord-og-begreper/gebyr/arbeid-studier-og-au-pair/"
       },
       {
         "label": "UDI, sjekkliste for studenter",
-        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+        "url": "https://www.udi.no/sjekklister/studier-og-au-pair/sjekkliste-student/"
       },
       {
         "label": "UDI, hvem som kan reise til Norge før svaret",
-        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+        "url": "https://www.udi.no/ord-og-begreper/studenter-og-elever-som-kan-reise-til-norge-for-soknaden-om-studietillatelse-er-behandlet/"
       },
       {
         "label": "UDI, opphold i et annet EU/EØS-land",
-        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+        "url": "https://www.udi.no/svarsider/svarside-eueos/lovleg-opphald-anna-eueos-land/"
       },
       {
         "label": "UDI, fornyelse av studietillatelse",
-        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+        "url": "https://www.udi.no/svarsider/svarside-studier/hvordan-kan-jeg-soke-om-fornyelse-av-tillatelse-som-student/"
       },
       {
         "label": "UDI, sjekkliste for fornyelse",
-        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+        "url": "https://www.udi.no/sjekklister/studier-og-au-pair/sjekkliste-for-fornyelse-for-student/"
       },
       {
         "label": "UDI, å miste en oppholdstillatelse",
-        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+        "url": "https://www.udi.no/svarsider/svarside-studier/kan-jeg-miste-oppholdstillatelsen-min/"
       },
       {
         "label": "UDI, arbeidssøkere som nylig har fullført utdanning",
-        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+        "url": "https://www.udi.no/skal-soke/arbeidsinnvandring/arbeidssoker/arbeidssoker-som-er-nyutdannet-eller-forsker/"
       },
       {
         "label": "Skatteetaten, internasjonale studenter",
-        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+        "url": "https://www.skatteetaten.no/person/til-fra-norge/til/studere/"
       },
       {
         "label": "Universitetet i Oslo, registrering hos politiet",
@@ -592,11 +592,11 @@
       },
       {
         "label": "Helsenorge, studenter fra EU/EØS eller Sveits",
-        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+        "url": "https://www.helsenorge.no/utlendinger-i-norge/studenter-fra-eu-eos-land-eller-sveits-som-studerer-i-norge/"
       },
       {
         "label": "Helsenorge, studenter fra andre land",
-        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+        "url": "https://www.helsenorge.no/utlendinger-i-norge/studenter-fra-land-utenfor-eu-eos-som-studerer-i-norge/"
       }
     ]
   }
