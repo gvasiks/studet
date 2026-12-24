@@ -1,0 +1,156 @@
+# Плата за год из NIID — на подтверждение (2026-12-24)
+
+У 350 из 991 латвийской программы на карточке нет цены. У 197 из них её можно взять из государственной базы NIID.
+Стоимость — факт по правилу 6, поэтому в базу ничего не записано. Подтвердить всё: «Подтверждаю цены NIID».
+
+Как получено число:
+- цена за год берётся как есть; цена за семестр умножена на два (так у 101 программы);
+- выбирается цена для языка и формы обучения именно этой программы;
+- где у RSU две цены, взята полная, а не сниженная на местах с доплатой университета;
+- все цены — на 2026/27 учебный год, на 2027/28 вузы могут их поднять.
+
+Оставлены пустыми, потому что одно число обмануло бы:
+- JVLMA (5) — «от 3000 до 12 000 € по индивидуальной смете»;
+- Juridiskā koledža (23) — цена за месяц, число платежей в году не названо;
+- RSU (6) — названа только сниженная цена;
+- RAI: пилоты и техобслуживание (4) — сверху отдельно платится лётная или техническая подготовка; Elektronisko iekārtu
+  apkalpošana (2) — цена зависит от специализации;
+- ЛУ, Bioloģija; EKrA, Bībeles māksla; EKA, DU, Turība — по одной, цена неоднозначна.
+
+Дальше цену раз в месяц обновит `enrich_niid_details.py --fees`. Подтверждённое человеком и цены с сайтов вузов он не трогает.
+
+
+## LBTU (56)
+
+| В год | Программы |
+|---|---|
+| 2400 € | [Būvniecība](https://www.niid.lv/niid_search/program/20868) (колл., lv, заочно); [Ēdināšanas un viesnīcu vadība](https://www.niid.lv/niid_search/program/155) (бак., lv); [Ēdināšanas un viesnīcu vadība](https://www.niid.lv/niid_search/program/155) (бак., en) |
+| 2520 € | [Komercdarbība un uzņēmuma vadība](https://www.niid.lv/niid_search/program/157) (бак., lv); [Ekonomika](https://www.niid.lv/niid_search/program/211) (бак., lv) |
+| 2550 € | [Datorvadība un datorzinātne](https://www.niid.lv/niid_search/program/209) (бак., lv) |
+| 2600 € | [Pārtikas produktu tehnoloģija](https://www.niid.lv/niid_search/program/261) (бак., lv) |
+| 2640 € | [Pārtikas kvalitāte un inovācijas](https://www.niid.lv/niid_search/program/224) (бак., en); [Pārtikas kvalitāte un inovācijas](https://www.niid.lv/niid_search/program/224) (бак., lv) |
+| 2740 € | [Ilgtspējīgas finanses](https://www.niid.lv/niid_search/program/28313) (маг., en); [Ekonomika](https://www.niid.lv/niid_search/program/258) (маг., lv); [Ilgtspējīgas finanses](https://www.niid.lv/niid_search/program/28313) (маг., lv); [Projektu vadība](https://www.niid.lv/niid_search/program/162) (маг., lv) |
+| 2750 € | [Dizains un amatniecība](https://www.niid.lv/niid_search/program/22570) (бак., lv) |
+| 2860 € | [Lauksaimniecība](https://www.niid.lv/niid_search/program/228) (бак., lv) |
+| 2960 € | [Lauksaimniecības inženierzinātne](https://www.niid.lv/niid_search/program/208) (бак., lv) |
+| 2970 € | [Lietišķā enerģētika](https://www.niid.lv/niid_search/program/226) (бак., lv) |
+| 3000 € | [Uzturzinātne](https://www.niid.lv/niid_search/program/244) (маг., lv) |
+| 3080 € | [Mašīnu projektēšana un ražošana](https://www.niid.lv/niid_search/program/170) (бак., lv) |
+| 3100 € | [Mežzinātne](https://www.niid.lv/niid_search/program/220) (бак., lv); [Kokapstrāde](https://www.niid.lv/niid_search/program/260) (бак., lv); [Zemes ierīcība un mērniecība](https://www.niid.lv/niid_search/program/231) (бак., lv); [Zemes ierīcība un mērniecība](https://www.niid.lv/niid_search/program/231) (бак., en); [Mežinženieris](https://www.niid.lv/niid_search/program/227) (бак., lv); [Ģeoinformātika un tālizpēte](https://www.niid.lv/niid_search/program/26833) (бак., lv); [Vide un ūdenssaimniecība](https://www.niid.lv/niid_search/program/262) (бак., lv) |
+| 3200 € | [Lauksaimniecība](https://www.niid.lv/niid_search/program/248) (маг., lv) |
+| 3300 € | [Lauksaimniecības inženierzinātne](https://www.niid.lv/niid_search/program/255) (маг., lv); [Lauksaimniecības inženierzinātne](https://www.niid.lv/niid_search/program/255) (маг., en) |
+| 3520 € | [Agrārā un reģionālā ekonomika](https://www.niid.lv/niid_search/program/241) (докт., en); [Lauksaimniecība](https://www.niid.lv/niid_search/program/233) (докт., lv); [Lauksaimniecība](https://www.niid.lv/niid_search/program/233) (докт., en); [Agrārā un reģionālā ekonomika](https://www.niid.lv/niid_search/program/241) (докт., lv) |
+| 3700 € | [Koksnes materiāli un tehnoloģija](https://www.niid.lv/niid_search/program/253) (маг., lv); [Vides, ūdens un zemes inženierzinātnes](https://www.niid.lv/niid_search/program/243) (маг., lv); [Mežzinātne](https://www.niid.lv/niid_search/program/24604) (маг., lv) |
+| 3960 € | [Būvniecība](https://www.niid.lv/niid_search/program/230) (бак., lv); [Pārtikas zinātne](https://www.niid.lv/niid_search/program/238) (докт., en); [Pārtikas zinātne](https://www.niid.lv/niid_search/program/238) (докт., lv) |
+| 4000 € | [Lauksaimniecības inženierzinātne](https://www.niid.lv/niid_search/program/239) (докт., lv); [Informācijas tehnoloģijas](https://www.niid.lv/niid_search/program/240) (докт., lv); [Lauksaimniecības inženierzinātne](https://www.niid.lv/niid_search/program/239) (докт., en) |
+| 4400 € | [Vides inženierija](https://www.niid.lv/niid_search/program/25602) (докт., en); [Ainavu arhitektūra un plānošana](https://www.niid.lv/niid_search/program/24576) (бак., lv); [Būvzinātne](https://www.niid.lv/niid_search/program/235) (докт., en); [Ainavu arhitektūra un plānošana](https://www.niid.lv/niid_search/program/24577) (маг., lv); [Ainavu arhitektūra](https://www.niid.lv/niid_search/program/236) (докт., lv); [Mežzinātne](https://www.niid.lv/niid_search/program/215) (докт., lv); [Būvzinātne](https://www.niid.lv/niid_search/program/235) (докт., lv); [Koksnes materiāli un tehnoloģija](https://www.niid.lv/niid_search/program/237) (докт., lv); [Vides inženierija](https://www.niid.lv/niid_search/program/25602) (докт., lv); [Ainavu arhitektūra](https://www.niid.lv/niid_search/program/236) (докт., en) |
+| 5200 € | [Būvniecība](https://www.niid.lv/niid_search/program/21390) (маг., lv) |
+| 5720 € | [Veterinārmedicīna](https://www.niid.lv/niid_search/program/214) (докт., lv) |
+| 7000 € | [Veterinārmedicīna](https://www.niid.lv/niid_search/program/186) (маг., lv); [Veterinārmedicīna](https://www.niid.lv/niid_search/program/186) (маг., en) |
+
+## LMA (31)
+
+| В год | Программы |
+|---|---|
+| 4000 € | [Grafika](https://www.niid.lv/niid_search/program/24221) (бак., lv); [Glezniecība](https://www.niid.lv/niid_search/program/137) (бак., lv); [Tēlniecība](https://www.niid.lv/niid_search/program/266) (бак., lv); [Mākslas vēsture un teorija](https://www.niid.lv/niid_search/program/272) (бак., lv); [Keramika](https://www.niid.lv/niid_search/program/24223) (бак., lv); [Tekstils](https://www.niid.lv/niid_search/program/24222) (бак., lv); [Stikla māksla](https://www.niid.lv/niid_search/program/24224) (бак., lv) |
+| 5000 € | [Modes dizains](https://www.niid.lv/niid_search/program/24227) (бак., lv); [Grafika](https://www.niid.lv/niid_search/program/24231) (маг., lv); [Tekstils](https://www.niid.lv/niid_search/program/24232) (маг., lv); [Mākslas vēsture un teorija](https://www.niid.lv/niid_search/program/2105) (маг., lv); [Scenogrāfija](https://www.niid.lv/niid_search/program/24228) (бак., lv); [Restaurācija](https://www.niid.lv/niid_search/program/24230) (бак., lv); [Zīmēšana](https://www.niid.lv/niid_search/program/26847) (маг., lv); [Vizuālā komunikācija](https://www.niid.lv/niid_search/program/271) (бак., lv); [Glezniecība](https://www.niid.lv/niid_search/program/2101) (маг., lv); [Vides māksla](https://www.niid.lv/niid_search/program/24226) (бак., lv); [Grafikas dizains](https://www.niid.lv/niid_search/program/270) (бак., lv); [Metāla dizains](https://www.niid.lv/niid_search/program/24225) (бак., lv); [Produktu dizains](https://www.niid.lv/niid_search/program/26850) (бак., lv); [Stikla māksla](https://www.niid.lv/niid_search/program/24234) (маг., lv); [Keramika](https://www.niid.lv/niid_search/program/24233) (маг., lv); [Interjera dizains](https://www.niid.lv/niid_search/program/26849) (бак., lv); [Tēlniecība](https://www.niid.lv/niid_search/program/2102) (маг., lv); [Kustība. Attēls. Skaņa](https://www.niid.lv/niid_search/program/24229) (бак., lv) |
+| 6000 € | [Vides māksla](https://www.niid.lv/niid_search/program/24236) (маг., lv); [Metāla dizains](https://www.niid.lv/niid_search/program/24235) (маг., lv); [Modes dizains](https://www.niid.lv/niid_search/program/24237) (маг., lv); [Scenogrāfija](https://www.niid.lv/niid_search/program/2104) (маг., lv); [Vizuālā komunikācija](https://www.niid.lv/niid_search/program/24238) (маг., lv); [Funkcionālais dizains](https://www.niid.lv/niid_search/program/2103) (маг., lv) |
+
+## RSU (19)
+
+| В год | Программы |
+|---|---|
+| 2800 € | [Psiholoģija](https://www.niid.lv/niid_search/program/25643) (бак., lv); [Multimediju komunikācija](https://www.niid.lv/niid_search/program/8359) (бак., lv) |
+| 4000 € | [Sociālais darbs](https://www.niid.lv/niid_search/program/631) (бак., lv); [Sporta treneris](https://www.niid.lv/niid_search/program/28571) (колл., lv); [Sporta zinātne](https://www.niid.lv/niid_search/program/317) (бак., lv); [Sporta treneris (Kurzemes studiju centrs)](https://www.niid.lv/niid_search/program/28571) (колл., lv); [Sabiedrības veselība](https://www.niid.lv/niid_search/program/632) (бак., lv) |
+| 5000 € | [Biostatistika](https://www.niid.lv/niid_search/program/26493) (маг., lv); [Biomedicīna](https://www.niid.lv/niid_search/program/719) (маг., lv); [Klīniskā farmācija](https://www.niid.lv/niid_search/program/28063) (маг., lv) |
+| 6500 € | [Ortozēšana, protezēšana](https://www.niid.lv/niid_search/program/726) (бак., lv); [Fizioterapija](https://www.niid.lv/niid_search/program/727) (бак., lv); [Uzturs](https://www.niid.lv/niid_search/program/725) (бак., lv); [Audiologopēdija](https://www.niid.lv/niid_search/program/729) (бак., lv); [Rehabilitācija](https://www.niid.lv/niid_search/program/19718) (маг., lv); [Ergoterapija](https://www.niid.lv/niid_search/program/728) (бак., lv); [Farmācija](https://www.niid.lv/niid_search/program/757) (бак., lv) |
+| 7400 € | [Medicīna](https://www.niid.lv/niid_search/program/760) (бак., lv) |
+| 9651 € | [Mākslas terapija](https://www.niid.lv/niid_search/program/732) (маг., lv) |
+
+## TSI (14)
+
+| В год | Программы |
+|---|---|
+| 2700 € | [Intelektisks transports un viedā loģistika](https://www.niid.lv/niid_search/program/17576) (маг., lv); [Informācijas sistēmu vadība](https://www.niid.lv/niid_search/program/6531) (маг., lv); [Datorzinātnes: programmatūras inženierija](https://www.niid.lv/niid_search/program/577) (маг., lv); [Uzņēmējdarbība un vadība](https://www.niid.lv/niid_search/program/578) (маг., lv); [Viedās elektroniskās sistēmas un robotika](https://www.niid.lv/niid_search/program/28598) (маг., lv) |
+| 2900 € | [Transports un loģistika](https://www.niid.lv/niid_search/program/581) (бак., lv); [Uzņēmējdarbība un vadība](https://www.niid.lv/niid_search/program/573) (бак., lv) |
+| 3300 € | [Datorzinātnes: programmatūras inženierija](https://www.niid.lv/niid_search/program/572) (бак., lv); [Datorinženierija un elektronika](https://www.niid.lv/niid_search/program/571) (бак., lv); [Avioinženierija](https://www.niid.lv/niid_search/program/16405) (бак., lv); [Robotika](https://www.niid.lv/niid_search/program/25237) (бак., lv); [Datorzinātnes: kiberdrošība](https://www.niid.lv/niid_search/program/28639) (бак., lv) |
+| 5000 € | [Telemātika un loģistika](https://www.niid.lv/niid_search/program/575) (докт., lv); [Digitālā ekonomika un uzņēmējdarbība](https://www.niid.lv/niid_search/program/26819) (докт., lv) |
+
+## EKA (13)
+
+| В год | Программы |
+|---|---|
+| 3100 € | [Vadības zinības](https://www.niid.lv/niid_search/program/2074) (бак., lv); [Kultūras vadība](https://www.niid.lv/niid_search/program/106) (бак., lv); [Biznesa ekonomika](https://www.niid.lv/niid_search/program/24973) (бак., lv); [Tiesību zinātne](https://www.niid.lv/niid_search/program/24974) (бак., lv); [Grāmatvedība un finanšu vadība](https://www.niid.lv/niid_search/program/28241) (бак., lv); [Mārketings](https://www.niid.lv/niid_search/program/26595) (бак., lv) |
+| 3400 € | [Informācijas tehnoloģijas](https://www.niid.lv/niid_search/program/20860) (бак., lv); [Interjera dizains](https://www.niid.lv/niid_search/program/107) (бак., lv) |
+| 3600 € | [Aprites ekonomika un sociālā uzņēmējdarbība](https://www.niid.lv/niid_search/program/26592) (маг., lv); [Biznesa vadība](https://www.niid.lv/niid_search/program/4348) (маг., lv); [Starptautisko kultūras projektu vadība](https://www.niid.lv/niid_search/program/26594) (маг., lv) |
+| 4000 € | [Datorspēļu dizains](https://www.niid.lv/niid_search/program/28059) (бак., lv) |
+| 4200 € | [Zīmola dizains](https://www.niid.lv/niid_search/program/26593) (маг., lv) |
+
+## RAI (10)
+
+| В год | Программы |
+|---|---|
+| 2000 € | [Starptautisko pārvadājumu loģistika](https://www.niid.lv/niid_search/program/24574) (бак., lv); [Starptautisko pārvadājumu uzņēmuma vadība](https://www.niid.lv/niid_search/program/511) (бак., lv) |
+| 2500 € | [Transportsistēmu vadība](https://www.niid.lv/niid_search/program/16284) (маг., lv); [Starptautisko pārvadājumu uzņēmējdarbības vadība](https://www.niid.lv/niid_search/program/512) (маг., lv) |
+| 2800 € | [Starptautisko pārvadājumu loģistika](https://www.niid.lv/niid_search/program/24574) (бак., en); [Starptautisko pārvadājumu uzņēmuma vadība](https://www.niid.lv/niid_search/program/511) (бак., en) |
+| 3000 € | [Starptautisko pārvadājumu uzņēmējdarbības vadība](https://www.niid.lv/niid_search/program/512) (маг., en); [Transportsistēmu vadība](https://www.niid.lv/niid_search/program/16284) (маг., en) |
+| 7700 € | [Gaisa satiksmes vadība](https://www.niid.lv/niid_search/program/27784) (бак., lv) |
+| 11300 € | [Gaisa satiksmes vadība](https://www.niid.lv/niid_search/program/27784) (бак., en) |
+
+## DU (9)
+
+| В год | Программы |
+|---|---|
+| 1600 € | [Psiholoģija](https://www.niid.lv/niid_search/program/57) (бак., lv); [Vēsture](https://www.niid.lv/niid_search/program/27857) (бак., lv); [Tiesību zinātne](https://www.niid.lv/niid_search/program/25603) (бак., lv); [Stratēģiskie riski un krīžu pārvaldība](https://www.niid.lv/niid_search/program/28329) (бак., lv); [Bioloģija](https://www.niid.lv/niid_search/program/59) (бак., lv); [Valodu un kultūras studijas (latvistikas studijas, rusistikas studijas, anglistikas studijas)](https://www.niid.lv/niid_search/program/60) (бак., lv); [Vides zinātne](https://www.niid.lv/niid_search/program/52) (бак., lv); [Ķīmija](https://www.niid.lv/niid_search/program/12652) (бак., lv); [Austrumeiropas kultūras sakari un integrācijas procesi](https://www.niid.lv/niid_search/program/4900) (бак., lv) |
+
+## Alberta koledža (9)
+
+| В год | Программы |
+|---|---|
+| 2250 € | [Pasākumu producēšana](https://www.niid.lv/niid_search/program/7127) (колл., lv, заочно); [Uzņēmējdarbība - Uzņēmējdarbības vadība](https://www.niid.lv/niid_search/program/4327) (колл., lv, заочно); [Informācijas tehnoloģijas - Datortīklu administrēšana](https://www.niid.lv/niid_search/program/28023) (колл., lv, заочно); [Sabiedriskās attiecības](https://www.niid.lv/niid_search/program/14) (колл., lv, заочно); [Informācijas tehnoloģijas - Programmēšana](https://www.niid.lv/niid_search/program/28024) (колл., lv, заочно); [Uzņēmējdarbība - Grāmatvedība](https://www.niid.lv/niid_search/program/26928) (колл., lv, заочно); [Digitālais mārketings](https://www.niid.lv/niid_search/program/3726) (колл., lv, заочно); [Komercdarbības tiesiskais regulējums](https://www.niid.lv/niid_search/program/15980) (колл., lv, заочно); [Cilvēkresursu vadība](https://www.niid.lv/niid_search/program/13) (колл., lv, заочно) |
+
+## LKA (9)
+
+| В год | Программы |
+|---|---|
+| 2700 € | [Kultūras socioloģija un menedžments](https://www.niid.lv/niid_search/program/196) (бак., lv); [Kultūras un mākslu studijas](https://www.niid.lv/niid_search/program/24530) (бак., lv); [Starpkultūru sakari](https://www.niid.lv/niid_search/program/18397) (бак., lv); [Drāmas un teksta studijas](https://www.niid.lv/niid_search/program/197) (бак., lv) |
+| 2900 € | [Kultūras un mākslas pārvaldība](https://www.niid.lv/niid_search/program/172) (маг., lv); [Radošās industrijas](https://www.niid.lv/niid_search/program/24464) (бак., lv); [Radošās industrijas un izaugsmes menedžments](https://www.niid.lv/niid_search/program/25733) (маг., lv) |
+| 3500 € | [Audiovizuālā māksla](https://www.niid.lv/niid_search/program/194) (бак., lv) |
+| 3600 € | [Audiovizuālā un skatuves māksla](https://www.niid.lv/niid_search/program/24944) (маг., lv) |
+
+## Biznesa vadības koledža (8)
+
+| В год | Программы |
+|---|---|
+| 2198 € | [Biroja vadība un profesionāla klientu apkalpošana](https://www.niid.lv/niid_search/program/25) (колл., lv, заочно); [Mārketings un tirdzniecība](https://www.niid.lv/niid_search/program/31) (колл., lv, заочно); [Biznesa loģistika](https://www.niid.lv/niid_search/program/25363) (колл., lv, заочно); [Kultūras un sporta pasākumu organizēšana un vadīšana](https://www.niid.lv/niid_search/program/28167) (колл., lv, заочно); [Grāmatvedība un finanšu plānošana](https://www.niid.lv/niid_search/program/27) (колл., lv, заочно); [Tiesību zinātnes](https://www.niid.lv/niid_search/program/24) (колл., lv, заочно) |
+| 2398 € | [Personāla psiholoģija un cilvēkresursu vadība](https://www.niid.lv/niid_search/program/30) (колл., lv, заочно); [Mikro, mazo un vidējo uzņēmumu vadība](https://www.niid.lv/niid_search/program/17571) (колл., lv, заочно) |
+
+## Malnavas koledža (7)
+
+| В год | Программы |
+|---|---|
+| 1300 € | [Ilgtspējīga dārzkopība: tehnoloģijas un uzņēmējdarbība](https://www.niid.lv/niid_search/program/28629) (колл., lv); [Viedais tūrisms kā uzņēmējdarbība lauku teritorijās](https://www.niid.lv/niid_search/program/28562) (колл., en); [Uzņēmējdarbība lauksaimniecībā](https://www.niid.lv/niid_search/program/635) (колл., lv); [Viedais tūrisms kā uzņēmējdarbība lauku teritorijās](https://www.niid.lv/niid_search/program/28562) (колл., lv); [Augkopība](https://www.niid.lv/niid_search/program/27188) (колл., lv) |
+| 1400 € | [Kokapstrādes tehnoloģijas](https://www.niid.lv/niid_search/program/28420) (колл., lv); [Autoservisa tehnoloģiju un pakalpojumu pārvaldība](https://www.niid.lv/niid_search/program/634) (колл., lv) |
+
+## Baltijas Starptautiskā akadēmija (6)
+
+| В год | Программы |
+|---|---|
+| 2360 € | [Tūrisma un viesmīlības vadība](https://www.niid.lv/niid_search/program/4589) (бак., lv); [Eiropas ekonomika un bizness](https://www.niid.lv/niid_search/program/646) (бак., lv); [Finanses](https://www.niid.lv/niid_search/program/23) (бак., lv); [Uzņēmējdarbības vadība](https://www.niid.lv/niid_search/program/948) (бак., lv) |
+| 2500 € | [Uzņēmējdarbības vadība un administrēšana](https://www.niid.lv/niid_search/program/946) (маг., lv); [Starptautiskās finanses un ekonomika](https://www.niid.lv/niid_search/program/26236) (маг., lv) |
+
+## Ventspils (4)
+
+| В год | Программы |
+|---|---|
+| 2100 € | [Valodas, saziņa un kultūrvide](https://www.niid.lv/niid_search/program/28568) (бак., en) |
+| 3000 € | [Datorzinātnes](https://www.niid.lv/niid_search/program/919) (бак., en) |
+| 3150 € | [Digitālā kultūra un tekstveide](https://www.niid.lv/niid_search/program/28569) (маг., en) |
+| 4490 € | [Datorzinātnes](https://www.niid.lv/niid_search/program/922) (маг., en) |
+
+## GFK (2)
+
+| В год | Программы |
+|---|---|
+| 1280 € | [Grāmatvedība un finanses](https://www.niid.lv/niid_search/program/2422) (колл., lv, заочно) |
+| 1750 € | [Grāmatvedība un finanses](https://www.niid.lv/niid_search/program/110) (колл., lv) |

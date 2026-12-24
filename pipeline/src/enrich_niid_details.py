@@ -14,7 +14,8 @@
   Programmas apraksts        -> programme.description_lv (начало, см. ниже)
   Licence / akreditācija     -> programme.accreditation_valid_until
   Mācību/studiju maksa       -> programme.funding_type, только у вузов из
-                                FUNDING_FROM_NIID (на их сайтах этого нет)
+                                FUNDING_FROM_NIID (на их сайтах этого нет);
+                                с ключом --fees — и цена за год (niid_fee.py)
 
 Отдельный скрипт, а не часть main.py: у niid.lv в robots.txt пауза 10
 секунд между страницами (polite.py её соблюдает): на 242 страницы это 40
@@ -25,6 +26,7 @@
   python src/enrich_niid_details.py --apply         # записать
   python src/enrich_niid_details.py --limit 5       # только первые 5 страниц
   python src/enrich_niid_details.py --all --apply   # перечитать и уже заполненные
+  python src/enrich_niid_details.py --fees --apply  # записать и плату за год
   python src/enrich_niid_details.py --selftest      # самотест без сети и базы
 
 Берутся программы, для которых известна страница в NIID: либо программа
@@ -48,6 +50,8 @@ from __future__ import annotations
 import re
 import sys
 from datetime import date, datetime, timedelta, timezone
+
+from niid_fee import FEE_FROM_NIID, yearly_fee
 
 NIID_PROGRAMME_PATH = "niid.lv/niid_search/program/"
 
@@ -198,6 +202,18 @@ def details_from_fields(fields: dict[str, dict[str, str]]) -> dict[str, object]:
     }
 
 
+def fee_update(row: dict, fee_text: str) -> float | None:
+    """Плата за год, которую надо записать программе; None — не трогать.
+
+    Подтверждённое человеком не меняется. Чужая цена (со страницы вуза)
+    остаётся: из NIID заполняется только пустое место, а обновляется цена лишь
+    у тех сборщиков, которые её не дают (FEE_FROM_NIID)."""
+    if row["verified_at"] or (row["tuition_fee_amount"] is not None and row["source_key"] not in FEE_FROM_NIID):
+        return None
+    fee = yearly_fee(fee_text, row["language_of_instruction"], row["study_mode"])
+    return fee if fee != row["tuition_fee_amount"] else None
+
+
 def beside_site(update: dict[str, object], row: dict, now: datetime) -> dict[str, object]:
     """Что записать программе, у которой есть и страница вуза, и страница NIID.
 
@@ -219,7 +235,7 @@ def is_due(extracted_at: str | None, now: datetime) -> bool:
     return now - parsed > timedelta(days=REFRESH_AFTER_DAYS)
 
 
-def main(apply: bool, everything: bool, limit: int | None) -> None:
+def main(apply: bool, everything: bool, limit: int | None, fees: bool = False) -> None:
     from dotenv import load_dotenv
     from playwright.sync_api import sync_playwright
 
@@ -241,7 +257,8 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
     try:
         rows = fetch_all(
             lambda: client.table("programme")
-            .select("id, slug, name_lv, source_key, source_url, details_source_url, details_extracted_at, niid_url, niid_extracted_at, accreditation_valid_until")
+            .select("id, slug, name_lv, source_key, source_url, details_source_url, details_extracted_at, niid_url, niid_extracted_at, "
+                "accreditation_valid_until, language_of_instruction, study_mode, tuition_fee_amount, verified_at")
             .or_(f"source_url.like.{pattern},details_source_url.like.{pattern},niid_url.not.is.null")
             .order("id")
         )
@@ -305,6 +322,12 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
                 f"apraksts={len(details['description_lv'] or '')} zīmes"
             )
 
+            fee_text = (fields.get("Mācību/studiju maksa") or {}).get("text") or ""
+            new_fees = {row["id"]: fee for row in by_url[url] if fees and (fee := fee_update(row, fee_text))}
+            for row in by_url[url]:
+                if row["id"] in new_fees:
+                    print(f"  плата {row['slug']}: {row['tuition_fee_amount']} -> {new_fees[row['id']]}")
+
             if apply:
                 # None не пишем: отсутствие поля на странице не должно стирать
                 # значение, пришедшее из другого источника (например, срок
@@ -323,6 +346,8 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
                 funded = [row["id"] for row in by_url[url] if row["source_key"] in FUNDING_FROM_NIID]
                 if funding and funded:
                     execute(client.table("programme").update({"funding_type": funding}).in_("id", funded))
+                for programme_id, fee in new_fees.items():
+                    execute(client.table("programme").update({"tuition_fee_amount": fee}).eq("id", programme_id))
                 written += len(by_url[url])
         browser.close()
 
@@ -399,6 +424,15 @@ def selftest() -> None:
     assert funding("Budžets vai par maksu: (tiks precizēta uzņemšanas gadā)") == "both"
     assert funding("Valsts budžets") == "budget" and funding("7000 EUR gadā") == "paid"
     assert funding("Katoļu Baznīcas finansējums") is None and funding_from_fields({}) is None
+
+    row = {"source_key": "sources.lma", "language_of_instruction": "lv", "study_mode": "full_time", "tuition_fee_amount": None, "verified_at": None}
+    price = "Valsts budžets vai par maksu: 5000 EUR gadā (2026./27.)"
+    assert fee_update(row, price) == 5000
+    assert fee_update({**row, "tuition_fee_amount": 4500}, price) == 5000, "сборщик цены не даёт — обновляем"
+    assert fee_update({**row, "tuition_fee_amount": 5000}, price) is None, "та же цена — писать нечего"
+    assert fee_update({**row, "tuition_fee_amount": 4500}, "tiks precizēta") is None, "пусто не стирает"
+    assert fee_update({**row, "verified_at": "2026-12-01"}, price) is None, "подтверждённое человеком"
+    assert fee_update({**row, "source_key": "sources.lu", "tuition_fee_amount": 3500}, price) is None, "цена вуза важнее"
     now = datetime(2026, 10, 3, 12, 0, tzinfo=timezone.utc)
     assert is_due(None, now) is True
     assert is_due("2026-09-20T12:00:00+00:00", now) is False, "13 дней — свежо"
@@ -413,4 +447,4 @@ if __name__ == "__main__":
         selftest()
     else:
         limit = int(args[args.index("--limit") + 1]) if "--limit" in args else None
-        main(apply="--apply" in args, everything="--all" in args, limit=limit)
+        main(apply="--apply" in args, everything="--all" in args, limit=limit, fees="--fees" in args)
