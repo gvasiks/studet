@@ -55,7 +55,7 @@ jobs:
       # if: always() — сбой поиска страниц выше не должен отменять чтение
       # уже известных (аудит 2026-10-04).
       - if: always()
-        run: python src/enrich_niid_details.py --apply
+        run: python src/enrich_niid_details.py --fees --apply
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}

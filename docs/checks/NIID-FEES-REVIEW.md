@@ -1,7 +1,8 @@
-# Плата за год из NIID — на подтверждение (2026-12-24)
+# Плата за год из NIID — подтверждено владельцем 2026-12-24
 
 У 350 из 991 латвийской программы на карточке нет цены. У 197 из них её можно взять из государственной базы NIID.
-Стоимость — факт по правилу 6, поэтому в базу ничего не записано. Подтвердить всё: «Подтверждаю цены NIID».
+Стоимость — факт по правилу 6, поэтому список показан владельцу до записи;
+он подтвердил его весь («Подтверждаю цены NIID», 2026-12-24).
 
 Как получено число:
 - цена за год берётся как есть; цена за семестр умножена на два (так у 101 программы);
@@ -154,3 +155,51 @@
 |---|---|
 | 1280 € | [Grāmatvedība un finanses](https://www.niid.lv/niid_search/program/2422) (колл., lv, заочно) |
 | 1750 € | [Grāmatvedība un finanses](https://www.niid.lv/niid_search/program/110) (колл., lv) |
+
+# Второй список: английские программы (40) — подтверждено владельцем 2026-12-24
+
+У этих программ не было ссылки на NIID, поэтому в первый список они не попали. Страницы подобраны по названию, степени и
+сроку; взяты только те, где NIID сам называет английский язык. Владелец подтвердил список до записи.
+
+Не вошли: BSA (6) — цена зависит от гражданства, NIID называет одну; пять программ, у которых NIID указывает только
+латышский язык (Turība — Security Management of Organizations и International Communication Management, LBTU —
+Geoinformatics and Remote Sensing, EKA — Business Economics, DU — Environmental Science); Programmer, Computer Systems и
+Tourism Strategic Management в Turība — цена записана неоднозначно.
+
+## DU, на английском (2)
+
+| В год | Программы |
+|---|---|
+| 1600 € | [Eastern European Culture and Business Relations](https://www.niid.lv/niid_search/program/4900); [Language and culture studies](https://www.niid.lv/niid_search/program/60) |
+
+## EKA, на английском (6)
+
+| В год | Программы |
+|---|---|
+| 3100 € | [Management](https://www.niid.lv/niid_search/program/2074); [Marketing](https://www.niid.lv/niid_search/program/26595) |
+| 3400 € | [Information Technologies (Programming)](https://www.niid.lv/niid_search/program/20860) |
+| 3600 € | [Business Administration](https://www.niid.lv/niid_search/program/4348); [Circular economy and social entrepreneurship](https://www.niid.lv/niid_search/program/26592); [International cultural project management](https://www.niid.lv/niid_search/program/26594) |
+
+## LKA, на английском (1)
+
+| В год | Программы |
+|---|---|
+| 2900 € | [Creative Industries and Growth Management](https://www.niid.lv/niid_search/program/25733) |
+
+## TSI, на английском (19)
+
+| В год | Программы |
+|---|---|
+| 2700 € | [Business and Management](https://www.niid.lv/niid_search/program/578); [Smart Electronic Systems and Robotics](https://www.niid.lv/niid_search/program/28598); [Computer Science: Software Engineering](https://www.niid.lv/niid_search/program/577); [Management of Information Systems](https://www.niid.lv/niid_search/program/6531); [Intelligent Transport and Smart Logistics](https://www.niid.lv/niid_search/program/17576) |
+| 2900 € | [Business and Management](https://www.niid.lv/niid_search/program/573); [Transport and Logistics](https://www.niid.lv/niid_search/program/581) |
+| 3300 € | [Aviation Engineering](https://www.niid.lv/niid_search/program/16405); [Computer Engineering and Electronics](https://www.niid.lv/niid_search/program/571); [Computer Science: Cybersecurity](https://www.niid.lv/niid_search/program/28639); [Computer Science: Software Engineering](https://www.niid.lv/niid_search/program/572); [Robotics](https://www.niid.lv/niid_search/program/25237) |
+| 5000 € | [Digital Economy and Business](https://www.niid.lv/niid_search/program/26819); [Telematics and Logistics](https://www.niid.lv/niid_search/program/575) |
+| 5600 € | [Computer Science: Artificial Intelligence Double Degree with UWE Bristol](https://www.niid.lv/niid_search/program/25745); [Aviation Management and Sustainability Double Degree with UWE Bristol](https://www.niid.lv/niid_search/program/26820); [Computer Science: Data Analytics and Artificial Intelligence Double Degree with UWE Bristol](https://www.niid.lv/niid_search/program/26818); [IT Project Management Double Degree with UWE Bristol](https://www.niid.lv/niid_search/program/28520); [Robotics and Artificial Intelligence Double Degree with UWE Bristol](https://www.niid.lv/niid_search/program/28638) |
+
+## Turība, на английском (12)
+
+| В год | Программы |
+|---|---|
+| 2990 € | [BUSINESS ADMINISTRATION](https://www.niid.lv/niid_search/program/891); [BUSINESS ADMINISTRATION](https://www.niid.lv/niid_search/program/23863); [BUSINESS LOGISTICS MANAGEMENT](https://www.niid.lv/niid_search/program/24839); [COMMUNICATION MANAGEMENT](https://www.niid.lv/niid_search/program/555); [LAW SCIENCE](https://www.niid.lv/niid_search/program/2076); [MANAGEMENT SCIENCE](https://www.niid.lv/niid_search/program/2077); [TOURISM AND HOSPITALITY MANAGEMENT](https://www.niid.lv/niid_search/program/557) |
+| 3090 € | [BUSINESS ADMINISTRATION](https://www.niid.lv/niid_search/program/897); [BUSINESS PSYCHOLOGY AND HUMAN RESOURCE MANAGEMENT](https://www.niid.lv/niid_search/program/24841); [INFORMATION TECHNOLOGY](https://www.niid.lv/niid_search/program/28330); [STRATEGIC COMMUNICATION MANAGEMENT](https://www.niid.lv/niid_search/program/27200) |
+| 3900 € | [AESTHETIC COSMETOLOGY](https://www.niid.lv/niid_search/program/133) |

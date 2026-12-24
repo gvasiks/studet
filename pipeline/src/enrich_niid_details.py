@@ -13,6 +13,7 @@
   Izglītības dokuments       -> programme.diploma_document_lv
   Programmas apraksts        -> programme.description_lv (начало, см. ниже)
   Licence / akreditācija     -> programme.accreditation_valid_until
+  Ilgums                     -> programme.duration_years, только где он пуст
   Mācību/studiju maksa       -> programme.funding_type, только у вузов из
                                 FUNDING_FROM_NIID (на их сайтах этого нет);
                                 с ключом --fees — и цена за год (niid_fee.py)
@@ -52,6 +53,7 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 
 from niid_fee import FEE_FROM_NIID, yearly_fee
+from sources.niid_colleges import _duration_years
 
 NIID_PROGRAMME_PATH = "niid.lv/niid_search/program/"
 
@@ -214,6 +216,30 @@ def fee_update(row: dict, fee_text: str) -> float | None:
     return fee if fee != row["tuition_fee_amount"] else None
 
 
+# На странице ЛУ два варианта, два и четыре семестра: одно число обмануло бы.
+DURATION_VARIES = {"computer-science-master"}
+
+
+def duration_update(row: dict, text: str) -> float | None:
+    """Срок обучения для программы, у которой его нет; None — не трогать.
+
+    Берётся срок формы обучения этой программы и только если он один:
+    «1,5 vai 2 gadi» остаётся пустым."""
+    if row["duration_years"] is not None or row["slug"] in DURATION_VARIES:
+        return None
+    if re.search(r"\bvai\b|\blīdz\b|\d\s*[-–/]\s*\d", text):
+        return None
+    values = set()
+    for part in re.split(r"[;.]\s|,\s", text):
+        part_time = "nepilna" in part.lower()
+        full_time = re.search(r"(?<!ne)pilna", part.lower()) is not None
+        if (part_time and row["study_mode"] == "full_time") or (full_time and row["study_mode"] == "part_time"):
+            continue
+        if years := _duration_years(part):
+            values.add(years)
+    return values.pop() if len(values) == 1 else None
+
+
 def beside_site(update: dict[str, object], row: dict, now: datetime) -> dict[str, object]:
     """Что записать программе, у которой есть и страница вуза, и страница NIID.
 
@@ -258,7 +284,7 @@ def main(apply: bool, everything: bool, limit: int | None, fees: bool = False) -
         rows = fetch_all(
             lambda: client.table("programme")
             .select("id, slug, name_lv, source_key, source_url, details_source_url, details_extracted_at, niid_url, niid_extracted_at, "
-                "accreditation_valid_until, language_of_instruction, study_mode, tuition_fee_amount, verified_at")
+                "accreditation_valid_until, language_of_instruction, study_mode, tuition_fee_amount, duration_years, verified_at")
             .or_(f"source_url.like.{pattern},details_source_url.like.{pattern},niid_url.not.is.null")
             .order("id")
         )
@@ -283,7 +309,9 @@ def main(apply: bool, everything: bool, limit: int | None, fees: bool = False) -
     # angļu поток, разные города) — страницу открываем один раз.
     by_url: dict[str, list[dict]] = {}
     for row in rows:
-        if everything or is_due(row["niid_extracted_at" if row["niid_url"] else "details_extracted_at"], now):
+        # без срока (а с --fees и без цены) программа читается, даже если остальное ещё свежее
+        lacking = row["duration_years"] is None or (fees and row["tuition_fee_amount"] is None)
+        if everything or lacking or is_due(row["niid_extracted_at" if row["niid_url"] else "details_extracted_at"], now):
             by_url.setdefault(niid_url(row), []).append(row)
 
     urls = sorted(by_url)[:limit] if limit else sorted(by_url)
@@ -328,6 +356,12 @@ def main(apply: bool, everything: bool, limit: int | None, fees: bool = False) -
                 if row["id"] in new_fees:
                     print(f"  плата {row['slug']}: {row['tuition_fee_amount']} -> {new_fees[row['id']]}")
 
+            duration_text = (fields.get("Ilgums") or {}).get("text") or ""
+            new_durations = {row["id"]: years for row in by_url[url] if (years := duration_update(row, duration_text))}
+            for row in by_url[url]:
+                if row["id"] in new_durations:
+                    print(f"  срок {row['slug']}: {new_durations[row['id']]}")
+
             if apply:
                 # None не пишем: отсутствие поля на странице не должно стирать
                 # значение, пришедшее из другого источника (например, срок
@@ -346,6 +380,8 @@ def main(apply: bool, everything: bool, limit: int | None, fees: bool = False) -
                 funded = [row["id"] for row in by_url[url] if row["source_key"] in FUNDING_FROM_NIID]
                 if funding and funded:
                     execute(client.table("programme").update({"funding_type": funding}).in_("id", funded))
+                for programme_id, years in new_durations.items():
+                    execute(client.table("programme").update({"duration_years": years}).eq("id", programme_id))
                 for programme_id, fee in new_fees.items():
                     execute(client.table("programme").update({"tuition_fee_amount": fee}).eq("id", programme_id))
                 written += len(by_url[url])
@@ -424,6 +460,14 @@ def selftest() -> None:
     assert funding("Budžets vai par maksu: (tiks precizēta uzņemšanas gadā)") == "both"
     assert funding("Valsts budžets") == "budget" and funding("7000 EUR gadā") == "paid"
     assert funding("Katoļu Baznīcas finansējums") is None and funding_from_fields({}) is None
+
+    tsi = "Pilna laika – 3 gadi (latviešu, angļu valodā). Nepilna laika – 4 gadi (latviešu, angļu valodā)."
+    empty = {"slug": "x", "study_mode": "full_time", "duration_years": None}
+    assert duration_update(empty, tsi) == 3 and duration_update({**empty, "study_mode": "part_time"}, tsi) == 4
+    assert duration_update(empty, "4 gadi un 6 mēneši") == 4.5 and duration_update(empty, "2,5 gadi") == 2.5
+    assert duration_update({**empty, "duration_years": 2}, "3 gadi") is None, "срок вуза важнее"
+    assert duration_update(empty, "1,5 vai 2 gadi") is None and duration_update(empty, "1,5 - 2 gadi") is None
+    assert duration_update({**empty, "slug": "computer-science-master"}, "2 gadi") is None
 
     row = {"source_key": "sources.lma", "language_of_instruction": "lv", "study_mode": "full_time", "tuition_fee_amount": None, "verified_at": None}
     price = "Valsts budžets vai par maksu: 5000 EUR gadā (2026./27.)"

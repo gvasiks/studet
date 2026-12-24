@@ -130,6 +130,58 @@ MANUAL_PAGES: dict[tuple[str, str], str] = {
     ("rsu", "law-professional-2"): "https://www.niid.lv/niid_search/program/733",
 }
 
+# Английские программы, собранные с английских страниц вузов (латышского
+# названия у них нет). Сопоставлено 2026-12-24 вручную по названию, степени и
+# сроку; взяты только записи, где NIID сам называет английский язык. BSA здесь
+# нет намеренно: цена там зависит от гражданства, а NIID называет одну.
+MANUAL_PAGES |= {
+    ("du", "eastern-european-cultural-and-business-relations-en"): "https://www.niid.lv/niid_search/program/4900",
+    ("du", "language-and-culture-studies-en"): "https://www.niid.lv/niid_search/program/60",
+    ("eka", "business-administration-en"): "https://www.niid.lv/niid_search/program/4348",
+    ("eka", "circular-economy-and-social-entrepreneurship-en"): "https://www.niid.lv/niid_search/program/26592",
+    ("eka", "information-technologies-programming-en"): "https://www.niid.lv/niid_search/program/20860",
+    ("eka", "international-cultural-project-management-en"): "https://www.niid.lv/niid_search/program/26594",
+    ("eka", "management-en"): "https://www.niid.lv/niid_search/program/2074",
+    ("eka", "marketing-en"): "https://www.niid.lv/niid_search/program/26595",
+    ("lka", "creative-industries-and-growth-management-en"): "https://www.niid.lv/niid_search/program/25733",
+    ("lka", "professional-doctoral-study-programme-in-arts-arts-sub-programme-audiovisual-arts-theatre-and-contemporary-dance"): "https://www.niid.lv/niid_search/program/26080",
+    ("rsu", "social-work-children-and-youth-0"): "https://www.niid.lv/niid_search/program/20510",
+    ("tsi", "aviation-transport-en"): "https://www.niid.lv/niid_search/program/16405",
+    ("tsi", "business-and-management-bachelor-en"): "https://www.niid.lv/niid_search/program/573",
+    ("tsi", "business-and-management-en"): "https://www.niid.lv/niid_search/program/578",
+    ("tsi", "computer-engineering-and-electronics-en"): "https://www.niid.lv/niid_search/program/28598",
+    ("tsi", "computer-engineering-en"): "https://www.niid.lv/niid_search/program/571",
+    ("tsi", "computer-science-cybersecurity-en"): "https://www.niid.lv/niid_search/program/28639",
+    ("tsi", "computer-sciences-double-degree-artificial-intelligence"): "https://www.niid.lv/niid_search/program/25745",
+    ("tsi", "computer-sciences-en"): "https://www.niid.lv/niid_search/program/572",
+    ("tsi", "computer-sciences-master-en"): "https://www.niid.lv/niid_search/program/577",
+    ("tsi", "digital-economy-and-business"): "https://www.niid.lv/niid_search/program/26819",
+    ("tsi", "double-degree-in-aviation-management-and-sustainability-professional-masters-programme"): "https://www.niid.lv/niid_search/program/26820",
+    ("tsi", "double-degree-in-computer-sciencedata-analytics-and-artificial-intelligence"): "https://www.niid.lv/niid_search/program/26818",
+    ("tsi", "double-degree-in-management-of-information-systems-it-project-management"): "https://www.niid.lv/niid_search/program/28520",
+    ("tsi", "double-degree-in-robotics-and-artificial-intelligence"): "https://www.niid.lv/niid_search/program/28638",
+    ("tsi", "management-of-information-systems-en"): "https://www.niid.lv/niid_search/program/6531",
+    ("tsi", "robotics-en"): "https://www.niid.lv/niid_search/program/25237",
+    ("tsi", "telematics-and-logistics"): "https://www.niid.lv/niid_search/program/575",
+    ("tsi", "transport-and-business-logistics-en"): "https://www.niid.lv/niid_search/program/581",
+    ("tsi", "transport-and-logistics"): "https://www.niid.lv/niid_search/program/17576",
+    ("turiba", "aesthetic-cosmetology"): "https://www.niid.lv/niid_search/program/133",
+    ("turiba", "business-administration"): "https://www.niid.lv/niid_search/program/891",
+    ("turiba", "business-administration-1"): "https://www.niid.lv/niid_search/program/23863",
+    ("turiba", "business-administration-2"): "https://www.niid.lv/niid_search/program/897",
+    ("turiba", "business-logistics-management"): "https://www.niid.lv/niid_search/program/24839",
+    ("turiba", "business-psychology-and-human-resource-management"): "https://www.niid.lv/niid_search/program/24841",
+    ("turiba", "communication-management"): "https://www.niid.lv/niid_search/program/555",
+    ("turiba", "computer-systems"): "https://www.niid.lv/niid_search/program/24992",
+    ("turiba", "computer-systems-1"): "https://www.niid.lv/niid_search/program/26527",
+    ("turiba", "information-technology"): "https://www.niid.lv/niid_search/program/28330",
+    ("turiba", "law-science"): "https://www.niid.lv/niid_search/program/2076",
+    ("turiba", "management-science"): "https://www.niid.lv/niid_search/program/2077",
+    ("turiba", "strategic-communication-management"): "https://www.niid.lv/niid_search/program/27200",
+    ("turiba", "tourism-and-hospitality-management"): "https://www.niid.lv/niid_search/program/557",
+    ("turiba", "tourism-strategic-management"): "https://www.niid.lv/niid_search/program/895",
+}
+
 # Хвосты в скобках, которые сборщики вузов добавляют к названию, а NIID нет.
 _LANGUAGE_SUFFIX = re.compile(r"\((?:angļu|latviešu|krievu)\s+valodā\)", re.IGNORECASE)
 # Пометки в скобках, не относящиеся к названию: «(kopīga programma ar Banku
@@ -226,7 +278,6 @@ def main(apply: bool, only: set[str]) -> None:
             "id, slug, name_lv, degree_level, source_url, details_source_url, niid_url, "
             "university:university_id!inner(slug, name_lv, country)"
         )
-        .not_.is_("name_lv", "null")
         .eq("university.country", "LV")
         .is_("niid_url", "null")
         .order("id")
@@ -235,7 +286,9 @@ def main(apply: bool, only: set[str]) -> None:
     rows = [
         row
         for row in rows
-        if "niid.lv" not in (row["source_url"] or "")
+        # без латышского названия — только привязанные вручную
+        if (row["name_lv"] or (row["university"]["slug"], row["slug"]) in MANUAL_PAGES)
+        and "niid.lv" not in (row["source_url"] or "")
         and "niid.lv" not in (row["details_source_url"] or "")
         and (not only or row["university"]["slug"] in only)
     ]
@@ -244,7 +297,7 @@ def main(apply: bool, only: set[str]) -> None:
         by_university[row["university"]["slug"]].append(row)
 
     print(
-        f"программ с латышским названием и без страницы NIID: {len(rows)}, вузов: {len(by_university)}"
+        f"программ без страницы NIID (с латышским названием или привязкой вручную): {len(rows)}, вузов: {len(by_university)}"
         + ("" if apply else " (сухой прогон — запись только с --apply)")
     )
 
@@ -292,14 +345,14 @@ def main(apply: bool, only: set[str]) -> None:
                 if url:
                     matched.append((programme, url))
                 else:
-                    skipped[reason].append(f"{programme['name_lv']} [{programme['degree_level']}]")
+                    skipped[reason].append(f"{programme['name_lv'] or programme['slug']} [{programme['degree_level']}]")
 
             print(
                 f"\n{slug} ({', '.join(providers)}): в NIID {len({url for _, _, url in entries})} программ; "
                 f"у нас {len(programmes)}; найдено {len(matched)}"
             )
             for programme, url in matched:
-                print(f"  найдено: {programme['name_lv']} [{programme['degree_level']}] ({programme['slug']}) -> {url}")
+                print(f"  найдено: {programme['name_lv'] or '—'} [{programme['degree_level']}] ({programme['slug']}) -> {url}")
             for reason, names in skipped.items():
                 unique = sorted(set(names))
                 print(f"  {reason}: {len(names)} — " + "; ".join(unique[:12]) + (" …" if len(unique) > 12 else ""))
