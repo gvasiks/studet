@@ -88,7 +88,7 @@
 |---|---|---|
 | Швеция | 1 500 SEK | 10 656 SEK в месяц (заявления 2026 года); работа — до 15 часов в неделю, если разрешение выдано с 11.06.2026 ([Migrationsverket](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html)) |
 | Норвегия | 5 400 NOK (год не указан) | 170 368 NOK в год (2026/27) |
-| Финляндия | 600 € онлайн, 750 € на бумаге (2026) | 800 € в месяц, 9 600 € в год; сбор за заявление в вуз 100 €; работа — в среднем до 30 часов в неделю ([Migri](https://migri.fi/en/residence-permit-for-studies)) |
+| Финляндия | 600 € онлайн, 750 € на бумаге (2026); с 1.01.2027 сборы новые, [большинство растёт](https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027) | 800 € в месяц, 9 600 € в год; сбор за заявление в вуз 100 €; работа — в среднем до 30 часов в неделю ([Migri](https://migri.fi/en/residence-permit-for-studies)) |
 | Дания | не прочитано: сайты SIRI (`newtodenmark.dk`, `nyidanmark.dk`) не ответили | — |
 
 ## Что открыто
