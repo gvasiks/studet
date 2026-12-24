@@ -1,0 +1,446 @@
+{
+  "rights": {
+    "title": "Your rights when applying to university",
+    "sourceLabel": "Source",
+    "sourcesTitle": "Sources",
+    "glossaryLink": "Unfamiliar words? See the glossary",
+    "intro": "What applicants and students in Norway can count on: who can apply, when to reply to an offer, who studies without paying tuition, and how to appeal. The admission rules are those of the national admissions service. Rules on exams, leave and cheating are given as they stand at the University of Oslo; other universities have their own regulations, and the numbers may differ.",
+    "checkedNote": "Prepared automatically from the pages of the national admissions service and of Norwegian universities, as we read them on 24 December 2026. We did not read the text of the Norwegian law itself, so no sections are cited. A lawyer has not checked this text. The dates are for admission in 2027. This is not legal advice: the Norwegian rules and each university's own requirements are what count.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "A foreign certificate can qualify you",
+        "text": "You need upper secondary education that gives general admission to higher education in Norway. Which certificates count is set out country by country in a national list; Latvia, Lithuania and Estonia are in it. Some programmes also require particular subjects or an entrance test.",
+        "source": "samordnaopptak.no, admission requirements; hkdir.no, list of accepted certificates; samordnaopptak.no, specific requirements"
+      },
+      {
+        "id": "norwegian",
+        "title": "Programmes in Norwegian require Norwegian at level B2",
+        "text": "Through the national admissions service you must prove both Norwegian and English. For Norwegian this can be the national language test with B2 in all four skills, or another exam from the official list.",
+        "source": "samordnaopptak.no, language requirements"
+      },
+      {
+        "id": "english-programmes",
+        "title": "For programmes in English, apply to the university itself",
+        "text": "Most programmes in English are not part of the national admissions service. If you have foreign education and no proof of Norwegian, you apply directly to the university, and it sets its own deadline and language requirements.",
+        "source": "samordnaopptak.no, general requirements"
+      },
+      {
+        "id": "deadlines",
+        "title": "The deadline is 15 April, for some it is 1 March",
+        "text": "Applications through the national admissions service open on 1 February 2027. The usual deadline is 15 April at 23:59. It is 1 March for some groups, for example if you apply on the basis of work experience or need an early answer.",
+        "source": "samordnaopptak.no, dates for 2027"
+      },
+      {
+        "id": "certificate-later",
+        "title": "If you finish school in 2027",
+        "text": "Education you complete this spring can be documented until 1 July 2027. Upload a later document as soon as you can, but it is taken into account only if the caseworker has capacity.",
+        "source": "samordnaopptak.no, dates for 2027"
+      },
+      {
+        "id": "choices",
+        "title": "Up to ten choices, and the order matters",
+        "text": "You can list up to ten programmes. You receive only one offer in the main round, for the highest choice where your points are enough; the choices below it are then deleted. The order can be changed until 1 July.",
+        "source": "samordnaopptak.no, how to apply; samordnaopptak.no, main round; samordnaopptak.no, dates for 2027"
+      },
+      {
+        "id": "ranking",
+        "title": "How places are shared out",
+        "text": "If there are more qualified applicants than places, they are ranked by points. There are two main quotas: one for first-time certificates, open until the year you turn 21, and the ordinary quota, where everyone competes. Applicants with foreign education can compete in the first one too; the conditions are on the page of each country. From 2027 a tie is decided by drawing lots, no longer by age.",
+        "source": "samordnaopptak.no, quota for first-time certificates; samordnaopptak.no, ordinary quota; samordnaopptak.no, new rules from 2027"
+      },
+      {
+        "id": "reply",
+        "title": "Reply by 24 July or lose the place",
+        "text": "The answer comes on 20 July 2027. You must accept the offer, and any waiting list place, by 24 July at 23:59; no reply counts as a no. Reply even if you intend to appeal or to ask for the place to be reserved.",
+        "source": "samordnaopptak.no, dates for 2027; samordnaopptak.no, main round"
+      },
+      {
+        "id": "vacant",
+        "title": "Places left over after the main round",
+        "text": "From 20 July at 09:00 you can apply for vacant places, even if you did not apply earlier in the year. Those who apply first are considered first. You can list up to ten of them.",
+        "source": "samordnaopptak.no, vacant places"
+      },
+      {
+        "id": "free-study",
+        "title": "Citizens of the EU, the EEA and Switzerland do not pay tuition at public universities",
+        "text": "They are normally exempt from tuition there. A small semester fee remains; at the University of Bergen it was 700 kroner as of August 2025, of which 50 is a voluntary donation.",
+        "source": "studyinnorway.no, tuition fees; University of Oslo, exemptions from tuition; University of Bergen, semester fee"
+      },
+      {
+        "id": "who-pays",
+        "title": "Who pays tuition",
+        "text": "Citizens of other countries normally pay tuition. Some are exempt, for example people with a permanent residence permit in Norway and, under certain conditions, family members of EU and EEA citizens living there. Fees differ between universities and programmes.",
+        "source": "studyinnorway.no, tuition fees; University of Oslo, exemptions from tuition"
+      },
+      {
+        "id": "private",
+        "title": "A private university can charge everyone",
+        "text": "At BI Norwegian Business School, bachelor's programmes in English cost 110,700 kroner for the 2027–28 academic year for citizens of Norway and the EU alike, and 144,000 kroner for citizens of countries outside the EU, the EEA and Switzerland.",
+        "source": "BI Norwegian Business School, tuition fees"
+      },
+      {
+        "id": "appeal",
+        "title": "Three weeks to appeal an admission decision",
+        "text": "If you think your application was handled wrongly, first ask for the reasons, at the latest three weeks after the answer. You then have three weeks from receiving the reasons to appeal. If the decision is not changed, you can appeal again, and the case goes to the national appeals board.",
+        "source": "samordnaopptak.no, right to appeal"
+      },
+      {
+        "id": "defer",
+        "title": "A place can be reserved for one or two years",
+        "text": "The reasons can be military service, birth, adoption or other weighty grounds. Accept the offer first, then apply to the university within three weeks of receiving it, with documents. This is not possible if your admission was conditional. In the year you want to start, apply again on time.",
+        "source": "samordnaopptak.no, reserving a place"
+      },
+      {
+        "id": "credit",
+        "title": "Earlier studies can be counted",
+        "text": "You can apply to have courses taken at another university, in Norway or abroad, included in your degree. At the University of Bergen you can apply once you have accepted your place.",
+        "source": "University of Bergen, recognition of previous studies; University of Oslo, recognition of education"
+      },
+      {
+        "id": "keep-place",
+        "title": "What you must do to keep your place",
+        "text": "At the University of Oslo you must pay the semester fee, register and sign up for at least one course by 1 September in the first autumn. Your place can also be withdrawn if you fall far behind: for example, you should have passed at least 30 credits after one year and 60 after two.",
+        "source": "University of Oslo, keeping your place"
+      },
+      {
+        "id": "leave",
+        "title": "Leave without giving a reason",
+        "text": "At the University of Oslo you can take up to two semesters of leave without documents. Some programmes and students who pay tuition as citizens of non-EU countries are excluded. Leave for parenthood, military service or illness is granted on documents.",
+        "source": "University of Oslo, leave of absence"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Three attempts at an exam",
+        "text": "At the University of Oslo you can normally take an exam up to three times, and the best grade counts. With a strong reason you can apply for an extra attempt.",
+        "source": "University of Oslo, resitting an exam"
+      },
+      {
+        "id": "explanation",
+        "title": "You can ask why you got a grade",
+        "text": "At the University of Oslo you ask within one week of the grade being published; after an oral exam, immediately. The explanation should normally come within two weeks.",
+        "source": "University of Oslo, explanation of grades"
+      },
+      {
+        "id": "grade-appeal",
+        "title": "A grade can be appealed, and it can also go down",
+        "text": "At the University of Oslo you have three weeks after publication, or after receiving the explanation. New examiners assess the paper without knowing the first grade. The new grade is final and may be better or worse. An oral exam that was not recorded cannot be appealed.",
+        "source": "University of Oslo, appeal against grades"
+      },
+      {
+        "id": "special-exam",
+        "title": "Special exam arrangements",
+        "text": "At the University of Oslo you can apply for them because of a disability, illness or other special needs, for example for extra time. The deadline is 1 September for the autumn semester and 1 February for the spring semester; if the need arises later, you can apply later.",
+        "source": "University of Oslo, special exam arrangements"
+      },
+      {
+        "id": "cheating",
+        "title": "Cheating can close all universities to you",
+        "text": "An exam can be annulled, and the student can be excluded for up to one year, in particularly serious cases up to two. During that time exams at other Norwegian universities are closed as well. You have the right to explain yourself and to be assisted by a lawyer; if exclusion is proposed, the University of Oslo pays for the lawyer once the case reaches its appeals committee. You can appeal to a national committee.",
+        "source": "University of Oslo, cheating; University of Oslo, how cheating cases are handled"
+      },
+      {
+        "id": "ombud",
+        "title": "Free advice from the student ombud",
+        "text": "The ombud for students gives free legal advice, is independent and is bound by confidentiality. The one at the University of Oslo can comment on your draft appeal or come to a meeting as a neutral party.",
+        "source": "University of Oslo, ombud for students"
+      }
+    ],
+    "sources": [
+      {
+        "label": "samordnaopptak.no, admission requirements, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, general requirements",
+        "url": "https://www.samordnaopptak.no/english/general-requirements.html"
+      },
+      {
+        "label": "samordnaopptak.no, specific requirements, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/spesielle-opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, language requirements",
+        "url": "https://www.samordnaopptak.no/english/language-requirements.html"
+      },
+      {
+        "label": "hkdir.no, list of accepted certificates",
+        "url": "https://hkdir.no/en/foreign-education/lists-and-databases/higher-education-entrance-qualification-gsu"
+      },
+      {
+        "label": "samordnaopptak.no, dates for 2027, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
+      },
+      {
+        "label": "samordnaopptak.no, how to apply, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/"
+      },
+      {
+        "label": "samordnaopptak.no, main round, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/hovedopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, supplementary round, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/suppleringsopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, vacant places, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/ledige-studieplasser.html"
+      },
+      {
+        "label": "samordnaopptak.no, quota for first-time certificates, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/kvote-for-forstegangsvitnemal.html"
+      },
+      {
+        "label": "samordnaopptak.no, ordinary quota, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/ordiner-kvote.html"
+      },
+      {
+        "label": "samordnaopptak.no, new rules from 2027, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html"
+      },
+      {
+        "label": "samordnaopptak.no, calculating points, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/"
+      },
+      {
+        "label": "samordnaopptak.no, calculating points, Latvia, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/latvia/poengberegning.html"
+      },
+      {
+        "label": "samordnaopptak.no, points for science subjects, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/realfagspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, points for age, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/alderspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, points thresholds, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/poenggrenser.html"
+      },
+      {
+        "label": "samordnaopptak.no, right to appeal, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/rett-til-a-klage.html"
+      },
+      {
+        "label": "samordnaopptak.no, reserving a place, in Norwegian",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/reservasjon-av-studieplass.html"
+      },
+      {
+        "label": "samordnaopptak.no, about the service, in Norwegian",
+        "url": "https://www.samordnaopptak.no/om/hvaersamordnaopptak.html"
+      },
+      {
+        "label": "studyinnorway.no, tuition fees",
+        "url": "https://studyinnorway.no/tuition-fees-students"
+      },
+      {
+        "label": "University of Oslo, exemptions from tuition",
+        "url": "https://www.uio.no/english/studies/admission/tuition/exemptions.html"
+      },
+      {
+        "label": "University of Oslo, recognition of education",
+        "url": "https://www.uio.no/english/studies/registrations/recognition/"
+      },
+      {
+        "label": "University of Oslo, keeping your place",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/retain-admission/"
+      },
+      {
+        "label": "University of Oslo, leave of absence",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/leave-of-absence/"
+      },
+      {
+        "label": "University of Oslo, resitting an exam",
+        "url": "https://www.uio.no/english/studies/examinations/new-exam/index.html"
+      },
+      {
+        "label": "University of Oslo, explanation of grades",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/"
+      },
+      {
+        "label": "University of Oslo, appeal against grades",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/appeal/index.html"
+      },
+      {
+        "label": "University of Oslo, special exam arrangements",
+        "url": "https://www.uio.no/english/studies/examinations/special-arrangements/index.html"
+      },
+      {
+        "label": "University of Oslo, cheating",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/index.html"
+      },
+      {
+        "label": "University of Oslo, how cheating cases are handled",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/administrative-procedures.html"
+      },
+      {
+        "label": "University of Oslo, grading scales",
+        "url": "https://www.uio.no/english/studies/examinations/grades/index.html"
+      },
+      {
+        "label": "University of Oslo, ombud for students",
+        "url": "https://www.uio.no/english/about/organisation/studentombud/help/"
+      },
+      {
+        "label": "University of Bergen, semester fee",
+        "url": "https://www.uib.no/en/for-students/your-studies/semester-fee"
+      },
+      {
+        "label": "University of Bergen, recognition of previous studies",
+        "url": "https://www.uib.no/en/for-students/your-studies/recognition-of-previous-studies-and-transfer-of-credits"
+      },
+      {
+        "label": "BI Norwegian Business School, tuition fees",
+        "url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Admission glossary",
+    "sourceLabel": "Source",
+    "rightsLink": "Your rights when applying",
+    "intro": "Words you will meet in Norwegian admission rules and on this site. The Norwegian term, as written in documents, is in brackets. Definitions come from the pages of the national admissions service and of Norwegian universities, read on 24 December 2026; each one names its source.",
+    "items": [
+      {
+        "id": "admissions-service",
+        "term": "National admissions service (Samordna opptak)",
+        "definition": "The service that coordinates admission to first-degree programmes at 27 universities and university colleges. You submit one application for all of them.",
+        "source": "samordnaopptak.no, about the service"
+      },
+      {
+        "id": "general-admission",
+        "term": "General admission requirement (generell studiekompetanse, GSU)",
+        "definition": "The basic requirement for higher education, met by completed upper secondary education of the right kind. For foreign certificates there is a list by country.",
+        "source": "samordnaopptak.no, admission requirements; hkdir.no, list of accepted certificates"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Specific requirements (spesielle opptakskrav)",
+        "definition": "Extra requirements of some programmes: particular school subjects, work experience or an entrance test.",
+        "source": "samordnaopptak.no, specific requirements"
+      },
+      {
+        "id": "language-tests",
+        "term": "Language tests in Norwegian (Norskprøven, Bergenstesten)",
+        "definition": "Norskprøven is the national test; level B2 in all four skills is required for admission. Bergenstesten is a test at a higher level, and its written and oral parts must both be passed. Some combinations of the two are accepted.",
+        "source": "samordnaopptak.no, language requirements"
+      },
+      {
+        "id": "first-time-quota",
+        "term": "Quota for first-time certificates (kvote for førstegangsvitnemål)",
+        "definition": "Half of the places, for applicants who turn no more than 21 in the year of application. They compete with school points only. From 2028 the age limit rises to 23 and the share to 65 percent.",
+        "source": "samordnaopptak.no, quota for first-time certificates; samordnaopptak.no, new rules from 2027"
+      },
+      {
+        "id": "ordinary-quota",
+        "term": "Ordinary quota (ordinær kvote)",
+        "definition": "The quota in which all applicants compete, with their competition points.",
+        "source": "samordnaopptak.no, ordinary quota"
+      },
+      {
+        "id": "grade-points",
+        "term": "Grade points (karakterpoeng)",
+        "definition": "The average of your certificate, converted to the Norwegian scale and multiplied by ten. For Latvian certificates, for example, the national exams are converted separately and added to the average.",
+        "source": "samordnaopptak.no, calculating points, Latvia; samordnaopptak.no, calculating points"
+      },
+      {
+        "id": "school-points",
+        "term": "School points (skolepoeng)",
+        "definition": "Grade points together with points for science subjects, for languages, for gender on some programmes and for entrance tests.",
+        "source": "samordnaopptak.no, calculating points"
+      },
+      {
+        "id": "competition-points",
+        "term": "Competition points (konkurransepoeng)",
+        "definition": "School points together with points for age and for additional education or service. They are used in the ordinary quota.",
+        "source": "samordnaopptak.no, calculating points; samordnaopptak.no, ordinary quota"
+      },
+      {
+        "id": "science-points",
+        "term": "Points for science subjects (realfagspoeng)",
+        "definition": "Extra points for mathematics, physics, chemistry and similar subjects at upper secondary school. Science and language subjects together give at most 4 points. From 2028 the points for science are halved.",
+        "source": "samordnaopptak.no, points for science subjects; samordnaopptak.no, new rules from 2027"
+      },
+      {
+        "id": "age-points",
+        "term": "Points for age (alderspoeng)",
+        "definition": "Two points a year from the year you turn 20, at most 8, if you have completed upper secondary education. They are abolished from 2028.",
+        "source": "samordnaopptak.no, points for age"
+      },
+      {
+        "id": "threshold",
+        "term": "Points threshold (poenggrense)",
+        "definition": "The points of the lowest-ranked applicant who was offered a place in the supplementary round in an earlier year. It is never set in advance and changes from year to year.",
+        "source": "samordnaopptak.no, points thresholds"
+      },
+      {
+        "id": "main-round",
+        "term": "Main round (hovedopptak)",
+        "definition": "The round whose result comes on 20 July.",
+        "source": "samordnaopptak.no, main round"
+      },
+      {
+        "id": "supplementary-round",
+        "term": "Supplementary round (suppleringsopptak)",
+        "definition": "A second round around 30 July for those on waiting lists. If you receive a new offer in it, you automatically lose the earlier one.",
+        "source": "samordnaopptak.no, supplementary round"
+      },
+      {
+        "id": "waiting-list",
+        "term": "Waiting list (venteliste)",
+        "definition": "You can stand on it only for programmes that you ranked higher than the one offered to you.",
+        "source": "samordnaopptak.no, main round"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Vacant places (ledige studieplasser)",
+        "definition": "Places still free after the main round. The list is published on 19 July, and applications open the next day.",
+        "source": "samordnaopptak.no, vacant places; samordnaopptak.no, dates for 2027"
+      },
+      {
+        "id": "reservation",
+        "term": "Reserved place (reservasjon av studieplass)",
+        "definition": "A place kept for you for one or two years.",
+        "source": "samordnaopptak.no, reserving a place"
+      },
+      {
+        "id": "credits",
+        "term": "Credits (studiepoeng)",
+        "definition": "The unit of study volume. Full-time study is 60 credits a year.",
+        "source": "University of Oslo, keeping your place"
+      },
+      {
+        "id": "grades",
+        "term": "Grading scale from A to F (karakterskala)",
+        "definition": "A is the best grade, E the lowest pass, F a fail. Some exams are marked only as pass or fail.",
+        "source": "University of Oslo, grading scales"
+      },
+      {
+        "id": "semester-fee",
+        "term": "Semester fee (semesteravgift)",
+        "definition": "A small fee that students pay every semester to the student welfare organisation, which runs housing, canteens, sports and health services.",
+        "source": "University of Bergen, semester fee"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Tuition fee (studieavgift)",
+        "definition": "The price of studies for citizens of countries outside the EU, the EEA and Switzerland, unless they are exempt.",
+        "source": "studyinnorway.no, tuition fees"
+      },
+      {
+        "id": "explanation-term",
+        "term": "Explanation of a grade (begrunnelse)",
+        "definition": "The examiner's account of how the performance was assessed. It can be requested before deciding whether to appeal.",
+        "source": "University of Oslo, explanation of grades"
+      },
+      {
+        "id": "ombud-term",
+        "term": "Student ombud (studentombud)",
+        "definition": "An independent adviser on students' rights. The service is free and confidential.",
+        "source": "University of Oslo, ombud for students"
+      }
+    ]
+  }
+}
