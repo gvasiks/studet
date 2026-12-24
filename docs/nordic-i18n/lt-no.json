@@ -442,5 +442,162 @@
         "source": "Oslo universitetas, studentų ombudsmenas"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Persikėlimas studijuoti į Norvegiją",
+    "intro": "Ko reikia kitos šalies studentui, kad studijų metu galėtų gyventi Norvegijoje: kaip registruojasi ES piliečiai, kam reikia leidimo studijuoti, kiek pinigų reikia parodyti ir kiek galima dirbti. Prie kiekvieno punkto nurodytas įstaigos puslapis, kuriuo jis grindžiamas.",
+    "checkedNote": "Parengta automatiškai pagal Norvegijos imigracijos direktorato (UDI), Mokesčių administracijos, „Helsenorge“ ir Oslo universiteto puslapius, skaitytus 2026 m. gruodžio 24 d. Sumos ir rinkliavos yra tokios, kokios buvo nurodytos tą dieną, ir gali keistis. Įstatymų teksto neskaitėme, teisininkas šio puslapio netikrino. Dėl kiekvieno prašymo sprendžia UDI arba policija; šis puslapis nepakeičia jų nurodymų.",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Puslapiai",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES, Islandijos, Lichtenšteino ir Šveicarijos piliečiams leidimo gyventi nereikia",
+        "text": "Atvykę galite būti Norvegijoje iki trijų mėnesių be kitų formalumų. Ilgiau galite likti, pavyzdžiui, jei studijuojate. Galite ir dirbti, tam reikia mokesčių kortelės. Registracija ir persikėlimas pagal šias taisykles yra nemokami.",
+        "source": "UDI, ES/EEE taisyklės; UDI, rinkliavos ES/EEE piliečiams; Norvegijos mokesčių administracija, užsienio studentai"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Jei būsite ilgiau nei tris mėnesius: užsiregistruokite policijoje",
+        "text": "Per tris mėnesius nuo atvykimo užpildykite formą UDI prašymų portale, o tada atvykite į policiją arba užsienio darbuotojų aptarnavimo centrą (SUA). Reikia asmens tapatybės kortelės arba paso, priėmimo patvirtinimo, Europos sveikatos draudimo kortelės arba privataus sveikatos draudimo ir jūsų pačių pareiškimo, kad turite pakankamai lėšų pragyventi. Dokumentai kitomis kalbomis turi būti išversti į norvegų arba anglų kalbą. Registruojamasi tik vieną kartą. Šiaurės šalių piliečiai policijoje nesiregistruoja.",
+        "source": "UDI, ES/EEE piliečių registracijos tvarka; UDI, registracijos dokumentų sąrašai; Oslo universitetas, registracija policijoje"
+      },
+      {
+        "id": "report-move",
+        "title": "Jei būsite šešis mėnesius ar ilgiau: praneškite apie persikėlimą į Norvegiją",
+        "text": "ES ir Šiaurės šalių piliečiai užsirašo į vizitą Mokesčių administracijoje ir atsineša, be kita ko, nuomos sutartį ir formą RF-1401. Jei persikėlimas patvirtinamas, gaunate nacionalinį asmens numerį. Jei vizitas policijoje vyksta užsienio darbuotojų aptarnavimo centre Osle, Bergene, Trondheime arba Stavangeryje, atskiro vizito nereikia: po jo jus nukreips į Mokesčių administraciją. Studentui, turinčiam leidimą gyventi, šio vizito nereikia: jei leidimas ilgesnis nei devyni mėnesiai, jis registruojamas kaip gyventojas.",
+        "source": "Norvegijos mokesčių administracija, užsienio studentai"
+      },
+      {
+        "id": "health-insurance",
+        "title": "Sveikatos draudimas",
+        "text": "ES šalies studentas iš principo nelaikomas Norvegijos gyventoju ir naudojasi Europos sveikatos draudimo kortele. Savo šalyje pasiteiraukite, ar kortelė galioja ir ilgų studijų metu; jei ne, pirmiesiems 12 mėnesių reikia privataus draudimo. Kitos šalies studentas turėtų Norvegijos darbo ir gerovės administracijoje (Nav) pasiteirauti, ar gali prisijungti prie valstybinio draudimo; be jo ir be savo šalies draudimo reikia visapusiško privataus draudimo.",
+        "source": "UDI, registracijos dokumentų sąrašai; Helsenorge, studentai iš ES/EEE arba Šveicarijos; Helsenorge, studentai iš kitų šalių"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kitiems: leidimas studijuoti",
+        "text": "Jo reikia, jei studijos trunka ilgiau nei tris mėnesius. Kitos ES ar EEE šalies leidimas gyventi jo nepakeičia ir nesuteikia teisės dirbti Norvegijoje.",
+        "source": "UDI, leidimas studijuoti; UDI, gyvenimas kitoje ES/EEE šalyje"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Latvijos nepiliečiai ir neapibrėžtos pilietybės asmenys Estijoje",
+        "text": "Jie neturi ES šalies pilietybės, todėl, kaip suprantame taisykles, jiems reikia leidimo studijuoti. Neradome puslapio, kuriame UDI pasakytų, kaip vertina jų prašymus. Tiems, kurie pasirenka „Stateless“ (be pilietybės), UDI įspėja, kad dėl aplinkybių kilmės šalyje leidimą studijuoti gauti gali būti labai sunku, nors kiekviena padėtis vertinama atskirai. Prieš mokėdami rinkliavą paklauskite UDI, kurią pilietybę pasirinkti.",
+        "source": "UDI, ES/EEE taisyklės; UDI, leidimas studijuoti"
+      },
+      {
+        "id": "conditions",
+        "title": "Sąlygos: nuolatinės studijos, būstas ir grįžimas namo",
+        "text": "Turite būti priimti į nuolatines studijas akredituotame universitete ar aukštojoje mokykloje ir turėti kur gyventi: reikia nuomos sutarties arba priėmimo laiško, kuriame parašyta, kad būstą parūpina mokykla. UDI taip pat vertina, ar aplinkybės jūsų kilmės šalyje rodo, kad po studijų galėsite ten grįžti. 15–18 metų prašytojui reikia tėvų sutikimo.",
+        "source": "UDI, leidimas studijuoti; UDI, dokumentų sąrašas studentams"
+      },
+      {
+        "id": "money",
+        "title": "Kiek pinigų reikia parodyti",
+        "text": "Ne mažiau kaip 15 488 kronas per mėnesį arba 170 368 kronas per metus. Tik vienam semestrui — 77 440 kronų rudenį ir 92 928 kronas pavasarį. Tai gali būti paskola, stipendija arba nuosavos lėšos; nuosavos lėšos turi būti Norvegijos banko sąskaitoje arba aukštosios mokyklos depozitinėje sąskaitoje. Galima įskaičiuoti pajamas iš ne visos darbo dienos darbo, kuris jums Norvegijoje jau pasiūlytas. Jei mokate už studijas, šiuos pinigus turite parodyti papildomai arba įrodyti, kad mokestis jau sumokėtas.",
+        "source": "UDI, leidimas studijuoti; UDI, dokumentų sąrašas studentams"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur kreiptis ir kokia rinkliava",
+        "text": "Prašymą užregistruojate UDI prašymų portale, sumokate rinkliavą ir tada pateikiate dokumentus, paprastai Norvegijos ambasadoje ar konsulate. Rinkliava — 5 400 kronų, asmeniui iki 18 metų — 2 700 kronų; UDI puslapyje nepasakyta, kuriems metams. Vizų prašymų centras ima papildomą mokestį už paslaugą. Jei kreipiatės ne savo kilmės šalyje, turite įrodyti, kad ten pastaruosius šešis mėnesius turėjote leidimą gyventi.",
+        "source": "UDI, rinkliavos už leidimus dirbti ir studijuoti; UDI, dokumentų sąrašas studentams"
+      },
+      {
+        "id": "arrival",
+        "title": "Prieš kelionę ir atvykus",
+        "text": "Paprastai sprendimo laukiama prieš kelionę. Kai kurie gali atvykti anksčiau arba kreiptis Norvegijoje, pavyzdžiui, aukštųjų mokyklų mainų programos dalyviai, jei jiems nereikia vizos arba jie jau turi vizą ar leidimą gyventi kurioje nors Šengeno šalyje. Iškart atvykę užsirašykite į vizitą policijoje, kad gautumėte leidimo gyventi kortelę.",
+        "source": "UDI, kas gali atvykti į Norvegiją iki sprendimo; Norvegijos mokesčių administracija, užsienio studentai"
+      },
+      {
+        "id": "work",
+        "title": "Darbas studijų metu: iki 20 valandų per savaitę",
+        "text": "Leidimas dirbti suteikiamas kartu su leidimu studijuoti. Įskaičiuojamas ir nuotolinis darbas. Per įprastas atostogas, pavyzdžiui, vasarą, per Kalėdas ir Velykas, galite dirbti visą darbo dieną. Negalite dirbti savarankiškai ar turėti savo verslo.",
+        "source": "UDI, leidimas studijuoti"
+      },
+      {
+        "id": "renewal",
+        "title": "Leidimo pratęsimas ir studijų eiga",
+        "text": "Pratęsti prašykite likus bent mėnesiui iki leidimo galiojimo pabaigos. Aukštoji mokykla užpildo pažymą apie studijų eigą; jei vėluojate, priežastį turite pagrįsti dokumentais. Taip pat vėl parodote pinigus ir pastarųjų šešių mėnesių banko sąskaitos išrašus. UDI gali leidimą panaikinti, pavyzdžiui, jei nestudijuojate, dirbate daugiau, nei leidžiama, arba per metus iš viso ilgiau nei šešis mėnesius gyvenate ne Norvegijoje.",
+        "source": "UDI, leidimo studijuoti pratęsimas; UDI, dokumentų sąrašas pratęsimui; UDI, leidimo gyventi netekimas"
+      },
+      {
+        "id": "after-studies",
+        "title": "Baigus studijas: iki vienerių metų darbo paieškai",
+        "text": "Norvegijos universiteto ar aukštosios mokyklos absolventas gali prašyti leidimo ieškoti kvalifikuoto darbo. Kreipkitės, kol galioja leidimas studijuoti, geriausia likus bent mėnesiui. Reikia ne mažiau kaip 28 448 kronų per mėnesį arba 341 373 kronų per metus nuosavų lėšų, paprastai Norvegijos banko sąskaitoje. Ieškodami galite dirbti bet kokį darbą, bet negalite turėti savo verslo.",
+        "source": "UDI, neseniai studijas baigę darbo ieškotojai"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UDI, ES/EEE taisyklės",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+      },
+      {
+        "label": "UDI, ES/EEE piliečių registracijos tvarka",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, registracijos dokumentų sąrašai",
+        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, rinkliavos ES/EEE piliečiams",
+        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+      },
+      {
+        "label": "UDI, leidimas studijuoti",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+      },
+      {
+        "label": "UDI, rinkliavos už leidimus dirbti ir studijuoti",
+        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+      },
+      {
+        "label": "UDI, dokumentų sąrašas studentams",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+      },
+      {
+        "label": "UDI, kas gali atvykti į Norvegiją iki sprendimo",
+        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+      },
+      {
+        "label": "UDI, gyvenimas kitoje ES/EEE šalyje",
+        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+      },
+      {
+        "label": "UDI, leidimo studijuoti pratęsimas",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+      },
+      {
+        "label": "UDI, dokumentų sąrašas pratęsimui",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+      },
+      {
+        "label": "UDI, leidimo gyventi netekimas",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+      },
+      {
+        "label": "UDI, neseniai studijas baigę darbo ieškotojai",
+        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+      },
+      {
+        "label": "Norvegijos mokesčių administracija, užsienio studentai",
+        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+      },
+      {
+        "label": "Oslo universitetas, registracija policijoje",
+        "url": "https://www.uio.no/english/studies/international-students/on-arrival/policeregistration-eu.html"
+      },
+      {
+        "label": "Helsenorge, studentai iš ES/EEE arba Šveicarijos",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+      },
+      {
+        "label": "Helsenorge, studentai iš kitų šalių",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+      }
+    ]
   }
 }

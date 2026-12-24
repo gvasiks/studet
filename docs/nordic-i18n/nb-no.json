@@ -442,5 +442,162 @@
         "source": "Universitetet i Oslo, studentombudet"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Flytte til Norge for å studere",
+    "intro": "Hva en student fra et annet land trenger for å bo i Norge under studiene: hvordan EU-borgere registrerer seg, hvem som trenger studietillatelse, hvor mye penger du må vise, og hvor mye du kan jobbe. Ved hvert punkt står nettsiden hos myndighetene som det bygger på.",
+    "checkedNote": "Utarbeidet automatisk fra sidene til Utlendingsdirektoratet (UDI), Skatteetaten, Helsenorge og Universitetet i Oslo, slik vi leste dem 24. desember 2026. Beløpene og gebyrene er de som sto der den dagen, og de kan bli endret. Vi har ikke lest lovteksten, og ingen jurist har kontrollert siden. UDI eller politiet avgjør hver søknad; denne siden erstatter ikke veiledningen deres.",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Sider",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Borgere av EU, Island, Liechtenstein og Sveits trenger ikke oppholdstillatelse",
+        "text": "Du kan være i Norge i inntil tre måneder etter innreisen uten andre formaliteter. Du kan bli lenger hvis du for eksempel er student. Du kan også jobbe, og da trenger du skattekort. Det er gratis å registrere seg og å flytte til Norge etter disse reglene.",
+        "source": "UDI, EU/EØS-regelverket; UDI, gebyrer for EU/EØS-borgere; Skatteetaten, internasjonale studenter"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Mer enn tre måneder: registrer deg hos politiet",
+        "text": "Du fyller ut skjemaet i UDIs søknadsportal innen tre måneder etter ankomst og møter deretter hos politiet eller på et servicesenter for utenlandske arbeidstakere (SUA). Du trenger ID-kort eller pass, bekreftelse på opptak, europeisk helsetrygdkort eller privat helseforsikring og din egen erklæring om at du har nok penger til å forsørge deg selv. Dokumenter på andre språk må oversettes til norsk eller engelsk. Du registrerer deg bare én gang. Nordiske borgere registrerer seg ikke hos politiet.",
+        "source": "UDI, registreringsordningen for EU/EØS-borgere; UDI, sjekklister for registrering; Universitetet i Oslo, registrering hos politiet"
+      },
+      {
+        "id": "report-move",
+        "title": "Seks måneder eller mer: meld flytting til Norge",
+        "text": "Borgere av EU og Norden bestiller time hos Skatteetaten og tar blant annet med leiekontrakt og skjemaet RF-1401. Hvis flyttingen blir godkjent, får du fødselsnummer. Hvis timen hos politiet er på et servicesenter for utenlandske arbeidstakere i Oslo, Bergen, Trondheim eller Stavanger, trenger du ikke egen time: Etterpå blir du sendt videre til Skatteetaten. En student med oppholdstillatelse trenger ikke denne timen: Gjelder tillatelsen i mer enn ni måneder, blir studenten registrert som bosatt.",
+        "source": "Skatteetaten, internasjonale studenter"
+      },
+      {
+        "id": "health-insurance",
+        "title": "Helseforsikring",
+        "text": "En student fra et EU-land regnes i utgangspunktet ikke som bosatt i Norge og bruker europeisk helsetrygdkort. Spør i hjemlandet om kortet gjelder også under lange studier; hvis ikke trenger du privat forsikring de første 12 månedene. En student fra et annet land bør spørre Nav om det er mulig å bli medlem i folketrygden; uten den og uten forsikring hjemmefra trengs en fullstendig privat helseforsikring.",
+        "source": "UDI, sjekklister for registrering; Helsenorge, studenter fra EU/EØS eller Sveits; Helsenorge, studenter fra andre land"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alle andre: studietillatelse",
+        "text": "Den trengs hvis studiene varer i mer enn tre måneder. En oppholdstillatelse fra et annet EU- eller EØS-land erstatter den ikke og gir ikke rett til å jobbe i Norge.",
+        "source": "UDI, studietillatelse; UDI, opphold i et annet EU/EØS-land"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Latvias ikke-borgere og personer med uavklart statsborgerskap i Estland",
+        "text": "De har ikke statsborgerskap i et EU-land, så slik vi leser reglene, trenger de studietillatelse. Vi har ikke funnet en side der UDI sier hvordan søknadene deres behandles. De som velger «Stateless» (statsløs), får en advarsel fra UDI om at det kan være svært vanskelig å få studietillatelse på grunn av forholdene i hjemlandet, selv om hver situasjon blir vurdert. Spør UDI hvilket statsborgerskap du skal velge, før du betaler gebyret.",
+        "source": "UDI, EU/EØS-regelverket; UDI, studietillatelse"
+      },
+      {
+        "id": "conditions",
+        "title": "Vilkår: heltidsstudier, bolig og hjemreise",
+        "text": "Du må ha fått opptak til heltidsstudier ved et akkreditert universitet eller en akkreditert høyskole og ha et sted å bo: en leiekontrakt eller et opptaksbrev der det står at lærestedet ordner bolig. UDI vurderer også om forholdene i hjemlandet ditt tilsier at du kan reise tilbake dit etter studiene. En søker mellom 15 og 18 år trenger samtykke fra foreldrene.",
+        "source": "UDI, studietillatelse; UDI, sjekkliste for studenter"
+      },
+      {
+        "id": "money",
+        "title": "Hvor mye penger du må vise",
+        "text": "Minst 15 488 kroner i måneden, eller 170 368 kroner i året. For bare ett semester er beløpet 77 440 kroner om høsten og 92 928 kroner om våren. Pengene kan være lån, stipend eller egne midler; egne midler må stå på en norsk bankkonto eller på depositumskontoen til lærestedet. Inntekt fra en deltidsjobb du allerede har fått tilbud om i Norge, kan regnes med. Hvis du betaler studieavgift, må du vise de pengene i tillegg, eller at avgiften allerede er betalt.",
+        "source": "UDI, studietillatelse; UDI, sjekkliste for studenter"
+      },
+      {
+        "id": "submitting",
+        "title": "Hvor du søker, og hva det koster",
+        "text": "Du registrerer søknaden i UDIs søknadsportal, betaler gebyret og leverer deretter dokumentene, vanligvis ved en norsk ambassade eller et norsk konsulat. Gebyret er 5 400 kroner, og 2 700 kroner for en person under 18 år; siden til UDI sier ikke hvilket år det gjelder. Et søknadssenter for visum tar et ekstra servicegebyr. Hvis du søker i et annet land enn hjemlandet, må du vise at du har hatt oppholdstillatelse der de siste seks månedene.",
+        "source": "UDI, gebyrer for arbeids- og studietillatelser; UDI, sjekkliste for studenter"
+      },
+      {
+        "id": "arrival",
+        "title": "Før reisen og etter ankomst",
+        "text": "Vanligvis venter du på svaret før du reiser. Noen kan komme tidligere eller søke i Norge, for eksempel deltakere i et utvekslingsprogram mellom læresteder, hvis de ikke trenger visum eller allerede har visum eller oppholdstillatelse i et Schengen-land. Med en gang du har kommet, bestiller du time hos politiet for å få oppholdskort.",
+        "source": "UDI, hvem som kan reise til Norge før svaret; Skatteetaten, internasjonale studenter"
+      },
+      {
+        "id": "work",
+        "title": "Jobb under studiene: inntil 20 timer i uken",
+        "text": "Retten til å jobbe følger med studietillatelsen. Fjernarbeid teller også med. I vanlige ferier, for eksempel sommer, jul og påske, kan du jobbe heltid. Du kan ikke være selvstendig næringsdrivende eller drive egen virksomhet.",
+        "source": "UDI, studietillatelse"
+      },
+      {
+        "id": "renewal",
+        "title": "Fornyelse og studieprogresjon",
+        "text": "Søk om fornyelse minst én måned før tillatelsen går ut. Lærestedet fyller ut en erklæring om studieprogresjonen; er du forsinket, må du dokumentere årsaken. Du viser også pengene på nytt og kontoutskrifter for de siste seks månedene. UDI kan tilbakekalle tillatelsen hvis du for eksempel ikke studerer, jobber mer enn du har lov til, eller bor utenfor Norge i mer enn seks måneder til sammen i løpet av et år.",
+        "source": "UDI, fornyelse av studietillatelse; UDI, sjekkliste for fornyelse; UDI, å miste en oppholdstillatelse"
+      },
+      {
+        "id": "after-studies",
+        "title": "Etter fullført utdanning: inntil ett år for å søke jobb",
+        "text": "Den som har fullført en grad ved et norsk universitet eller en norsk høyskole, kan søke om tillatelse for å lete etter jobb som faglært. Søk før studietillatelsen går ut, helst minst én måned før. Du trenger minst 28 448 kroner i måneden, eller 341 373 kroner i året, i egne penger, vanligvis på en norsk bankkonto. Mens du leter, kan du ta hvilken som helst jobb, men du kan ikke drive egen virksomhet.",
+        "source": "UDI, arbeidssøkere som nylig har fullført utdanning"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UDI, EU/EØS-regelverket",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+      },
+      {
+        "label": "UDI, registreringsordningen for EU/EØS-borgere",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, sjekklister for registrering",
+        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, gebyrer for EU/EØS-borgere",
+        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+      },
+      {
+        "label": "UDI, studietillatelse",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+      },
+      {
+        "label": "UDI, gebyrer for arbeids- og studietillatelser",
+        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+      },
+      {
+        "label": "UDI, sjekkliste for studenter",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+      },
+      {
+        "label": "UDI, hvem som kan reise til Norge før svaret",
+        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+      },
+      {
+        "label": "UDI, opphold i et annet EU/EØS-land",
+        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+      },
+      {
+        "label": "UDI, fornyelse av studietillatelse",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+      },
+      {
+        "label": "UDI, sjekkliste for fornyelse",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+      },
+      {
+        "label": "UDI, å miste en oppholdstillatelse",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+      },
+      {
+        "label": "UDI, arbeidssøkere som nylig har fullført utdanning",
+        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+      },
+      {
+        "label": "Skatteetaten, internasjonale studenter",
+        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+      },
+      {
+        "label": "Universitetet i Oslo, registrering hos politiet",
+        "url": "https://www.uio.no/english/studies/international-students/on-arrival/policeregistration-eu.html"
+      },
+      {
+        "label": "Helsenorge, studenter fra EU/EØS eller Sveits",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+      },
+      {
+        "label": "Helsenorge, studenter fra andre land",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+      }
+    ]
   }
 }

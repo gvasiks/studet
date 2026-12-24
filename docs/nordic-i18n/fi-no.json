@@ -442,5 +442,162 @@
         "source": "Oslon yliopisto, opiskelija-asiamies"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Muutto Norjaan opiskelemaan",
+    "intro": "Mitä toisesta maasta tuleva opiskelija tarvitsee asuakseen Norjassa opintojen aikana: miten EU-kansalaiset rekisteröityvät, kuka tarvitsee opiskeluluvan, paljonko rahaa on näytettävä ja paljonko saa tehdä työtä. Jokaisessa kohdassa mainitaan viranomaisen sivu, johon se perustuu.",
+    "checkedNote": "Laadittu automaattisesti Norjan maahanmuuttoviraston (UDI), verohallinnon, Helsenorgen ja Oslon yliopiston sivuista, jotka luimme 24. joulukuuta 2026. Summat ja maksut ovat ne, jotka sivuilla olivat sinä päivänä, ja ne voivat muuttua. Emme lukeneet lakitekstiä, eikä juristi ole tarkistanut sivua. Jokaisen hakemuksen ratkaisee UDI tai poliisi; tämä sivu ei korvaa niiden ohjeita.",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Sivut",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EU:n, Islannin, Liechtensteinin ja Sveitsin kansalaiset eivät tarvitse oleskelulupaa",
+        "text": "Saat oleskella Norjassa enintään kolme kuukautta maahantulosta ilman muita muodollisuuksia. Saat jäädä pidempään, jos esimerkiksi opiskelet. Saat myös tehdä työtä, ja siihen tarvitset verokortin. Rekisteröityminen ja muutto Norjaan näiden sääntöjen mukaan on maksutonta.",
+        "source": "UDI, EU/ETA-säännöt; UDI, maksut EU/ETA-kansalaisille; Norjan verohallinto, kansainväliset opiskelijat"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Yli kolme kuukautta: rekisteröidy poliisin luona",
+        "text": "Täytä lomake UDI:n hakuportaalissa kolmen kuukauden kuluessa saapumisesta ja käy sen jälkeen poliisin luona tai ulkomaisten työntekijöiden palvelukeskuksessa (SUA). Tarvitset henkilökortin tai passin, todistuksen opiskelupaikasta, eurooppalaisen sairaanhoitokortin tai yksityisen sairausvakuutuksen sekä oman vakuutuksesi siitä, että sinulla on riittävästi rahaa elämiseen. Muunkieliset asiakirjat on käännettävä norjaksi tai englanniksi. Rekisteröidyt vain kerran. Pohjoismaiden kansalaiset eivät rekisteröidy poliisin luona.",
+        "source": "UDI, EU/ETA-kansalaisten rekisteröintijärjestelmä; UDI, rekisteröinnin tarkistuslistat; Oslon yliopisto, rekisteröityminen poliisin luona"
+      },
+      {
+        "id": "report-move",
+        "title": "Kuusi kuukautta tai pidempään: ilmoita muutosta Norjaan",
+        "text": "EU-maiden ja Pohjoismaiden kansalaiset varaavat ajan verohallinnosta ja ottavat mukaan muun muassa vuokrasopimuksen ja lomakkeen RF-1401. Jos muutto hyväksytään, saat norjalaisen henkilötunnuksen. Jos käyntisi poliisin luona on ulkomaisten työntekijöiden palvelukeskuksessa Oslossa, Bergenissä, Trondheimissa tai Stavangerissa, et tarvitse erillistä aikaa: sen jälkeen sinut ohjataan verohallintoon. Opiskelija, jolla on oleskelulupa, ei tarvitse tätä käyntiä: jos lupa on yli yhdeksän kuukauden mittainen, hänet rekisteröidään asukkaaksi.",
+        "source": "Norjan verohallinto, kansainväliset opiskelijat"
+      },
+      {
+        "id": "health-insurance",
+        "title": "Sairausvakuutus",
+        "text": "EU-maasta tulevaa opiskelijaa ei lähtökohtaisesti pidetä Norjassa asuvana, ja hän käyttää eurooppalaista sairaanhoitokorttia. Kysy kotimaassasi, onko kortti voimassa myös pitkien opintojen aikana; jos ei ole, tarvitset yksityisen vakuutuksen ensimmäisiksi 12 kuukaudeksi. Muusta maasta tulevan opiskelijan kannattaa kysyä Norjan työ- ja hyvinvointihallinnolta (Nav), voiko hän liittyä valtion vakuutusjärjestelmään; ilman sitä ja ilman kotimaan vakuutusta tarvitaan kattava yksityinen vakuutus.",
+        "source": "UDI, rekisteröinnin tarkistuslistat; Helsenorge, opiskelijat EU/ETA-maista tai Sveitsistä; Helsenorge, opiskelijat muista maista"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kaikki muut: opiskelulupa",
+        "text": "Se tarvitaan, jos opinnot kestävät yli kolme kuukautta. Toisen EU- tai ETA-maan oleskelulupa ei korvaa sitä eikä anna oikeutta tehdä työtä Norjassa.",
+        "source": "UDI, opiskelulupa; UDI, oleskelu toisessa EU/ETA-maassa"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Latvian ei-kansalaiset ja henkilöt, joiden kansalaisuus on Virossa määrittelemätön",
+        "text": "Heillä ei ole EU-maan kansalaisuutta, joten käsityksemme mukaan he tarvitsevat opiskeluluvan. Emme löytäneet sivua, jolla UDI kertoisi, miten se käsittelee heidän hakemuksiaan. Niitä, jotka valitsevat vaihtoehdon ”Stateless” (kansalaisuudeton), UDI varoittaa, että opiskeluluvan saaminen voi olla hyvin vaikeaa kotimaan olojen vuoksi, vaikka jokainen tilanne arvioidaan erikseen. Kysy UDI:ltä ennen maksun maksamista, mikä kansalaisuus on valittava.",
+        "source": "UDI, EU/ETA-säännöt; UDI, opiskelulupa"
+      },
+      {
+        "id": "conditions",
+        "title": "Ehdot: päätoimiset opinnot, asunto ja paluu",
+        "text": "Sinulla on oltava päätoiminen opiskelupaikka akkreditoidussa yliopistossa tai korkeakoulussa ja paikka, jossa asua: vuokrasopimus tai hyväksymiskirje, jossa sanotaan, että korkeakoulu järjestää asunnon. UDI arvioi myös, viittaavatko kotimaasi olot siihen, että voit palata sinne opintojen jälkeen. 15–18-vuotias hakija tarvitsee vanhempiensa suostumuksen.",
+        "source": "UDI, opiskelulupa; UDI, opiskelijan tarkistuslista"
+      },
+      {
+        "id": "money",
+        "title": "Paljonko rahaa on näytettävä",
+        "text": "Vähintään 15 488 kruunua kuukaudessa eli 170 368 kruunua vuodessa. Vain yhden lukukauden summa on syksyllä 77 440 kruunua ja keväällä 92 928 kruunua. Raha voi olla lainaa, apurahaa tai omia varoja; omien varojen on oltava norjalaisella pankkitilillä tai korkeakoulun talletustilillä. Mukaan voi laskea tulot osa-aikatyöstä, jota sinulle on jo tarjottu Norjassa. Jos maksat lukukausimaksua, sinun on näytettävä nämä rahat lisäksi tai osoitettava, että maksu on jo maksettu.",
+        "source": "UDI, opiskelulupa; UDI, opiskelijan tarkistuslista"
+      },
+      {
+        "id": "submitting",
+        "title": "Missä haetaan ja mitä se maksaa",
+        "text": "Rekisteröit hakemuksen UDI:n hakuportaalissa, maksat maksun ja jätät sitten asiakirjat, yleensä Norjan suurlähetystöön tai konsulaattiin. Maksu on 5 400 kruunua ja alle 18-vuotiaalta 2 700 kruunua; UDI:n sivulla ei sanota, mitä vuotta se koskee. Viisumihakemuskeskus perii erillisen palvelumaksun. Jos haet muussa maassa kuin kotimaassasi, sinun on osoitettava, että sinulla on ollut siellä oleskelulupa viimeiset kuusi kuukautta.",
+        "source": "UDI, työ- ja opiskelulupien maksut; UDI, opiskelijan tarkistuslista"
+      },
+      {
+        "id": "arrival",
+        "title": "Ennen matkaa ja saapumisen jälkeen",
+        "text": "Yleensä päätöstä odotetaan ennen matkaa. Jotkut voivat tulla aiemmin tai hakea Norjassa, esimerkiksi korkeakoulujen vaihto-ohjelmaan osallistuvat, jos he eivät tarvitse viisumia tai heillä on jo viisumi tai oleskelulupa jossakin Schengen-maassa. Varaa heti saapumisen jälkeen aika poliisilta saadaksesi oleskelukortin.",
+        "source": "UDI, kuka saa matkustaa Norjaan ennen päätöstä; Norjan verohallinto, kansainväliset opiskelijat"
+      },
+      {
+        "id": "work",
+        "title": "Työnteko opintojen aikana: enintään 20 tuntia viikossa",
+        "text": "Oikeus tehdä työtä tulee opiskeluluvan mukana. Myös etätyö lasketaan. Tavallisina loma-aikoina, esimerkiksi kesällä, jouluna ja pääsiäisenä, saat tehdä kokoaikatyötä. Et saa olla itsenäinen ammatinharjoittaja etkä pitää omaa yritystä.",
+        "source": "UDI, opiskelulupa"
+      },
+      {
+        "id": "renewal",
+        "title": "Luvan uusiminen ja opintojen eteneminen",
+        "text": "Hae uusimista vähintään kuukausi ennen luvan päättymistä. Korkeakoulu täyttää todistuksen opintojen etenemisestä; jos olet jäljessä, sinun on todistettava syy. Näytät uudelleen myös rahat ja tiliotteet viimeisiltä kuudelta kuukaudelta. UDI voi peruuttaa luvan, jos esimerkiksi et opiskele, teet työtä enemmän kuin on sallittu tai asut vuoden aikana Norjan ulkopuolella yhteensä yli kuusi kuukautta.",
+        "source": "UDI, opiskeluluvan uusiminen; UDI, uusimisen tarkistuslista; UDI, oleskeluluvan menettäminen"
+      },
+      {
+        "id": "after-studies",
+        "title": "Valmistumisen jälkeen: enintään vuosi työnhakuun",
+        "text": "Norjalaisesta yliopistosta tai korkeakoulusta valmistunut voi hakea lupaa etsiä ammattitaitoa vaativaa työtä. Hae ennen opiskeluluvan päättymistä, mieluiten vähintään kuukautta aiemmin. Tarvitset vähintään 28 448 kruunua kuukaudessa eli 341 373 kruunua vuodessa omaa rahaa, yleensä norjalaisella pankkitilillä. Työtä etsiessäsi saat tehdä mitä tahansa työtä, mutta et saa pitää omaa yritystä.",
+        "source": "UDI, hiljattain valmistuneet työnhakijat"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UDI, EU/ETA-säännöt",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+      },
+      {
+        "label": "UDI, EU/ETA-kansalaisten rekisteröintijärjestelmä",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, rekisteröinnin tarkistuslistat",
+        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, maksut EU/ETA-kansalaisille",
+        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+      },
+      {
+        "label": "UDI, opiskelulupa",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+      },
+      {
+        "label": "UDI, työ- ja opiskelulupien maksut",
+        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+      },
+      {
+        "label": "UDI, opiskelijan tarkistuslista",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+      },
+      {
+        "label": "UDI, kuka saa matkustaa Norjaan ennen päätöstä",
+        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+      },
+      {
+        "label": "UDI, oleskelu toisessa EU/ETA-maassa",
+        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+      },
+      {
+        "label": "UDI, opiskeluluvan uusiminen",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+      },
+      {
+        "label": "UDI, uusimisen tarkistuslista",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+      },
+      {
+        "label": "UDI, oleskeluluvan menettäminen",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+      },
+      {
+        "label": "UDI, hiljattain valmistuneet työnhakijat",
+        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+      },
+      {
+        "label": "Norjan verohallinto, kansainväliset opiskelijat",
+        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+      },
+      {
+        "label": "Oslon yliopisto, rekisteröityminen poliisin luona",
+        "url": "https://www.uio.no/english/studies/international-students/on-arrival/policeregistration-eu.html"
+      },
+      {
+        "label": "Helsenorge, opiskelijat EU/ETA-maista tai Sveitsistä",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+      },
+      {
+        "label": "Helsenorge, opiskelijat muista maista",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+      }
+    ]
   }
 }

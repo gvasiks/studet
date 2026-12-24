@@ -442,5 +442,162 @@
         "source": "Oslo Universitāte, studentu ombuds"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Pārcelšanās uz Norvēģiju studijām",
+    "intro": "Kas vajadzīgs citas valsts studentam, lai studiju laikā dzīvotu Norvēģijā: kā reģistrējas ES pilsoņi, kam vajadzīga studiju atļauja, cik daudz naudas jāuzrāda un cik daudz var strādāt. Pie katra punkta norādīta iestādes lapa, uz kuru tas balstās.",
+    "checkedNote": "Sagatavots automātiski pēc Norvēģijas Imigrācijas direktorāta (UDI), Nodokļu pārvaldes, Helsenorge un Oslo Universitātes lapām, kas lasītas 2026. gada 24. decembrī. Summas un nodevas ir tās, kas lapās bija norādītas šajā dienā, un tās var mainīties. Likumu teksts nav lasīts, un jurists šo lapu nav pārbaudījis. Par katru pieteikumu lemj UDI vai policija; šī lapa neaizstāj to norādījumus.",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Lapas",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES, Islandes, Lihtenšteinas un Šveices pilsoņiem uzturēšanās atļauja nav vajadzīga",
+        "text": "Pēc ieceļošanas Norvēģijā var uzturēties līdz trim mēnešiem bez citām formalitātēm. Ilgāk var palikt, piemēram, students. Drīkst arī strādāt, un tam vajadzīga nodokļu karte. Reģistrācija un pārcelšanās saskaņā ar šiem noteikumiem ir bez maksas.",
+        "source": "UDI, ES/EEZ noteikumi; UDI, nodevas ES/EEZ pilsoņiem; Norvēģijas Nodokļu pārvalde, ārvalstu studenti"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Uzturēšanās ilgāk par trim mēnešiem: jāreģistrējas policijā",
+        "text": "Trīs mēnešu laikā pēc ierašanās UDI pieteikumu portālā jāaizpilda veidlapa, un pēc tam jāierodas policijā vai ārvalstu darbinieku apkalpošanas centrā (SUA). Vajadzīga personas apliecība vai pase, apstiprinājums par uzņemšanu, Eiropas veselības apdrošināšanas karte vai privātā veselības apdrošināšana un pašrocīgs apliecinājums, ka iztikai pietiek līdzekļu. Dokumenti citās valodās jātulko norvēģu vai angļu valodā. Jāreģistrējas tikai vienu reizi. Ziemeļvalstu pilsoņi policijā nereģistrējas.",
+        "source": "UDI, ES/EEZ pilsoņu reģistrācijas kārtība; UDI, reģistrācijas dokumentu saraksti; Oslo Universitāte, reģistrācija policijā"
+      },
+      {
+        "id": "report-move",
+        "title": "Uzturēšanās sešus mēnešus vai ilgāk: jāpaziņo par pārcelšanos uz Norvēģiju",
+        "text": "ES un Ziemeļvalstu pilsoņi piesakās uz vizīti Nodokļu pārvaldē un līdzi ņem, cita starpā, īres līgumu un veidlapu RF-1401. Ja pārcelšanos apstiprina, tiek piešķirts valsts identifikācijas numurs. Ja vizīte policijā notiek ārvalstu darbinieku apkalpošanas centrā Oslo, Bergenā, Tronheimā vai Stavangerā, atsevišķa vizīte nav vajadzīga: pēc tās turpat nosūta pie Nodokļu pārvaldes. Studentam ar uzturēšanās atļauju šāda vizīte nav vajadzīga: ja atļauja ir ilgāka par deviņiem mēnešiem, viņu reģistrē kā iedzīvotāju.",
+        "source": "Norvēģijas Nodokļu pārvalde, ārvalstu studenti"
+      },
+      {
+        "id": "health-insurance",
+        "title": "Veselības apdrošināšana",
+        "text": "ES valsts studentu principā neuzskata par Norvēģijas iedzīvotāju, un viņš izmanto Eiropas veselības apdrošināšanas karti. Savā valstī jānoskaidro, vai karte paliek derīga ilgu studiju laikā; ja nepaliek, pirmajiem 12 mēnešiem vajadzīga privātā apdrošināšana. Citas valsts studentam Norvēģijas Darba un labklājības pārvaldē (Nav) jānoskaidro, vai var iestāties valsts apdrošināšanā; bez tās un bez savas valsts apdrošināšanas vajadzīga pilna privātā apdrošināšana.",
+        "source": "UDI, reģistrācijas dokumentu saraksti; Helsenorge, studenti no ES/EEZ vai Šveices; Helsenorge, studenti no citām valstīm"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Pārējiem: studiju atļauja",
+        "text": "Tā vajadzīga, ja studijas ilgst vairāk nekā trīs mēnešus. Citas ES vai EEZ valsts uzturēšanās atļauja to neaizstāj un nedod tiesības strādāt Norvēģijā.",
+        "source": "UDI, studiju atļauja; UDI, uzturēšanās citā ES/EEZ valstī"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Latvijas nepilsoņi un personas ar nenoteiktu pilsonību Igaunijā",
+        "text": "Viņiem nav ES valsts pilsonības, tāpēc, kā mēs saprotam noteikumus, viņiem vajadzīga studiju atļauja. Neesam atraduši lapu, kurā UDI pateiktu, kā tas izskata viņu pieteikumus. Tiem, kas izvēlas “Stateless” (bezvalstnieks), UDI brīdina, ka studiju atļauju var būt ļoti grūti saņemt apstākļu dēļ izcelsmes valstī, tomēr katru situāciju vērtē atsevišķi. Pirms nodevas samaksas jājautā UDI, kura pilsonība jāizvēlas.",
+        "source": "UDI, ES/EEZ noteikumi; UDI, studiju atļauja"
+      },
+      {
+        "id": "conditions",
+        "title": "Nosacījumi: pilna laika studijas, mājoklis un atgriešanās",
+        "text": "Jābūt uzņemtam pilna laika studijās akreditētā universitātē vai augstskolā, un jābūt dzīvesvietai: vajadzīgs īres līgums vai uzņemšanas vēstule, kurā teikts, ka mājokli nodrošina augstskola. UDI vērtē arī to, vai apstākļi izcelsmes valstī liecina, ka pēc studijām tur var atgriezties. Pieteikuma iesniedzējam vecumā no 15 līdz 18 gadiem vajadzīga vecāku piekrišana.",
+        "source": "UDI, studiju atļauja; UDI, dokumentu saraksts studentiem"
+      },
+      {
+        "id": "money",
+        "title": "Cik daudz naudas jāuzrāda",
+        "text": "Vismaz 15 488 kronas mēnesī jeb 170 368 kronas gadā. Tikai par vienu semestri — 77 440 kronas rudenī un 92 928 kronas pavasarī. Tas var būt aizdevums, stipendija vai paša līdzekļi; paša līdzekļiem jābūt Norvēģijas bankas kontā vai augstskolas depozīta kontā. Var ieskaitīt ienākumus no nepilna laika darba, kas Norvēģijā jau piedāvāts. Ja jāmaksā studiju maksa, šī nauda jāuzrāda papildus vai jāpierāda, ka maksa jau samaksāta.",
+        "source": "UDI, studiju atļauja; UDI, dokumentu saraksts studentiem"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur jāpiesakās un cik liela ir nodeva",
+        "text": "Pieteikums jāreģistrē UDI pieteikumu portālā, jāsamaksā nodeva un pēc tam jāiesniedz dokumenti, parasti Norvēģijas vēstniecībā vai konsulātā. Nodeva ir 5 400 kronas, personai līdz 18 gadiem — 2 700 kronas; UDI lapā nav teikts, par kuru gadu. Vīzu pieteikumu centrs iekasē papildu maksu par pakalpojumu. Ja pieteikumu iesniedz valstī, kas nav izcelsmes valsts, jāpierāda, ka tur pēdējos sešus mēnešus ir bijusi uzturēšanās atļauja.",
+        "source": "UDI, nodevas par darba un studiju atļaujām; UDI, dokumentu saraksts studentiem"
+      },
+      {
+        "id": "arrival",
+        "title": "Pirms un pēc ierašanās",
+        "text": "Parasti lēmums jāsagaida pirms brauciena. Daži var ierasties agrāk vai pieteikties Norvēģijā, piemēram, augstskolu apmaiņas programmas dalībnieki, ja viņiem nav vajadzīga vīza vai jau ir vīza vai uzturēšanās atļauja kādā Šengenas valstī. Uzreiz pēc ierašanās jāpiesakās uz vizīti policijā, lai saņemtu uzturēšanās karti.",
+        "source": "UDI, kas var ierasties Norvēģijā pirms lēmuma; Norvēģijas Nodokļu pārvalde, ārvalstu studenti"
+      },
+      {
+        "id": "work",
+        "title": "Darbs studiju laikā: līdz 20 stundām nedēļā",
+        "text": "Atļauja strādāt nāk līdzi studiju atļaujai. Ieskaita arī attālinātu darbu. Parastajās brīvdienās, piemēram, vasarā, Ziemassvētkos un Lieldienās, var strādāt pilnu laiku. Nedrīkst būt pašnodarbinātais vai vadīt savu uzņēmumu.",
+        "source": "UDI, studiju atļauja"
+      },
+      {
+        "id": "renewal",
+        "title": "Atļaujas pagarināšana un sekmes",
+        "text": "Pagarināšana jālūdz vismaz mēnesi pirms atļaujas termiņa beigām. Augstskola aizpilda izziņu par studiju gaitu; ja studijas kavējas, iemesls jāpierāda ar dokumentiem. Atkal jāuzrāda arī nauda un bankas konta izraksti par pēdējiem sešiem mēnešiem. UDI var atļauju atcelt, piemēram, ja students nestudē, strādā vairāk, nekā atļauts, vai gada laikā kopumā vairāk nekā sešus mēnešus dzīvo ārpus Norvēģijas.",
+        "source": "UDI, studiju atļaujas pagarināšana; UDI, dokumentu saraksts pagarināšanai; UDI, uzturēšanās atļaujas zaudēšana"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pēc absolvēšanas: līdz vienam gadam darba meklēšanai",
+        "text": "Norvēģijas universitātes vai augstskolas absolvents var pieprasīt atļauju kvalificēta darba meklēšanai. Tā jālūdz pirms studiju atļaujas termiņa beigām, vēlams vismaz mēnesi iepriekš. Vajadzīgas vismaz 28 448 kronas mēnesī jeb 341 373 kronas gadā, un tai jābūt paša naudai, parasti Norvēģijas bankas kontā. Meklēšanas laikā var strādāt jebkuru darbu, bet nedrīkst vadīt savu uzņēmumu.",
+        "source": "UDI, darba meklētāji, kas nesen absolvējuši"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UDI, ES/EEZ noteikumi",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+      },
+      {
+        "label": "UDI, ES/EEZ pilsoņu reģistrācijas kārtība",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, reģistrācijas dokumentu saraksti",
+        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, nodevas ES/EEZ pilsoņiem",
+        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+      },
+      {
+        "label": "UDI, studiju atļauja",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+      },
+      {
+        "label": "UDI, nodevas par darba un studiju atļaujām",
+        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+      },
+      {
+        "label": "UDI, dokumentu saraksts studentiem",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+      },
+      {
+        "label": "UDI, kas var ierasties Norvēģijā pirms lēmuma",
+        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+      },
+      {
+        "label": "UDI, uzturēšanās citā ES/EEZ valstī",
+        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+      },
+      {
+        "label": "UDI, studiju atļaujas pagarināšana",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+      },
+      {
+        "label": "UDI, dokumentu saraksts pagarināšanai",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+      },
+      {
+        "label": "UDI, uzturēšanās atļaujas zaudēšana",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+      },
+      {
+        "label": "UDI, darba meklētāji, kas nesen absolvējuši",
+        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+      },
+      {
+        "label": "Norvēģijas Nodokļu pārvalde, ārvalstu studenti",
+        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+      },
+      {
+        "label": "Oslo Universitāte, reģistrācija policijā",
+        "url": "https://www.uio.no/english/studies/international-students/on-arrival/policeregistration-eu.html"
+      },
+      {
+        "label": "Helsenorge, studenti no ES/EEZ vai Šveices",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+      },
+      {
+        "label": "Helsenorge, studenti no citām valstīm",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+      }
+    ]
   }
 }

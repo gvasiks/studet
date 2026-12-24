@@ -442,5 +442,162 @@
         "source": "Oslo Ülikool, üliõpilaste ombudsman"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Norrasse õppima asumine",
+    "intro": "Mida on vaja teise riigi üliõpilasel, et õpingute ajal Norras elada: kuidas registreeruvad EL-i kodanikud, kes vajab õppimiseks elamisluba, kui palju raha tuleb näidata ja kui palju võib töötada. Iga punkti juures on ametiasutuse leht, millel see põhineb.",
+    "checkedNote": "Koostatud automaatselt Norra Immigratsiooniameti (UDI), maksuameti, Helsenorge ja Oslo Ülikooli lehtede põhjal, mida lugesime 24. detsembril 2026. Summad ja lõivud on need, mis olid lehtedel sel päeval, ja need võivad muutuda. Seaduste teksti me ei lugenud ja jurist ei ole seda lehekülge kontrollinud. Iga taotluse üle otsustab UDI või politsei; see lehekülg ei asenda nende juhiseid.",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Lehed",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EL-i, Islandi, Liechtensteini ja Šveitsi kodanikel elamisluba vaja ei ole",
+        "text": "Pärast saabumist võib Norras viibida kuni kolm kuud ilma muude formaalsusteta. Kauemaks võib jääda näiteks üliõpilane. Ka töötada võib, selleks on vaja maksukaarti. Registreerimine ja Norrasse kolimine nende reeglite alusel on tasuta.",
+        "source": "UDI, EL-i/EMP reeglid; UDI, lõivud EL-i/EMP kodanikele; Norra maksuamet, välisüliõpilased"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Viibimine üle kolme kuu: registreerimine politseis",
+        "text": "Kolme kuu jooksul pärast saabumist tuleb täita vorm UDI taotlusportaalis ja seejärel minna vastuvõtule politseisse või välistöötajate teeninduskeskusesse (SUA). Vaja on isikutunnistust või passi, kinnitust vastuvõtu kohta, Euroopa ravikindlustuskaarti või eraravikindlustust ning enda kinnitust, et elamiseks on piisavalt raha. Muudes keeltes dokumendid tuleb tõlkida norra või inglise keelde. Registreeruda tuleb ainult üks kord. Põhjamaade kodanikud end politseis ei registreeri.",
+        "source": "UDI, EL-i/EMP kodanike registreerimise kord; UDI, registreerimise dokumentide loetelud; Oslo Ülikool, registreerimine politseis"
+      },
+      {
+        "id": "report-move",
+        "title": "Viibimine kuus kuud või kauem: Norrasse kolimisest teatamine",
+        "text": "EL-i ja Põhjamaade kodanikud broneerivad aja maksuametis ja võtavad muu hulgas kaasa üürilepingu ja vormi RF-1401. Kui kolimine kinnitatakse, antakse riiklik isikunumber. Kui politsei vastuvõtt on välistöötajate teeninduskeskuses Oslos, Bergenis, Trondheimis või Stavangeris, ei ole eraldi aega vaja: pärast seda suunatakse edasi maksuametisse. Elamisloaga üliõpilasel seda vastuvõttu vaja ei ole: kui luba on antud kauemaks kui üheksaks kuuks, registreeritakse ta elanikuna.",
+        "source": "Norra maksuamet, välisüliõpilased"
+      },
+      {
+        "id": "health-insurance",
+        "title": "Ravikindlustus",
+        "text": "EL-i riigi üliõpilast ei loeta üldjuhul Norra elanikuks ja ta kasutab Euroopa ravikindlustuskaarti. Oma riigis tuleb küsida, kas kaart kehtib ka pikkade õpingute ajal; kui ei kehti, on esimeseks 12 kuuks vaja erakindlustust. Muu riigi üliõpilasel tasub Norra töö- ja heaoluametist (Nav) küsida, kas ta saab liituda riikliku kindlustusega; ilma selleta ja ilma oma riigi kindlustuseta on vaja täielikku eraravikindlustust.",
+        "source": "UDI, registreerimise dokumentide loetelud; Helsenorge, üliõpilased EL-i/EMP riikidest või Šveitsist; Helsenorge, üliõpilased muudest riikidest"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Teistel: elamisluba õppimiseks",
+        "text": "Seda on vaja, kui õpingud kestavad üle kolme kuu. Teise EL-i või EMP riigi elamisluba seda ei asenda ega anna õigust Norras töötada.",
+        "source": "UDI, elamisluba õppimiseks; UDI, elamine teises EL-i/EMP riigis"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Läti mittekodanikud ja määratlemata kodakondsusega isikud Eestis",
+        "text": "Neil ei ole EL-i riigi kodakondsust, seega vajavad nad meie arusaama järgi õppimiseks elamisluba. Me ei leidnud lehte, kus UDI ütleks, kuidas ta nende taotlusi käsitleb. Neid, kes valivad „Stateless“ (kodakondsuseta), hoiatab UDI, et päritoluriigi olude tõttu võib õppimiseks elamisluba olla väga raske saada, kuigi iga olukorda hinnatakse eraldi. Enne lõivu maksmist tuleb UDI-lt küsida, milline kodakondsus valida.",
+        "source": "UDI, EL-i/EMP reeglid; UDI, elamisluba õppimiseks"
+      },
+      {
+        "id": "conditions",
+        "title": "Tingimused: täiskoormusega õpe, eluase ja tagasipöördumine",
+        "text": "Taotleja peab olema vastu võetud täiskoormusega õppesse akrediteeritud ülikoolis või kõrgkoolis ja tal peab olema elukoht: vaja on üürilepingut või vastuvõtukirja, milles on öeldud, et eluaseme korraldab kõrgkool. UDI hindab ka seda, kas olud päritoluriigis näitavad, et pärast õpinguid saab sinna tagasi pöörduda. 15–18-aastasel taotlejal on vaja vanemate nõusolekut.",
+        "source": "UDI, elamisluba õppimiseks; UDI, dokumentide loetelu üliõpilastele"
+      },
+      {
+        "id": "money",
+        "title": "Kui palju raha tuleb näidata",
+        "text": "Vähemalt 15 488 krooni kuus ehk 170 368 krooni aastas. Ainult ühe semestri eest on summa sügisel 77 440 krooni ja kevadel 92 928 krooni. Raha võib olla laen, stipendium või enda raha; enda raha peab olema Norra pangakontol või kõrgkooli deposiitkontol. Arvesse võib võtta sissetuleku osalise tööajaga tööst, mida Norras on juba pakutud. Kui tuleb maksta õppemaksu, tuleb see raha näidata lisaks või tõendada, et õppemaks on juba makstud.",
+        "source": "UDI, elamisluba õppimiseks; UDI, dokumentide loetelu üliõpilastele"
+      },
+      {
+        "id": "submitting",
+        "title": "Kus taotleda ja kui suur on lõiv",
+        "text": "Taotlus registreeritakse UDI taotlusportaalis, makstakse lõiv ja seejärel esitatakse dokumendid, tavaliselt Norra saatkonnas või konsulaadis. Lõiv on 5 400 krooni ja alla 18-aastasel 2 700 krooni; UDI leht ei ütle, millise aasta kohta see kehtib. Viisataotluskeskus võtab lisaks teenustasu. Kui taotlus esitatakse mujal kui päritoluriigis, tuleb tõendada, et seal on viimased kuus kuud olnud elamisluba.",
+        "source": "UDI, töö- ja õppelubade lõivud; UDI, dokumentide loetelu üliõpilastele"
+      },
+      {
+        "id": "arrival",
+        "title": "Enne sõitu ja pärast saabumist",
+        "text": "Tavaliselt oodatakse otsus enne sõitu ära. Mõned võivad tulla varem või taotleda luba Norras, näiteks kõrgkoolide vahetusprogrammis osalejad, kui nad viisat ei vaja või kui neil on juba viisa või elamisluba mõnes Schengeni riigis. Kohe pärast saabumist tuleb broneerida aeg politseis, et saada elamisloakaart.",
+        "source": "UDI, kes võib Norrasse tulla enne otsust; Norra maksuamet, välisüliõpilased"
+      },
+      {
+        "id": "work",
+        "title": "Töötamine õpingute ajal: kuni 20 tundi nädalas",
+        "text": "Õigus töötada kaasneb õppimiseks antud elamisloaga. Arvesse läheb ka kaugtöö. Tavalistel koolivaheaegadel, näiteks suvel, jõulude ja lihavõtete ajal, võib töötada täistööajaga. Füüsilisest isikust ettevõtja olla ega oma ettevõtet pidada ei tohi.",
+        "source": "UDI, elamisluba õppimiseks"
+      },
+      {
+        "id": "renewal",
+        "title": "Loa pikendamine ja õppeedukus",
+        "text": "Pikendamist tuleb taotleda vähemalt kuu aega enne loa lõppemist. Kõrgkool täidab tõendi õpingute edenemise kohta; kui õpingud on veninud, tuleb põhjust dokumentidega tõendada. Uuesti tuleb näidata ka raha ja viimase kuue kuu pangakonto väljavõtted. UDI võib loa kehtetuks tunnistada näiteks siis, kui üliõpilane ei õpi, töötab lubatust rohkem või elab aasta jooksul kokku üle kuue kuu väljaspool Norrat.",
+        "source": "UDI, õppimiseks antud elamisloa pikendamine; UDI, dokumentide loetelu pikendamiseks; UDI, elamisloa kaotamine"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pärast lõpetamist: kuni üks aasta töö otsimiseks",
+        "text": "Norra ülikooli või kõrgkooli lõpetanu võib taotleda luba kvalifitseeritud töö otsimiseks. Seda tuleb taotleda enne õppimiseks antud elamisloa lõppemist, soovitavalt vähemalt kuu aega varem. Vaja on vähemalt 28 448 krooni kuus ehk 341 373 krooni aastas ja see peab olema enda raha, tavaliselt Norra pangakontol. Otsimise ajal võib teha mis tahes tööd, kuid oma ettevõtet pidada ei tohi.",
+        "source": "UDI, hiljuti lõpetanud tööotsijad"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UDI, EL-i/EMP reeglid",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+      },
+      {
+        "label": "UDI, EL-i/EMP kodanike registreerimise kord",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, registreerimise dokumentide loetelud",
+        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, lõivud EL-i/EMP kodanikele",
+        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+      },
+      {
+        "label": "UDI, elamisluba õppimiseks",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+      },
+      {
+        "label": "UDI, töö- ja õppelubade lõivud",
+        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+      },
+      {
+        "label": "UDI, dokumentide loetelu üliõpilastele",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+      },
+      {
+        "label": "UDI, kes võib Norrasse tulla enne otsust",
+        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+      },
+      {
+        "label": "UDI, elamine teises EL-i/EMP riigis",
+        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+      },
+      {
+        "label": "UDI, õppimiseks antud elamisloa pikendamine",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+      },
+      {
+        "label": "UDI, dokumentide loetelu pikendamiseks",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+      },
+      {
+        "label": "UDI, elamisloa kaotamine",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+      },
+      {
+        "label": "UDI, hiljuti lõpetanud tööotsijad",
+        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+      },
+      {
+        "label": "Norra maksuamet, välisüliõpilased",
+        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+      },
+      {
+        "label": "Oslo Ülikool, registreerimine politseis",
+        "url": "https://www.uio.no/english/studies/international-students/on-arrival/policeregistration-eu.html"
+      },
+      {
+        "label": "Helsenorge, üliõpilased EL-i/EMP riikidest või Šveitsist",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+      },
+      {
+        "label": "Helsenorge, üliõpilased muudest riikidest",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+      }
+    ]
   }
 }

@@ -442,5 +442,162 @@
         "source": "Universitetet i Oslo, studentombudet"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Flytta till Norge för att studera",
+    "intro": "Vad en student från ett annat land behöver för att bo i Norge under studierna: hur EU-medborgare registrerar sig, vem som behöver studietillstånd, hur mycket pengar du ska visa och hur mycket du får arbeta. Vid varje punkt anges den myndighetssida som den bygger på.",
+    "checkedNote": "Sammanställt automatiskt utifrån sidor hos Norges utlendingsdirektorat (UDI), Skatteetaten, Helsenorge och Universitetet i Oslo, så som vi läste dem den 24 december 2026. Beloppen och avgifterna är de som stod där den dagen och kan ändras. Vi har inte läst lagtexten, och ingen jurist har granskat sidan. UDI eller polisen beslutar om varje ansökan; den här sidan ersätter inte deras anvisningar.",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Sidor",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Medborgare i EU, Island, Liechtenstein och Schweiz behöver inget uppehållstillstånd",
+        "text": "Du får vistas i Norge i upp till tre månader efter inresan utan andra formaliteter. Du får stanna längre om du till exempel är student. Du får också arbeta, och då behöver du ett skattekort. Det är gratis att registrera sig och att flytta till Norge enligt de här reglerna.",
+        "source": "UDI, EU/EES-regler; UDI, avgifter för EU/EES-medborgare; Norska Skatteetaten, internationella studenter"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Längre än tre månader: registrera dig hos polisen",
+        "text": "Fyll i formuläret i UDI:s ansökningsportal inom tre månader efter ankomsten och gå sedan på ett besök hos polisen eller på ett servicecenter för utländska arbetstagare (SUA). Du behöver id-kort eller pass, antagningsbesked, europeiskt sjukförsäkringskort eller privat sjukförsäkring och din egen försäkran om att du har tillräckligt med pengar för ditt uppehälle. Handlingar på andra språk måste översättas till norska eller engelska. Du registrerar dig bara en gång. Nordiska medborgare registrerar sig inte hos polisen.",
+        "source": "UDI, registreringsordningen för EU/EES-medborgare; UDI, checklistor för registrering; Universitetet i Oslo, registrering hos polisen"
+      },
+      {
+        "id": "report-move",
+        "title": "Sex månader eller längre: anmäl flytten till Norge",
+        "text": "Medborgare i EU och Norden bokar tid hos Skatteetaten och tar bland annat med hyresavtal och blankett RF-1401. Om flytten godkänns får du ett norskt födelsenummer. Om ditt besök hos polisen är på ett servicecenter för utländska arbetstagare i Oslo, Bergen, Trondheim eller Stavanger behöver du ingen egen tid: efteråt skickas du vidare till Skatteetaten. En student med uppehållstillstånd behöver inte detta besök: gäller tillståndet i mer än nio månader registreras studenten som bosatt.",
+        "source": "Norska Skatteetaten, internationella studenter"
+      },
+      {
+        "id": "health-insurance",
+        "title": "Sjukförsäkring",
+        "text": "En student från ett EU-land räknas i princip inte som bosatt i Norge utan använder det europeiska sjukförsäkringskortet. Fråga i hemlandet om kortet gäller även under långa studier; om inte behöver du en privat försäkring de första 12 månaderna. En student från ett annat land bör fråga den norska arbets- och välfärdsförvaltningen (Nav) om det går att gå med i folketrygden, det statliga försäkringssystemet; utan den och utan försäkring hemifrån behövs en heltäckande privat försäkring.",
+        "source": "UDI, checklistor för registrering; Helsenorge, studenter från EU/EES eller Schweiz; Helsenorge, studenter från andra länder"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alla andra: studietillstånd",
+        "text": "Det behövs om studierna varar längre än tre månader. Ett uppehållstillstånd från ett annat EU- eller EES-land ersätter det inte och ger inte rätt att arbeta i Norge.",
+        "source": "UDI, studietillstånd; UDI, uppehåll i ett annat EU/EES-land"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Lettlands icke-medborgare och personer med obestämt medborgarskap i Estland",
+        "text": "De är inte medborgare i ett EU-land, och som vi läser reglerna behöver de därför studietillstånd. Vi har inte hittat någon sida där UDI säger hur deras ansökningar behandlas. Den som väljer ”Stateless” (statslös) får av UDI en varning om att det kan vara mycket svårt att få studietillstånd på grund av förhållandena i hemlandet, även om varje situation bedöms för sig. Fråga UDI vilket medborgarskap du ska välja innan du betalar avgiften.",
+        "source": "UDI, EU/EES-regler; UDI, studietillstånd"
+      },
+      {
+        "id": "conditions",
+        "title": "Villkor: heltidsstudier, bostad och återresa",
+        "text": "Du måste vara antagen till heltidsstudier vid ett ackrediterat universitet eller en ackrediterad högskola och ha någonstans att bo: ett hyresavtal eller ett antagningsbesked där det står att lärosätet ordnar bostad. UDI bedömer också om förhållandena i ditt hemland talar för att du kan återvända dit efter studierna. En sökande mellan 15 och 18 år behöver föräldrarnas samtycke.",
+        "source": "UDI, studietillstånd; UDI, checklista för studenter"
+      },
+      {
+        "id": "money",
+        "title": "Hur mycket pengar du ska visa",
+        "text": "Minst 15 488 kronor i månaden eller 170 368 kronor per år. För bara en termin är beloppet 77 440 kronor på hösten och 92 928 kronor på våren. Pengarna kan vara lån, stipendium eller egna medel; egna medel måste stå på ett norskt bankkonto eller på lärosätets depositionskonto. Inkomst från ett deltidsarbete som du redan har erbjudits i Norge får räknas med. Om du betalar studieavgift ska du visa de pengarna utöver detta, eller att avgiften redan är betald.",
+        "source": "UDI, studietillstånd; UDI, checklista för studenter"
+      },
+      {
+        "id": "submitting",
+        "title": "Var du ansöker och vad det kostar",
+        "text": "Du registrerar ansökan i UDI:s ansökningsportal, betalar avgiften och lämnar sedan in handlingarna, vanligtvis på en norsk ambassad eller ett norskt konsulat. Avgiften är 5 400 kronor, och 2 700 kronor för den som är under 18; UDI:s sida säger inte för vilket år. Ett visumansökningscenter tar ut en extra serviceavgift. Om du ansöker i ett annat land än hemlandet måste du visa att du har haft uppehållstillstånd där de senaste sex månaderna.",
+        "source": "UDI, avgifter för arbets- och studietillstånd; UDI, checklista för studenter"
+      },
+      {
+        "id": "arrival",
+        "title": "Före resan och efter ankomsten",
+        "text": "Vanligtvis väntar du på beslutet innan du reser. Vissa får komma tidigare eller ansöka i Norge, till exempel deltagare i ett utbytesprogram mellan lärosäten, om de inte behöver visum eller redan har visum eller uppehållstillstånd i ett Schengenland. Direkt efter ankomsten bokar du tid hos polisen för att få ett uppehållskort.",
+        "source": "UDI, vem som får resa till Norge före beslutet; Norska Skatteetaten, internationella studenter"
+      },
+      {
+        "id": "work",
+        "title": "Arbete under studierna: upp till 20 timmar i veckan",
+        "text": "Rätten att arbeta följer med studietillståndet. Även distansarbete räknas. Under vanliga lov, till exempel sommar, jul och påsk, får du arbeta heltid. Du får inte vara egenföretagare eller driva ett eget företag.",
+        "source": "UDI, studietillstånd"
+      },
+      {
+        "id": "renewal",
+        "title": "Förlängning och studieresultat",
+        "text": "Ansök om förlängning minst en månad innan tillståndet går ut. Lärosätet fyller i ett intyg om hur studierna går; är du försenad måste du styrka orsaken. Du visar också pengarna igen och kontoutdrag för de senaste sex månaderna. UDI kan återkalla tillståndet om du till exempel inte studerar, arbetar mer än tillåtet eller bor utanför Norge i sammanlagt mer än sex månader under ett år.",
+        "source": "UDI, förlängning av studietillstånd; UDI, checklista för förlängning; UDI, att förlora ett uppehållstillstånd"
+      },
+      {
+        "id": "after-studies",
+        "title": "Efter examen: upp till ett år för att söka arbete",
+        "text": "Den som har tagit examen vid ett norskt universitet eller en norsk högskola kan ansöka om tillstånd för att söka kvalificerat arbete. Ansök innan studietillståndet går ut, helst minst en månad före. Du behöver minst 28 448 kronor i månaden eller 341 373 kronor per år i egna pengar, vanligtvis på ett norskt bankkonto. Medan du söker får du ta vilket arbete som helst, men du får inte driva ett eget företag.",
+        "source": "UDI, arbetssökande som nyligen tagit examen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UDI, EU/EES-regler",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+      },
+      {
+        "label": "UDI, registreringsordningen för EU/EES-medborgare",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, checklistor för registrering",
+        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, avgifter för EU/EES-medborgare",
+        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+      },
+      {
+        "label": "UDI, studietillstånd",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+      },
+      {
+        "label": "UDI, avgifter för arbets- och studietillstånd",
+        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+      },
+      {
+        "label": "UDI, checklista för studenter",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+      },
+      {
+        "label": "UDI, vem som får resa till Norge före beslutet",
+        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+      },
+      {
+        "label": "UDI, uppehåll i ett annat EU/EES-land",
+        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+      },
+      {
+        "label": "UDI, förlängning av studietillstånd",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+      },
+      {
+        "label": "UDI, checklista för förlängning",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+      },
+      {
+        "label": "UDI, att förlora ett uppehållstillstånd",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+      },
+      {
+        "label": "UDI, arbetssökande som nyligen tagit examen",
+        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+      },
+      {
+        "label": "Norska Skatteetaten, internationella studenter",
+        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+      },
+      {
+        "label": "Universitetet i Oslo, registrering hos polisen",
+        "url": "https://www.uio.no/english/studies/international-students/on-arrival/policeregistration-eu.html"
+      },
+      {
+        "label": "Helsenorge, studenter från EU/EES eller Schweiz",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+      },
+      {
+        "label": "Helsenorge, studenter från andra länder",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+      }
+    ]
   }
 }
