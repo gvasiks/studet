@@ -83,8 +83,11 @@ def _parse_years(text: str) -> float | None:
 
 
 def _extract_mode(text: str) -> str:
+    # «Pilna laika klātienes, Nepilna laika neklātienes» — очная: цена и срок
+    # ниже тоже берутся первыми. До 2026-12-25 такая карточка (Logopēdija) стояла
+    # заочной с очной ценой.
     lowered = text.lower()
-    if "nepilna" in lowered:
+    if "nepilna" in lowered and not re.search(r"(?<!ne)pilna", lowered):
         return "part_time"
     return "full_time"
 

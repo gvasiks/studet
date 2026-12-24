@@ -7,7 +7,10 @@ from __future__ import annotations
 from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
 
-from pydantic import BaseModel, field_validator
+from pydantic import BaseModel, ValidationInfo, field_validator
+
+# внутри английского названия пишутся со строчной
+_SMALL_WORDS = {"a", "an", "and", "at", "for", "in", "of", "on", "or", "the", "to", "with"}
 
 
 class UniversityDraft(BaseModel):
@@ -68,6 +71,20 @@ class ProgrammeDraft(BaseModel):
     details_source_url: str | None = None
     details_extracted_at: str | None = None
     source_url: str
+
+    @field_validator("name_lv", "name_en")
+    @classmethod
+    def _not_shouting(cls, value: str | None, info: ValidationInfo) -> str | None:
+        """«LOGOPĒDIJA» -> «Logopēdija», «BUSINESS ADMINISTRATION» -> «Business
+        Administration»: Turība, RNU и часть страниц РТУ набирают заголовок
+        заглавными, и так он попадал на карточку и в поиск (до 2026-12-25).
+        Короткие названия не трогаем: «POST» у LMA — это имя программы."""
+        if value is None or len(value) <= 6 or not value.isupper():
+            return value
+        if info.field_name == "name_lv":
+            return value.capitalize()
+        words = value.lower().split(" ")
+        return " ".join(w if i and w in _SMALL_WORDS else w.capitalize() for i, w in enumerate(words))
 
     @field_validator("duration_years")
     @classmethod

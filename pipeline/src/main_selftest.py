@@ -333,6 +333,16 @@ def selftest() -> None:
     for site in (lbtu, rgsl, riseba, rnu, rtu_liepaja, turiba_site, venta):
         assert site._parse_years("1,5 years") == site._parse_years("1.5 years") == 1.5, site.__name__
 
+    assert rtu_liepaja._extract_mode("Pilna laika klātienes,\nNepilna laika neklātienes") == "full_time"
+    assert rtu_liepaja._extract_mode("Nepilna laika neklātienes") == "part_time"
+
+    # названия, набранные на сайте сплошными заглавными
+    shouted = fake_programme("x", name_lv="EIROPAS VALODU UN KULTŪRAS STUDIJAS", name_en="SECURITY MANAGEMENT OF ORGANIZATIONS")
+    assert shouted.name_lv == "Eiropas valodu un kultūras studijas"
+    assert shouted.name_en == "Security Management of Organizations"
+    assert fake_programme("x", name_en="POST").name_en == "POST"
+    assert fake_programme("x", name_en="LL.M. in Law").name_en == "LL.M. in Law"
+
     # 8) срок обучения из NIID: месяцы и во множественном числе («mēneši»),
     #    а в черновике — один знак, как хранит база (numeric(3, 1)), с
     #    округлением половины вверх, как у Postgres. Иначе каждый сбор видел
