@@ -13,9 +13,9 @@
 
 "to be specified" встречается и у мест, и у стоимости — сама академия
 пока их не указала, поэтому budget_places и tuition_fee_amount
-остаются пустыми, а не угадываются; funding_type='paid' — тот же
-осторожный дефолт, что у остальных источников без данных о местах
-(LKA — государственная академия, бюджетные места у неё есть).
+остаются пустыми, а не угадываются; funding_type тоже
+пуст (LKA — государственная академия, бюджетные места у неё есть; до
+2026-12-24 здесь стояло 'paid', и сайт показывал «Maksas studijas»).
 """
 
 from __future__ import annotations
@@ -141,7 +141,6 @@ def _scrape_programme(page: Page, level: str, url: str) -> list[ProgrammeDraft]:
             language_of_instruction=language,
             study_mode=_study_mode(body),
             city=UNIVERSITY.city,
-            funding_type="paid",
             duration_years=_parse_years(duration_text),
             source_url=url,
         )

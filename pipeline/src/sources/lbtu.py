@@ -110,7 +110,6 @@ def _scrape_programme(page: Page, url: str, degree_level: str) -> ProgrammeDraft
         ),
         study_mode=_extract_mode(duration_text),
         city=UNIVERSITY.city,
-        funding_type="paid",  # бюджетные места не публикуются на этих страницах
         tuition_fee_amount=_parse_price(fee_text),
         duration_years=_parse_years(duration_text),
         source_url=url,

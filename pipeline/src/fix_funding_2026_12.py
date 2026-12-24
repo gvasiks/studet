@@ -1,0 +1,95 @@
+"""Разовая правка каталога 2026-12-24: «Maksas studijas» там, где это неправда.
+
+Сборщики LKA, LMA, JVLMA, DU и LBTU писали «платно», когда страница вуза о
+местах молчит, а ЛУ переименовала поле — и бюджетные программы государственных
+вузов показывались платными. Сборщики исправлены, но пустое значение они не
+пишут поверх прежнего (catalog_diff.fill_missing_keys), поэтому старые записи
+правятся здесь. Источник значений — страницы NIID и ЛУ, прочитанные 2026-12-24.
+
+  python src/fix_funding_2026_12.py            # показать «было -> стало»
+  python src/fix_funding_2026_12.py --apply    # записать
+"""
+
+from __future__ import annotations
+
+import sys
+from collections import Counter
+
+# Собираются с сайта вуза, который о местах не пишет. Есть страница NIID —
+# «бюджет или плата» (так у всех 60, поле «Mācību/studiju maksa»); нет — пусто.
+SILENT = ("sources.lka", "sources.lma", "sources.jvlma", "sources.du", "sources.lbtu")
+NIID = "niid.lv/niid_search/program/"
+
+EXACT: dict[tuple[str, str], dict[str, object]] = {
+    # «220 state-funded/ 80 for tuition fee»
+    ("lu", "computer-science"): {"funding_type": "both"},
+    # поля о местах на странице нет
+    ("lu", "natural-sciences-materials-science-lv-doctoral"): {"funding_type": None},
+    ("lu", "professional-bachelor-study-programme-teacher"): {"funding_type": None},
+    ("lu", "smart-cybersecurity-lv-master"): {"funding_type": None},
+    ("lu", "sustainable-management-and-business-analytics-en-2-years-master"): {"funding_type": None},
+    ("lu", "translate-to-anglu-specialas-izglitibas-skolotajs-vai-skolotajs-logopeds-master"): {"funding_type": None},
+    # «four (4) semesters» при 180 ECTS
+    ("lu", "optometry-lv"): {"duration_years": None},
+    # «2027/2028 will not be admitted»: скрыть сразу, как после двух пропусков
+    ("lu", "epidemiology-and-medical-statistics-en-master"): {"missed_runs": 2},
+    # «Valsts budžets un maksas: 10 085 EUR gadā (2026./27.)»
+    ("via", "17239-lv"): {"tuition_fee_amount": 10085},
+    ("via", "17239-en"): {"tuition_fee_amount": 10085},
+}
+
+
+def change_for(university: str, row: dict) -> dict[str, object]:
+    """Что поменять у программы; пусто — ничего."""
+    wanted = EXACT.get((university, row["slug"]), {})
+    if row["source_key"] in SILENT and row["funding_type"] == "paid":
+        linked = NIID in (row["niid_url"] or "") or NIID in (row["details_source_url"] or "")
+        wanted = {"funding_type": "both" if linked else None}
+    return {key: value for key, value in wanted.items() if row[key] != value}
+
+
+def main(apply: bool) -> None:
+    from dotenv import load_dotenv
+
+    from db import fetch_all, get_service_client
+    from db_retry import execute
+
+    load_dotenv()
+    client = get_service_client()
+    slugs = {row["id"]: row["slug"] for row in execute(client.table("university").select("id, slug")).data}
+    rows = fetch_all(
+        lambda: client.table("programme")
+        .select("id, university_id, slug, source_key, funding_type, tuition_fee_amount, duration_years, "
+                "missed_runs, niid_url, details_source_url")
+        .order("id")
+    )
+    totals: Counter = Counter()
+    for row in rows:
+        university = slugs[row["university_id"]]
+        change = change_for(university, row)
+        if not change:
+            continue
+        for key, value in change.items():
+            totals[f"{university}: {key} {row[key]} -> {value}"] += 1
+        if apply:
+            execute(client.table("programme").update(change).eq("id", row["id"]))
+    for line, count in sorted(totals.items()):
+        print(f"{count:3}  {line}")
+    print(f"{'записано' if apply else 'сухой прогон'}: {sum(totals.values())}")
+
+
+def _selftest() -> None:
+    row = {"slug": "x", "source_key": "sources.lma", "funding_type": "paid", "niid_url": None, "details_source_url": None}
+    assert change_for("lma", row) == {"funding_type": None}
+    assert change_for("lma", {**row, "niid_url": f"https://www.{NIID}1"}) == {"funding_type": "both"}
+    assert change_for("lma", {**row, "funding_type": "both"}) == {}, "повторный запуск ничего не меняет"
+    assert change_for("eka", {**row, "source_key": "sources.eka"}) == {}
+    print("selftest: OK")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
+    if "--selftest" in sys.argv:
+        _selftest()
+    else:
+        main("--apply" in sys.argv)

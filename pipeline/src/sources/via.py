@@ -114,13 +114,23 @@ def _parse_years(value: str) -> float | None:
     return float(match.group(1).replace(",", ".")) if match else None
 
 
-def _parse_price(value: str) -> float | None:
-    match = re.search(r"([\d]+(?:[.,]\d+)?)\s*EUR", value)
-    return float(match.group(1).replace(",", ".")) if match else None
-
-
-def _funding_type(fee_text: str) -> str:
-    return "both" if "budžet" in fee_text.lower() else "paid"
+# Поле оплаты в NIID одно у всех вузов, разбор общий с niid_colleges.py. До
+# 2026-12-24 у ViA был свой: он терял тысячи, и докторантура за 10 085 € стоила 85 €.
+def _fee_and_funding(fee_text: str) -> tuple[float | None, str]:
+    lowered = fee_text.lower()
+    has_budget = "budžet" in lowered
+    # цена берётся только если она явно за год: "1220 EUR gadā". Цена за
+    # семестр/месяц/кредитпункт молча превратилась бы в неверную годовую.
+    # Тысячи бывают отделены пробелом: "18 500 EUR gadā". До 2026-10-10
+    # выражение брало из такой записи только "500" (найдено на магистратуре
+    # SSE Riga до записи в базу; в каталоге таких цен не оказалось).
+    per_year = re.search(r"(\d{1,3}(?:[ \u00a0]\d{3})+|\d+)(?:[.,]\d+)?\s*EUR\s*gadā", fee_text)
+    fee = float(re.sub(r"[ \u00a0]", "", per_year.group(0).split("EUR")[0]).replace(",", ".")) if per_year else None
+    if has_budget and fee is None and "eur" not in lowered:
+        return None, "budget"
+    if has_budget:
+        return fee, "both"
+    return fee, "paid"
 
 
 def _programme_id(href: str) -> str:
@@ -143,7 +153,7 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
 
     for entry in entries:
         fields = entry["fields"]
-        fee_text = fields.get("Mācību/studiju maksa", "")
+        fee, funding = _fee_and_funding(fields.get("Mācību/studiju maksa", ""))
         languages = _extract_languages(fields.get("Valoda", ""))
         multiple = len(languages) > 1
         programme_id = _programme_id(entry["href"])
@@ -158,8 +168,8 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
                     language_of_instruction=language,
                     study_mode="full_time",
                     city=UNIVERSITY.city,
-                    funding_type=_funding_type(fee_text),
-                    tuition_fee_amount=_parse_price(fee_text),
+                    funding_type=funding,
+                    tuition_fee_amount=fee,
                     duration_years=_parse_years(fields.get("Ilgums", "")),
                     source_url=source_url,
                 )

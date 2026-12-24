@@ -113,7 +113,7 @@ def _parse_study_mode(fact: str) -> str:
     return "part_time"
 
 
-def _parse_places(fact: str) -> tuple[str, int | None]:
+def _parse_places(fact: str) -> tuple[str | None, int | None]:
     def count(label: str) -> int:
         match = re.search(rf"(\d+)\s+{label}", fact)
         return int(match.group(1)) if match else 0
@@ -124,7 +124,9 @@ def _parse_places(fact: str) -> tuple[str, int | None]:
         return "both", subsidised
     if subsidised:
         return "budget", subsidised
-    return "paid", None
+    # «full fee» бывает и без числа мест. Ни одной пометки — неизвестно, а не
+    # «платно» (до 2026-12-24 подставлялось).
+    return ("paid" if re.search(r"full fee|\bpaid\b", fact) else None), None
 
 
 def _parse_fee(fact: str) -> float | None:

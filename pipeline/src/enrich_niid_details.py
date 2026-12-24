@@ -13,6 +13,8 @@
   Izglītības dokuments       -> programme.diploma_document_lv
   Programmas apraksts        -> programme.description_lv (начало, см. ниже)
   Licence / akreditācija     -> programme.accreditation_valid_until
+  Mācību/studiju maksa       -> programme.funding_type, только у вузов из
+                                FUNDING_FROM_NIID (на их сайтах этого нет)
 
 Отдельный скрипт, а не часть main.py: у niid.lv в robots.txt пауза 10
 секунд между страницами (polite.py её соблюдает): на 242 страницы это 40
@@ -48,6 +50,18 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 
 NIID_PROGRAMME_PATH = "niid.lv/niid_search/program/"
+
+# Сборщики, чьи страницы не говорят, есть ли бюджетные места. До 2026-12-24 они
+# писали «платно», и сайт показывал «Maksas studijas» у государственных вузов.
+FUNDING_FROM_NIID = ("sources.lka", "sources.lma", "sources.jvlma", "sources.du")
+
+
+def funding_from_fields(fields: dict[str, dict[str, str]]) -> str | None:
+    """«Valsts budžets vai par maksu: …» -> both; нет ни бюджета, ни платы -> None."""
+    fee = ((fields.get("Mācību/studiju maksa") or {}).get("text") or "").lower()
+    budget, paid = "budžet" in fee, "maks" in fee or "eur" in fee
+    return "both" if budget and paid else "budget" if budget else "paid" if paid else None
+
 
 # Сколько дней сведения считаются свежими: при обычном запуске страница
 # перечитывается, только если прошло больше.
@@ -227,7 +241,7 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
     try:
         rows = fetch_all(
             lambda: client.table("programme")
-            .select("id, slug, name_lv, source_url, details_source_url, details_extracted_at, niid_url, niid_extracted_at, accreditation_valid_until")
+            .select("id, slug, name_lv, source_key, source_url, details_source_url, details_extracted_at, niid_url, niid_extracted_at, accreditation_valid_until")
             .or_(f"source_url.like.{pattern},details_source_url.like.{pattern},niid_url.not.is.null")
             .order("id")
         )
@@ -305,6 +319,10 @@ def main(apply: bool, everything: bool, limit: int | None) -> None:
                 for row in by_url[url]:
                     if row["niid_url"]:
                         execute(client.table("programme").update(beside_site(update, row, now)).eq("id", row["id"]))
+                funding = funding_from_fields(fields)
+                funded = [row["id"] for row in by_url[url] if row["source_key"] in FUNDING_FROM_NIID]
+                if funding and funded:
+                    execute(client.table("programme").update({"funding_type": funding}).in_("id", funded))
                 written += len(by_url[url])
         browser.close()
 
@@ -374,6 +392,13 @@ def selftest() -> None:
     assert details["description_lv"] is None
     assert not any(details_from_fields({}).values()), "пустая страница — все значения пустые"
 
+    def funding(text: str) -> str | None:
+        return funding_from_fields({"Mācību/studiju maksa": {"text": text}})
+
+    assert funding("Valsts budžets vai par maksu: 5000 EUR gadā (2026./27.)") == "both"
+    assert funding("Budžets vai par maksu: (tiks precizēta uzņemšanas gadā)") == "both"
+    assert funding("Valsts budžets") == "budget" and funding("7000 EUR gadā") == "paid"
+    assert funding("Katoļu Baznīcas finansējums") is None and funding_from_fields({}) is None
     now = datetime(2026, 10, 3, 12, 0, tzinfo=timezone.utc)
     assert is_due(None, now) is True
     assert is_due("2026-09-20T12:00:00+00:00", now) is False, "13 дней — свежо"

@@ -18,10 +18,9 @@ in English)", то есть это две отдельные программы 
 `language_of_instruction` по умолчанию 'lv', когда язык не указан явно —
 предположение, не факт со страницы: DU преподаёт почти всё на латышском,
 английский раздел сайта — язык описания для иностранных абитуриентов,
-не свидетельство о языке курса. `funding_type='paid'` — тот же
-осторожный дефолт при отсутствии данных, а не утверждение, что
-бюджетных мест нет (DU — государственный вуз в единой подаче, места
-почти наверняка есть, просто не показаны на этой странице).
+не свидетельство о языке курса. `funding_type` пуст: места на этой
+странице не показаны, а DU — государственный вуз, бюджетные места у него
+есть (до 2026-12-24 стояло 'paid', и сайт показывал «Maksas studijas»).
 """
 
 from __future__ import annotations
@@ -126,7 +125,6 @@ def _scrape_programme(page: Page, url: str) -> list[ProgrammeDraft]:
             language_of_instruction=language,
             study_mode=_extract_mode(mode_text),
             city=UNIVERSITY.city,
-            funding_type="paid",
             duration_years=_parse_years(duration_text),
             source_url=url,
         )

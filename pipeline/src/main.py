@@ -61,7 +61,9 @@ MIN_PROGRAMME_COUNT = {
     "sources.rgsl": 4,
     # 2026-11-03: 166 -> 165, ЛУ сняла "Industrial Engineering and Management"
     # (английский бакалавр: страница отдаёт 404, в списке бакалавриата её нет)
-    "sources.lu": 165,
+    # 2026-12-24: 165 -> 164, у ЛУ 166 страниц, у одной сказано «will not be
+    # admitted» (английская "Epidemiology and Medical Statistics")
+    "sources.lu": 164,
     "sources.venta": 13,
     "sources.lbtu": 9,
     "sources.du": 10,

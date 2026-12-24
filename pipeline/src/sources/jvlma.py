@@ -15,7 +15,7 @@ field-of-study-education-and-pedagogy.
 разбор — по заголовкам уровня, а название берётся из первой непустой
 строки под заголовком. Сроков обучения, языка, мест и стоимости на этих
 страницах нет: язык 'lv' — предположение (как у lma.py), стоимость и
-места остаются пустыми, funding_type='paid' — осторожный дефолт.
+места остаются пустыми, funding_type тоже (до 2026-12-24 стояло 'paid').
 """
 
 from __future__ import annotations
@@ -97,7 +97,6 @@ def _parse_page(text: str, url: str) -> list[ProgrammeDraft]:
                 language_of_instruction="lv",
                 study_mode="full_time",
                 city=UNIVERSITY.city,
-                funding_type="paid",
                 source_url=url,
             )
         )

@@ -108,7 +108,7 @@ FIELD_ALIASES = {
     "places": (
         "number of study places", "number of places", "number of students accepted",
         "number of admission places",
-        "amount of spaces", "student places",
+        "amount of spaces", "student places", "number of student places",
     ),
     "fee": ("tuition fee", "study fee"),
     "location": ("study location", "location"),
@@ -136,6 +136,13 @@ UNIVERSITY = UniversityDraft(
     website_url="https://www.lu.lv",
     source_url=BACHELOR_BASE,
 )
+
+
+# Программы, которых нет ни в одном списке, хотя страница жива и набор есть в
+# правилах приёма 2027/28 (Uzturzinātne — п. 2.7.10; ссылка пропала в декабре 2026).
+UNLISTED = [
+    (f"{STUDY_BASE}masters-study-programmes/nutrition-science/", "Nutrition Science", "master"),
+]
 
 
 def _list_urls() -> list[tuple[str, str, str]]:
@@ -238,6 +245,31 @@ def _parse_duration_years(text: str) -> float | None:
     return float(match.group(1)) if match else None
 
 
+class NotAdmitting(Exception):
+    """На странице сказано, что набора на программу в этом году не будет."""
+
+
+def _consistent_duration(years: float | None, credits_text: str, level: str) -> float | None:
+    """Год учёбы — 60 ECTS. У бакалавриата «Optometry (LV)» страница называет 4
+    семестра при 180 ECTS: длительность не показываем. Только бакалавриат: у
+    магистратур ошибаются как раз кредиты («4 semesters, 180 ECTS»)."""
+    if level != "bachelor":
+        return years
+    match = re.search(r"\d+", credits_text)
+    if years and match and int(match.group()) / years > 80:
+        return None
+    return years
+
+
+def _funding_from(places_text: str) -> str | None:
+    """Поля о местах на странице нет — финансирование неизвестно, а не «платно».
+    До 2026-12-24 подставлялось «платно»: ЛУ переименовала поле («Number of
+    student places»), и Computer Science с 220 бюджетными местами стала платной."""
+    if not re.search(r"\d", places_text):
+        return None
+    return "both" if _budget_places_from(places_text)[1] else "paid"
+
+
 def _budget_places_from(text: str) -> tuple[int | None, bool]:
     """(число мест, есть ли бюджетные места вообще). Если на странице
     несколько подпрограмм с разными числами ("Biology - ... 60",
@@ -314,7 +346,10 @@ def _scrape_programme(page: Page, url: str, link_text: str, level: str) -> Progr
     fee_text = facts.get("fee", "")
     accredited_text = facts.get("accredited", "")
 
-    budget_places, has_budget = _budget_places_from(places_text)
+    if "not be admitted" in places_text.lower():
+        raise NotAdmitting
+
+    budget_places, _ = _budget_places_from(places_text)
 
     return ProgrammeDraft(
         slug=slug,
@@ -323,10 +358,10 @@ def _scrape_programme(page: Page, url: str, link_text: str, level: str) -> Progr
         language_of_instruction=_language_from(language_text),
         study_mode=_extract_mode(f"{facts.get('form', '')} {duration_text}"),
         city=_city_from(facts.get("location", "")),
-        funding_type="both" if has_budget else "paid",
+        funding_type=_funding_from(places_text),
         tuition_fee_amount=_parse_price(fee_text),
         budget_places=budget_places,
-        duration_years=_parse_duration_years(duration_text),
+        duration_years=_consistent_duration(_parse_duration_years(duration_text), facts.get("credits", ""), level),
         accreditation_valid_until=_parse_accredited_until(accredited_text),
         source_url=url,
     )
@@ -350,6 +385,10 @@ def _collect(
         try:
             programme = _scrape_programme(page, url, link_text, level)
             break
+        except NotAdmitting:
+            # в каталог не попадает; через два сбора main.py скроет её с сайта
+            print(f"lu: набора не будет, пропущена {url}")
+            return
         except Exception as exc:
             # сайт изредка отвечает дольше таймаута; вторая попытка обычно
             # проходит. Не прошла и она — программа пропущена, но не молча:
@@ -382,6 +421,8 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
         for list_url, _, level in lists:
             for url, link_text in _discover_links(page, list_url, list_urls):
                 _collect(page, url, link_text, level, list_urls, seen_urls, programmes)
+        for url, link_text, level in UNLISTED:
+            _collect(page, url, link_text, level, list_urls, seen_urls, programmes)
 
         browser.close()
 
@@ -395,6 +436,12 @@ def selftest() -> None:
     assert _parse_price("Tuition fee per year - 3100 EUR") == 3100.0
     assert _parse_price("Biology - 2700 EUR, Biomedicine - 3500 EUR") is None
     assert _parse_price("free") is None
+    places = _parse_facts("Number of student places : 220 state-funded/ 80 for tuition fee")["places"]
+    assert _budget_places_from(places) == (220, True) and _funding_from(places) == "both"
+    assert _consistent_duration(2.0, "180 ECTS", "bachelor") is None and _consistent_duration(3.0, "180 ECTS", "bachelor") == 3.0
+    assert _consistent_duration(2.0, "180 ECTS", "master") == 2.0 and _consistent_duration(2.0, "", "bachelor") == 2.0
+    assert _funding_from("20 for tuition fee") == "paid"
+    assert _funding_from("") is None and _funding_from("will not be admitted") is None
     print("самотест пройден")
 
 

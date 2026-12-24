@@ -51,7 +51,7 @@ from playwright.sync_api import Error as PlaywrightError
 from playwright.sync_api import Page, sync_playwright
 
 from models import ProgrammeDraft, UniversityDraft
-from sources.via import _EXTRACT_JS, _extract_languages, _programme_id
+from sources.via import _EXTRACT_JS, _extract_languages, _fee_and_funding, _programme_id
 
 BASE_URL = "https://www.niid.lv"
 # level_1: 7 — бакалавриат и короткие программы, 8 — магистратура, 9 — докторантура
@@ -169,23 +169,6 @@ def _study_mode(value: str) -> str:
     if "nepilna" in lowered:
         return "part_time"
     return "full_time"
-
-
-def _fee_and_funding(fee_text: str) -> tuple[float | None, str]:
-    lowered = fee_text.lower()
-    has_budget = "budžet" in lowered
-    # цена берётся только если она явно за год: "1220 EUR gadā". Цена за
-    # семестр/месяц/кредитпункт молча превратилась бы в неверную годовую.
-    # Тысячи бывают отделены пробелом: "18 500 EUR gadā". До 2026-10-10
-    # выражение брало из такой записи только "500" (найдено на магистратуре
-    # SSE Riga до записи в базу; в каталоге таких цен не оказалось).
-    per_year = re.search(r"(\d{1,3}(?:[ \u00a0]\d{3})+|\d+)(?:[.,]\d+)?\s*EUR\s*gadā", fee_text)
-    fee = float(re.sub(r"[ \u00a0]", "", per_year.group(0).split("EUR")[0]).replace(",", ".")) if per_year else None
-    if has_budget and fee is None and "eur" not in lowered:
-        return None, "budget"
-    if has_budget:
-        return fee, "both"
-    return fee, "paid"
 
 
 # niid.lv в декабре 2026 обрывает соединение посреди обхода (прогоны 5–7

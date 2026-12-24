@@ -17,7 +17,7 @@
 lma.lv, поэтому сюда её не смешиваем.
 
 Стоимость, бюджетные места и язык на этих страницах не указаны:
-funding_type='paid' — осторожный дефолт без данных, а язык 'lv' —
+funding_type пуст (до 2026-12-24 стояло 'paid' — неправда), а язык 'lv' —
 предположение (академия преподаёт по-латышски; английский раздел сайта
 описывает программы для иностранных абитуриентов, но не язык курса).
 """
@@ -92,7 +92,6 @@ def _scrape_specialisation(page: Page, slug: str, title: str) -> list[ProgrammeD
             language_of_instruction="lv",
             study_mode="part_time" if part_time else "full_time",
             city=UNIVERSITY.city,
-            funding_type="paid",
             duration_years=years,
             source_url=url,
         )
