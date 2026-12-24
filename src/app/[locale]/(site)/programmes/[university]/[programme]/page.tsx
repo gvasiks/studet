@@ -33,7 +33,7 @@ import { pickEnglishRequirement } from "@/lib/english-requirement";
 import { currentCountryCosts, currentHousingCost } from "@/lib/foreign-costs";
 import { getProgrammeOutcome } from "@/lib/outcome-queries";
 import { areaCode } from "@/lib/fields";
-import { currentAccreditation, pickDetails, sourceHost } from "@/lib/programme-details";
+import { currentAccreditation, pickDetails, secondSourceUrl, sourceHost } from "@/lib/programme-details";
 import { employmentPercent, interpolate, OUTCOMES_SOURCE_URL, pickOutcomes } from "@/lib/outcomes";
 import { BackButton } from "@/components/BackButton";
 import { FavoriteButton } from "@/components/FavoriteButton";
@@ -198,6 +198,7 @@ export default async function ProgrammePage({ params }: { params: Params }) {
   const channelUrl = httpUrl(channel?.url);
   const channelSourceUrl = httpUrl(channel?.sourceUrl);
   const recordSourceUrl = httpUrl(record.source_url);
+  const niidSourceUrl = secondSourceUrl(record);
   // У страны с общим приёмом (Литва) канал один на все программы каталога:
   // каждая взята из списка общего приёма. Человек эту запись не
   // подтверждает (отступление от правила 6 только для Литвы), поэтому под
@@ -677,6 +678,14 @@ export default async function ProgrammePage({ params }: { params: Params }) {
               className="underline"
             >
               {dict.catalog.sourceLinkLabel}
+            </a>
+          </>
+        )}
+        {niidSourceUrl && (
+          <>
+            {" · "}
+            <a href={niidSourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+              NIID.lv
             </a>
           </>
         )}

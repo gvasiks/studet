@@ -65,6 +65,19 @@ export function sourceHost(url: string | null | undefined): string | null {
   }
 }
 
+// Страница программы в NIID, если программа собрана с сайта вуза: оттуда
+// дополняются цена, вид финансирования и срок (pipeline/src/enrich_niid_details.py),
+// поэтому на карточке нужны оба источника (правило 5 CLAUDE.md). null — страницы
+// нет или программа и так собрана из NIID (тогда это её основной источник).
+export function secondSourceUrl(
+  record: Pick<ProgrammeDetailsSource, "niid_url" | "details_source_url"> & { source_url: string | null },
+): string | null {
+  const isNiid = (url: string | null | undefined) => sourceHost(url) === "niid.lv";
+  if (isNiid(record.source_url)) return null;
+  const url = [record.niid_url, record.details_source_url].find(isNiid);
+  return httpUrl(url ?? null);
+}
+
 // У части программ есть и латышский набор (NIID), и английский (сайт вуза).
 // Берётся тот, что на языке страницы; на литовской и эстонской — английский:
 // его там поймут скорее, чем латышский.

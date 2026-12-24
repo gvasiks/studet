@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { currentAccreditation, pickDetails, sourceHost } from "./programme-details";
+import { currentAccreditation, pickDetails, secondSourceUrl, sourceHost } from "./programme-details";
 
 const NIID = {
   degree_awarded_lv: "Profesionālais bakalaurs mehatronikā",
@@ -100,5 +100,20 @@ describe("currentAccreditation", () => {
   it("нет даты — нечего показывать", () => {
     expect(currentAccreditation(null, "2026-10-04")).toBeNull();
     expect(currentAccreditation(undefined, "2026-10-04")).toBeNull();
+  });
+});
+
+describe("secondSourceUrl", () => {
+  const niid = "https://www.niid.lv/niid_search/program/1";
+  const site = "https://www.lma.lv/studijas";
+
+  it("даёт страницу NIID программе, собранной с сайта вуза", () => {
+    expect(secondSourceUrl({ source_url: site, niid_url: niid })).toBe(niid);
+    expect(secondSourceUrl({ source_url: site, niid_url: null, details_source_url: niid })).toBe(niid);
+  });
+
+  it("молчит, когда NIID и так основной источник или страницы нет", () => {
+    expect(secondSourceUrl({ source_url: niid, niid_url: null, details_source_url: niid })).toBeNull();
+    expect(secondSourceUrl({ source_url: site, niid_url: null, details_source_url: site })).toBeNull();
   });
 });
