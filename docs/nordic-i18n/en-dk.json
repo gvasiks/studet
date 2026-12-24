@@ -391,8 +391,8 @@
       {
         "id": "family",
         "title": "New from 1 October 2026: family members",
-        "text": "A student on a bachelor’s, master’s or other higher education programme can no longer, as a rule, bring a spouse, partner or children on the basis of their own permit. The exceptions are PhD students and cases where EU rules require it. The old rules apply to those who applied for or received their student permit before 1 October 2026.",
-        "source": "Aliens Act (953/2026), section 9 n; Student Order (829/2026), sections 10 and 17"
+        "text": "A student on a bachelor’s, master’s or other higher education programme can no longer, as a rule, bring a spouse, partner or children on the basis of their own permit. The exceptions are PhD students and cases where EU rules require it. The old rules apply to a family member who applied before 1 October 2026, and to children if the student applied before that date.",
+        "source": "Aliens Act (953/2026), section 9 n; Amending Act (760/2026), section 6; Student Order (829/2026), section 10"
       },
       {
         "id": "after-studies",
@@ -413,6 +413,10 @@
       {
         "label": "EU Residence Order (EU-opholdsbekendtgørelsen, 1457/2020), in Danish",
         "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Amending Act (ændringslov, 760/2026), in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/760"
       },
       {
         "label": "Fee Order for 2026 (gebyrbekendtgørelse, 1612/2025), in Danish",
