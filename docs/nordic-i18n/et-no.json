@@ -1,0 +1,446 @@
+{
+  "rights": {
+    "title": "Kandidaadi õigused kõrgkooli astumisel",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Allikad",
+    "glossaryLink": "Mõistete selgitused — sõnastikus",
+    "intro": "Millega saab kandidaat ja üliõpilane Norras arvestada: kes võib kandideerida, millal tuleb pakkumisele vastata, kes õpib õppemaksuta ja kuidas otsust vaidlustada. Vastuvõtureeglid on riikliku vastuvõtuteenistuse omad. Eksamite, akadeemilise puhkuse ja petmise reeglid on esitatud nii, nagu need kehtivad Oslo Ülikoolis; teistel ülikoolidel on oma eeskirjad ja arvud võivad erineda.",
+    "checkedNote": "Koostatud automaatselt riikliku vastuvõtuteenistuse ja Norra ülikoolide lehtede põhjal, mida lugesime 24. detsembril 2026. Norra seaduse teksti ennast me ei lugenud, seepärast paragrahve ei ole märgitud. Jurist ei ole seda teksti kontrollinud. Kuupäevad kehtivad 2027. aasta vastuvõtu kohta. See ei ole õigusnõu: määravad on Norra reeglid ja iga ülikooli enda nõuded.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Välisriigi tunnistus võib anda õiguse kandideerida",
+        "text": "Vaja on keskharidust, mis annab üldise õiguse õppida Norra kõrgkoolides. Sobivad tunnistused on riikide kaupa kirjas riiklikus loendis; Läti, Leedu ja Eesti on seal olemas. Mõnel õppekaval on lisaks nõutud kindlad ained või sisseastumiskatse.",
+        "source": "samordnaopptak.no, vastuvõtunõuded; hkdir.no, tunnustatud tunnistuste loend; samordnaopptak.no, erinõuded"
+      },
+      {
+        "id": "norwegian",
+        "title": "Norrakeelsed õppekavad nõuavad norra keelt B2-tasemel",
+        "text": "Riikliku vastuvõtuteenistuse kaudu kandideerides tuleb tõendada nii norra kui ka inglise keele oskust. Norra keele puhul sobib riiklik keeleeksam, kus kõigi nelja osaoskuse tase on B2, või mõni muu eksam ametlikust loendist.",
+        "source": "samordnaopptak.no, keelenõuded"
+      },
+      {
+        "id": "english-programmes",
+        "title": "Ingliskeelsele õppekavale tuleb kandideerida ülikoolis endas",
+        "text": "Enamik ingliskeelseid õppekavu ei ole riikliku vastuvõtuteenistuse süsteemis. Kui haridus on saadud välisriigis ja norra keele oskust tõendada ei saa, tuleb avaldus esitada otse ülikoolile; tähtaja ja keelenõuded määrab ülikool ise.",
+        "source": "samordnaopptak.no, üldnõuded"
+      },
+      {
+        "id": "deadlines",
+        "title": "Tähtaeg on 15. aprill, mõnel 1. märts",
+        "text": "Riikliku vastuvõtuteenistuse kaudu saab avaldusi esitada alates 1. veebruarist 2027. Tavaline tähtaeg on 15. aprill kell 23:59. Mõnel rühmal on see 1. märts, näiteks töökogemuse alusel kandideerijatel või neil, kes vajavad varasemat vastust.",
+        "source": "samordnaopptak.no, 2027. aasta kuupäevad"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Kui kool lõpeb 2027. aastal",
+        "text": "2027. aasta kevadel lõpetatud haridust saab tõendada kuni 1. juulini. Hiljem saadud dokument tuleb üles laadida nii kiiresti kui võimalik, kuid seda võetakse arvesse ainult siis, kui avalduse menetlejal on selleks võimalus.",
+        "source": "samordnaopptak.no, 2027. aasta kuupäevad"
+      },
+      {
+        "id": "choices",
+        "title": "Kuni kümme valikut ja järjekord loeb",
+        "text": "Avaldusse saab märkida kuni kümme õppekava. Põhivoorus tuleb ainult üks pakkumine: kõrgeim valik, mille jaoks punktidest piisab; tagapool olevad valikud kustutatakse seejärel. Järjekorda saab muuta kuni 1. juulini.",
+        "source": "samordnaopptak.no, kuidas avaldust esitada; samordnaopptak.no, põhivoor; samordnaopptak.no, 2027. aasta kuupäevad"
+      },
+      {
+        "id": "ranking",
+        "title": "Kuidas kohti jagatakse",
+        "text": "Kui nõuetele vastavaid kandidaate on rohkem kui kohti, reastatakse nad punktide järgi. Põhikvoote on kaks: esimese tunnistuse kvoot, kus saab kandideerida kuni aastani, mil täitub 21 eluaastat, ja tavakvoot, kus konkureerivad kõik. Ka esimeses saab osaleda välisriigi haridusega; tingimused on iga riigi lehel. Alates 2027. aastast otsustab võrdsete punktide korral loos, mitte enam vanus.",
+        "source": "samordnaopptak.no, esimese tunnistuse kvoot; samordnaopptak.no, tavakvoot; samordnaopptak.no, uued reeglid alates 2027. aastast"
+      },
+      {
+        "id": "reply",
+        "title": "Vastata tuleb 24. juuliks, muidu läheb koht kaotsi",
+        "text": "Vastus tuleb 20. juulil 2027. Pakkumine ja ka koht ootenimekirjas tuleb vastu võtta 24. juuliks kell 23:59; vastamata jätmine loetakse keeldumiseks. Vastata tuleb ka siis, kui otsust on kavas vaidlustada või paluda kohta broneerida.",
+        "source": "samordnaopptak.no, 2027. aasta kuupäevad; samordnaopptak.no, põhivoor"
+      },
+      {
+        "id": "vacant",
+        "title": "Pärast põhivooru üle jäänud kohad",
+        "text": "Alates 20. juulist kell 09:00 saab kandideerida vabadele kohtadele, ka siis, kui samal aastal varem avaldust ei esitatud. Esimesena vaadatakse läbi varem esitatud avaldused. Märkida saab kuni kümme vaba kohta.",
+        "source": "samordnaopptak.no, vabad kohad"
+      },
+      {
+        "id": "free-study",
+        "title": "EL-i, EMP ja Šveitsi kodanikud avalik-õiguslikes ülikoolides õppemaksu ei maksa",
+        "text": "Seal on nad õppemaksust tavaliselt vabastatud. Alles jääb väike semestritasu; Bergeni Ülikoolis oli see 2025. aasta augustis 700 krooni, millest 50 on vabatahtlik annetus.",
+        "source": "studyinnorway.no, õppemaks; Oslo Ülikool, õppemaksust vabastamine; Bergeni Ülikool, semestritasu"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kes maksab õppemaksu",
+        "text": "Teiste riikide kodanikud maksavad tavaliselt õppemaksu. Mõned on sellest vabastatud, näiteks Norra alalise elamisloaga inimesed ja teatud tingimustel seal elavate EL-i ja EMP kodanike pereliikmed. Õppemaks erineb ülikooliti ja õppekavati.",
+        "source": "studyinnorway.no, õppemaks; Oslo Ülikool, õppemaksust vabastamine"
+      },
+      {
+        "id": "private",
+        "title": "Eraülikool võib raha küsida kõigilt",
+        "text": "BI Norwegian Business Schooli ingliskeelsed bakalaureuseõppekavad maksavad 2027–28. õppeaastal 110 700 krooni nii Norra kui ka EL-i kodanikele ning 144 000 krooni väljastpoolt EL-i, EMP-d ja Šveitsi pärit kodanikele.",
+        "source": "BI Norwegian Business School, õppemaks"
+      },
+      {
+        "id": "appeal",
+        "title": "Vastuvõtuotsust saab vaidlustada kolme nädala jooksul",
+        "text": "Kui tundub, et avaldust on käsitletud valesti, tuleb esmalt küsida põhjendust, hiljemalt kolm nädalat pärast vastust. Pärast põhjenduse saamist on vaidlustamiseks kolm nädalat. Kui otsust ei muudeta, saab selle uuesti vaidlustada ja asi läheb riiklikku apellatsioonikomisjoni.",
+        "source": "samordnaopptak.no, õigus otsus vaidlustada"
+      },
+      {
+        "id": "defer",
+        "title": "Kohta saab broneerida üheks või kaheks aastaks",
+        "text": "Põhjus võib olla ajateenistus, lapse sünd, lapsendamine või muu kaalukas asjaolu. Kõigepealt tuleb pakkumine vastu võtta ja seejärel kolme nädala jooksul selle saamisest esitada ülikoolile taotlus koos dokumentidega. See ei ole võimalik tingimusliku vastuvõtu korral. Aastal, mil õpinguid soovitakse alustada, tuleb õigel ajal uuesti avaldus esitada.",
+        "source": "samordnaopptak.no, koha broneerimine"
+      },
+      {
+        "id": "credit",
+        "title": "Varasemaid õpinguid saab arvesse võtta",
+        "text": "Saab taotleda, et kraadi sisse arvestataks mõnes teises Norra või välisriigi ülikoolis läbitud kursused. Bergeni Ülikoolis saab seda taotleda pärast koha vastuvõtmist.",
+        "source": "Bergeni Ülikool, varasemate õpingute tunnustamine; Oslo Ülikool, hariduse tunnustamine"
+      },
+      {
+        "id": "keep-place",
+        "title": "Mida on vaja koha säilitamiseks teha",
+        "text": "Oslo Ülikoolis tuleb esimesel sügisel 1. septembriks maksta semestritasu, registreeruda ja end vähemalt ühele kursusele kirja panna. Koha võib kaotada ka suure mahajäämuse tõttu: näiteks peaks pärast üht aastat olema sooritatud vähemalt 30 ja pärast kaht aastat 60 ainepunkti.",
+        "source": "Oslo Ülikool, õppekoha säilitamine"
+      },
+      {
+        "id": "leave",
+        "title": "Akadeemiline puhkus põhjust nimetamata",
+        "text": "Oslo Ülikoolis saab dokumentideta võtta kuni kaks semestrit puhkust. See ei kehti mõnel õppekaval ega üliõpilaste kohta, kes maksavad EL-i väliste riikide kodanikena õppemaksu. Lapsehoolduse, ajateenistuse või haiguse tõttu antakse puhkust dokumentide alusel.",
+        "source": "Oslo Ülikool, akadeemiline puhkus"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Kolm eksamikatset",
+        "text": "Oslo Ülikoolis saab eksamit tavaliselt teha kuni kolm korda ja arvesse läheb parim hinne. Kaaluka põhjuse korral saab taotleda lisakatset.",
+        "source": "Oslo Ülikool, korduseksam"
+      },
+      {
+        "id": "explanation",
+        "title": "Hinde kohta saab küsida põhjendust",
+        "text": "Oslo Ülikoolis tuleb põhjendust küsida ühe nädala jooksul pärast hinde avaldamist, suulise eksami järel kohe. Põhjendus peaks tavaliselt tulema kahe nädala jooksul.",
+        "source": "Oslo Ülikool, hinde põhjendus"
+      },
+      {
+        "id": "grade-appeal",
+        "title": "Hinnet saab vaidlustada, kuid see võib ka langeda",
+        "text": "Oslo Ülikoolis on selleks kolm nädalat hinde avaldamisest või põhjenduse saamisest. Tööd hindavad uued eksamineerijad, kes esimest hinnet ei tea. Uus hinne on lõplik ja võib olla parem või halvem. Suulist eksamit, mida ei salvestatud, vaidlustada ei saa.",
+        "source": "Oslo Ülikool, hinde vaidlustamine"
+      },
+      {
+        "id": "special-exam",
+        "title": "Eksami eritingimused",
+        "text": "Oslo Ülikoolis saab neid, näiteks lisaaega, taotleda puude, haiguse või muude erivajaduste tõttu. Sügissemestri tähtaeg on 1. september ja kevadsemestri tähtaeg 1. veebruar; kui vajadus tekib hiljem, saab taotluse esitada hiljem.",
+        "source": "Oslo Ülikool, eksami eritingimused"
+      },
+      {
+        "id": "cheating",
+        "title": "Petmine võib sulgeda tee kõigisse ülikoolidesse",
+        "text": "Eksami võib tühistada ja üliõpilase välja arvata kuni üheks aastaks, eriti rasketel juhtudel kuni kaheks. Sel ajal ei saa eksameid teha ka teistes Norra ülikoolides. Üliõpilasel on õigus anda selgitusi ja kasutada advokaadi abi; kui on tehtud ettepanek ta välja arvata, maksab Oslo Ülikool advokaadi eest alates sellest, kui asi jõuab ülikooli apellatsioonikomisjoni. Otsuse saab vaidlustada riiklikus komisjonis.",
+        "source": "Oslo Ülikool, petmine; Oslo Ülikool, kuidas petmisjuhtumeid menetletakse"
+      },
+      {
+        "id": "ombud",
+        "title": "Üliõpilaste ombudsman annab tasuta nõu",
+        "text": "Üliõpilaste ombudsman annab tasuta õigusnõu, on sõltumatu ja hoiab saadud teavet konfidentsiaalsena. Oslo Ülikooli ombudsman võib kommenteerida vaide mustandit või osaleda kohtumisel neutraalse osapoolena.",
+        "source": "Oslo Ülikool, üliõpilaste ombudsman"
+      }
+    ],
+    "sources": [
+      {
+        "label": "samordnaopptak.no, vastuvõtunõuded, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, üldnõuded",
+        "url": "https://www.samordnaopptak.no/english/general-requirements.html"
+      },
+      {
+        "label": "samordnaopptak.no, erinõuded, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/spesielle-opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, keelenõuded",
+        "url": "https://www.samordnaopptak.no/english/language-requirements.html"
+      },
+      {
+        "label": "hkdir.no, tunnustatud tunnistuste loend",
+        "url": "https://hkdir.no/en/foreign-education/lists-and-databases/higher-education-entrance-qualification-gsu"
+      },
+      {
+        "label": "samordnaopptak.no, 2027. aasta kuupäevad, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
+      },
+      {
+        "label": "samordnaopptak.no, kuidas avaldust esitada, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/"
+      },
+      {
+        "label": "samordnaopptak.no, põhivoor, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/hovedopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, lisavoor, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/suppleringsopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, vabad kohad, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/ledige-studieplasser.html"
+      },
+      {
+        "label": "samordnaopptak.no, esimese tunnistuse kvoot, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/kvote-for-forstegangsvitnemal.html"
+      },
+      {
+        "label": "samordnaopptak.no, tavakvoot, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/ordiner-kvote.html"
+      },
+      {
+        "label": "samordnaopptak.no, uued reeglid alates 2027. aastast, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html"
+      },
+      {
+        "label": "samordnaopptak.no, punktide arvutamine, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/"
+      },
+      {
+        "label": "samordnaopptak.no, punktide arvutamine, Läti, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/latvia/poengberegning.html"
+      },
+      {
+        "label": "samordnaopptak.no, punktid loodusainete eest, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/realfagspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, punktid vanuse eest, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/alderspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, punktipiirid, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/poenggrenser.html"
+      },
+      {
+        "label": "samordnaopptak.no, õigus otsus vaidlustada, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/rett-til-a-klage.html"
+      },
+      {
+        "label": "samordnaopptak.no, koha broneerimine, norra keeles",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/reservasjon-av-studieplass.html"
+      },
+      {
+        "label": "samordnaopptak.no, teenistuse tutvustus, norra keeles",
+        "url": "https://www.samordnaopptak.no/om/hvaersamordnaopptak.html"
+      },
+      {
+        "label": "studyinnorway.no, õppemaks",
+        "url": "https://studyinnorway.no/tuition-fees-students"
+      },
+      {
+        "label": "Oslo Ülikool, õppemaksust vabastamine",
+        "url": "https://www.uio.no/english/studies/admission/tuition/exemptions.html"
+      },
+      {
+        "label": "Oslo Ülikool, hariduse tunnustamine",
+        "url": "https://www.uio.no/english/studies/registrations/recognition/"
+      },
+      {
+        "label": "Oslo Ülikool, õppekoha säilitamine",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/retain-admission/"
+      },
+      {
+        "label": "Oslo Ülikool, akadeemiline puhkus",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/leave-of-absence/"
+      },
+      {
+        "label": "Oslo Ülikool, korduseksam",
+        "url": "https://www.uio.no/english/studies/examinations/new-exam/index.html"
+      },
+      {
+        "label": "Oslo Ülikool, hinde põhjendus",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/"
+      },
+      {
+        "label": "Oslo Ülikool, hinde vaidlustamine",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/appeal/index.html"
+      },
+      {
+        "label": "Oslo Ülikool, eksami eritingimused",
+        "url": "https://www.uio.no/english/studies/examinations/special-arrangements/index.html"
+      },
+      {
+        "label": "Oslo Ülikool, petmine",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/index.html"
+      },
+      {
+        "label": "Oslo Ülikool, kuidas petmisjuhtumeid menetletakse",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/administrative-procedures.html"
+      },
+      {
+        "label": "Oslo Ülikool, hindamisskaalad",
+        "url": "https://www.uio.no/english/studies/examinations/grades/index.html"
+      },
+      {
+        "label": "Oslo Ülikool, üliõpilaste ombudsman",
+        "url": "https://www.uio.no/english/about/organisation/studentombud/help/"
+      },
+      {
+        "label": "Bergeni Ülikool, semestritasu",
+        "url": "https://www.uib.no/en/for-students/your-studies/semester-fee"
+      },
+      {
+        "label": "Bergeni Ülikool, varasemate õpingute tunnustamine",
+        "url": "https://www.uib.no/en/for-students/your-studies/recognition-of-previous-studies-and-transfer-of-credits"
+      },
+      {
+        "label": "BI Norwegian Business School, õppemaks",
+        "url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Vastuvõtu sõnastik",
+    "sourceLabel": "Allikas",
+    "rightsLink": "Kandidaadi õigused vastuvõtul",
+    "intro": "Sõnad, mis esinevad Norra vastuvõtueeskirjades ja sellel saidil. Sulgudes on norrakeelne termin nii, nagu see dokumentides kirjas on. Määratlused on võetud riikliku vastuvõtuteenistuse ja Norra ülikoolide lehtedelt, mida lugesime 24. detsembril 2026; iga juures on allikas.",
+    "items": [
+      {
+        "id": "admissions-service",
+        "term": "Riiklik vastuvõtuteenistus (Samordna opptak)",
+        "definition": "Teenistus, mis koordineerib vastuvõttu esimese astme õppekavadele 27 ülikoolis ja kõrgkoolis. Kõigi jaoks esitatakse üks avaldus.",
+        "source": "samordnaopptak.no, teenistuse tutvustus"
+      },
+      {
+        "id": "general-admission",
+        "term": "Üldine sobivus (generell studiekompetanse, GSU)",
+        "definition": "Kõrghariduse põhinõue, mille täidab sobiv lõpetatud keskharidus. Välisriikide tunnistuste kohta on loend riikide kaupa.",
+        "source": "samordnaopptak.no, vastuvõtunõuded; hkdir.no, tunnustatud tunnistuste loend"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Erinõuded (spesielle opptakskrav)",
+        "definition": "Mõne õppekava lisanõuded: kindlad kooliained, töökogemus või sisseastumiskatse.",
+        "source": "samordnaopptak.no, erinõuded"
+      },
+      {
+        "id": "language-tests",
+        "term": "Norra keele eksamid (Norskprøven, Bergenstesten)",
+        "definition": "Norskprøven on riiklik eksam; vastuvõtuks on vaja kõigis neljas osaoskuses taset B2. Bergenstesten on kõrgema taseme eksam, mille nii kirjalik kui ka suuline osa peab olema sooritatud. Vastu võetakse ka mõned kahe eksami kombinatsioonid.",
+        "source": "samordnaopptak.no, keelenõuded"
+      },
+      {
+        "id": "first-time-quota",
+        "term": "Esimese tunnistuse kvoot (kvote for førstegangsvitnemål)",
+        "definition": "Pooled kohad kandidaatidele, kes saavad avalduse esitamise aastal kõige rohkem 21-aastaseks. Nad konkureerivad ainult koolipunktidega. Alates 2028. aastast on vanusepiir 23 aastat ja kvoodi osakaal 65 protsenti.",
+        "source": "samordnaopptak.no, esimese tunnistuse kvoot; samordnaopptak.no, uued reeglid alates 2027. aastast"
+      },
+      {
+        "id": "ordinary-quota",
+        "term": "Tavakvoot (ordinær kvote)",
+        "definition": "Kvoot, kus kõik kandidaadid konkureerivad oma konkursipunktidega.",
+        "source": "samordnaopptak.no, tavakvoot"
+      },
+      {
+        "id": "grade-points",
+        "term": "Hinnete punktid (karakterpoeng)",
+        "definition": "Tunnistuse keskmine hinne, mis on teisendatud Norra skaalale ja korrutatud kümnega. Näiteks Läti tunnistuste puhul teisendatakse riigieksamid eraldi ja liidetakse keskmisele.",
+        "source": "samordnaopptak.no, punktide arvutamine, Läti; samordnaopptak.no, punktide arvutamine"
+      },
+      {
+        "id": "school-points",
+        "term": "Koolipunktid (skolepoeng)",
+        "definition": "Hinnete punktid koos punktidega loodusainete eest, keelte eest, mõnel õppekaval soo eest ja sisseastumiskatsete eest.",
+        "source": "samordnaopptak.no, punktide arvutamine"
+      },
+      {
+        "id": "competition-points",
+        "term": "Konkursipunktid (konkurransepoeng)",
+        "definition": "Koolipunktid koos punktidega vanuse ning täiendava hariduse või teenistuse eest. Neid kasutatakse tavakvoodis.",
+        "source": "samordnaopptak.no, punktide arvutamine; samordnaopptak.no, tavakvoot"
+      },
+      {
+        "id": "science-points",
+        "term": "Punktid loodusainete eest (realfagspoeng)",
+        "definition": "Lisapunktid matemaatika, füüsika, keemia ja sarnaste keskkooliainete eest. Loodusainete ja keelte eest kokku saab kõige rohkem 4 punkti. Alates 2028. aastast vähendatakse loodusainete punkte poole võrra.",
+        "source": "samordnaopptak.no, punktid loodusainete eest; samordnaopptak.no, uued reeglid alates 2027. aastast"
+      },
+      {
+        "id": "age-points",
+        "term": "Punktid vanuse eest (alderspoeng)",
+        "definition": "Kaks punkti aastas alates aastast, mil täitub 20 eluaastat, kõige rohkem 8, kui keskharidus on lõpetatud. Alates 2028. aastast need kaotatakse.",
+        "source": "samordnaopptak.no, punktid vanuse eest"
+      },
+      {
+        "id": "threshold",
+        "term": "Punktipiir (poenggrense)",
+        "definition": "Väikseim punktisumma, millega varasemal aastal lisavoorus kohta pakuti. Seda ei määrata kunagi ette ja see muutub igal aastal.",
+        "source": "samordnaopptak.no, punktipiirid"
+      },
+      {
+        "id": "main-round",
+        "term": "Põhivoor (hovedopptak)",
+        "definition": "Voor, mille tulemused tulevad 20. juulil.",
+        "source": "samordnaopptak.no, põhivoor"
+      },
+      {
+        "id": "supplementary-round",
+        "term": "Lisavoor (suppleringsopptak)",
+        "definition": "Teine voor 30. juuli paiku ootenimekirjades olijatele. Kes saab selles uue pakkumise, kaotab varasema automaatselt.",
+        "source": "samordnaopptak.no, lisavoor"
+      },
+      {
+        "id": "waiting-list",
+        "term": "Ootenimekiri (venteliste)",
+        "definition": "Selles saab olla ainult nende õppekavade puhul, mis on avalduses pakutud õppekavast eespool.",
+        "source": "samordnaopptak.no, põhivoor"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Vabad kohad (ledige studieplasser)",
+        "definition": "Kohad, mis on pärast põhivooru veel vabad. Loend avaldatakse 19. juulil ja avaldusi saab esitada järgmisest päevast.",
+        "source": "samordnaopptak.no, vabad kohad; samordnaopptak.no, 2027. aasta kuupäevad"
+      },
+      {
+        "id": "reservation",
+        "term": "Broneeritud koht (reservasjon av studieplass)",
+        "definition": "Koht, mida hoitakse kandidaadile alles üks või kaks aastat.",
+        "source": "samordnaopptak.no, koha broneerimine"
+      },
+      {
+        "id": "credits",
+        "term": "Ainepunktid (studiepoeng)",
+        "definition": "Õppemahu ühik. Täiskoormusega õpe on 60 ainepunkti aastas.",
+        "source": "Oslo Ülikool, õppekoha säilitamine"
+      },
+      {
+        "id": "grades",
+        "term": "Hindamisskaala A-st F-ni (karakterskala)",
+        "definition": "A on parim hinne, E madalaim positiivne ja F mittesooritatud. Mõnel eksamil on ainult hinded „sooritatud“ ja „mittesooritatud“.",
+        "source": "Oslo Ülikool, hindamisskaalad"
+      },
+      {
+        "id": "semester-fee",
+        "term": "Semestritasu (semesteravgift)",
+        "definition": "Väike tasu, mida üliõpilased maksavad igal semestril üliõpilaste heaoluorganisatsioonile; see korraldab ühiselamuid, sööklaid ning spordi- ja tervishoiuteenuseid.",
+        "source": "Bergeni Ülikool, semestritasu"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Õppemaks (studieavgift)",
+        "definition": "Õpingute hind väljastpoolt EL-i, EMP-d ja Šveitsi pärit kodanikele, kui nad ei ole sellest vabastatud.",
+        "source": "studyinnorway.no, õppemaks"
+      },
+      {
+        "id": "explanation-term",
+        "term": "Hinde põhjendus (begrunnelse)",
+        "definition": "Eksamineerija selgitus, kuidas sooritust hinnati. Seda saab küsida enne, kui otsustada, kas hinne vaidlustada.",
+        "source": "Oslo Ülikool, hinde põhjendus"
+      },
+      {
+        "id": "ombud-term",
+        "term": "Üliõpilaste ombudsman (studentombud)",
+        "definition": "Sõltumatu nõuandja üliõpilaste õiguste küsimustes. Teenus on tasuta ja konfidentsiaalne.",
+        "source": "Oslo Ülikool, üliõpilaste ombudsman"
+      }
+    ]
+  }
+}

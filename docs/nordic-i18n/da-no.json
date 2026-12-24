@@ -1,0 +1,446 @@
+{
+  "rights": {
+    "title": "Dine rettigheder, når du søger en videregående uddannelse",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukendte ord? Se ordlisten",
+    "intro": "Hvad ansøgere og studerende i Norge kan regne med: hvem der kan søge, hvornår du skal svare på et tilbud, hvem der studerer uden studieafgift, og hvordan du klager. Adgangsreglerne er den nationale optagelsestjenestes. Reglerne om eksamen, orlov og snyd er gengivet, som de gælder ved Universitetet i Oslo; andre universiteter har deres egne regler, og tallene kan være anderledes.",
+    "checkedNote": "Udarbejdet automatisk ud fra den nationale optagelsestjenestes og norske universiteters sider, som vi læste dem den 24. december 2026. Vi har ikke læst selve den norske lovtekst, og derfor er der ikke angivet paragraffer. Ingen jurist har gennemgået teksten. Datoerne gælder optagelsen i 2027. Dette er ikke juridisk rådgivning: det er de norske regler og det enkelte universitets egne krav, der gælder.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Et udenlandsk eksamensbevis kan give adgang",
+        "text": "Du skal have en gymnasial uddannelse, der giver generel adgang til videregående uddannelse i Norge. Hvilke beviser der tæller, står land for land på en national liste; Letland, Litauen og Estland er med. Nogle uddannelser kræver også bestemte fag eller en optagelsesprøve.",
+        "source": "samordnaopptak.no, adgangskrav; hkdir.no, liste over godkendte eksamensbeviser; samordnaopptak.no, specifikke adgangskrav"
+      },
+      {
+        "id": "norwegian",
+        "title": "Uddannelser på norsk kræver norsk på niveau B2",
+        "text": "Når du søger gennem den nationale optagelsestjeneste, skal du dokumentere både norsk og engelsk. For norsk kan det være den nationale sprogprøve med B2 i alle fire færdigheder eller en anden eksamen fra den officielle liste.",
+        "source": "samordnaopptak.no, sprogkrav"
+      },
+      {
+        "id": "english-programmes",
+        "title": "Til uddannelser på engelsk søger du hos universitetet selv",
+        "text": "De fleste uddannelser på engelsk er ikke med i den nationale optagelsestjeneste. Hvis du har en udenlandsk uddannelse og ikke kan dokumentere norsk, søger du direkte hos universitetet, som selv fastsætter frist og sprogkrav.",
+        "source": "samordnaopptak.no, generelle krav"
+      },
+      {
+        "id": "deadlines",
+        "title": "Fristen er den 15. april, for nogle den 1. marts",
+        "text": "Ansøgningen gennem den nationale optagelsestjeneste åbner den 1. februar 2027. Den almindelige frist er den 15. april kl. 23.59. For nogle grupper er den 1. marts, for eksempel hvis du søger på grundlag af erhvervserfaring eller har brug for et tidligt svar.",
+        "source": "samordnaopptak.no, datoer for 2027"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Hvis du bliver færdig med skolen i 2027",
+        "text": "Uddannelse, som du afslutter i foråret 2027, kan dokumenteres indtil den 1. juli. Upload et senere dokument, så snart du kan, men det kommer kun med, hvis sagsbehandleren har kapacitet til det.",
+        "source": "samordnaopptak.no, datoer for 2027"
+      },
+      {
+        "id": "choices",
+        "title": "Op til ti valg, og rækkefølgen betyder noget",
+        "text": "Du kan angive op til ti uddannelser. I hovedrunden får du kun ét tilbud, nemlig på det højeste valg, hvor dine point rækker; valgene under det slettes derefter. Rækkefølgen kan ændres indtil den 1. juli.",
+        "source": "samordnaopptak.no, sådan søger du; samordnaopptak.no, hovedrunden; samordnaopptak.no, datoer for 2027"
+      },
+      {
+        "id": "ranking",
+        "title": "Sådan fordeles pladserne",
+        "text": "Hvis der er flere kvalificerede ansøgere end pladser, rangordnes de efter point. Der er to hovedkvoter: kvoten for førstegangsbeviser, som er åben til og med det år, du fylder 21, og den ordinære kvote, hvor alle konkurrerer. Ansøgere med udenlandsk uddannelse kan også konkurrere i den første; betingelserne står på siden for hvert land. Fra 2027 afgøres pointlighed ved lodtrækning, ikke længere efter alder.",
+        "source": "samordnaopptak.no, kvoten for førstegangsbeviser; samordnaopptak.no, den ordinære kvote; samordnaopptak.no, nye regler fra 2027"
+      },
+      {
+        "id": "reply",
+        "title": "Svar senest den 24. juli, ellers mister du pladsen",
+        "text": "Svaret kommer den 20. juli 2027. Du skal sige ja til tilbuddet og til en eventuel plads på ventelisten senest den 24. juli kl. 23.59; manglende svar regnes som et nej. Svar også, hvis du vil klage eller bede om at få pladsen reserveret.",
+        "source": "samordnaopptak.no, datoer for 2027; samordnaopptak.no, hovedrunden"
+      },
+      {
+        "id": "vacant",
+        "title": "Pladser, der er tilbage efter hovedrunden",
+        "text": "Fra den 20. juli kl. 09.00 kan du søge ledige pladser, også selv om du ikke har søgt tidligere på året. De, der søger først, vurderes først. Du kan angive op til ti af dem.",
+        "source": "samordnaopptak.no, ledige pladser"
+      },
+      {
+        "id": "free-study",
+        "title": "Statsborgere i EU, EØS og Schweiz betaler ikke studieafgift ved offentlige universiteter",
+        "text": "Der er de normalt fritaget for den. En lille semesterafgift er tilbage; ved Universitetet i Bergen var den 700 norske kroner i august 2025, hvoraf 50 er en frivillig gave.",
+        "source": "studyinnorway.no, studieafgift; Universitetet i Oslo, fritagelse for studieafgift; Universitetet i Bergen, semesterafgift"
+      },
+      {
+        "id": "who-pays",
+        "title": "Hvem der betaler studieafgift",
+        "text": "Statsborgere i andre lande betaler normalt studieafgift. Nogle er fritaget, for eksempel personer med permanent opholdstilladelse i Norge og på visse betingelser familiemedlemmer til EU- og EØS-borgere, der bor der. Afgiften varierer mellem universiteter og uddannelser.",
+        "source": "studyinnorway.no, studieafgift; Universitetet i Oslo, fritagelse for studieafgift"
+      },
+      {
+        "id": "private",
+        "title": "Et privat universitet kan tage betaling af alle",
+        "text": "Ved Handelshøyskolen BI koster bacheloruddannelser på engelsk 110.700 norske kroner for studieåret 2027–28, både for norske statsborgere og for EU-borgere, og 144.000 norske kroner for statsborgere i lande uden for EU, EØS og Schweiz.",
+        "source": "Handelshøyskolen BI, studieafgift"
+      },
+      {
+        "id": "appeal",
+        "title": "Tre uger til at klage over en afgørelse om optagelse",
+        "text": "Hvis du mener, at din ansøgning er behandlet forkert, skal du først bede om en begrundelse, senest tre uger efter svaret. Derefter har du tre uger til at klage, regnet fra du får begrundelsen. Hvis afgørelsen ikke ændres, kan du klage igen, og sagen går til det nationale klagenævn.",
+        "source": "samordnaopptak.no, ret til at klage"
+      },
+      {
+        "id": "defer",
+        "title": "En plads kan reserveres i et eller to år",
+        "text": "Grunden kan være militærtjeneste, fødsel, adoption eller andre tungtvejende forhold. Sig først ja til tilbuddet, og søg derefter hos universitetet inden tre uger efter, at du fik det, med dokumentation. Det er ikke muligt, hvis du er optaget på betingelser. Det år, du vil begynde, skal du søge igen inden fristen.",
+        "source": "samordnaopptak.no, reservation af plads"
+      },
+      {
+        "id": "credit",
+        "title": "Tidligere studier kan tælle med",
+        "text": "Du kan søge om at få kurser fra et andet universitet, i Norge eller i udlandet, regnet med i din grad. Ved Universitetet i Bergen kan du søge, når du har sagt ja til pladsen.",
+        "source": "Universitetet i Bergen, anerkendelse af tidligere studier; Universitetet i Oslo, anerkendelse af uddannelse"
+      },
+      {
+        "id": "keep-place",
+        "title": "Hvad du skal gøre for at beholde pladsen",
+        "text": "Ved Universitetet i Oslo skal du det første efterår betale semesterafgiften, registrere dig og tilmelde dig mindst ét kursus senest den 1. september. Du kan også miste pladsen, hvis du kommer langt bagud: Du bør for eksempel have bestået mindst 30 point efter et år og 60 efter to.",
+        "source": "Universitetet i Oslo, at beholde pladsen"
+      },
+      {
+        "id": "leave",
+        "title": "Orlov uden at angive en grund",
+        "text": "Ved Universitetet i Oslo kan du tage op til to semestres orlov uden dokumentation. Nogle uddannelser er undtaget, og det samme er studerende, der betaler studieafgift som statsborgere i lande uden for EU. Orlov på grund af forældreskab, militærtjeneste eller sygdom gives mod dokumentation.",
+        "source": "Universitetet i Oslo, orlov"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Tre forsøg til en eksamen",
+        "text": "Ved Universitetet i Oslo kan du normalt gå til en eksamen op til tre gange, og den bedste karakter tæller. Har du en tungtvejende grund, kan du søge om et ekstra forsøg.",
+        "source": "Universitetet i Oslo, ny eksamen"
+      },
+      {
+        "id": "explanation",
+        "title": "Du kan spørge, hvorfor du fik karakteren",
+        "text": "Ved Universitetet i Oslo skal du bede om det inden en uge efter, at karakteren er offentliggjort; efter en mundtlig eksamen med det samme. Begrundelsen skal normalt komme inden to uger.",
+        "source": "Universitetet i Oslo, begrundelse for karakter"
+      },
+      {
+        "id": "grade-appeal",
+        "title": "Du kan klage over en karakter, og den kan også blive lavere",
+        "text": "Ved Universitetet i Oslo har du tre uger efter offentliggørelsen eller efter, at du fik begrundelsen. Nye bedømmere vurderer opgaven uden at kende den første karakter. Den nye karakter er endelig og kan være bedre eller dårligere. Der kan ikke klages over en mundtlig eksamen, som ikke er optaget.",
+        "source": "Universitetet i Oslo, klage over karakter"
+      },
+      {
+        "id": "special-exam",
+        "title": "Særlige eksamensvilkår",
+        "text": "Ved Universitetet i Oslo kan du søge om dem på grund af funktionsnedsættelse, sygdom eller andre særlige behov, for eksempel om ekstra tid. Fristen er den 1. september for efterårssemestret og den 1. februar for forårssemestret; opstår behovet senere, kan du søge senere.",
+        "source": "Universitetet i Oslo, særlige eksamensvilkår"
+      },
+      {
+        "id": "cheating",
+        "title": "Snyd kan lukke dig ude fra alle universiteter",
+        "text": "En eksamen kan annulleres, og den studerende kan udelukkes i op til et år, i særligt alvorlige tilfælde op til to. I den tid er eksamener ved andre norske universiteter også lukket. Du har ret til at forklare dig og til at få hjælp af en advokat; hvis udelukkelse er foreslået, betaler Universitetet i Oslo advokaten, fra sagen når universitetets klageudvalg. Du kan klage til et nationalt nævn.",
+        "source": "Universitetet i Oslo, snyd; Universitetet i Oslo, sådan behandles sager om snyd"
+      },
+      {
+        "id": "ombud",
+        "title": "Gratis råd fra studenterombuddet",
+        "text": "Studenterombuddet giver gratis juridisk rådgivning, er uafhængigt og har tavshedspligt. Ombuddet ved Universitetet i Oslo kan kommentere dit udkast til en klage eller deltage i et møde som neutral part.",
+        "source": "Universitetet i Oslo, studenterombuddet"
+      }
+    ],
+    "sources": [
+      {
+        "label": "samordnaopptak.no, adgangskrav, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, generelle krav",
+        "url": "https://www.samordnaopptak.no/english/general-requirements.html"
+      },
+      {
+        "label": "samordnaopptak.no, specifikke adgangskrav, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/spesielle-opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, sprogkrav",
+        "url": "https://www.samordnaopptak.no/english/language-requirements.html"
+      },
+      {
+        "label": "hkdir.no, liste over godkendte eksamensbeviser",
+        "url": "https://hkdir.no/en/foreign-education/lists-and-databases/higher-education-entrance-qualification-gsu"
+      },
+      {
+        "label": "samordnaopptak.no, datoer for 2027, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
+      },
+      {
+        "label": "samordnaopptak.no, sådan søger du, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/"
+      },
+      {
+        "label": "samordnaopptak.no, hovedrunden, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/hovedopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, den supplerende runde, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/suppleringsopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, ledige pladser, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/ledige-studieplasser.html"
+      },
+      {
+        "label": "samordnaopptak.no, kvoten for førstegangsbeviser, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/kvote-for-forstegangsvitnemal.html"
+      },
+      {
+        "label": "samordnaopptak.no, den ordinære kvote, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/ordiner-kvote.html"
+      },
+      {
+        "label": "samordnaopptak.no, nye regler fra 2027, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html"
+      },
+      {
+        "label": "samordnaopptak.no, beregning af point, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/"
+      },
+      {
+        "label": "samordnaopptak.no, beregning af point, Letland, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/latvia/poengberegning.html"
+      },
+      {
+        "label": "samordnaopptak.no, point for naturvidenskabelige fag, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/realfagspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, point for alder, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/alderspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, pointgrænser, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/poenggrenser.html"
+      },
+      {
+        "label": "samordnaopptak.no, ret til at klage, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/rett-til-a-klage.html"
+      },
+      {
+        "label": "samordnaopptak.no, reservation af plads, på norsk",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/reservasjon-av-studieplass.html"
+      },
+      {
+        "label": "samordnaopptak.no, om tjenesten, på norsk",
+        "url": "https://www.samordnaopptak.no/om/hvaersamordnaopptak.html"
+      },
+      {
+        "label": "studyinnorway.no, studieafgift",
+        "url": "https://studyinnorway.no/tuition-fees-students"
+      },
+      {
+        "label": "Universitetet i Oslo, fritagelse for studieafgift",
+        "url": "https://www.uio.no/english/studies/admission/tuition/exemptions.html"
+      },
+      {
+        "label": "Universitetet i Oslo, anerkendelse af uddannelse",
+        "url": "https://www.uio.no/english/studies/registrations/recognition/"
+      },
+      {
+        "label": "Universitetet i Oslo, at beholde pladsen",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/retain-admission/"
+      },
+      {
+        "label": "Universitetet i Oslo, orlov",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/leave-of-absence/"
+      },
+      {
+        "label": "Universitetet i Oslo, ny eksamen",
+        "url": "https://www.uio.no/english/studies/examinations/new-exam/index.html"
+      },
+      {
+        "label": "Universitetet i Oslo, begrundelse for karakter",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/"
+      },
+      {
+        "label": "Universitetet i Oslo, klage over karakter",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/appeal/index.html"
+      },
+      {
+        "label": "Universitetet i Oslo, særlige eksamensvilkår",
+        "url": "https://www.uio.no/english/studies/examinations/special-arrangements/index.html"
+      },
+      {
+        "label": "Universitetet i Oslo, snyd",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/index.html"
+      },
+      {
+        "label": "Universitetet i Oslo, sådan behandles sager om snyd",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/administrative-procedures.html"
+      },
+      {
+        "label": "Universitetet i Oslo, karakterskalaer",
+        "url": "https://www.uio.no/english/studies/examinations/grades/index.html"
+      },
+      {
+        "label": "Universitetet i Oslo, studenterombuddet",
+        "url": "https://www.uio.no/english/about/organisation/studentombud/help/"
+      },
+      {
+        "label": "Universitetet i Bergen, semesterafgift",
+        "url": "https://www.uib.no/en/for-students/your-studies/semester-fee"
+      },
+      {
+        "label": "Universitetet i Bergen, anerkendelse af tidligere studier",
+        "url": "https://www.uib.no/en/for-students/your-studies/recognition-of-previous-studies-and-transfer-of-credits"
+      },
+      {
+        "label": "Handelshøyskolen BI, studieafgift",
+        "url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om optagelse",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheder, når du søger",
+    "intro": "Ord, du møder i de norske adgangsregler og på dette websted. I parentes står det norske begreb, som det skrives i dokumenterne. Definitionerne kommer fra den nationale optagelsestjenestes og norske universiteters sider, læst den 24. december 2026; ved hvert ord står kilden.",
+    "items": [
+      {
+        "id": "admissions-service",
+        "term": "Den nationale optagelsestjeneste (Samordna opptak)",
+        "definition": "Tjenesten, der koordinerer optagelsen på grunduddannelser ved 27 universiteter og højskoler. Du sender én ansøgning til dem alle.",
+        "source": "samordnaopptak.no, om tjenesten"
+      },
+      {
+        "id": "general-admission",
+        "term": "Generelle adgangskrav (generell studiekompetanse, GSU)",
+        "definition": "Grundkravet for videregående uddannelse, som opfyldes med den rette afsluttede gymnasiale uddannelse. For udenlandske beviser er der en liste efter land.",
+        "source": "samordnaopptak.no, adgangskrav; hkdir.no, liste over godkendte eksamensbeviser"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Specifikke adgangskrav (spesielle opptakskrav)",
+        "definition": "Ekstra krav til nogle uddannelser: bestemte skolefag, erhvervserfaring eller en optagelsesprøve.",
+        "source": "samordnaopptak.no, specifikke adgangskrav"
+      },
+      {
+        "id": "language-tests",
+        "term": "Sprogprøver i norsk (Norskprøven, Bergenstesten)",
+        "definition": "Norskprøven er den nationale prøve; til optagelse kræves niveau B2 i alle fire færdigheder. Bergenstesten er en prøve på et højere niveau, hvor både den skriftlige og den mundtlige del skal være bestået. Nogle kombinationer af de to godtages.",
+        "source": "samordnaopptak.no, sprogkrav"
+      },
+      {
+        "id": "first-time-quota",
+        "term": "Kvote for førstegangsbeviser (kvote for førstegangsvitnemål)",
+        "definition": "Halvdelen af pladserne, til ansøgere, der højst fylder 21 i ansøgningsåret. De konkurrerer kun med skolepoint. Fra 2028 hæves aldersgrænsen til 23 og andelen til 65 procent.",
+        "source": "samordnaopptak.no, kvoten for førstegangsbeviser; samordnaopptak.no, nye regler fra 2027"
+      },
+      {
+        "id": "ordinary-quota",
+        "term": "Ordinær kvote",
+        "definition": "Den kvote, hvor alle ansøgere konkurrerer med deres konkurrencepoint.",
+        "source": "samordnaopptak.no, den ordinære kvote"
+      },
+      {
+        "id": "grade-points",
+        "term": "Karakterpoint (karakterpoeng)",
+        "definition": "Gennemsnittet på dit eksamensbevis, omregnet til den norske skala og ganget med ti. For lettiske beviser omregnes de nationale eksamener for eksempel særskilt og lægges til gennemsnittet.",
+        "source": "samordnaopptak.no, beregning af point, Letland; samordnaopptak.no, beregning af point"
+      },
+      {
+        "id": "school-points",
+        "term": "Skolepoint (skolepoeng)",
+        "definition": "Karakterpoint sammen med point for naturvidenskabelige fag, for sprog, for køn på nogle uddannelser og for optagelsesprøver.",
+        "source": "samordnaopptak.no, beregning af point"
+      },
+      {
+        "id": "competition-points",
+        "term": "Konkurrencepoint (konkurransepoeng)",
+        "definition": "Skolepoint sammen med point for alder og for yderligere uddannelse eller tjeneste. De bruges i den ordinære kvote.",
+        "source": "samordnaopptak.no, beregning af point; samordnaopptak.no, den ordinære kvote"
+      },
+      {
+        "id": "science-points",
+        "term": "Point for naturvidenskabelige fag (realfagspoeng)",
+        "definition": "Ekstra point for matematik, fysik, kemi og lignende fag i den gymnasiale uddannelse. Naturvidenskabelige fag og sprogfag giver tilsammen højst 4 point. Fra 2028 halveres pointene for naturvidenskabelige fag.",
+        "source": "samordnaopptak.no, point for naturvidenskabelige fag; samordnaopptak.no, nye regler fra 2027"
+      },
+      {
+        "id": "age-points",
+        "term": "Point for alder (alderspoeng)",
+        "definition": "To point om året fra det år, du fylder 20, højst 8, hvis du har afsluttet en gymnasial uddannelse. De afskaffes fra 2028.",
+        "source": "samordnaopptak.no, point for alder"
+      },
+      {
+        "id": "threshold",
+        "term": "Pointgrænse (poenggrense)",
+        "definition": "Pointene hos den lavest placerede ansøger, der fik tilbudt en plads i den supplerende runde et tidligere år. Den fastsættes aldrig på forhånd og ændrer sig fra år til år.",
+        "source": "samordnaopptak.no, pointgrænser"
+      },
+      {
+        "id": "main-round",
+        "term": "Hovedrunde (hovedopptak)",
+        "definition": "Runden, hvor resultatet kommer den 20. juli.",
+        "source": "samordnaopptak.no, hovedrunden"
+      },
+      {
+        "id": "supplementary-round",
+        "term": "Supplerende runde (suppleringsopptak)",
+        "definition": "En ny runde omkring den 30. juli for dem, der står på venteliste. Får du et nyt tilbud i den, mister du automatisk det tidligere.",
+        "source": "samordnaopptak.no, den supplerende runde"
+      },
+      {
+        "id": "waiting-list",
+        "term": "Venteliste",
+        "definition": "Du kan kun stå på den til uddannelser, som du har prioriteret højere end den, du fik tilbudt.",
+        "source": "samordnaopptak.no, hovedrunden"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Ledige pladser (ledige studieplasser)",
+        "definition": "Pladser, der stadig er ledige efter hovedrunden. Listen offentliggøres den 19. juli, og ansøgningen åbner dagen efter.",
+        "source": "samordnaopptak.no, ledige pladser; samordnaopptak.no, datoer for 2027"
+      },
+      {
+        "id": "reservation",
+        "term": "Reserveret plads (reservasjon av studieplass)",
+        "definition": "En plads, der holdes til dig i et eller to år.",
+        "source": "samordnaopptak.no, reservation af plads"
+      },
+      {
+        "id": "credits",
+        "term": "Point (studiepoeng)",
+        "definition": "Enheden for studiernes omfang. Fuldtidsstudier er 60 point om året.",
+        "source": "Universitetet i Oslo, at beholde pladsen"
+      },
+      {
+        "id": "grades",
+        "term": "Karakterskala fra A til F (karakterskala)",
+        "definition": "A er den bedste karakter, E den laveste beståede, F er ikke bestået. Nogle eksamener bedømmes kun som bestået eller ikke bestået.",
+        "source": "Universitetet i Oslo, karakterskalaer"
+      },
+      {
+        "id": "semester-fee",
+        "term": "Semesterafgift (semesteravgift)",
+        "definition": "En lille afgift, som studerende hvert semester betaler til studenterorganisationen for velfærd, der driver boliger, kantiner, idræts- og sundhedstilbud.",
+        "source": "Universitetet i Bergen, semesterafgift"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studieafgift (studieavgift)",
+        "definition": "Prisen på studierne for statsborgere i lande uden for EU, EØS og Schweiz, medmindre de er fritaget.",
+        "source": "studyinnorway.no, studieafgift"
+      },
+      {
+        "id": "explanation-term",
+        "term": "Begrundelse for en karakter (begrunnelse)",
+        "definition": "Bedømmerens forklaring på, hvordan præstationen er vurderet. Du kan bede om den, før du beslutter, om du vil klage.",
+        "source": "Universitetet i Oslo, begrundelse for karakter"
+      },
+      {
+        "id": "ombud-term",
+        "term": "Studenterombud (studentombud)",
+        "definition": "En uafhængig rådgiver om studerendes rettigheder. Tjenesten er gratis og fortrolig.",
+        "source": "Universitetet i Oslo, studenterombuddet"
+      }
+    ]
+  }
+}

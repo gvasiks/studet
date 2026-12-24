@@ -1,0 +1,446 @@
+{
+  "rights": {
+    "title": "Reflektanta tiesības, iestājoties augstskolā",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Avoti",
+    "glossaryLink": "Terminu skaidrojumi — vārdnīcā",
+    "intro": "Ar ko Norvēģijā var rēķināties reflektants un students: kas var pieteikties, kad jāatbild uz piedāvājumu, kas studē bez studiju maksas un kā pārsūdzēt lēmumu. Uzņemšanas noteikumi ir valsts uzņemšanas dienesta noteikumi. Noteikumi par eksāmeniem, studiju pārtraukumu un krāpšanos norādīti tā, kā tie ir spēkā Oslo Universitātē; citām universitātēm ir savi noteikumi, un skaitļi var atšķirties.",
+    "checkedNote": "Sagatavots automātiski pēc valsts uzņemšanas dienesta un Norvēģijas universitāšu lapām, kas lasītas 2026. gada 24. decembrī. Paša Norvēģijas likuma teksts nav lasīts, tāpēc panti nav norādīti. Jurists šo tekstu nav pārbaudījis. Datumi attiecas uz uzņemšanu 2027. gadā. Tas nav juridisks padoms: noteicošie ir Norvēģijas noteikumi un katras universitātes prasības.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ārvalstu atestāts var dot tiesības pretendēt",
+        "text": "Vajadzīga vidējā izglītība, kas dod vispārējas tiesības studēt Norvēģijas augstskolās. Kuri atestāti der, pa valstīm norādīts valsts sarakstā; tajā ir arī Latvija, Lietuva un Igaunija. Dažām programmām vajadzīgi arī noteikti priekšmeti vai iestājpārbaudījums.",
+        "source": "samordnaopptak.no, uzņemšanas prasības; hkdir.no, atzīto atestātu saraksts; samordnaopptak.no, īpašās prasības"
+      },
+      {
+        "id": "norwegian",
+        "title": "Programmām norvēģu valodā vajadzīga norvēģu valoda B2 līmenī",
+        "text": "Piesakoties valsts uzņemšanas dienestā, jāapliecina gan norvēģu, gan angļu valodas prasme. Norvēģu valodai der valsts pārbaudījums norvēģu valodā ar B2 līmeni visās četrās prasmēs vai cits eksāmens no oficiālā saraksta.",
+        "source": "samordnaopptak.no, valodas prasības"
+      },
+      {
+        "id": "english-programmes",
+        "title": "Uz programmām angļu valodā jāpiesakās pašā universitātē",
+        "text": "Vairums programmu angļu valodā valsts uzņemšanas dienestā nav iekļautas. Ja izglītība iegūta ārvalstīs un norvēģu valodas prasme nav apliecināta, jāpiesakās tieši universitātē; tā pati nosaka termiņu un valodas prasības.",
+        "source": "samordnaopptak.no, vispārējās prasības"
+      },
+      {
+        "id": "deadlines",
+        "title": "Termiņš ir 15. aprīlis, dažiem — 1. marts",
+        "text": "Pieteikšanās valsts uzņemšanas dienestā sākas 2027. gada 1. februārī. Parastais termiņš ir 15. aprīlis plkst. 23:59. Dažām grupām tas ir 1. marts, piemēram, ja piesakās, pamatojoties uz darba pieredzi, vai ja atbilde vajadzīga agrāk.",
+        "source": "samordnaopptak.no, 2027. gada datumi"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Ja skolu pabeidz 2027. gadā",
+        "text": "Izglītību, ko pabeidz 2027. gada pavasarī, var apliecināt līdz 1. jūlijam. Vēlāk saņemts dokuments jāaugšupielādē pēc iespējas ātrāk, bet to ņem vērā tikai tad, ja lietas izskatītājam ir tāda iespēja.",
+        "source": "samordnaopptak.no, 2027. gada datumi"
+      },
+      {
+        "id": "choices",
+        "title": "Līdz desmit izvēlēm, un secībai ir nozīme",
+        "text": "Var norādīt līdz desmit programmām. Pamatkārtā saņem tikai vienu piedāvājumu — augstāko izvēli, kurai pietiek punktu; zemākās izvēles pēc tam dzēš. Secību var mainīt līdz 1. jūlijam.",
+        "source": "samordnaopptak.no, kā pieteikties; samordnaopptak.no, pamatkārta; samordnaopptak.no, 2027. gada datumi"
+      },
+      {
+        "id": "ranking",
+        "title": "Kā sadala vietas",
+        "text": "Ja prasībām atbilst vairāk reflektantu, nekā ir vietu, tos sarindo pēc punktiem. Ir divas galvenās kvotas: pirmā atestāta kvota, kurā var pretendēt līdz gadam, kad aprit 21 gads, un parastā kvota, kurā sacenšas visi. Arī pirmajā var pretendēt ar ārvalstīs iegūtu izglītību; nosacījumi ir katras valsts lapā. No 2027. gada, ja punktu skaits ir vienāds, izšķir izloze, nevis vecums.",
+        "source": "samordnaopptak.no, pirmā atestāta kvota; samordnaopptak.no, parastā kvota; samordnaopptak.no, jaunie noteikumi no 2027. gada"
+      },
+      {
+        "id": "reply",
+        "title": "Jāatbild līdz 24. jūlijam, citādi vieta zūd",
+        "text": "Atbilde ir 2027. gada 20. jūlijā. Piedāvājums un arī vieta gaidīšanas sarakstā jāpieņem līdz 24. jūlijam plkst. 23:59; atbildes trūkumu uzskata par atteikumu. Jāatbild arī tad, ja lēmumu paredzēts pārsūdzēt vai lūgt vietu rezervēt.",
+        "source": "samordnaopptak.no, 2027. gada datumi; samordnaopptak.no, pamatkārta"
+      },
+      {
+        "id": "vacant",
+        "title": "Vietas, kas paliek pēc pamatkārtas",
+        "text": "No 20. jūlija plkst. 09:00 var pieteikties uz brīvajām vietām, arī ja tajā gadā iepriekš pieteikuma nav bijis. Pirmos izskata tos, kas piesakās agrāk. Var norādīt līdz desmit brīvajām vietām.",
+        "source": "samordnaopptak.no, brīvās vietas"
+      },
+      {
+        "id": "free-study",
+        "title": "ES, EEZ un Šveices pilsoņi valsts universitātēs studiju maksu nemaksā",
+        "text": "Tur viņi parasti ir no tās atbrīvoti. Paliek neliela semestra maksa; Bergenas Universitātē tā 2025. gada augustā bija 700 kronu, no kurām 50 ir brīvprātīgs ziedojums.",
+        "source": "studyinnorway.no, studiju maksa; Oslo Universitāte, atbrīvojumi no studiju maksas; Bergenas Universitāte, semestra maksa"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kas maksā par studijām",
+        "text": "Citu valstu pilsoņi parasti maksā studiju maksu. Daži ir atbrīvoti, piemēram, personas ar pastāvīgās uzturēšanās atļauju Norvēģijā un, ja izpildīti noteikti nosacījumi, tur dzīvojošu ES un EEZ pilsoņu ģimenes locekļi. Maksa dažādās universitātēs un programmās atšķiras.",
+        "source": "studyinnorway.no, studiju maksa; Oslo Universitāte, atbrīvojumi no studiju maksas"
+      },
+      {
+        "id": "private",
+        "title": "Privāta universitāte var prasīt maksu no visiem",
+        "text": "BI Norwegian Business School bakalaura programmas angļu valodā 2027–28. mācību gadā maksā 110 700 kronu gan Norvēģijas, gan ES pilsoņiem un 144 000 kronu valstu ārpus ES, EEZ un Šveices pilsoņiem.",
+        "source": "BI Norwegian Business School, studiju maksa"
+      },
+      {
+        "id": "appeal",
+        "title": "Uzņemšanas lēmumu var pārsūdzēt trīs nedēļu laikā",
+        "text": "Ja šķiet, ka pieteikums izskatīts nepareizi, vispirms jālūdz pamatojums, vēlākais trīs nedēļas pēc atbildes. Pēc pamatojuma saņemšanas ir trīs nedēļas pārsūdzēšanai. Ja lēmumu nemaina, var sūdzēties vēlreiz, un lieta nonāk valsts apelācijas padomē.",
+        "source": "samordnaopptak.no, tiesības pārsūdzēt"
+      },
+      {
+        "id": "defer",
+        "title": "Vietu var rezervēt uz vienu vai diviem gadiem",
+        "text": "Iemesls var būt militārais dienests, bērna piedzimšana, adopcija vai citi nopietni apstākļi. Vispirms jāpieņem piedāvājums, tad trīs nedēļu laikā pēc tā saņemšanas universitātē jāiesniedz lūgums ar dokumentiem. Tas nav iespējams, ja uzņemšana bijusi ar nosacījumu. Gadā, kad studijas paredzēts sākt, laikus jāpiesakās vēlreiz.",
+        "source": "samordnaopptak.no, vietas rezervēšana"
+      },
+      {
+        "id": "credit",
+        "title": "Agrākas studijas var ieskaitīt",
+        "text": "Var lūgt, lai grādā iekļauj kursus, kas apgūti citā universitātē Norvēģijā vai ārvalstīs. Bergenas Universitātē to var lūgt, kad vieta ir pieņemta.",
+        "source": "Bergenas Universitāte, agrāku studiju atzīšana; Oslo Universitāte, izglītības atzīšana"
+      },
+      {
+        "id": "keep-place",
+        "title": "Kas jādara, lai vietu saglabātu",
+        "text": "Oslo Universitātē pirmajā rudenī līdz 1. septembrim jāsamaksā semestra maksa, jāreģistrējas un jāpiesakās vismaz vienam kursam. Vietu var atņemt arī par lielu atpalicību: piemēram, pēc viena gada jābūt nokārtotiem vismaz 30 kredītpunktiem, pēc diviem — 60.",
+        "source": "Oslo Universitāte, studiju vietas saglabāšana"
+      },
+      {
+        "id": "leave",
+        "title": "Studiju pārtraukums bez iemesla norādīšanas",
+        "text": "Oslo Universitātē bez dokumentiem var ņemt studiju pārtraukumu līdz diviem semestriem. Tas neattiecas uz dažām programmām un uz studentiem, kas kā valstu ārpus ES pilsoņi maksā studiju maksu. Pārtraukumu bērna kopšanas, militārā dienesta vai slimības dēļ piešķir, pamatojoties uz dokumentiem.",
+        "source": "Oslo Universitāte, studiju pārtraukums"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Trīs mēģinājumi eksāmenā",
+        "text": "Oslo Universitātē eksāmenu parasti var kārtot līdz trim reizēm, un ieskaita labāko vērtējumu. Ja ir nopietns iemesls, var lūgt papildu mēģinājumu.",
+        "source": "Oslo Universitāte, atkārtots eksāmens"
+      },
+      {
+        "id": "explanation",
+        "title": "Var jautāt, kāpēc ielikts tāds vērtējums",
+        "text": "Oslo Universitātē pamatojums jālūdz vienas nedēļas laikā pēc vērtējuma paziņošanas, pēc mutiska eksāmena — uzreiz. Pamatojumam parasti jābūt divu nedēļu laikā.",
+        "source": "Oslo Universitāte, vērtējuma pamatojums"
+      },
+      {
+        "id": "grade-appeal",
+        "title": "Vērtējumu var pārsūdzēt, un tas var arī pazemināties",
+        "text": "Oslo Universitātē tam ir trīs nedēļas pēc vērtējuma paziņošanas vai pamatojuma saņemšanas. Darbu vērtē jauni eksaminētāji, kuri pirmo vērtējumu nezina. Jaunais vērtējums ir galīgs un var būt gan labāks, gan sliktāks. Mutisku eksāmenu, kas nav ierakstīts, pārsūdzēt nevar.",
+        "source": "Oslo Universitāte, vērtējuma pārsūdzēšana"
+      },
+      {
+        "id": "special-exam",
+        "title": "Īpaši eksāmena apstākļi",
+        "text": "Oslo Universitātē tos, piemēram, papildu laiku, var lūgt invaliditātes, slimības vai citu īpašu vajadzību dēļ. Termiņš rudens semestrim ir 1. septembris, pavasara semestrim — 1. februāris; ja vajadzība rodas vēlāk, lūgumu var iesniegt vēlāk.",
+        "source": "Oslo Universitāte, īpaši eksāmena apstākļi"
+      },
+      {
+        "id": "cheating",
+        "title": "Krāpšanās var slēgt ceļu uz visām universitātēm",
+        "text": "Eksāmenu var anulēt, un studentu var izslēgt uz laiku līdz vienam gadam, īpaši smagos gadījumos — līdz diviem. Šajā laikā nevar kārtot eksāmenus arī citās Norvēģijas universitātēs. Studentam ir tiesības paskaidrot un saņemt advokāta palīdzību; ja ierosināta izslēgšana, Oslo Universitāte sedz advokāta izmaksas, tiklīdz lieta nonāk tās apelācijas komisijā. Lēmumu var pārsūdzēt valsts komisijā.",
+        "source": "Oslo Universitāte, krāpšanās; Oslo Universitāte, krāpšanās lietu izskatīšana"
+      },
+      {
+        "id": "ombud",
+        "title": "Studentu ombuds konsultē bez maksas",
+        "text": "Studentu ombuds sniedz bezmaksas juridiskas konsultācijas, ir neatkarīgs un ievēro konfidencialitāti. Oslo Universitātes ombuds var izteikt piezīmes par sūdzības projektu vai piedalīties sarunā kā neitrāla puse.",
+        "source": "Oslo Universitāte, studentu ombuds"
+      }
+    ],
+    "sources": [
+      {
+        "label": "samordnaopptak.no, uzņemšanas prasības, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, vispārējās prasības",
+        "url": "https://www.samordnaopptak.no/english/general-requirements.html"
+      },
+      {
+        "label": "samordnaopptak.no, īpašās prasības, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/spesielle-opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, valodas prasības",
+        "url": "https://www.samordnaopptak.no/english/language-requirements.html"
+      },
+      {
+        "label": "hkdir.no, atzīto atestātu saraksts",
+        "url": "https://hkdir.no/en/foreign-education/lists-and-databases/higher-education-entrance-qualification-gsu"
+      },
+      {
+        "label": "samordnaopptak.no, 2027. gada datumi, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
+      },
+      {
+        "label": "samordnaopptak.no, kā pieteikties, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/"
+      },
+      {
+        "label": "samordnaopptak.no, pamatkārta, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/hovedopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, papildu kārta, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/suppleringsopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, brīvās vietas, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/ledige-studieplasser.html"
+      },
+      {
+        "label": "samordnaopptak.no, pirmā atestāta kvota, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/kvote-for-forstegangsvitnemal.html"
+      },
+      {
+        "label": "samordnaopptak.no, parastā kvota, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/ordiner-kvote.html"
+      },
+      {
+        "label": "samordnaopptak.no, jaunie noteikumi no 2027. gada, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html"
+      },
+      {
+        "label": "samordnaopptak.no, punktu aprēķins, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/"
+      },
+      {
+        "label": "samordnaopptak.no, punktu aprēķins, Latvija, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/latvia/poengberegning.html"
+      },
+      {
+        "label": "samordnaopptak.no, punkti par dabaszinātņu priekšmetiem, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/realfagspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, punkti par vecumu, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/alderspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, punktu robežas, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/poenggrenser.html"
+      },
+      {
+        "label": "samordnaopptak.no, tiesības pārsūdzēt, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/rett-til-a-klage.html"
+      },
+      {
+        "label": "samordnaopptak.no, vietas rezervēšana, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/reservasjon-av-studieplass.html"
+      },
+      {
+        "label": "samordnaopptak.no, par dienestu, norvēģu valodā",
+        "url": "https://www.samordnaopptak.no/om/hvaersamordnaopptak.html"
+      },
+      {
+        "label": "studyinnorway.no, studiju maksa",
+        "url": "https://studyinnorway.no/tuition-fees-students"
+      },
+      {
+        "label": "Oslo Universitāte, atbrīvojumi no studiju maksas",
+        "url": "https://www.uio.no/english/studies/admission/tuition/exemptions.html"
+      },
+      {
+        "label": "Oslo Universitāte, izglītības atzīšana",
+        "url": "https://www.uio.no/english/studies/registrations/recognition/"
+      },
+      {
+        "label": "Oslo Universitāte, studiju vietas saglabāšana",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/retain-admission/"
+      },
+      {
+        "label": "Oslo Universitāte, studiju pārtraukums",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/leave-of-absence/"
+      },
+      {
+        "label": "Oslo Universitāte, atkārtots eksāmens",
+        "url": "https://www.uio.no/english/studies/examinations/new-exam/index.html"
+      },
+      {
+        "label": "Oslo Universitāte, vērtējuma pamatojums",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/"
+      },
+      {
+        "label": "Oslo Universitāte, vērtējuma pārsūdzēšana",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/appeal/index.html"
+      },
+      {
+        "label": "Oslo Universitāte, īpaši eksāmena apstākļi",
+        "url": "https://www.uio.no/english/studies/examinations/special-arrangements/index.html"
+      },
+      {
+        "label": "Oslo Universitāte, krāpšanās",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/index.html"
+      },
+      {
+        "label": "Oslo Universitāte, krāpšanās lietu izskatīšana",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/administrative-procedures.html"
+      },
+      {
+        "label": "Oslo Universitāte, vērtējumu skalas",
+        "url": "https://www.uio.no/english/studies/examinations/grades/index.html"
+      },
+      {
+        "label": "Oslo Universitāte, studentu ombuds",
+        "url": "https://www.uio.no/english/about/organisation/studentombud/help/"
+      },
+      {
+        "label": "Bergenas Universitāte, semestra maksa",
+        "url": "https://www.uib.no/en/for-students/your-studies/semester-fee"
+      },
+      {
+        "label": "Bergenas Universitāte, agrāku studiju atzīšana",
+        "url": "https://www.uib.no/en/for-students/your-studies/recognition-of-previous-studies-and-transfer-of-credits"
+      },
+      {
+        "label": "BI Norwegian Business School, studiju maksa",
+        "url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Uzņemšanas vārdnīca",
+    "sourceLabel": "Avots",
+    "rightsLink": "Reflektanta tiesības uzņemšanā",
+    "intro": "Vārdi, kas sastopami Norvēģijas uzņemšanas noteikumos un šajā vietnē. Iekavās — termins norvēģu valodā, kā to raksta dokumentos. Definīcijas ņemtas no valsts uzņemšanas dienesta un Norvēģijas universitāšu lapām, kas lasītas 2026. gada 24. decembrī; pie katras norādīts avots.",
+    "items": [
+      {
+        "id": "admissions-service",
+        "term": "Valsts uzņemšanas dienests (Samordna opptak)",
+        "definition": "Dienests, kas koordinē uzņemšanu pirmā līmeņa studiju programmās 27 universitātēs un augstskolās. Visām iesniedz vienu pieteikumu.",
+        "source": "samordnaopptak.no, par dienestu"
+      },
+      {
+        "id": "general-admission",
+        "term": "Vispārējā atbilstība (generell studiekompetanse, GSU)",
+        "definition": "Pamatprasība augstākajai izglītībai; to izpilda ar pabeigtu atbilstošu vidējo izglītību. Ārvalstu atestātiem ir saraksts pa valstīm.",
+        "source": "samordnaopptak.no, uzņemšanas prasības; hkdir.no, atzīto atestātu saraksts"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Īpašās prasības (spesielle opptakskrav)",
+        "definition": "Dažu programmu papildu prasības: noteikti skolas priekšmeti, darba pieredze vai iestājpārbaudījums.",
+        "source": "samordnaopptak.no, īpašās prasības"
+      },
+      {
+        "id": "language-tests",
+        "term": "Norvēģu valodas pārbaudījumi (Norskprøven, Bergenstesten)",
+        "definition": "Norskprøven ir valsts pārbaudījums; uzņemšanai vajadzīgs B2 līmenis visās četrās prasmēs. Bergenstesten ir augstāka līmeņa pārbaudījums, kurā jānokārto gan rakstiskā, gan mutiskā daļa. Pieņem arī dažas abu pārbaudījumu kombinācijas.",
+        "source": "samordnaopptak.no, valodas prasības"
+      },
+      {
+        "id": "first-time-quota",
+        "term": "Pirmā atestāta kvota (kvote for førstegangsvitnemål)",
+        "definition": "Puse vietu reflektantiem, kuriem pieteikuma gadā aprit ne vairāk kā 21 gads. Viņi sacenšas tikai ar skolas punktiem. No 2028. gada vecuma robeža būs 23 gadi un kvotas daļa — 65 procenti.",
+        "source": "samordnaopptak.no, pirmā atestāta kvota; samordnaopptak.no, jaunie noteikumi no 2027. gada"
+      },
+      {
+        "id": "ordinary-quota",
+        "term": "Parastā kvota (ordinær kvote)",
+        "definition": "Kvota, kurā sacenšas visi reflektanti ar saviem konkursa punktiem.",
+        "source": "samordnaopptak.no, parastā kvota"
+      },
+      {
+        "id": "grade-points",
+        "term": "Atzīmju punkti (karakterpoeng)",
+        "definition": "Atestāta vidējais vērtējums, pārrēķināts Norvēģijas skalā un reizināts ar desmit. Latvijas atestātiem, piemēram, centralizētos eksāmenus pārrēķina atsevišķi un pieskaita vidējam vērtējumam.",
+        "source": "samordnaopptak.no, punktu aprēķins, Latvija; samordnaopptak.no, punktu aprēķins"
+      },
+      {
+        "id": "school-points",
+        "term": "Skolas punkti (skolepoeng)",
+        "definition": "Atzīmju punkti kopā ar punktiem par dabaszinātņu priekšmetiem, par valodām, dažās programmās par dzimumu un par iestājpārbaudījumiem.",
+        "source": "samordnaopptak.no, punktu aprēķins"
+      },
+      {
+        "id": "competition-points",
+        "term": "Konkursa punkti (konkurransepoeng)",
+        "definition": "Skolas punkti kopā ar punktiem par vecumu un par papildu izglītību vai dienestu. Tos izmanto parastajā kvotā.",
+        "source": "samordnaopptak.no, punktu aprēķins; samordnaopptak.no, parastā kvota"
+      },
+      {
+        "id": "science-points",
+        "term": "Punkti par dabaszinātņu priekšmetiem (realfagspoeng)",
+        "definition": "Papildu punkti par matemātiku, fiziku, ķīmiju un līdzīgiem vidusskolas priekšmetiem. Par dabaszinātnēm un valodām kopā var saņemt ne vairāk kā 4 punktus. No 2028. gada punktus par dabaszinātnēm samazina uz pusi.",
+        "source": "samordnaopptak.no, punkti par dabaszinātņu priekšmetiem; samordnaopptak.no, jaunie noteikumi no 2027. gada"
+      },
+      {
+        "id": "age-points",
+        "term": "Punkti par vecumu (alderspoeng)",
+        "definition": "Divi punkti gadā, sākot no gada, kad aprit 20 gadi, bet ne vairāk kā 8, ja vidējā izglītība ir pabeigta. No 2028. gada tos atceļ.",
+        "source": "samordnaopptak.no, punkti par vecumu"
+      },
+      {
+        "id": "threshold",
+        "term": "Punktu robeža (poenggrense)",
+        "definition": "Zemākais punktu skaits, ar kādu iepriekšējā gadā papildu kārtā piedāvāta vieta. To nekad nenosaka iepriekš, un katru gadu tā mainās.",
+        "source": "samordnaopptak.no, punktu robežas"
+      },
+      {
+        "id": "main-round",
+        "term": "Pamatkārta (hovedopptak)",
+        "definition": "Kārta, kuras rezultāti ir 20. jūlijā.",
+        "source": "samordnaopptak.no, pamatkārta"
+      },
+      {
+        "id": "supplementary-round",
+        "term": "Papildu kārta (suppleringsopptak)",
+        "definition": "Otrā kārta ap 30. jūliju tiem, kas ir gaidīšanas sarakstos. Ja tajā saņem jaunu piedāvājumu, iepriekšējais automātiski zūd.",
+        "source": "samordnaopptak.no, papildu kārta"
+      },
+      {
+        "id": "waiting-list",
+        "term": "Gaidīšanas saraksts (venteliste)",
+        "definition": "Tajā var būt tikai uz programmām, kas pieteikumā norādītas augstāk par piedāvāto.",
+        "source": "samordnaopptak.no, pamatkārta"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Brīvās vietas (ledige studieplasser)",
+        "definition": "Vietas, kas pēc pamatkārtas vēl ir brīvas. Sarakstu publicē 19. jūlijā, pieteikšanās sākas nākamajā dienā.",
+        "source": "samordnaopptak.no, brīvās vietas; samordnaopptak.no, 2027. gada datumi"
+      },
+      {
+        "id": "reservation",
+        "term": "Rezervēta vieta (reservasjon av studieplass)",
+        "definition": "Vieta, ko reflektantam saglabā vienu vai divus gadus.",
+        "source": "samordnaopptak.no, vietas rezervēšana"
+      },
+      {
+        "id": "credits",
+        "term": "Kredītpunkti (studiepoeng)",
+        "definition": "Studiju apjoma mērvienība. Pilna laika studijas ir 60 kredītpunkti gadā.",
+        "source": "Oslo Universitāte, studiju vietas saglabāšana"
+      },
+      {
+        "id": "grades",
+        "term": "Vērtējumu skala no A līdz F (karakterskala)",
+        "definition": "A ir augstākais vērtējums, E — zemākais sekmīgais, F — nesekmīgs. Dažus eksāmenus vērtē tikai ar «nokārtots» vai «nav nokārtots».",
+        "source": "Oslo Universitāte, vērtējumu skalas"
+      },
+      {
+        "id": "semester-fee",
+        "term": "Semestra maksa (semesteravgift)",
+        "definition": "Neliela maksa, ko studenti katru semestri maksā studentu labklājības organizācijai; tā uztur kopmītnes, ēdnīcas, sporta un veselības pakalpojumus.",
+        "source": "Bergenas Universitāte, semestra maksa"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studiju maksa (studieavgift)",
+        "definition": "Studiju cena valstu ārpus ES, EEZ un Šveices pilsoņiem, ja viņi nav atbrīvoti.",
+        "source": "studyinnorway.no, studiju maksa"
+      },
+      {
+        "id": "explanation-term",
+        "term": "Vērtējuma pamatojums (begrunnelse)",
+        "definition": "Eksaminētāja skaidrojums, kā sniegums vērtēts. To var lūgt, pirms izlemj, vai vērtējumu pārsūdzēt.",
+        "source": "Oslo Universitāte, vērtējuma pamatojums"
+      },
+      {
+        "id": "ombud-term",
+        "term": "Studentu ombuds (studentombud)",
+        "definition": "Neatkarīgs padomdevējs studentu tiesību jautājumos. Pakalpojums ir bez maksas un konfidenciāls.",
+        "source": "Oslo Universitāte, studentu ombuds"
+      }
+    ]
+  }
+}

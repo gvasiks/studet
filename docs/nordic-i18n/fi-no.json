@@ -1,0 +1,446 @@
+{
+  "rights": {
+    "title": "Oikeutesi, kun haet korkeakouluun",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lähteet",
+    "glossaryLink": "Outoja sanoja? Katso sanasto",
+    "intro": "Mihin hakija ja opiskelija voivat Norjassa luottaa: kuka voi hakea, milloin tarjoukseen on vastattava, kuka opiskelee ilman lukukausimaksua ja miten päätöksestä valitetaan. Hakusäännöt ovat kansallisen hakupalvelun säännöt. Tenttejä, poissaoloa ja vilppiä koskevat säännöt on esitetty sellaisina kuin ne ovat voimassa Oslon yliopistossa; muilla yliopistoilla on omat määräyksensä, ja luvut voivat poiketa.",
+    "checkedNote": "Laadittu automaattisesti kansallisen hakupalvelun ja Norjan yliopistojen sivuista, jotka luimme 24. joulukuuta 2026. Emme lukeneet itse Norjan lain tekstiä, joten pykäliä ei ole merkitty. Juristi ei ole tarkistanut tekstiä. Päivämäärät koskevat vuoden 2027 opiskelijavalintaa. Tämä ei ole oikeudellista neuvontaa: ratkaisevia ovat Norjan säännöt ja kunkin yliopiston omat vaatimukset.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ulkomainen todistus voi antaa kelpoisuuden",
+        "text": "Tarvitset toisen asteen koulutuksen, joka antaa yleisen kelpoisuuden Norjan korkeakouluopintoihin. Hyväksytyt todistukset on lueteltu maittain kansallisessa luettelossa; Latvia, Liettua ja Viro ovat mukana. Jotkin ohjelmat vaativat lisäksi tiettyjä aineita tai pääsykokeen.",
+        "source": "samordnaopptak.no, pääsyvaatimukset; hkdir.no, luettelo hyväksytyistä todistuksista; samordnaopptak.no, erityisvaatimukset"
+      },
+      {
+        "id": "norwegian",
+        "title": "Norjankieliset ohjelmat vaativat norjaa tasolla B2",
+        "text": "Kun haet kansallisen hakupalvelun kautta, sinun on osoitettava sekä norjan että englannin taito. Norjan osalta kelpaa kansallinen kielikoe, jossa taso on B2 kaikissa neljässä osataidossa, tai muu virallisen luettelon koe.",
+        "source": "samordnaopptak.no, kielivaatimukset"
+      },
+      {
+        "id": "english-programmes",
+        "title": "Englanninkielisiin ohjelmiin haetaan suoraan yliopistosta",
+        "text": "Useimmat englanninkieliset ohjelmat eivät ole mukana kansallisessa hakupalvelussa. Jos koulutuksesi on ulkomailta etkä voi osoittaa norjan taitoa, haet suoraan yliopistoon, joka päättää itse hakuajasta ja kielivaatimuksista.",
+        "source": "samordnaopptak.no, yleiset vaatimukset"
+      },
+      {
+        "id": "deadlines",
+        "title": "Määräaika on 15. huhtikuuta, joillakin 1. maaliskuuta",
+        "text": "Haku kansallisessa hakupalvelussa alkaa 1. helmikuuta 2027. Tavallinen määräaika on 15. huhtikuuta klo 23.59. Joillakin ryhmillä se on 1. maaliskuuta, esimerkiksi jos haet työkokemuksen perusteella tai tarvitset vastauksen aikaisin.",
+        "source": "samordnaopptak.no, vuoden 2027 päivämäärät"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Jos päätät koulun vuonna 2027",
+        "text": "Keväällä 2027 päättyvän koulutuksen voi osoittaa asiakirjoilla 1. heinäkuuta asti. Lataa myöhemmin saatu asiakirja palveluun niin pian kuin voit, mutta se otetaan huomioon vain, jos käsittelijällä on siihen mahdollisuus.",
+        "source": "samordnaopptak.no, vuoden 2027 päivämäärät"
+      },
+      {
+        "id": "choices",
+        "title": "Enintään kymmenen hakutoivetta, ja järjestyksellä on väliä",
+        "text": "Voit ilmoittaa enintään kymmenen ohjelmaa. Päävalinnassa saat vain yhden tarjouksen, ylimmästä toiveesta, johon pisteesi riittävät; sen alapuolella olevat toiveet poistetaan silloin. Järjestystä voi muuttaa 1. heinäkuuta asti.",
+        "source": "samordnaopptak.no, näin haet; samordnaopptak.no, päävalinta; samordnaopptak.no, vuoden 2027 päivämäärät"
+      },
+      {
+        "id": "ranking",
+        "title": "Miten paikat jaetaan",
+        "text": "Jos kelpoisia hakijoita on enemmän kuin paikkoja, heidät asetetaan järjestykseen pisteiden mukaan. Pääkiintiöitä on kaksi: ensimmäisen todistuksen kiintiö, jossa voi hakea siihen vuoteen asti, jona täyttää 21, ja tavallinen kiintiö, jossa kaikki kilpailevat. Myös ulkomaisella koulutuksella voi kilpailla ensimmäisessä; ehdot ovat kunkin maan sivulla. Vuodesta 2027 tasapisteissä ratkaisee arvonta eikä enää ikä.",
+        "source": "samordnaopptak.no, ensimmäisen todistuksen kiintiö; samordnaopptak.no, tavallinen kiintiö; samordnaopptak.no, uudet säännöt vuodesta 2027"
+      },
+      {
+        "id": "reply",
+        "title": "Vastaa viimeistään 24. heinäkuuta tai menetät paikan",
+        "text": "Vastaus tulee 20. heinäkuuta 2027. Tarjous ja mahdollinen paikka jonotuslistalla on otettava vastaan viimeistään 24. heinäkuuta klo 23.59; vastaamatta jättäminen tulkitaan kieltäytymiseksi. Vastaa myös silloin, kun aiot valittaa tai pyytää paikan varaamista.",
+        "source": "samordnaopptak.no, vuoden 2027 päivämäärät; samordnaopptak.no, päävalinta"
+      },
+      {
+        "id": "vacant",
+        "title": "Päävalinnan jälkeen jääneet paikat",
+        "text": "20. heinäkuuta klo 09.00 alkaen voit hakea vapaita paikkoja, vaikka et olisi hakenut aiemmin samana vuonna. Ensin hakeneet käsitellään ensin. Voit ilmoittaa niistä enintään kymmenen.",
+        "source": "samordnaopptak.no, vapaat paikat"
+      },
+      {
+        "id": "free-study",
+        "title": "EU:n, ETA:n ja Sveitsin kansalaiset eivät maksa lukukausimaksua julkisissa yliopistoissa",
+        "text": "Niissä heidät on yleensä vapautettu siitä. Jäljelle jää pieni palvelumaksu lukukaudessa; Bergenin yliopistossa se oli elokuussa 2025 yhteensä 700 kruunua, josta 50 on vapaaehtoinen lahjoitus.",
+        "source": "studyinnorway.no, lukukausimaksu; Oslon yliopisto, vapautus lukukausimaksusta; Bergenin yliopisto, lukukausittainen palvelumaksu"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kuka maksaa lukukausimaksun",
+        "text": "Muiden maiden kansalaiset maksavat yleensä lukukausimaksun. Jotkut on vapautettu, esimerkiksi henkilöt, joilla on pysyvä oleskelulupa Norjassa, ja tietyin edellytyksin siellä asuvien EU- ja ETA-kansalaisten perheenjäsenet. Maksu vaihtelee yliopistoittain ja ohjelmittain.",
+        "source": "studyinnorway.no, lukukausimaksu; Oslon yliopisto, vapautus lukukausimaksusta"
+      },
+      {
+        "id": "private",
+        "title": "Yksityinen yliopisto voi periä maksun kaikilta",
+        "text": "BI Norwegian Business Schoolin englanninkieliset kandidaattiohjelmat maksavat lukuvuonna 2027–28 sekä Norjan että EU:n kansalaisille 110 700 kruunua ja EU:n, ETA:n ja Sveitsin ulkopuolisten maiden kansalaisille 144 000 kruunua.",
+        "source": "BI Norwegian Business School, lukukausimaksu"
+      },
+      {
+        "id": "appeal",
+        "title": "Kolme viikkoa aikaa valittaa valintapäätöksestä",
+        "text": "Jos hakemuksesi on mielestäsi käsitelty väärin, pyydä ensin perustelut, viimeistään kolmen viikon kuluttua vastauksesta. Perustelut saatuasi sinulla on kolme viikkoa aikaa valittaa. Jos päätöstä ei muuteta, voit valittaa uudelleen, ja asia siirtyy kansalliseen valituslautakuntaan.",
+        "source": "samordnaopptak.no, oikeus valittaa"
+      },
+      {
+        "id": "defer",
+        "title": "Paikan voi varata yhdeksi tai kahdeksi vuodeksi",
+        "text": "Syynä voi olla asepalvelus, lapsen syntymä, adoptio tai muu painava peruste. Ota ensin tarjous vastaan ja hae sitten varausta yliopistolta kolmen viikon kuluessa tarjouksen saamisesta asiakirjojen kanssa. Se ei ole mahdollista, jos valintasi oli ehdollinen. Sinä vuonna, jona haluat aloittaa, on haettava uudelleen määräajassa.",
+        "source": "samordnaopptak.no, paikan varaaminen"
+      },
+      {
+        "id": "credit",
+        "title": "Aiemmat opinnot voidaan lukea hyväksi",
+        "text": "Voit hakea muussa yliopistossa Norjassa tai ulkomailla suoritettujen kurssien sisällyttämistä tutkintoosi. Bergenin yliopistossa voit hakea sitä, kun olet ottanut paikan vastaan.",
+        "source": "Bergenin yliopisto, aiempien opintojen tunnustaminen; Oslon yliopisto, koulutuksen tunnustaminen"
+      },
+      {
+        "id": "keep-place",
+        "title": "Mitä paikan säilyttäminen edellyttää",
+        "text": "Oslon yliopistossa sinun on ensimmäisenä syksynä maksettava palvelumaksu, rekisteröidyttävä ja ilmoittauduttava vähintään yhdelle kurssille viimeistään 1. syyskuuta. Paikan voi menettää myös, jos jää pahasti jälkeen: esimerkiksi yhden vuoden jälkeen pitäisi olla suoritettuna vähintään 30 ja kahden jälkeen 60 opintopistettä.",
+        "source": "Oslon yliopisto, opiskelupaikan säilyttäminen"
+      },
+      {
+        "id": "leave",
+        "title": "Poissaolo ilman syyn ilmoittamista",
+        "text": "Oslon yliopistossa voit olla poissa enintään kaksi lukukautta ilman asiakirjoja. Tämä ei koske joitakin ohjelmia eikä opiskelijoita, jotka maksavat lukukausimaksua EU:n ulkopuolisten maiden kansalaisina. Poissaolo vanhemmuuden, asepalveluksen tai sairauden vuoksi myönnetään asiakirjojen perusteella.",
+        "source": "Oslon yliopisto, poissaolo"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Kolme yritystä tentissä",
+        "text": "Oslon yliopistossa tentin voi yleensä suorittaa enintään kolme kertaa, ja paras arvosana jää voimaan. Painavasta syystä voit hakea ylimääräistä yritystä.",
+        "source": "Oslon yliopisto, tentin uusiminen"
+      },
+      {
+        "id": "explanation",
+        "title": "Voit kysyä, miksi sait arvosanan",
+        "text": "Oslon yliopistossa perustelua on pyydettävä yhden viikon kuluessa arvosanan julkaisemisesta, suullisen tentin jälkeen heti. Perustelun pitäisi yleensä tulla kahden viikon kuluessa.",
+        "source": "Oslon yliopisto, arvosanan perustelu"
+      },
+      {
+        "id": "grade-appeal",
+        "title": "Arvosanasta voi valittaa, ja se voi myös laskea",
+        "text": "Oslon yliopistossa aikaa on kolme viikkoa arvosanan julkaisemisesta tai perustelun saamisesta. Uudet arvioijat arvioivat työn tietämättä ensimmäistä arvosanaa. Uusi arvosana on lopullinen ja voi olla parempi tai huonompi. Suullisesta tentistä, jota ei ole tallennettu, ei voi valittaa.",
+        "source": "Oslon yliopisto, arvosanasta valittaminen"
+      },
+      {
+        "id": "special-exam",
+        "title": "Tentin erityisjärjestelyt",
+        "text": "Oslon yliopistossa voit hakea niitä, esimerkiksi lisäaikaa, vamman, sairauden tai muun erityisen tarpeen vuoksi. Määräaika on syyslukukaudella 1. syyskuuta ja kevätlukukaudella 1. helmikuuta; jos tarve ilmenee myöhemmin, voit hakea myöhemmin.",
+        "source": "Oslon yliopisto, tentin erityisjärjestelyt"
+      },
+      {
+        "id": "cheating",
+        "title": "Vilppi voi sulkea sinut kaikkien yliopistojen ulkopuolelle",
+        "text": "Tentti voidaan mitätöidä ja opiskelija erottaa enintään yhdeksi vuodeksi, erityisen vakavissa tapauksissa enintään kahdeksi. Sinä aikana ei voi tenttiä muissakaan Norjan yliopistoissa. Sinulla on oikeus antaa selityksesi ja käyttää asianajajan apua; jos erottamista ehdotetaan, Oslon yliopisto maksaa asianajajan siitä alkaen, kun asia tulee sen valituslautakuntaan. Voit valittaa kansalliseen lautakuntaan.",
+        "source": "Oslon yliopisto, vilppi; Oslon yliopisto, miten vilppitapaukset käsitellään"
+      },
+      {
+        "id": "ombud",
+        "title": "Maksutonta neuvontaa opiskelija-asiamieheltä",
+        "text": "Opiskelija-asiamies antaa maksutonta oikeudellista neuvontaa, on riippumaton ja vaitiolovelvollinen. Oslon yliopiston asiamies voi kommentoida valitusluonnostasi tai tulla tapaamiseen puolueettomana osapuolena.",
+        "source": "Oslon yliopisto, opiskelija-asiamies"
+      }
+    ],
+    "sources": [
+      {
+        "label": "samordnaopptak.no, pääsyvaatimukset, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, yleiset vaatimukset",
+        "url": "https://www.samordnaopptak.no/english/general-requirements.html"
+      },
+      {
+        "label": "samordnaopptak.no, erityisvaatimukset, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/spesielle-opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, kielivaatimukset",
+        "url": "https://www.samordnaopptak.no/english/language-requirements.html"
+      },
+      {
+        "label": "hkdir.no, luettelo hyväksytyistä todistuksista",
+        "url": "https://hkdir.no/en/foreign-education/lists-and-databases/higher-education-entrance-qualification-gsu"
+      },
+      {
+        "label": "samordnaopptak.no, vuoden 2027 päivämäärät, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
+      },
+      {
+        "label": "samordnaopptak.no, näin haet, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/"
+      },
+      {
+        "label": "samordnaopptak.no, päävalinta, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/hovedopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, täydennysvalinta, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/suppleringsopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, vapaat paikat, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/ledige-studieplasser.html"
+      },
+      {
+        "label": "samordnaopptak.no, ensimmäisen todistuksen kiintiö, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/kvote-for-forstegangsvitnemal.html"
+      },
+      {
+        "label": "samordnaopptak.no, tavallinen kiintiö, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/ordiner-kvote.html"
+      },
+      {
+        "label": "samordnaopptak.no, uudet säännöt vuodesta 2027, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html"
+      },
+      {
+        "label": "samordnaopptak.no, pisteiden laskeminen, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/"
+      },
+      {
+        "label": "samordnaopptak.no, pisteiden laskeminen, Latvia, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/latvia/poengberegning.html"
+      },
+      {
+        "label": "samordnaopptak.no, pisteet luonnontieteellisistä aineista, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/realfagspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, ikäpisteet, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/alderspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, pisterajat, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/poenggrenser.html"
+      },
+      {
+        "label": "samordnaopptak.no, oikeus valittaa, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/rett-til-a-klage.html"
+      },
+      {
+        "label": "samordnaopptak.no, paikan varaaminen, norjaksi",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/reservasjon-av-studieplass.html"
+      },
+      {
+        "label": "samordnaopptak.no, tietoa palvelusta, norjaksi",
+        "url": "https://www.samordnaopptak.no/om/hvaersamordnaopptak.html"
+      },
+      {
+        "label": "studyinnorway.no, lukukausimaksu",
+        "url": "https://studyinnorway.no/tuition-fees-students"
+      },
+      {
+        "label": "Oslon yliopisto, vapautus lukukausimaksusta",
+        "url": "https://www.uio.no/english/studies/admission/tuition/exemptions.html"
+      },
+      {
+        "label": "Oslon yliopisto, koulutuksen tunnustaminen",
+        "url": "https://www.uio.no/english/studies/registrations/recognition/"
+      },
+      {
+        "label": "Oslon yliopisto, opiskelupaikan säilyttäminen",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/retain-admission/"
+      },
+      {
+        "label": "Oslon yliopisto, poissaolo",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/leave-of-absence/"
+      },
+      {
+        "label": "Oslon yliopisto, tentin uusiminen",
+        "url": "https://www.uio.no/english/studies/examinations/new-exam/index.html"
+      },
+      {
+        "label": "Oslon yliopisto, arvosanan perustelu",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/"
+      },
+      {
+        "label": "Oslon yliopisto, arvosanasta valittaminen",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/appeal/index.html"
+      },
+      {
+        "label": "Oslon yliopisto, tentin erityisjärjestelyt",
+        "url": "https://www.uio.no/english/studies/examinations/special-arrangements/index.html"
+      },
+      {
+        "label": "Oslon yliopisto, vilppi",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/index.html"
+      },
+      {
+        "label": "Oslon yliopisto, miten vilppitapaukset käsitellään",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/administrative-procedures.html"
+      },
+      {
+        "label": "Oslon yliopisto, arvosana-asteikot",
+        "url": "https://www.uio.no/english/studies/examinations/grades/index.html"
+      },
+      {
+        "label": "Oslon yliopisto, opiskelija-asiamies",
+        "url": "https://www.uio.no/english/about/organisation/studentombud/help/"
+      },
+      {
+        "label": "Bergenin yliopisto, lukukausittainen palvelumaksu",
+        "url": "https://www.uib.no/en/for-students/your-studies/semester-fee"
+      },
+      {
+        "label": "Bergenin yliopisto, aiempien opintojen tunnustaminen",
+        "url": "https://www.uib.no/en/for-students/your-studies/recognition-of-previous-studies-and-transfer-of-credits"
+      },
+      {
+        "label": "BI Norwegian Business School, lukukausimaksu",
+        "url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Hakusanasto",
+    "sourceLabel": "Lähde",
+    "rightsLink": "Oikeutesi, kun haet",
+    "intro": "Sanoja, joita kohtaat Norjan hakusäännöissä ja tällä sivustolla. Suluissa on norjankielinen termi niin kuin se kirjoitetaan asiakirjoissa. Määritelmät ovat kansallisen hakupalvelun ja Norjan yliopistojen sivuilta, jotka luimme 24. joulukuuta 2026; jokaisen kohdalla on lähde.",
+    "items": [
+      {
+        "id": "admissions-service",
+        "term": "Kansallinen hakupalvelu (Samordna opptak)",
+        "definition": "Palvelu, joka koordinoi valintaa ensimmäisen vaiheen korkeakoulututkintoihin 27 yliopistossa ja korkeakoulussa. Niihin kaikkiin lähetetään yksi hakemus.",
+        "source": "samordnaopptak.no, tietoa palvelusta"
+      },
+      {
+        "id": "general-admission",
+        "term": "Yleinen kelpoisuus (generell studiekompetanse, GSU)",
+        "definition": "Korkeakouluopintojen perusvaatimus, jonka täyttää suoritettu oikeanlainen toisen asteen koulutus. Ulkomaisista todistuksista on luettelo maittain.",
+        "source": "samordnaopptak.no, pääsyvaatimukset; hkdir.no, luettelo hyväksytyistä todistuksista"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Erityisvaatimukset (spesielle opptakskrav)",
+        "definition": "Joidenkin ohjelmien lisävaatimukset: tietyt kouluaineet, työkokemus tai pääsykoe.",
+        "source": "samordnaopptak.no, erityisvaatimukset"
+      },
+      {
+        "id": "language-tests",
+        "term": "Norjan kielikokeet (Norskprøven, Bergenstesten)",
+        "definition": "Norskprøven on kansallinen koe; valintaan vaaditaan taso B2 kaikissa neljässä osataidossa. Bergenstesten on vaativampi koe, jonka sekä kirjallinen että suullinen osa on läpäistävä. Myös jotkin näiden kahden yhdistelmät hyväksytään.",
+        "source": "samordnaopptak.no, kielivaatimukset"
+      },
+      {
+        "id": "first-time-quota",
+        "term": "Ensimmäisen todistuksen kiintiö (kvote for førstegangsvitnemål)",
+        "definition": "Puolet paikoista hakijoille, jotka täyttävät hakuvuonna enintään 21 vuotta. He kilpailevat vain koulupisteillä. Vuodesta 2028 ikäraja nousee 23 vuoteen ja osuus 65 prosenttiin.",
+        "source": "samordnaopptak.no, ensimmäisen todistuksen kiintiö; samordnaopptak.no, uudet säännöt vuodesta 2027"
+      },
+      {
+        "id": "ordinary-quota",
+        "term": "Tavallinen kiintiö (ordinær kvote)",
+        "definition": "Kiintiö, jossa kaikki hakijat kilpailevat kilpailupisteillään.",
+        "source": "samordnaopptak.no, tavallinen kiintiö"
+      },
+      {
+        "id": "grade-points",
+        "term": "Arvosanapisteet (karakterpoeng)",
+        "definition": "Todistuksen keskiarvo, joka on muunnettu Norjan asteikolle ja kerrottu kymmenellä. Esimerkiksi latvialaisissa todistuksissa valtakunnalliset kokeet muunnetaan erikseen ja lisätään keskiarvoon.",
+        "source": "samordnaopptak.no, pisteiden laskeminen, Latvia; samordnaopptak.no, pisteiden laskeminen"
+      },
+      {
+        "id": "school-points",
+        "term": "Koulupisteet (skolepoeng)",
+        "definition": "Arvosanapisteet sekä pisteet luonnontieteellisistä aineista, kielistä, joissakin ohjelmissa sukupuolesta ja pääsykokeista.",
+        "source": "samordnaopptak.no, pisteiden laskeminen"
+      },
+      {
+        "id": "competition-points",
+        "term": "Kilpailupisteet (konkurransepoeng)",
+        "definition": "Koulupisteet sekä pisteet iästä ja lisäkoulutuksesta tai palveluksesta. Niitä käytetään tavallisessa kiintiössä.",
+        "source": "samordnaopptak.no, pisteiden laskeminen; samordnaopptak.no, tavallinen kiintiö"
+      },
+      {
+        "id": "science-points",
+        "term": "Pisteet luonnontieteellisistä aineista (realfagspoeng)",
+        "definition": "Lisäpisteet toisen asteen matematiikasta, fysiikasta, kemiasta ja vastaavista aineista. Luonnontieteistä ja kielistä saa yhteensä enintään 4 pistettä. Vuodesta 2028 luonnontieteiden pisteet puolitetaan.",
+        "source": "samordnaopptak.no, pisteet luonnontieteellisistä aineista; samordnaopptak.no, uudet säännöt vuodesta 2027"
+      },
+      {
+        "id": "age-points",
+        "term": "Ikäpisteet (alderspoeng)",
+        "definition": "Kaksi pistettä vuodessa siitä vuodesta alkaen, jona täyttää 20, enintään 8, jos toisen asteen koulutus on suoritettu. Ne poistuvat vuodesta 2028.",
+        "source": "samordnaopptak.no, ikäpisteet"
+      },
+      {
+        "id": "threshold",
+        "term": "Pisteraja (poenggrense)",
+        "definition": "Pienin pistemäärä, jolla täydennysvalinnassa on aiempana vuonna tarjottu paikkaa. Sitä ei koskaan määrätä etukäteen, ja se vaihtelee vuosittain.",
+        "source": "samordnaopptak.no, pisterajat"
+      },
+      {
+        "id": "main-round",
+        "term": "Päävalinta (hovedopptak)",
+        "definition": "Valinta, jonka tulokset tulevat 20. heinäkuuta.",
+        "source": "samordnaopptak.no, päävalinta"
+      },
+      {
+        "id": "supplementary-round",
+        "term": "Täydennysvalinta (suppleringsopptak)",
+        "definition": "Toinen kierros noin 30. heinäkuuta jonotuslistoilla oleville. Jos saat siinä uuden tarjouksen, menetät aiemman automaattisesti.",
+        "source": "samordnaopptak.no, täydennysvalinta"
+      },
+      {
+        "id": "waiting-list",
+        "term": "Jonotuslista (venteliste)",
+        "definition": "Voit olla sillä vain niiden ohjelmien osalta, jotka asetit tarjottua ohjelmaa korkeammalle.",
+        "source": "samordnaopptak.no, päävalinta"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Vapaat paikat (ledige studieplasser)",
+        "definition": "Paikat, jotka ovat vielä vapaina päävalinnan jälkeen. Luettelo julkaistaan 19. heinäkuuta, ja haku alkaa seuraavana päivänä.",
+        "source": "samordnaopptak.no, vapaat paikat; samordnaopptak.no, vuoden 2027 päivämäärät"
+      },
+      {
+        "id": "reservation",
+        "term": "Varattu paikka (reservasjon av studieplass)",
+        "definition": "Paikka, jota pidetään sinulle yhden tai kaksi vuotta.",
+        "source": "samordnaopptak.no, paikan varaaminen"
+      },
+      {
+        "id": "credits",
+        "term": "Opintopisteet (studiepoeng)",
+        "definition": "Opintojen laajuuden yksikkö. Päätoimiset opinnot ovat 60 opintopistettä vuodessa.",
+        "source": "Oslon yliopisto, opiskelupaikan säilyttäminen"
+      },
+      {
+        "id": "grades",
+        "term": "Arvosana-asteikko A–F (karakterskala)",
+        "definition": "A on paras arvosana, E alin hyväksytty ja F hylätty. Jotkin tentit arvioidaan vain hyväksytyiksi tai hylätyiksi.",
+        "source": "Oslon yliopisto, arvosana-asteikot"
+      },
+      {
+        "id": "semester-fee",
+        "term": "Lukukausittainen palvelumaksu (semesteravgift)",
+        "definition": "Pieni maksu, jonka opiskelijat maksavat joka lukukausi opiskelijoiden hyvinvointijärjestölle; se ylläpitää asuntoja, ruokaloita sekä liikunta- ja terveyspalveluja.",
+        "source": "Bergenin yliopisto, lukukausittainen palvelumaksu"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Lukukausimaksu (studieavgift)",
+        "definition": "Opintojen hinta EU:n, ETA:n ja Sveitsin ulkopuolisten maiden kansalaisille, ellei heitä ole vapautettu.",
+        "source": "studyinnorway.no, lukukausimaksu"
+      },
+      {
+        "id": "explanation-term",
+        "term": "Arvosanan perustelu (begrunnelse)",
+        "definition": "Arvioijan selvitys siitä, miten suoritus arvioitiin. Sen voi pyytää ennen kuin päättää, valittaako.",
+        "source": "Oslon yliopisto, arvosanan perustelu"
+      },
+      {
+        "id": "ombud-term",
+        "term": "Opiskelija-asiamies (studentombud)",
+        "definition": "Riippumaton neuvonantaja opiskelijoiden oikeuksissa. Palvelu on maksuton ja luottamuksellinen.",
+        "source": "Oslon yliopisto, opiskelija-asiamies"
+      }
+    ]
+  }
+}

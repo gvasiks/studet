@@ -1,0 +1,446 @@
+{
+  "rights": {
+    "title": "Jūsų teisės stojant į aukštąją mokyklą",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Šaltiniai",
+    "glossaryLink": "Nežinomi žodžiai? Žiūrėkite žodynėlį",
+    "intro": "Kuo Norvegijoje gali remtis stojantysis ir studentas: kas gali teikti prašymą, kada atsakyti į pasiūlymą, kas nemoka už studijas ir kaip apskųsti sprendimą. Priėmimo taisyklės yra nacionalinės priėmimo tarnybos. Egzaminų, studijų pertraukos ir sukčiavimo taisyklės pateiktos tokios, kokios galioja Oslo universitete; kiti universitetai turi savo taisykles, ir skaičiai gali skirtis.",
+    "checkedNote": "Parengta automatiškai pagal nacionalinės priėmimo tarnybos ir Norvegijos universitetų puslapius, skaitytus 2026 m. gruodžio 24 d. Paties Norvegijos įstatymo teksto neskaitėme, todėl straipsniai nenurodyti. Teisininkas šio teksto netikrino. Datos skirtos 2027 m. priėmimui. Tai nėra teisinė konsultacija: lemia Norvegijos taisyklės ir kiekvieno universiteto reikalavimai.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Užsienio atestatas gali suteikti teisę stoti",
+        "text": "Reikia vidurinio išsilavinimo, kuris suteikia bendrą teisę studijuoti Norvegijos aukštosiose mokyklose. Kurie atestatai tinka, pagal šalis nurodyta nacionaliniame sąraše; jame yra Latvija, Lietuva ir Estija. Kai kurioms programoms dar reikia tam tikrų dalykų arba stojamojo egzamino.",
+        "source": "samordnaopptak.no, priėmimo reikalavimai; hkdir.no, pripažįstamų atestatų sąrašas; samordnaopptak.no, specialieji reikalavimai"
+      },
+      {
+        "id": "norwegian",
+        "title": "Programoms norvegų kalba reikia B2 lygio norvegų kalbos",
+        "text": "Teikdami prašymą per nacionalinę priėmimo tarnybą turite įrodyti, kad mokate ir norvegų, ir anglų kalbą. Norvegų kalbai tinka nacionalinis kalbos testas, kurio visų keturių įgūdžių lygis yra B2, arba kitas egzaminas iš oficialaus sąrašo.",
+        "source": "samordnaopptak.no, kalbos reikalavimai"
+      },
+      {
+        "id": "english-programmes",
+        "title": "Į programas anglų kalba stokite pačiame universitete",
+        "text": "Dauguma programų anglų kalba į nacionalinės priėmimo tarnybos sistemą neįtrauktos. Jei išsilavinimą įgijote užsienyje ir neturite norvegų kalbos mokėjimo įrodymo, prašymą teikiate tiesiai universitetui; terminą ir kalbos reikalavimus jis nustato pats.",
+        "source": "samordnaopptak.no, bendrieji reikalavimai"
+      },
+      {
+        "id": "deadlines",
+        "title": "Terminas — balandžio 15 d., kai kuriems — kovo 1 d.",
+        "text": "Prašymus per nacionalinę priėmimo tarnybą galima teikti nuo 2027 m. vasario 1 d. Įprastas terminas yra balandžio 15 d. 23:59. Kai kurioms grupėms jis yra kovo 1 d., pavyzdžiui, jei stojate remdamiesi darbo patirtimi arba jums reikia ankstesnio atsakymo.",
+        "source": "samordnaopptak.no, 2027 m. datos"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Jei mokyklą baigiate 2027 m.",
+        "text": "2027 m. pavasarį baigtą išsilavinimą galima patvirtinti dokumentais iki liepos 1 d. Vėliau gautą dokumentą įkelkite kuo greičiau, bet į jį atsižvelgiama tik tada, jei prašymą nagrinėjantis darbuotojas turi tam galimybę.",
+        "source": "samordnaopptak.no, 2027 m. datos"
+      },
+      {
+        "id": "choices",
+        "title": "Iki dešimties pasirinkimų, ir eiliškumas svarbus",
+        "text": "Galite nurodyti iki dešimties programų. Pagrindiniame etape gaunate tik vieną pasiūlymą — į aukščiausią pasirinkimą, kuriam pakanka balų; žemesni pasirinkimai tada ištrinami. Eiliškumą galima keisti iki liepos 1 d.",
+        "source": "samordnaopptak.no, kaip teikti prašymą; samordnaopptak.no, pagrindinis etapas; samordnaopptak.no, 2027 m. datos"
+      },
+      {
+        "id": "ranking",
+        "title": "Kaip skirstomos vietos",
+        "text": "Jei reikalavimus atitinkančių stojančiųjų daugiau nei vietų, jie išrikiuojami pagal balus. Yra dvi pagrindinės kvotos: pirmojo atestato, kurioje galima dalyvauti iki metų, kuriais sukanka 21 metai, ir įprastinė, kurioje varžosi visi. Pirmojoje gali dalyvauti ir užsienyje išsilavinimą įgiję stojantieji; sąlygos nurodytos kiekvienos šalies puslapyje. Nuo 2027 m., kai balai vienodi, lemia burtai, o nebe amžius.",
+        "source": "samordnaopptak.no, pirmojo atestato kvota; samordnaopptak.no, įprastinė kvota; samordnaopptak.no, naujos taisyklės nuo 2027 m."
+      },
+      {
+        "id": "reply",
+        "title": "Atsakykite iki liepos 24 d., kitaip vietos neteksite",
+        "text": "Atsakymas ateina 2027 m. liepos 20 d. Pasiūlymą, taip pat vietą laukiančiųjų sąraše, reikia priimti iki liepos 24 d. 23:59; jei neatsakote, laikoma, kad atsisakėte. Atsakykite ir tada, jei ketinate sprendimą apskųsti arba prašyti vietą rezervuoti.",
+        "source": "samordnaopptak.no, 2027 m. datos; samordnaopptak.no, pagrindinis etapas"
+      },
+      {
+        "id": "vacant",
+        "title": "Po pagrindinio etapo likusios vietos",
+        "text": "Nuo liepos 20 d. 09:00 galima teikti prašymą į laisvas vietas, net jei tais metais anksčiau prašymo neteikėte. Pirmiausia nagrinėjami anksčiau pateikti prašymai. Galite nurodyti iki dešimties laisvų vietų.",
+        "source": "samordnaopptak.no, laisvos vietos"
+      },
+      {
+        "id": "free-study",
+        "title": "ES, EEE ir Šveicarijos piliečiai valstybiniuose universitetuose už studijas nemoka",
+        "text": "Ten jie paprastai nuo studijų mokesčio atleidžiami. Lieka nedidelis semestro mokestis; Bergeno universitete 2025 m. rugpjūtį jis buvo 700 kronų, iš jų 50 — savanoriška auka.",
+        "source": "studyinnorway.no, studijų mokestis; Oslo universitetas, atleidimas nuo studijų mokesčio; Bergeno universitetas, semestro mokestis"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kas moka už studijas",
+        "text": "Kitų šalių piliečiai studijų mokestį paprastai moka. Kai kurie atleidžiami, pavyzdžiui, turintieji leidimą nuolat gyventi Norvegijoje ir, esant tam tikroms sąlygoms, ten gyvenančių ES ir EEE piliečių šeimos nariai. Mokestis skiriasi pagal universitetą ir programą.",
+        "source": "studyinnorway.no, studijų mokestis; Oslo universitetas, atleidimas nuo studijų mokesčio"
+      },
+      {
+        "id": "private",
+        "title": "Privatus universitetas gali imti mokestį iš visų",
+        "text": "BI Norwegian Business School bakalauro programos anglų kalba 2027–28 mokslo metais kainuoja 110 700 kronų tiek Norvegijos, tiek ES piliečiams ir 144 000 kronų šalių už ES, EEE ir Šveicarijos ribų piliečiams.",
+        "source": "BI Norwegian Business School, studijų mokestis"
+      },
+      {
+        "id": "appeal",
+        "title": "Priėmimo sprendimą galima apskųsti per tris savaites",
+        "text": "Jei manote, kad jūsų prašymas išnagrinėtas neteisingai, pirmiausia paprašykite motyvų, ne vėliau kaip per tris savaites nuo atsakymo. Gavę motyvus, skundą galite pateikti per tris savaites. Jei sprendimas nepakeičiamas, galite skųstis dar kartą, ir byla perduodama nacionalinei apeliacinei komisijai.",
+        "source": "samordnaopptak.no, teisė apskųsti"
+      },
+      {
+        "id": "defer",
+        "title": "Vietą galima rezervuoti vieneriems ar dvejiems metams",
+        "text": "Priežastis gali būti karo tarnyba, vaiko gimimas, įvaikinimas ar kitos svarios aplinkybės. Pirmiausia priimkite pasiūlymą, tada per tris savaites nuo jo gavimo pateikite universitetui prašymą su dokumentais. To padaryti negalima, jei buvote priimti su sąlyga. Tais metais, kuriais norite pradėti, laiku pateikite prašymą iš naujo.",
+        "source": "samordnaopptak.no, vietos rezervavimas"
+      },
+      {
+        "id": "credit",
+        "title": "Ankstesnes studijas galima įskaityti",
+        "text": "Galite prašyti, kad į laipsnį būtų įtraukti kitame Norvegijos ar užsienio universitete išklausyti kursai. Bergeno universitete to galima prašyti priėmus vietą.",
+        "source": "Bergeno universitetas, ankstesnių studijų pripažinimas; Oslo universitetas, išsilavinimo pripažinimas"
+      },
+      {
+        "id": "keep-place",
+        "title": "Ką reikia padaryti, kad vietą išsaugotumėte",
+        "text": "Oslo universitete pirmąjį rudenį iki rugsėjo 1 d. reikia sumokėti semestro mokestį, užsiregistruoti ir užsirašyti bent į vieną kursą. Vietą galima prarasti ir smarkiai atsilikus: pavyzdžiui, po vienerių metų turėtumėte būti surinkę bent 30 kreditų, po dvejų — 60.",
+        "source": "Oslo universitetas, studijų vietos išsaugojimas"
+      },
+      {
+        "id": "leave",
+        "title": "Studijų pertrauka nenurodant priežasties",
+        "text": "Oslo universitete be dokumentų galima daryti iki dviejų semestrų pertrauką. Tai netaikoma kai kurioms programoms ir studentams, kurie kaip ne ES šalių piliečiai moka studijų mokestį. Pertrauka dėl vaiko priežiūros, karo tarnybos ar ligos suteikiama pagal dokumentus.",
+        "source": "Oslo universitetas, studijų pertrauka"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Trys bandymai laikyti egzaminą",
+        "text": "Oslo universitete egzaminą paprastai galima laikyti iki trijų kartų, ir įskaitomas geriausias pažymys. Turėdami svarią priežastį, galite prašyti papildomo bandymo.",
+        "source": "Oslo universitetas, egzamino perlaikymas"
+      },
+      {
+        "id": "explanation",
+        "title": "Galite paklausti, kodėl gavote tokį pažymį",
+        "text": "Oslo universitete paaiškinimo reikia prašyti per vieną savaitę nuo pažymio paskelbimo, po egzamino žodžiu — iš karto. Paaiškinimas paprastai turi būti pateiktas per dvi savaites.",
+        "source": "Oslo universitetas, pažymio paaiškinimas"
+      },
+      {
+        "id": "grade-appeal",
+        "title": "Pažymį galima apskųsti, bet jis gali ir sumažėti",
+        "text": "Oslo universitete tam yra trys savaitės nuo pažymio paskelbimo arba paaiškinimo gavimo. Darbą vertina nauji egzaminuotojai, nežinantys pirmojo pažymio. Naujasis pažymys yra galutinis ir gali būti geresnis arba blogesnis. Egzamino žodžiu, kuris nebuvo įrašytas, apskųsti negalima.",
+        "source": "Oslo universitetas, pažymio apskundimas"
+      },
+      {
+        "id": "special-exam",
+        "title": "Specialios egzamino sąlygos",
+        "text": "Oslo universitete jų, pavyzdžiui, papildomo laiko, galima prašyti dėl negalios, ligos ar kitų specialiųjų poreikių. Rudens semestro terminas yra rugsėjo 1 d., pavasario semestro — vasario 1 d.; jei poreikis atsiranda vėliau, galite kreiptis vėliau.",
+        "source": "Oslo universitetas, specialios egzamino sąlygos"
+      },
+      {
+        "id": "cheating",
+        "title": "Sukčiavimas gali uždaryti duris į visus universitetus",
+        "text": "Egzaminas gali būti anuliuotas, o studentas pašalintas iki vienerių metų, ypač sunkiais atvejais — iki dvejų. Tuo metu negalima laikyti egzaminų ir kituose Norvegijos universitetuose. Turite teisę pasiaiškinti ir naudotis advokato pagalba; jei siūloma pašalinti, Oslo universitetas apmoka advokato išlaidas nuo tada, kai byla pasiekia jo apeliacinį komitetą. Sprendimą galima apskųsti nacionalinei komisijai.",
+        "source": "Oslo universitetas, sukčiavimas; Oslo universitetas, kaip nagrinėjami sukčiavimo atvejai"
+      },
+      {
+        "id": "ombud",
+        "title": "Studentų ombudsmenas konsultuoja nemokamai",
+        "text": "Studentų ombudsmenas teikia nemokamas teisines konsultacijas, yra nepriklausomas ir laikosi konfidencialumo. Oslo universiteto ombudsmenas gali pateikti pastabų dėl jūsų skundo projekto arba dalyvauti susitikime kaip neutrali šalis.",
+        "source": "Oslo universitetas, studentų ombudsmenas"
+      }
+    ],
+    "sources": [
+      {
+        "label": "samordnaopptak.no, priėmimo reikalavimai, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, bendrieji reikalavimai",
+        "url": "https://www.samordnaopptak.no/english/general-requirements.html"
+      },
+      {
+        "label": "samordnaopptak.no, specialieji reikalavimai, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskrav/spesielle-opptakskrav/"
+      },
+      {
+        "label": "samordnaopptak.no, kalbos reikalavimai",
+        "url": "https://www.samordnaopptak.no/english/language-requirements.html"
+      },
+      {
+        "label": "hkdir.no, pripažįstamų atestatų sąrašas",
+        "url": "https://hkdir.no/en/foreign-education/lists-and-databases/higher-education-entrance-qualification-gsu"
+      },
+      {
+        "label": "samordnaopptak.no, 2027 m. datos, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
+      },
+      {
+        "label": "samordnaopptak.no, kaip teikti prašymą, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/"
+      },
+      {
+        "label": "samordnaopptak.no, pagrindinis etapas, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/hovedopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, papildomas etapas, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/suppleringsopptaket.html"
+      },
+      {
+        "label": "samordnaopptak.no, laisvos vietos, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/slik-soker-du/ledige-studieplasser.html"
+      },
+      {
+        "label": "samordnaopptak.no, pirmojo atestato kvota, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/kvote-for-forstegangsvitnemal.html"
+      },
+      {
+        "label": "samordnaopptak.no, įprastinė kvota, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/opptakskvoter/ordiner-kvote.html"
+      },
+      {
+        "label": "samordnaopptak.no, naujos taisyklės nuo 2027 m., norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/aktuelt/nye-regler-for-opptak-til-hoyere-utdanning.html"
+      },
+      {
+        "label": "samordnaopptak.no, balų skaičiavimas, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/"
+      },
+      {
+        "label": "samordnaopptak.no, balų skaičiavimas, Latvija, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/latvia/poengberegning.html"
+      },
+      {
+        "label": "samordnaopptak.no, balai už gamtos mokslų dalykus, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/realfagspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, balai už amžių, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/alderspoeng.html"
+      },
+      {
+        "label": "samordnaopptak.no, balų ribos, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/poengberegning/poenggrenser.html"
+      },
+      {
+        "label": "samordnaopptak.no, teisė apskųsti, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/rett-til-a-klage.html"
+      },
+      {
+        "label": "samordnaopptak.no, vietos rezervavimas, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/universitet-og-hogskole/svar-pa-tilbud/reservasjon-av-studieplass.html"
+      },
+      {
+        "label": "samordnaopptak.no, apie tarnybą, norvegų kalba",
+        "url": "https://www.samordnaopptak.no/om/hvaersamordnaopptak.html"
+      },
+      {
+        "label": "studyinnorway.no, studijų mokestis",
+        "url": "https://studyinnorway.no/tuition-fees-students"
+      },
+      {
+        "label": "Oslo universitetas, atleidimas nuo studijų mokesčio",
+        "url": "https://www.uio.no/english/studies/admission/tuition/exemptions.html"
+      },
+      {
+        "label": "Oslo universitetas, išsilavinimo pripažinimas",
+        "url": "https://www.uio.no/english/studies/registrations/recognition/"
+      },
+      {
+        "label": "Oslo universitetas, studijų vietos išsaugojimas",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/retain-admission/"
+      },
+      {
+        "label": "Oslo universitetas, studijų pertrauka",
+        "url": "https://www.uio.no/english/studies/special-needs-leave-part-time/leave-of-absence/"
+      },
+      {
+        "label": "Oslo universitetas, egzamino perlaikymas",
+        "url": "https://www.uio.no/english/studies/examinations/new-exam/index.html"
+      },
+      {
+        "label": "Oslo universitetas, pažymio paaiškinimas",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/"
+      },
+      {
+        "label": "Oslo universitetas, pažymio apskundimas",
+        "url": "https://www.uio.no/english/studies/examinations/explanation-appeal/appeal/index.html"
+      },
+      {
+        "label": "Oslo universitetas, specialios egzamino sąlygos",
+        "url": "https://www.uio.no/english/studies/examinations/special-arrangements/index.html"
+      },
+      {
+        "label": "Oslo universitetas, sukčiavimas",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/index.html"
+      },
+      {
+        "label": "Oslo universitetas, kaip nagrinėjami sukčiavimo atvejai",
+        "url": "https://www.uio.no/english/studies/examinations/cheating/administrative-procedures.html"
+      },
+      {
+        "label": "Oslo universitetas, pažymių skalės",
+        "url": "https://www.uio.no/english/studies/examinations/grades/index.html"
+      },
+      {
+        "label": "Oslo universitetas, studentų ombudsmenas",
+        "url": "https://www.uio.no/english/about/organisation/studentombud/help/"
+      },
+      {
+        "label": "Bergeno universitetas, semestro mokestis",
+        "url": "https://www.uib.no/en/for-students/your-studies/semester-fee"
+      },
+      {
+        "label": "Bergeno universitetas, ankstesnių studijų pripažinimas",
+        "url": "https://www.uib.no/en/for-students/your-studies/recognition-of-previous-studies-and-transfer-of-credits"
+      },
+      {
+        "label": "BI Norwegian Business School, studijų mokestis",
+        "url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-bachelor-of-business-administration/"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Priėmimo žodynėlis",
+    "sourceLabel": "Šaltinis",
+    "rightsLink": "Jūsų teisės stojant",
+    "intro": "Žodžiai, kuriuos sutiksite Norvegijos priėmimo taisyklėse ir šioje svetainėje. Skliausteliuose — terminas norvegų kalba, kaip jis rašomas dokumentuose. Apibrėžtys paimtos iš nacionalinės priėmimo tarnybos ir Norvegijos universitetų puslapių, skaitytų 2026 m. gruodžio 24 d.; prie kiekvienos nurodytas šaltinis.",
+    "items": [
+      {
+        "id": "admissions-service",
+        "term": "Nacionalinė priėmimo tarnyba (Samordna opptak)",
+        "definition": "Tarnyba, koordinuojanti priėmimą į pirmosios pakopos programas 27 universitetuose ir kolegijose. Į visus teikiamas vienas prašymas.",
+        "source": "samordnaopptak.no, apie tarnybą"
+      },
+      {
+        "id": "general-admission",
+        "term": "Bendrasis tinkamumas (generell studiekompetanse, GSU)",
+        "definition": "Pagrindinis aukštojo mokslo reikalavimas; jis įvykdomas baigus tinkamą vidurinį išsilavinimą. Užsienio atestatams yra sąrašas pagal šalis.",
+        "source": "samordnaopptak.no, priėmimo reikalavimai; hkdir.no, pripažįstamų atestatų sąrašas"
+      },
+      {
+        "id": "specific-requirements",
+        "term": "Specialieji reikalavimai (spesielle opptakskrav)",
+        "definition": "Papildomi kai kurių programų reikalavimai: tam tikri mokykliniai dalykai, darbo patirtis arba stojamasis egzaminas.",
+        "source": "samordnaopptak.no, specialieji reikalavimai"
+      },
+      {
+        "id": "language-tests",
+        "term": "Norvegų kalbos testai (Norskprøven, Bergenstesten)",
+        "definition": "Norskprøven yra nacionalinis testas; stojant reikia visų keturių įgūdžių B2 lygio. Bergenstesten yra aukštesnio lygio testas, kurio reikia išlaikyti ir rašytinę, ir žodinę dalis. Priimami ir kai kurie šių dviejų testų deriniai.",
+        "source": "samordnaopptak.no, kalbos reikalavimai"
+      },
+      {
+        "id": "first-time-quota",
+        "term": "Pirmojo atestato kvota (kvote for førstegangsvitnemål)",
+        "definition": "Pusė vietų stojantiesiems, kuriems prašymo metais sukanka ne daugiau kaip 21 metai. Jie varžosi tik mokykliniais balais. Nuo 2028 m. amžiaus riba bus 23 metai, o kvotos dalis — 65 procentai.",
+        "source": "samordnaopptak.no, pirmojo atestato kvota; samordnaopptak.no, naujos taisyklės nuo 2027 m."
+      },
+      {
+        "id": "ordinary-quota",
+        "term": "Įprastinė kvota (ordinær kvote)",
+        "definition": "Kvota, kurioje varžosi visi stojantieji su savo konkursiniais balais.",
+        "source": "samordnaopptak.no, įprastinė kvota"
+      },
+      {
+        "id": "grade-points",
+        "term": "Pažymių balai (karakterpoeng)",
+        "definition": "Atestato vidurkis, perskaičiuotas į Norvegijos skalę ir padaugintas iš dešimties. Pavyzdžiui, Latvijos atestatų valstybiniai egzaminai perskaičiuojami atskirai ir pridedami prie vidurkio.",
+        "source": "samordnaopptak.no, balų skaičiavimas, Latvija; samordnaopptak.no, balų skaičiavimas"
+      },
+      {
+        "id": "school-points",
+        "term": "Mokykliniai balai (skolepoeng)",
+        "definition": "Pažymių balai kartu su balais už gamtos mokslų dalykus, už kalbas, kai kuriose programose už lytį ir už stojamuosius egzaminus.",
+        "source": "samordnaopptak.no, balų skaičiavimas"
+      },
+      {
+        "id": "competition-points",
+        "term": "Konkursiniai balai (konkurransepoeng)",
+        "definition": "Mokykliniai balai kartu su balais už amžių ir už papildomą išsilavinimą ar tarnybą. Jie naudojami įprastinėje kvotoje.",
+        "source": "samordnaopptak.no, balų skaičiavimas; samordnaopptak.no, įprastinė kvota"
+      },
+      {
+        "id": "science-points",
+        "term": "Balai už gamtos mokslų dalykus (realfagspoeng)",
+        "definition": "Papildomi balai už matematiką, fiziką, chemiją ir panašius vidurinės mokyklos dalykus. Už gamtos mokslus ir kalbas kartu skiriama ne daugiau kaip 4 balai. Nuo 2028 m. balai už gamtos mokslus mažinami perpus.",
+        "source": "samordnaopptak.no, balai už gamtos mokslų dalykus; samordnaopptak.no, naujos taisyklės nuo 2027 m."
+      },
+      {
+        "id": "age-points",
+        "term": "Balai už amžių (alderspoeng)",
+        "definition": "Po du balus už metus nuo tų metų, kuriais sukanka 20 metų, bet ne daugiau kaip 8, jei vidurinis išsilavinimas baigtas. Nuo 2028 m. jie panaikinami.",
+        "source": "samordnaopptak.no, balai už amžių"
+      },
+      {
+        "id": "threshold",
+        "term": "Balų riba (poenggrense)",
+        "definition": "Mažiausias balas, su kuriuo ankstesniais metais papildomame etape buvo pasiūlyta vieta. Ji niekada nenustatoma iš anksto ir kasmet keičiasi.",
+        "source": "samordnaopptak.no, balų ribos"
+      },
+      {
+        "id": "main-round",
+        "term": "Pagrindinis etapas (hovedopptak)",
+        "definition": "Etapas, kurio rezultatai skelbiami liepos 20 d.",
+        "source": "samordnaopptak.no, pagrindinis etapas"
+      },
+      {
+        "id": "supplementary-round",
+        "term": "Papildomas etapas (suppleringsopptak)",
+        "definition": "Antrasis etapas apie liepos 30 d., skirtas esantiems laukiančiųjų sąrašuose. Jei jame gaunate naują pasiūlymą, ankstesnio automatiškai netenkate.",
+        "source": "samordnaopptak.no, papildomas etapas"
+      },
+      {
+        "id": "waiting-list",
+        "term": "Laukiančiųjų sąrašas (venteliste)",
+        "definition": "Jame galite būti tik dėl programų, kurias prašyme nurodėte aukščiau už pasiūlytąją.",
+        "source": "samordnaopptak.no, pagrindinis etapas"
+      },
+      {
+        "id": "vacant-places",
+        "term": "Laisvos vietos (ledige studieplasser)",
+        "definition": "Po pagrindinio etapo dar neužimtos vietos. Sąrašas skelbiamas liepos 19 d., o prašymus galima teikti nuo kitos dienos.",
+        "source": "samordnaopptak.no, laisvos vietos; samordnaopptak.no, 2027 m. datos"
+      },
+      {
+        "id": "reservation",
+        "term": "Rezervuota vieta (reservasjon av studieplass)",
+        "definition": "Vieta, kuri jums išsaugoma vienerius ar dvejus metus.",
+        "source": "samordnaopptak.no, vietos rezervavimas"
+      },
+      {
+        "id": "credits",
+        "term": "Kreditai (studiepoeng)",
+        "definition": "Studijų apimties vienetas. Nuolatinės studijos yra 60 kreditų per metus.",
+        "source": "Oslo universitetas, studijų vietos išsaugojimas"
+      },
+      {
+        "id": "grades",
+        "term": "Pažymių skalė nuo A iki F (karakterskala)",
+        "definition": "A yra aukščiausias pažymys, E — žemiausias teigiamas, F — neigiamas. Kai kurie egzaminai vertinami tik „išlaikyta“ arba „neišlaikyta“.",
+        "source": "Oslo universitetas, pažymių skalės"
+      },
+      {
+        "id": "semester-fee",
+        "term": "Semestro mokestis (semesteravgift)",
+        "definition": "Nedidelis mokestis, kurį studentai kas semestrą moka studentų gerovės organizacijai; ji rūpinasi bendrabučiais, valgyklomis, sporto ir sveikatos paslaugomis.",
+        "source": "Bergeno universitetas, semestro mokestis"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studijų mokestis (studieavgift)",
+        "definition": "Studijų kaina šalių už ES, EEE ir Šveicarijos ribų piliečiams, jei jie nuo jo neatleisti.",
+        "source": "studyinnorway.no, studijų mokestis"
+      },
+      {
+        "id": "explanation-term",
+        "term": "Pažymio paaiškinimas (begrunnelse)",
+        "definition": "Egzaminuotojo paaiškinimas, kaip vertintas darbas ar atsakinėjimas. Jo galima prašyti prieš nusprendžiant, ar pažymį skųsti.",
+        "source": "Oslo universitetas, pažymio paaiškinimas"
+      },
+      {
+        "id": "ombud-term",
+        "term": "Studentų ombudsmenas (studentombud)",
+        "definition": "Nepriklausomas patarėjas studentų teisių klausimais. Paslauga nemokama ir konfidenciali.",
+        "source": "Oslo universitetas, studentų ombudsmenas"
+      }
+    ]
+  }
+}
