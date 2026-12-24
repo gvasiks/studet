@@ -314,5 +314,134 @@
         "source": "Määrus 871/2026, § 51"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Taani õppima asumine",
+    "intro": "Mida on vaja teise riigi üliõpilasel, et õpingute ajal Taanis elada: kuidas registreeruvad EL-i kodanikud, kes vajab elamisluba, kui palju raha tuleb näidata ja mis muutus 1. oktoobril 2026. Iga punkti juures on seadus või leht, millel see põhineb.",
+    "checkedNote": "Koostatud automaatselt saidil retsinformation.dk avaldatud seaduste ja määruste ning Life in Denmarki, su.dk ja Kopenhaageni Ülikooli lehtede põhjal, mida lugesime 24. detsembril 2026. Taani immigratsiooniasutuste veebisait (nyidanmark.dk) ei vastanud, seepärast ei ole me teksti sellega võrrelnud. Ka jurist ei ole seda kontrollinud. Iga taotluse üle otsustab SIRI; see lehekülg ei asenda tema juhiseid.",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Seadused ja lehed",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EL-i, Islandi, Liechtensteini, Norra ja Šveitsi kodanikel elamisluba vaja ei ole",
+        "text": "Kehtiva isikutunnistuse või passiga võib Taanis viibida kuni kolm kuud. Üliõpilane võib jääda kauemaks, kui ta õpib kõrghariduse õppekaval riigi heakskiidetud või rahastatavas õppeasutuses ja tal on piisavalt raha. Tööluba vaja ei ole. Põhjamaade kodanikud võivad Taanis elada ilma igasuguse loata.",
+        "source": "Välismaalaste seadus (953/2026), §-d 1, 2 ja 14; EL-i elamisõiguse määrus (1457/2020), §-d 2, 4 ja 7"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Viibimine üle kolme kuu: EL-i elamisõiguse dokument",
+        "text": "Kolme kuu jooksul pärast saabumist tuleb esitada taotlus Taani rahvusvahelise värbamise ja integratsiooni ametile (SIRI) ja 30 päeva jooksul pärast veebitaotlust ilmuda kohale isiklikult. Vaja on isikutunnistust või passi, tõendit õppima vastuvõtu kohta ning tõendit piisava raha kohta või enda kinnitust, et see on olemas. Dokumendil ei ole kehtivusaja lõppu, kuid kui viibimise alus muutub, näiteks õpingutest tööks, tuleb taotleda uus. Põhjamaade kodanikel seda vaja ei ole.",
+        "source": "EL-i elamisõiguse määrus (1457/2020), §-d 7, 22, 23 ja 34; Life in Denmark, EL-i/EMP ja Šveitsi kodanike elamine Taanis"
+      },
+      {
+        "id": "cpr",
+        "title": "CPR-number ja arstiabi",
+        "text": "Isikunumbri (CPR) saamiseks on vaja EL-i elamisõiguse dokumenti või elamisluba. Koos numbriga antakse ravikindlustuskaart ja siis on ravi tasuta, mõne erandiga, näiteks hambaravi ja füsioteraapia. Seni kasutab EL-i riigi üliõpilane Euroopa ravikindlustuskaarti, mis tuleb hankida kodumaal enne ärasõitu.",
+        "source": "Life in Denmark, EL-i/EMP ja Šveitsi kodanike elamine Taanis; Life in Denmark, muude riikide kodanike elamine Taanis; Kopenhaageni Ülikool, tervis ja ohutus"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Teistel: elamisluba õppimiseks",
+        "text": "Seda on vaja, kui viibimine kestab üle 90 päeva. Kõrghariduse omandamiseks antakse luba isikule, kes on vastu võetud riigiasutuse heakskiidetud õppekavale; ilma sellise heakskiiduta õppekava puhul on tingimused rangemad ja õigust töötada tavaliselt ei ole.",
+        "source": "Välismaalaste seadus (953/2026), § 9 i; Üliõpilaste määrus (829/2026), §-d 1, 6 ja 16; Kopenhaageni Ülikool, Taani elamisluba"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Läti mittekodanikud, määratlemata kodakondsusega isikud Eestis ja teise EL-i riigi pikaajalised elanikud",
+        "text": "EL-i kodanike reeglid kehtivad EL-i riikide kodanikele ja nende pereliikmetele. Meie arusaama järgi vajavad kõik teised õppimiseks elamisluba, ka isik, kellel on teise EL-i riigi pikaajalise elaniku elamisluba: eraldi korda nende jaoks me välismaalaste seadusest ei leidnud. Me ei leidnud selle kohta ka Taani ametiasutuste selgitust, seega tuleb oma juhtumi kohta küsida SIRI-lt.",
+        "source": "Välismaalaste seadus (953/2026), §-d 2 ja 9 i; EL-i elamisõiguse määrus (1457/2020), § 2"
+      },
+      {
+        "id": "conditions",
+        "title": "Tingimused: tegelik õppimine ja vanemate nõusolek",
+        "text": "Loa andmisest keeldutakse, kui on alust arvata, et taotleja ei kavatse Taanis õppida. Arvesse võib võtta senist haridust, keeleoskust, varasemaid lubasid ja õppeasutust ennast. Alla 18-aastasel taotlejal on vaja seaduslike esindajate nõusolekut ja õppeasutuse kinnitust, et see aitab tagada viibimiseks sobivad tingimused.",
+        "source": "Üliõpilaste määrus (829/2026), §-d 6, 8 ja 9"
+      },
+      {
+        "id": "money",
+        "title": "Kui palju raha tuleb näidata",
+        "text": "Vanematest eraldi elava üliõpilase õppetoetuse summa iga loa kehtivuse kuu eest, kuid mitte rohkem kui 12 kuu eest. 2027. aastal on toetus 7 608 krooni kuus ehk 12 kuu eest 91 296 krooni. Piisab enda nimel oleva pangakonto väljavõttest. Raha ei ole vaja näidata, kui õppemaks on makstud juba vähemalt esimese semestri eest. Avalikku toetust enda ülalpidamiseks saada ei tohi.",
+        "source": "Üliõpilaste määrus (829/2026), § 7; Välismaalaste seadus (953/2026), § 9 i; su.dk, määrad vanematest eraldi elavatele üliõpilastele"
+      },
+      {
+        "id": "submitting",
+        "title": "Kus taotleda ja kui suur on lõiv",
+        "text": "Taotlus esitatakse SIRI-le veebis ja 14 päeva jooksul tuleb isiklikult kohale ilmuda, et teha foto ja anda sõrmejäljed: teatud Taani välisesindustes või taotluskeskustes välismaal või SIRI-s, kui Taanis viibimiseks on juba seaduslik alus. Lõiv on 2026. aastal 3 060 krooni; 2027. aasta lõivu me 24. detsembriks 2026 leidnud ei olnud. Kopenhaageni Ülikool ütleb, et menetlus kestab tavaliselt kaks kuni kolm kuud ja et taotlusvormi saadab ta pärast vastuvõttu ise.",
+        "source": "Välismaalaste seadus (953/2026), §-d 9 h ja 9 i; Lõivude määrus 2026. aastaks (1612/2025); Life in Denmark, muude riikide kodanike elamine Taanis; Kopenhaageni Ülikool, Taani elamisluba"
+      },
+      {
+        "id": "validity",
+        "title": "Kui kaua luba kehtib",
+        "text": "Kõige rohkem õppekava nominaalaja. Luba saab pikendada ühe aasta võrra, kui üliõpilane õpib aktiivselt ega ole maha jäänud rohkem kui ühe aasta. Pikendamist tuleb taotleda enne loa lõppemist.",
+        "source": "Üliõpilaste määrus (829/2026), § 11; Välismaalaste seadus (953/2026), § 9 i"
+      },
+      {
+        "id": "work",
+        "title": "Töötamine õpingute ajal: kuni 90 tundi kuus",
+        "text": "Tunde arvestatakse iga kalendrikuu kohta. Juunis, juulis ja augustis võib töötada täistööajaga. Täistööajaga võib olla ka kohustuslik praktika, mis on õppekava osa.",
+        "source": "Üliõpilaste määrus (829/2026), § 16"
+      },
+      {
+        "id": "progress",
+        "title": "Õppida tuleb aktiivselt",
+        "text": "Õppeasutus teatab SIRI-le, kui üliõpilane aktiivselt ei õpi, ja siis võib loa kehtetuks tunnistada. Seda võib teha ka loa tingimuste rikkumise korral, näiteks kui töötatakse lubatust rohkem. Näiteks Kopenhaageni Ülikool nõuab selle loaga üliõpilastelt aineid vähemalt 40 ECTS-i ainepunkti mahus aastas ja vähemalt 15 semestris.",
+        "source": "Välismaalaste seadus (953/2026), § 19; Üliõpilaste määrus (829/2026), § 6; Kopenhaageni Ülikool, Taani elamisluba"
+      },
+      {
+        "id": "family",
+        "title": "Uus alates 1. oktoobrist 2026: pereliikmed",
+        "text": "Bakalaureuse-, magistri- või muu kõrghariduse õppekava üliõpilane ei saa enam üldjuhul oma loa alusel kaasa tuua abikaasat, elukaaslast ega lapsi. Erandiks on doktorandid ja juhud, kui seda nõuavad EL-i reeglid. Vanad reeglid kehtivad pereliikmele, kes esitas taotluse enne 1. oktoobrit 2026, ja lastele, kui üliõpilane esitas taotluse enne seda kuupäeva.",
+        "source": "Välismaalaste seadus (953/2026), § 9 n; Muutmisseadus (760/2026), § 6; Üliõpilaste määrus (829/2026), § 10"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pärast lõpetamist: kuni üks aasta töö otsimiseks",
+        "text": "Taani bakalaureuse-, kutsebakalaureuse- või magistriõppe lõpetanu võib töö otsimiseks saada loa kuni üheks aastaks, Taani doktoriõppe lõpetanu kuni kolmeks aastaks. Muude kõrghariduse õppekavade järel on see kuni kuus kuud ja antakse koos üliõpilase loaga. Üheaastane piir kehtib alates 1. oktoobrist 2026; vanad reeglid kehtivad neile, kes taotlesid või said üliõpilase loa enne seda kuupäeva.",
+        "source": "Üliõpilaste määrus (829/2026), §-d 5 ja 17; Välismaalaste seadus (953/2026), § 9 i"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Välismaalaste seadus (udlændingeloven, 953/2026), taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/953"
+      },
+      {
+        "label": "Üliõpilaste määrus (studieopholdsbekendtgørelsen, 829/2026), taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/829"
+      },
+      {
+        "label": "EL-i elamisõiguse määrus (EU-opholdsbekendtgørelsen, 1457/2020), taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Muutmisseadus (ændringslov, 760/2026), taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/760"
+      },
+      {
+        "label": "Lõivude määrus 2026. aastaks (gebyrbekendtgørelse, 1612/2025), taani keeles",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1612"
+      },
+      {
+        "label": "Life in Denmark, EL-i/EMP ja Šveitsi kodanike elamine Taanis",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-eu-eea-swiss-citizens"
+      },
+      {
+        "label": "Life in Denmark, muude riikide kodanike elamine Taanis",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-non-eu-citizens"
+      },
+      {
+        "label": "su.dk, määrad vanematest eraldi elavatele üliõpilastele, taani keeles",
+        "url": "https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende"
+      },
+      {
+        "label": "Kopenhaageni Ülikool, Taani elamisluba",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit"
+      },
+      {
+        "label": "Kopenhaageni Ülikool, tervis ja ohutus",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark"
+      }
+    ]
   }
 }

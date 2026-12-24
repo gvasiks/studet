@@ -314,5 +314,134 @@
         "source": "Noteikumi 871/2026, 51. pants"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Pārcelšanās uz Dāniju studijām",
+    "intro": "Kas vajadzīgs citas valsts studentam, lai studiju laikā dzīvotu Dānijā: kā reģistrējas ES pilsoņi, kam vajadzīga uzturēšanās atļauja, cik daudz naudas jāuzrāda un kas mainījās 2026. gada 1. oktobrī. Pie katra punkta norādīts likums vai lapa, uz ko tas balstās.",
+    "checkedNote": "Sagatavots automātiski pēc likumu un noteikumu tekstiem retsinformation.dk un Life in Denmark, su.dk un Kopenhāgenas Universitātes lapām, kas lasītas 2026. gada 24. decembrī. Dānijas imigrācijas iestāžu vietne (nyidanmark.dk) neatbildēja, tāpēc šis teksts ar to nav salīdzināts. Arī jurists to nav pārbaudījis. Par katru pieteikumu lemj SIRI; šī lapa neaizstāj tās norādījumus.",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Likumi un lapas",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES, Islandes, Lihtenšteinas, Norvēģijas un Šveices pilsoņiem uzturēšanās atļauja nav vajadzīga",
+        "text": "Ar derīgu personas apliecību vai pasi Dānijā var uzturēties līdz trim mēnešiem. Students var palikt ilgāk, ja ir uzņemts augstākās izglītības studijās valsts apstiprinātā vai finansētā iestādē un viņam ir pietiekami līdzekļi. Darba atļauja nav vajadzīga. Ziemeļvalstu pilsoņi Dānijā var dzīvot bez jebkādas atļaujas.",
+        "source": "Ārzemnieku likums (953/2026), 1., 2. un 14. pants; ES uzturēšanās noteikumi (1457/2020), 2., 4. un 7. pants"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Uzturēšanās ilgāk par trim mēnešiem: ES uzturēšanās dokuments",
+        "text": "Trīs mēnešu laikā pēc ierašanās jāpiesakās Dānijas Starptautiskās darbā piesaistes un integrācijas aģentūrā (SIRI), un 30 dienu laikā pēc tiešsaistes pieteikuma tur jāierodas personīgi. Vajadzīga personas apliecība vai pase, apliecinājums par uzņemšanu studijās un pierādījums par pietiekamiem līdzekļiem vai pašrocīgs apliecinājums, ka tie ir. Dokumentam nav derīguma termiņa, bet, ja mainās uzturēšanās pamats, piemēram, no studijām uz darbu, jāpiesakās jaunam. Ziemeļvalstu pilsoņiem tas nav vajadzīgs.",
+        "source": "ES uzturēšanās noteikumi (1457/2020), 7., 22., 23. un 34. pants; Life in Denmark, ES/EEZ un Šveices pilsoņu uzturēšanās"
+      },
+      {
+        "id": "cpr",
+        "title": "CPR numurs un veselības aprūpe",
+        "text": "Lai saņemtu personas numuru (CPR), vajadzīgs ES uzturēšanās dokuments vai uzturēšanās atļauja. Kopā ar numuru izsniedz veselības apdrošināšanas karti, un tad ārstēšana ir bez maksas ar dažiem izņēmumiem, piemēram, zobārstniecību un fizioterapiju. Līdz tam ES valsts students izmanto Eiropas veselības apdrošināšanas karti, tāpēc tā jāsaņem savā valstī pirms brauciena.",
+        "source": "Life in Denmark, ES/EEZ un Šveices pilsoņu uzturēšanās; Life in Denmark, citu valstu pilsoņu uzturēšanās; Kopenhāgenas Universitāte, veselība un drošība"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Pārējiem: uzturēšanās atļauja studijām",
+        "text": "Tā vajadzīga, ja uzturēšanās ir ilgāka par 90 dienām. Augstākās izglītības studijām atļauju piešķir personai, kas uzņemta valsts iestādes apstiprinātā programmā; programmai bez šāda apstiprinājuma nosacījumi ir stingrāki, un tiesību strādāt parasti nav.",
+        "source": "Ārzemnieku likums (953/2026), 9.i pants; Studentu noteikumi (829/2026), 1., 6. un 16. pants; Kopenhāgenas Universitāte, Dānijas uzturēšanās atļauja"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Latvijas nepilsoņi, personas ar nenoteiktu pilsonību Igaunijā un citas ES valsts pastāvīgie iedzīvotāji",
+        "text": "ES pilsoņu noteikumi attiecas uz ES valstu pilsoņiem un viņu ģimenes locekļiem. Kā mēs saprotam noteikumus, visiem pārējiem vajadzīga atļauja studijām, arī personai, kurai ir citas ES valsts izsniegta pastāvīgā iedzīvotāja atļauja: atsevišķu kārtību viņiem Ārzemnieku likumā neesam atraduši. Neesam atraduši arī Dānijas iestāžu skaidrojumu par to, tāpēc par savu gadījumu jājautā SIRI.",
+        "source": "Ārzemnieku likums (953/2026), 2. un 9.i pants; ES uzturēšanās noteikumi (1457/2020), 2. pants"
+      },
+      {
+        "id": "conditions",
+        "title": "Nosacījumi: īstas studijas un vecāku piekrišana",
+        "text": "Atļauju atsaka, ja ir pamats uzskatīt, ka pieteikuma iesniedzējs Dānijā nedomā studēt. Var ņemt vērā līdzšinējo izglītību, valodas prasmi, iepriekšējās atļaujas un pašu iestādi. Personai līdz 18 gadiem vajadzīga likumisko pārstāvju piekrišana un iestādes apliecinājums, ka tā palīdzēs nodrošināt pienācīgus uzturēšanās apstākļus.",
+        "source": "Studentu noteikumi (829/2026), 6., 8. un 9. pants"
+      },
+      {
+        "id": "money",
+        "title": "Cik daudz naudas jāuzrāda",
+        "text": "Studiju pabalsts, ko maksā studentam, kurš nedzīvo pie vecākiem, par katru atļaujas mēnesi, bet ne vairāk kā par 12 mēnešiem. 2027. gadā pabalsts ir 7 608 kronas mēnesī, tātad par 12 mēnešiem 91 296 kronas. Pietiek ar izrakstu no bankas konta uz paša vārda. Nauda nav jāuzrāda, ja jau samaksāta studiju maksa vismaz par pirmo semestri. Valsts vai pašvaldības pabalstu iztikai saņemt nedrīkst.",
+        "source": "Studentu noteikumi (829/2026), 7. pants; Ārzemnieku likums (953/2026), 9.i pants; su.dk, likmes studentiem, kas nedzīvo pie vecākiem"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur jāpiesakās un cik liela ir nodeva",
+        "text": "Pieteikums SIRI jāiesniedz tiešsaistē, un 14 dienu laikā jāierodas personīgi, lai nofotografētos un nodotu pirkstu nospiedumus: noteiktās Dānijas pārstāvniecībās vai pieteikumu centros ārvalstīs vai SIRI, ja Dānijā jau ir likumīgs pamats uzturēties. Nodeva 2026. gadā ir 3 060 kronas; 2027. gada nodevu 2026. gada 24. decembrī vēl nebijām atraduši. Kopenhāgenas Universitāte norāda, ka process parasti ilgst divus līdz trīs mēnešus un ka pieteikuma veidlapu pēc uzņemšanas tā nosūta pati.",
+        "source": "Ārzemnieku likums (953/2026), 9.h un 9.i pants; Nodevu noteikumi 2026. gadam (1612/2025); Life in Denmark, citu valstu pilsoņu uzturēšanās; Kopenhāgenas Universitāte, Dānijas uzturēšanās atļauja"
+      },
+      {
+        "id": "validity",
+        "title": "Cik ilgi atļauja ir derīga",
+        "text": "Ne ilgāk par programmas paredzēto ilgumu. To var pagarināt par vienu gadu, ja students aktīvi studē un kavējas ne vairāk kā par vienu gadu. Pagarināšana jālūdz pirms atļaujas termiņa beigām.",
+        "source": "Studentu noteikumi (829/2026), 11. pants; Ārzemnieku likums (953/2026), 9.i pants"
+      },
+      {
+        "id": "work",
+        "title": "Darbs studiju laikā: līdz 90 stundām mēnesī",
+        "text": "Stundas skaita par katru kalendāra mēnesi. Jūnijā, jūlijā un augustā var strādāt pilnu laiku. Pilna laika var būt arī obligātā prakse, kas ir programmas daļa.",
+        "source": "Studentu noteikumi (829/2026), 16. pants"
+      },
+      {
+        "id": "progress",
+        "title": "Aktīvi jāstudē",
+        "text": "Iestāde ziņo SIRI, ja students aktīvi nestudē, un tad atļauju var atņemt. To var atņemt arī par nosacījumu pārkāpšanu, piemēram, ja strādā vairāk, nekā atļauts. Piemēram, Kopenhāgenas Universitāte no šīs atļaujas turētājiem prasa kursus vismaz 40 ECTS kredītpunktu apjomā gadā un vismaz 15 semestrī.",
+        "source": "Ārzemnieku likums (953/2026), 19. pants; Studentu noteikumi (829/2026), 6. pants; Kopenhāgenas Universitāte, Dānijas uzturēšanās atļauja"
+      },
+      {
+        "id": "family",
+        "title": "Jaunums no 2026. gada 1. oktobra: ģimenes locekļi",
+        "text": "Bakalaura, maģistra vai citas augstākās izglītības programmas students parasti vairs nevar uz savas atļaujas pamata ievest laulāto, partneri vai bērnus. Izņēmums ir doktoranti un gadījumi, kad to prasa ES noteikumi. Vecie noteikumi attiecas uz ģimenes locekli, kurš pieteicās pirms 2026. gada 1. oktobra, un uz bērniem, ja students pieteicās pirms šīs dienas.",
+        "source": "Ārzemnieku likums (953/2026), 9.n pants; Grozījumu likums (760/2026), 6. pants; Studentu noteikumi (829/2026), 10. pants"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pēc absolvēšanas: līdz vienam gadam darba meklēšanai",
+        "text": "Dānijas bakalaura, profesionālā bakalaura vai maģistra programmas absolvents darba meklēšanai var saņemt atļauju līdz vienam gadam, bet Dānijas doktorantūras absolvents — līdz trim gadiem. Pēc citām augstākās izglītības programmām tā ir līdz sešiem mēnešiem, un to piešķir kopā ar studiju atļauju. Viena gada robeža ir spēkā no 2026. gada 1. oktobra; vecie noteikumi attiecas uz tiem, kas studiju atļauju pieprasīja vai saņēma pirms šīs dienas.",
+        "source": "Studentu noteikumi (829/2026), 5. un 17. pants; Ārzemnieku likums (953/2026), 9.i pants"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ārzemnieku likums (udlændingeloven, 953/2026), dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/953"
+      },
+      {
+        "label": "Studentu noteikumi (studieopholdsbekendtgørelsen, 829/2026), dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/829"
+      },
+      {
+        "label": "ES uzturēšanās noteikumi (EU-opholdsbekendtgørelsen, 1457/2020), dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Grozījumu likums (ændringslov, 760/2026), dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/760"
+      },
+      {
+        "label": "Nodevu noteikumi 2026. gadam (gebyrbekendtgørelse, 1612/2025), dāņu valodā",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1612"
+      },
+      {
+        "label": "Life in Denmark, ES/EEZ un Šveices pilsoņu uzturēšanās",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-eu-eea-swiss-citizens"
+      },
+      {
+        "label": "Life in Denmark, citu valstu pilsoņu uzturēšanās",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-non-eu-citizens"
+      },
+      {
+        "label": "su.dk, likmes studentiem, kas nedzīvo pie vecākiem, dāņu valodā",
+        "url": "https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende"
+      },
+      {
+        "label": "Kopenhāgenas Universitāte, Dānijas uzturēšanās atļauja",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit"
+      },
+      {
+        "label": "Kopenhāgenas Universitāte, veselība un drošība",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark"
+      }
+    ]
   }
 }

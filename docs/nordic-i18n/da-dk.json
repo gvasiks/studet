@@ -314,5 +314,134 @@
         "source": "Bekendtgørelse 871/2026, § 51"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Flyt til Danmark for at studere",
+    "intro": "Hvad en studerende fra et andet land skal bruge for at bo i Danmark under studierne: hvordan EU-borgere registrerer sig, hvem der skal have opholdstilladelse, hvor mange penge du skal vise, og hvad der blev ændret den 1. oktober 2026. Ved hvert punkt står den lov eller side, det bygger på.",
+    "checkedNote": "Udarbejdet automatisk ud fra lovene og bekendtgørelserne på retsinformation.dk og siderne hos Life in Denmark, su.dk og Københavns Universitet, som vi læste dem den 24. december 2026. Udlændingemyndighedernes hjemmeside (nyidanmark.dk) svarede ikke, så vi har ikke sammenlignet teksten med den. Ingen jurist har heller gennemgået den. SIRI afgør hver ansøgning; denne side erstatter ikke styrelsens vejledning.",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Love og sider",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Statsborgere i EU, Island, Liechtenstein, Norge og Schweiz skal ikke have opholdstilladelse",
+        "text": "Med gyldigt id-kort eller pas må de opholde sig i Danmark i op til tre måneder. En studerende må blive længere, hvis vedkommende er indskrevet på en videregående uddannelse på en institution, som staten har godkendt eller finansierer, og har tilstrækkelige midler. Der kræves ingen arbejdstilladelse. Nordiske statsborgere må bo i Danmark uden nogen tilladelse.",
+        "source": "Udlændingeloven (953/2026), §§ 1, 2 og 14; EU-opholdsbekendtgørelsen (1457/2020), §§ 2, 4 og 7"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Længere end tre måneder: et EU-opholdsdokument",
+        "text": "Du søger hos Styrelsen for International Rekruttering og Integration (SIRI) senest tre måneder efter ankomsten og møder derefter personligt op senest 30 dage efter ansøgningen på nettet. Du skal have id-kort eller pas, dokumentation for, at du er indskrevet, og dokumentation for tilstrækkelige midler eller din egen erklæring om, at du har dem. Dokumentet har ingen udløbsdato, men hvis grundlaget for dit ophold ændrer sig, for eksempel fra studier til arbejde, søger du om et nyt. Nordiske statsborgere skal ikke have det.",
+        "source": "EU-opholdsbekendtgørelsen (1457/2020), §§ 7, 22, 23 og 34; Life in Denmark, ophold for borgere i EU/EØS og Schweiz"
+      },
+      {
+        "id": "cpr",
+        "title": "CPR-nummer og sundhed",
+        "text": "For at få et CPR-nummer skal du have et EU-opholdsdokument eller en opholdstilladelse. Med nummeret får du et sundhedskort, og så er behandling gratis med nogle undtagelser, for eksempel tandlæge og fysioterapi. Indtil da bruger en studerende fra et EU-land det europæiske sygesikringskort, så sørg for at få det hjemmefra, før du rejser.",
+        "source": "Life in Denmark, ophold for borgere i EU/EØS og Schweiz; Life in Denmark, ophold for borgere fra lande uden for EU; Københavns Universitet, sundhed og sikkerhed"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alle andre: opholdstilladelse til studier",
+        "text": "Den er nødvendig, hvis du bliver længere end 90 dage. Til en videregående uddannelse gives tilladelsen til den, der er optaget på en uddannelse, som en statslig myndighed har godkendt; for en uddannelse uden en sådan godkendelse er betingelserne strengere, og der er normalt ikke ret til at arbejde.",
+        "source": "Udlændingeloven (953/2026), § 9 i; Studieopholdsbekendtgørelsen (829/2026), §§ 1, 6 og 16; Københavns Universitet, dansk opholdstilladelse"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Letlands ikke-borgere, personer med uafklaret statsborgerskab i Estland og fastboende udlændinge fra et andet EU-land",
+        "text": "Reglerne for EU-borgere gælder for statsborgere i EU-lande og deres familiemedlemmer. Som vi læser reglerne, skal alle andre have en tilladelse til studier, også den, der har et andet EU-lands opholdstilladelse som fastboende udlænding: Vi har ikke fundet en særskilt ordning for dem i udlændingeloven. Vi har heller ikke fundet en udmelding fra de danske myndigheder om det, så spørg SIRI om din egen sag.",
+        "source": "Udlændingeloven (953/2026), §§ 2 og 9 i; EU-opholdsbekendtgørelsen (1457/2020), § 2"
+      },
+      {
+        "id": "conditions",
+        "title": "Betingelser: reelle studier og forældrenes samtykke",
+        "text": "Der gives afslag, hvis der er grund til at formode, at ansøgeren ikke har til hensigt at studere i Danmark. Hidtidig uddannelse, sprogkundskaber, tidligere tilladelser og selve institutionen kan indgå i vurderingen. En ansøger under 18 skal have samtykke fra forældremyndighedens indehavere og en erklæring fra institutionen om, at den vil hjælpe med at sikre ordentlige forhold under opholdet.",
+        "source": "Studieopholdsbekendtgørelsen (829/2026), §§ 6, 8 og 9"
+      },
+      {
+        "id": "money",
+        "title": "Hvor mange penge du skal vise",
+        "text": "SU-satsen for udeboende for hver måned, tilladelsen gælder, dog for højst 12 måneder. I 2027 er satsen 7.608 kroner om måneden, hvilket giver 91.296 kroner for 12 måneder. Et kontoudtog fra en bankkonto i dit eget navn er nok. Du skal ikke vise pengene, hvis du allerede har betalt studieafgiften for mindst det første semester. Du må ikke modtage offentlig hjælp til din forsørgelse.",
+        "source": "Studieopholdsbekendtgørelsen (829/2026), § 7; Udlændingeloven (953/2026), § 9 i; su.dk, satser for udeboende"
+      },
+      {
+        "id": "submitting",
+        "title": "Hvor du søger, og hvad det koster",
+        "text": "Du søger hos SIRI på nettet og møder personligt op senest 14 dage efter for at blive fotograferet og få taget fingeraftryk: på bestemte danske repræsentationer eller ansøgningscentre i udlandet, eller hos SIRI, hvis du allerede opholder dig lovligt i Danmark. Gebyret er 3.060 kroner i 2026; den 24. december 2026 havde vi ikke fundet gebyret for 2027. Københavns Universitet oplyser, at sagen typisk tager to til tre måneder, og at universitetet selv sender ansøgningsskemaet efter optagelsen.",
+        "source": "Udlændingeloven (953/2026), §§ 9 h og 9 i; Gebyrbekendtgørelsen for 2026 (1612/2025); Life in Denmark, ophold for borgere fra lande uden for EU; Københavns Universitet, dansk opholdstilladelse"
+      },
+      {
+        "id": "validity",
+        "title": "Hvor længe tilladelsen gælder",
+        "text": "Højst uddannelsens normerede studietid. Den kan forlænges med et år, hvis du er studieaktiv og højst er et år forsinket. Søg om forlængelse, før tilladelsen udløber.",
+        "source": "Studieopholdsbekendtgørelsen (829/2026), § 11; Udlændingeloven (953/2026), § 9 i"
+      },
+      {
+        "id": "work",
+        "title": "Arbejde under studierne: op til 90 timer om måneden",
+        "text": "Timerne tælles for hver kalendermåned. I juni, juli og august må du arbejde på fuld tid. Obligatorisk praktik, der er en del af uddannelsen, må også være på fuld tid.",
+        "source": "Studieopholdsbekendtgørelsen (829/2026), § 16"
+      },
+      {
+        "id": "progress",
+        "title": "Du skal være studieaktiv",
+        "text": "Institutionen giver SIRI besked, hvis en studerende ikke er studieaktiv, og tilladelsen kan så blive inddraget. Den kan også blive inddraget, hvis du bryder betingelserne, for eksempel ved at arbejde mere end tilladt. Københavns Universitet kræver for eksempel, at den, der har denne tilladelse, tager kurser på mindst 40 ECTS-point om året og mindst 15 pr. semester.",
+        "source": "Udlændingeloven (953/2026), § 19; Studieopholdsbekendtgørelsen (829/2026), § 6; Københavns Universitet, dansk opholdstilladelse"
+      },
+      {
+        "id": "family",
+        "title": "Nyt fra den 1. oktober 2026: familiemedlemmer",
+        "text": "En studerende på en bachelor-, kandidat- eller anden videregående uddannelse kan som hovedregel ikke længere tage ægtefælle, samlever eller børn med på grundlag af sin egen tilladelse. Undtagelserne er ph.d.-studerende og tilfælde, hvor EU-regler kræver det. De gamle regler gælder for et familiemedlem, der søgte før den 1. oktober 2026, og for børn, hvis den studerende søgte før den dato.",
+        "source": "Udlændingeloven (953/2026), § 9 n; Ændringsloven (760/2026), § 6; Studieopholdsbekendtgørelsen (829/2026), § 10"
+      },
+      {
+        "id": "after-studies",
+        "title": "Efter eksamen: op til et år til at søge arbejde",
+        "text": "Den, der har afsluttet en dansk bachelor-, professionsbachelor- eller kandidatuddannelse, kan få tilladelse i op til et år til at søge arbejde, og den, der har afsluttet en dansk ph.d.-uddannelse, i op til tre år. Efter andre videregående uddannelser er det op til seks måneder, som gives sammen med studietilladelsen. Grænsen på et år har været gældende siden den 1. oktober 2026; de gamle regler gælder for dem, der søgte om eller fik deres studietilladelse før den dato.",
+        "source": "Studieopholdsbekendtgørelsen (829/2026), §§ 5 og 17; Udlændingeloven (953/2026), § 9 i"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Udlændingeloven (953/2026)",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/953"
+      },
+      {
+        "label": "Studieopholdsbekendtgørelsen (829/2026)",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/829"
+      },
+      {
+        "label": "EU-opholdsbekendtgørelsen (1457/2020)",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Ændringsloven (760/2026)",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/760"
+      },
+      {
+        "label": "Gebyrbekendtgørelsen for 2026 (1612/2025)",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1612"
+      },
+      {
+        "label": "Life in Denmark, ophold for borgere i EU/EØS og Schweiz",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-eu-eea-swiss-citizens"
+      },
+      {
+        "label": "Life in Denmark, ophold for borgere fra lande uden for EU",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-non-eu-citizens"
+      },
+      {
+        "label": "su.dk, satser for udeboende",
+        "url": "https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende"
+      },
+      {
+        "label": "Københavns Universitet, dansk opholdstilladelse",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit"
+      },
+      {
+        "label": "Københavns Universitet, sundhed og sikkerhed",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark"
+      }
+    ]
   }
 }

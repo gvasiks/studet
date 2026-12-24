@@ -314,5 +314,134 @@
         "source": "Förordning 871/2026, 51 §"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Flytta till Danmark för att studera",
+    "intro": "Vad en student från ett annat land behöver för att bo i Danmark under studierna: hur EU-medborgare registrerar sig, vem som behöver uppehållstillstånd, hur mycket pengar du ska visa och vad som ändrades den 1 oktober 2026. Vid varje punkt anges den lag eller sida som den bygger på.",
+    "checkedNote": "Sammanställt automatiskt utifrån lagarna och förordningarna på retsinformation.dk och sidor hos Life in Denmark, su.dk och Köpenhamns universitet, så som vi läste dem den 24 december 2026. De danska migrationsmyndigheternas webbplats (nyidanmark.dk) svarade inte, så vi har inte jämfört texten med den. Ingen jurist har heller granskat den. SIRI beslutar om varje ansökan; den här sidan ersätter inte myndighetens anvisningar.",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Lagar och sidor",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Medborgare i EU, Island, Liechtenstein, Norge och Schweiz behöver inget uppehållstillstånd",
+        "text": "Med giltigt id-kort eller pass får de vistas i Danmark i upp till tre månader. En student får stanna längre om han eller hon är inskriven på en högre utbildning vid ett lärosäte som staten har godkänt eller finansierar och har tillräckliga medel. Inget arbetstillstånd behövs. Nordiska medborgare får bo i Danmark helt utan tillstånd.",
+        "source": "Utlänningslagen (953/2026), 1, 2 och 14 §; EU-uppehållsförordningen (1457/2020), 2, 4 och 7 §"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Längre än tre månader: ett uppehållsdokument för EU-medborgare",
+        "text": "Du ansöker hos den danska myndigheten för internationell rekrytering och integration (SIRI) inom tre månader efter ankomsten och kommer sedan personligen inom 30 dagar från ansökan på nätet. Du behöver id-kort eller pass, intyg om att du är inskriven och bevis på tillräckliga medel eller din egen försäkran om att du har det. Dokumentet har inget slutdatum, men om grunden för vistelsen ändras, till exempel från studier till arbete, ansöker du om ett nytt. Nordiska medborgare behöver det inte.",
+        "source": "EU-uppehållsförordningen (1457/2020), 7, 22, 23 och 34 §; Life in Denmark, uppehåll för medborgare i EU/EES och Schweiz"
+      },
+      {
+        "id": "cpr",
+        "title": "CPR-nummer och vård",
+        "text": "För att få ett danskt personnummer (CPR) behöver du ett uppehållsdokument för EU-medborgare eller ett uppehållstillstånd. Med numret får du ett sjukförsäkringskort, och vården är då gratis med vissa undantag, till exempel tandvård och fysioterapi. Fram till dess använder en student från ett EU-land det europeiska sjukförsäkringskortet, så skaffa det hemma innan du reser.",
+        "source": "Life in Denmark, uppehåll för medborgare i EU/EES och Schweiz; Life in Denmark, uppehåll för medborgare i andra länder; Köpenhamns universitet, hälsa och säkerhet"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alla andra: uppehållstillstånd för studier",
+        "text": "Det behövs om du stannar längre än 90 dagar. För högre utbildning beviljas tillståndet den som är antagen till en utbildning som en statlig myndighet har godkänt; för en utbildning utan sådant godkännande är villkoren strängare, och rätt att arbeta finns vanligtvis inte.",
+        "source": "Utlänningslagen (953/2026), 9 i §; Studentförordningen (829/2026), 1, 6 och 16 §; Köpenhamns universitet, danskt uppehållstillstånd"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Lettlands icke-medborgare, personer med obestämt medborgarskap i Estland och varaktigt bosatta i ett annat EU-land",
+        "text": "Reglerna för EU-medborgare gäller medborgare i EU-länder och deras familjemedlemmar. Som vi läser reglerna behöver alla andra ett tillstånd för studier, även den som har ett annat EU-lands uppehållstillstånd för varaktigt bosatta: vi har inte hittat något särskilt förfarande för dem i utlänningslagen. Vi har inte heller hittat något besked från de danska myndigheterna om detta, så fråga SIRI om ditt eget fall.",
+        "source": "Utlänningslagen (953/2026), 2 och 9 i §; EU-uppehållsförordningen (1457/2020), 2 §"
+      },
+      {
+        "id": "conditions",
+        "title": "Villkor: verkliga studier och föräldrarnas samtycke",
+        "text": "Tillstånd nekas om det finns skäl att anta att den sökande inte tänker studera i Danmark. Tidigare utbildning, språkkunskaper, tidigare tillstånd och själva lärosätet kan vägas in. En sökande under 18 år behöver vårdnadshavarnas samtycke och en förklaring från lärosätet om att det hjälper till att säkerställa ordnade förhållanden under vistelsen.",
+        "source": "Studentförordningen (829/2026), 6, 8 och 9 §"
+      },
+      {
+        "id": "money",
+        "title": "Hur mycket pengar du ska visa",
+        "text": "Det danska studiestödet för den som inte bor hos sina föräldrar, för varje månad som tillståndet gäller men för högst 12 månader. År 2027 är stödet 7 608 kronor i månaden, vilket blir 91 296 kronor för 12 månader. Det räcker med ett utdrag från ett bankkonto i ditt eget namn. Du behöver inte visa pengarna om du redan har betalat studieavgiften för minst den första terminen. Du får inte ta emot offentligt stöd till ditt uppehälle.",
+        "source": "Studentförordningen (829/2026), 7 §; Utlänningslagen (953/2026), 9 i §; su.dk, belopp för studenter som inte bor hos föräldrarna"
+      },
+      {
+        "id": "submitting",
+        "title": "Var du ansöker och vad det kostar",
+        "text": "Du ansöker hos SIRI på nätet och kommer personligen inom 14 dagar för att fotograferas och lämna fingeravtryck: vid vissa danska utlandsmyndigheter eller ansökningscenter utomlands, eller hos SIRI om du redan vistas lagligt i Danmark. Avgiften är 3 060 kronor år 2026; den 24 december 2026 hade vi inte hittat avgiften för 2027. Köpenhamns universitet uppger att handläggningen vanligtvis tar två till tre månader och att universitetet självt skickar ansökningsblanketten efter antagningen.",
+        "source": "Utlänningslagen (953/2026), 9 h och 9 i §; Avgiftsförordningen för 2026 (1612/2025); Life in Denmark, uppehåll för medborgare i andra länder; Köpenhamns universitet, danskt uppehållstillstånd"
+      },
+      {
+        "id": "validity",
+        "title": "Hur länge tillståndet gäller",
+        "text": "Högst så länge som utbildningen normalt tar. Det kan förlängas med ett år om du studerar aktivt och inte är mer än ett år försenad. Ansök om förlängning innan tillståndet går ut.",
+        "source": "Studentförordningen (829/2026), 11 §; Utlänningslagen (953/2026), 9 i §"
+      },
+      {
+        "id": "work",
+        "title": "Arbete under studierna: upp till 90 timmar i månaden",
+        "text": "Timmarna räknas för varje kalendermånad. I juni, juli och augusti får du arbeta heltid. Obligatorisk praktik som ingår i utbildningen får också vara på heltid.",
+        "source": "Studentförordningen (829/2026), 16 §"
+      },
+      {
+        "id": "progress",
+        "title": "Du måste studera aktivt",
+        "text": "Lärosätet meddelar SIRI om en student inte studerar aktivt, och tillståndet kan då dras in. Det kan också dras in om du bryter mot villkoren, till exempel genom att arbeta mer än tillåtet. Köpenhamns universitet kräver till exempel att den som har detta tillstånd läser kurser på minst 40 ECTS-poäng per år och minst 15 per termin.",
+        "source": "Utlänningslagen (953/2026), 19 §; Studentförordningen (829/2026), 6 §; Köpenhamns universitet, danskt uppehållstillstånd"
+      },
+      {
+        "id": "family",
+        "title": "Nytt från den 1 oktober 2026: familjemedlemmar",
+        "text": "Den som läser en kandidat-, master- eller annan högre utbildning kan i regel inte längre ta med make, maka, partner eller barn med stöd av sitt eget tillstånd. Undantagen är doktorander och fall där EU-regler kräver det. De gamla reglerna gäller en familjemedlem som ansökte före den 1 oktober 2026, och barn om studenten ansökte före det datumet.",
+        "source": "Utlänningslagen (953/2026), 9 n §; Ändringslagen (760/2026), 6 §; Studentförordningen (829/2026), 10 §"
+      },
+      {
+        "id": "after-studies",
+        "title": "Efter examen: upp till ett år för att söka arbete",
+        "text": "Den som har tagit examen från en dansk kandidat-, professionskandidat- eller masterutbildning kan få tillstånd i upp till ett år för att söka arbete, och den som har tagit en dansk doktorsexamen i upp till tre år. Efter annan högre utbildning är det upp till sex månader och beviljas tillsammans med studenttillståndet. Gränsen på ett år gäller sedan den 1 oktober 2026; de gamla reglerna gäller dem som ansökte om eller fick sitt studenttillstånd före det datumet.",
+        "source": "Studentförordningen (829/2026), 5 och 17 §; Utlänningslagen (953/2026), 9 i §"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Utlänningslagen (udlændingeloven, 953/2026), på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/953"
+      },
+      {
+        "label": "Studentförordningen (studieopholdsbekendtgørelsen, 829/2026), på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/829"
+      },
+      {
+        "label": "EU-uppehållsförordningen (EU-opholdsbekendtgørelsen, 1457/2020), på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Ändringslagen (ændringslov, 760/2026), på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/760"
+      },
+      {
+        "label": "Avgiftsförordningen för 2026 (gebyrbekendtgørelse, 1612/2025), på danska",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1612"
+      },
+      {
+        "label": "Life in Denmark, uppehåll för medborgare i EU/EES och Schweiz",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-eu-eea-swiss-citizens"
+      },
+      {
+        "label": "Life in Denmark, uppehåll för medborgare i andra länder",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-non-eu-citizens"
+      },
+      {
+        "label": "su.dk, belopp för studenter som inte bor hos föräldrarna, på danska",
+        "url": "https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende"
+      },
+      {
+        "label": "Köpenhamns universitet, danskt uppehållstillstånd",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit"
+      },
+      {
+        "label": "Köpenhamns universitet, hälsa och säkerhet",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark"
+      }
+    ]
   }
 }

@@ -314,5 +314,134 @@
         "source": "Įsakymas 871/2026, 51 straipsnis"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Persikėlimas studijuoti į Daniją",
+    "intro": "Ko reikia kitos šalies studentui, kad studijų metu galėtų gyventi Danijoje: kaip registruojasi ES piliečiai, kam reikia leidimo gyventi, kiek pinigų reikia parodyti ir kas pasikeitė 2026 m. spalio 1 d. Prie kiekvieno punkto nurodytas įstatymas arba puslapis, kuriuo jis grindžiamas.",
+    "checkedNote": "Parengta automatiškai pagal įstatymų ir įsakymų tekstus retsinformation.dk ir „Life in Denmark“, su.dk bei Kopenhagos universiteto puslapius, skaitytus 2026 m. gruodžio 24 d. Danijos imigracijos institucijų svetainė (nyidanmark.dk) neatsakė, todėl su ja šio teksto nepalyginome. Teisininkas jo taip pat netikrino. Dėl kiekvieno prašymo sprendžia SIRI; šis puslapis nepakeičia jos nurodymų.",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Įstatymai ir puslapiai",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES, Islandijos, Lichtenšteino, Norvegijos ir Šveicarijos piliečiams leidimo gyventi nereikia",
+        "text": "Turėdami galiojančią asmens tapatybės kortelę arba pasą, Danijoje galite būti iki trijų mėnesių. Ilgiau galite likti, jei studijuojate pagal aukštojo mokslo programą valstybės patvirtintoje ar finansuojamoje įstaigoje ir turite pakankamai lėšų. Leidimo dirbti nereikia. Šiaurės šalių piliečiai Danijoje gali gyventi be jokio leidimo.",
+        "source": "Užsieniečių įstatymas (953/2026), 1, 2 ir 14 straipsniai; ES piliečių gyvenimo šalyje įsakymas (1457/2020), 2, 4 ir 7 straipsniai"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Jei būsite ilgiau nei tris mėnesius: ES gyvenimo šalyje dokumentas",
+        "text": "Per tris mėnesius nuo atvykimo kreipkitės į Danijos tarptautinio įdarbinimo ir integracijos agentūrą (SIRI), o per 30 dienų nuo prašymo internetu atvykite asmeniškai. Reikia asmens tapatybės kortelės arba paso, įrodymo, kad esate priimti studijuoti, ir įrodymo, kad turite pakankamai lėšų, arba jūsų pačių pareiškimo apie tai. Dokumentas neturi galiojimo pabaigos, bet pasikeitus buvimo pagrindui, pavyzdžiui, iš studijų į darbą, reikia prašyti naujo. Šiaurės šalių piliečiams jo nereikia.",
+        "source": "ES piliečių gyvenimo šalyje įsakymas (1457/2020), 7, 22, 23 ir 34 straipsniai; Life in Denmark, ES/EEE ir Šveicarijos piliečių gyvenimas Danijoje"
+      },
+      {
+        "id": "cpr",
+        "title": "CPR numeris ir sveikatos priežiūra",
+        "text": "Kad gautumėte gyventojo registracijos numerį (CPR), reikia ES gyvenimo šalyje dokumento arba leidimo gyventi. Su numeriu gaunate sveikatos draudimo kortelę, ir tada gydymas nemokamas, su kai kuriomis išimtimis, pavyzdžiui, odontologija ir kineziterapija. Iki tol ES šalies studentas naudojasi Europos sveikatos draudimo kortele, todėl pasiimkite ją savo šalyje prieš išvykdami.",
+        "source": "Life in Denmark, ES/EEE ir Šveicarijos piliečių gyvenimas Danijoje; Life in Denmark, kitų šalių piliečių gyvenimas Danijoje; Kopenhagos universitetas, sveikata ir sauga"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kitiems: leidimas gyventi studijoms",
+        "text": "Jo reikia, jei būsite ilgiau nei 90 dienų. Aukštojo mokslo studijoms leidimas suteikiamas asmeniui, priimtam į valstybės institucijos patvirtintą programą; programai be tokio patvirtinimo sąlygos griežtesnės, ir teisės dirbti paprastai nėra.",
+        "source": "Užsieniečių įstatymas (953/2026), 9 i straipsnis; Studentų įsakymas (829/2026), 1, 6 ir 16 straipsniai; Kopenhagos universitetas, Danijos leidimas gyventi"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Latvijos nepiliečiai, neapibrėžtos pilietybės asmenys Estijoje ir kitos ES šalies ilgalaikiai gyventojai",
+        "text": "ES piliečių taisyklės galioja ES šalių piliečiams ir jų šeimos nariams. Kaip suprantame taisykles, visiems kitiems reikia leidimo studijoms, taip pat ir asmeniui, turinčiam kitos ES šalies ilgalaikio gyventojo leidimą: atskiros tvarkos jiems Užsieniečių įstatyme neradome. Neradome ir Danijos institucijų paaiškinimo apie tai, todėl dėl savo atvejo klauskite SIRI.",
+        "source": "Užsieniečių įstatymas (953/2026), 2 ir 9 i straipsniai; ES piliečių gyvenimo šalyje įsakymas (1457/2020), 2 straipsnis"
+      },
+      {
+        "id": "conditions",
+        "title": "Sąlygos: tikros studijos ir tėvų sutikimas",
+        "text": "Leidimo nesuteikiama, jei yra pagrindo manyti, kad prašytojas neketina Danijoje studijuoti. Gali būti atsižvelgiama į ankstesnį išsilavinimą, kalbos mokėjimą, ankstesnius leidimus ir pačią įstaigą. Asmeniui iki 18 metų reikia atstovų pagal įstatymą sutikimo ir įstaigos pareiškimo, kad ji padės užtikrinti tinkamas gyvenimo sąlygas.",
+        "source": "Studentų įsakymas (829/2026), 6, 8 ir 9 straipsniai"
+      },
+      {
+        "id": "money",
+        "title": "Kiek pinigų reikia parodyti",
+        "text": "Studijų pašalpos, mokamos ne pas tėvus gyvenančiam studentui, dydžio sumą už kiekvieną leidimo mėnesį, bet ne daugiau kaip už 12 mėnesių. 2027 m. pašalpa yra 7 608 kronos per mėnesį, tad už 12 mėnesių — 91 296 kronos. Pakanka jūsų vardu atidarytos banko sąskaitos išrašo. Pinigų rodyti nereikia, jei jau sumokėjote už studijas bent už pirmąjį semestrą. Negalite gauti viešosios paramos pragyvenimui.",
+        "source": "Studentų įsakymas (829/2026), 7 straipsnis; Užsieniečių įstatymas (953/2026), 9 i straipsnis; su.dk, dydžiai ne pas tėvus gyvenantiems studentams"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur kreiptis ir kokia rinkliava",
+        "text": "Prašymą SIRI pateikiate internetu, o per 14 dienų atvykstate asmeniškai, kad jus nufotografuotų ir paimtų pirštų atspaudus: į tam tikras Danijos atstovybes ar prašymų centrus užsienyje arba į SIRI, jei Danijoje jau esate teisėtai. Rinkliava 2026 m. — 3 060 kronų; 2027 m. rinkliavos 2026 m. gruodžio 24 d. dar nebuvome radę. Kopenhagos universitetas nurodo, kad procesas paprastai trunka du–tris mėnesius ir kad prašymo formą po priėmimo jis atsiunčia pats.",
+        "source": "Užsieniečių įstatymas (953/2026), 9 h ir 9 i straipsniai; Rinkliavų įsakymas 2026 metams (1612/2025); Life in Denmark, kitų šalių piliečių gyvenimas Danijoje; Kopenhagos universitetas, Danijos leidimas gyventi"
+      },
+      {
+        "id": "validity",
+        "title": "Kiek laiko galioja leidimas",
+        "text": "Ne ilgiau nei nustatyta programos trukmė. Jį galima pratęsti vieneriems metams, jei aktyviai studijuojate ir vėluojate ne daugiau kaip vienerius metus. Pratęsti prašykite, kol leidimas dar galioja.",
+        "source": "Studentų įsakymas (829/2026), 11 straipsnis; Užsieniečių įstatymas (953/2026), 9 i straipsnis"
+      },
+      {
+        "id": "work",
+        "title": "Darbas studijų metu: iki 90 valandų per mėnesį",
+        "text": "Valandos skaičiuojamos už kiekvieną kalendorinį mėnesį. Birželį, liepą ir rugpjūtį galite dirbti visą darbo dieną. Visą darbo dieną gali trukti ir privaloma praktika, kuri yra programos dalis.",
+        "source": "Studentų įsakymas (829/2026), 16 straipsnis"
+      },
+      {
+        "id": "progress",
+        "title": "Turite aktyviai studijuoti",
+        "text": "Įstaiga praneša SIRI, jei studentas aktyviai nestudijuoja, ir tada leidimas gali būti panaikintas. Jis gali būti panaikintas ir pažeidus jo sąlygas, pavyzdžiui, dirbant daugiau, nei leidžiama. Pavyzdžiui, Kopenhagos universitetas iš šio leidimo turėtojų reikalauja dalykų, kurių apimtis per metus būtų bent 40 ECTS kreditų, o per semestrą — bent 15.",
+        "source": "Užsieniečių įstatymas (953/2026), 19 straipsnis; Studentų įsakymas (829/2026), 6 straipsnis; Kopenhagos universitetas, Danijos leidimas gyventi"
+      },
+      {
+        "id": "family",
+        "title": "Naujiena nuo 2026 m. spalio 1 d.: šeimos nariai",
+        "text": "Bakalauro, magistrantūros ar kitos aukštojo mokslo programos studentas paprastai nebegali savo leidimo pagrindu atsivežti sutuoktinio, partnerio ar vaikų. Išimtis — doktorantai ir atvejai, kai to reikalauja ES taisyklės. Senosios taisyklės galioja šeimos nariui, pateikusiam prašymą iki 2026 m. spalio 1 d., ir vaikams, jei studentas prašymą pateikė iki tos dienos.",
+        "source": "Užsieniečių įstatymas (953/2026), 9 n straipsnis; Pakeitimų įstatymas (760/2026), 6 straipsnis; Studentų įsakymas (829/2026), 10 straipsnis"
+      },
+      {
+        "id": "after-studies",
+        "title": "Baigus studijas: iki vienerių metų darbo paieškai",
+        "text": "Danijos bakalauro, profesinio bakalauro ar magistrantūros absolventas darbo paieškai gali gauti leidimą iki vienerių metų, o Danijos doktorantūros absolventas — iki trejų. Po kitų aukštojo mokslo programų jis suteikiamas iki šešių mėnesių, kartu su studento leidimu. Vienerių metų riba galioja nuo 2026 m. spalio 1 d.; senosios taisyklės taikomos tiems, kurie studento leidimo prašė arba jį gavo iki tos dienos.",
+        "source": "Studentų įsakymas (829/2026), 5 ir 17 straipsniai; Užsieniečių įstatymas (953/2026), 9 i straipsnis"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Užsieniečių įstatymas (udlændingeloven, 953/2026), danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/953"
+      },
+      {
+        "label": "Studentų įsakymas (studieopholdsbekendtgørelsen, 829/2026), danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/829"
+      },
+      {
+        "label": "ES piliečių gyvenimo šalyje įsakymas (EU-opholdsbekendtgørelsen, 1457/2020), danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Pakeitimų įstatymas (ændringslov, 760/2026), danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/760"
+      },
+      {
+        "label": "Rinkliavų įsakymas 2026 metams (gebyrbekendtgørelse, 1612/2025), danų kalba",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1612"
+      },
+      {
+        "label": "Life in Denmark, ES/EEE ir Šveicarijos piliečių gyvenimas Danijoje",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-eu-eea-swiss-citizens"
+      },
+      {
+        "label": "Life in Denmark, kitų šalių piliečių gyvenimas Danijoje",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-non-eu-citizens"
+      },
+      {
+        "label": "su.dk, dydžiai ne pas tėvus gyvenantiems studentams, danų kalba",
+        "url": "https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende"
+      },
+      {
+        "label": "Kopenhagos universitetas, Danijos leidimas gyventi",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit"
+      },
+      {
+        "label": "Kopenhagos universitetas, sveikata ir sauga",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark"
+      }
+    ]
   }
 }

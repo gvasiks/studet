@@ -314,5 +314,134 @@
         "source": "Asetus 871/2026, 51 §"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Muutto Tanskaan opiskelemaan",
+    "intro": "Mitä toisesta maasta tuleva opiskelija tarvitsee asuakseen Tanskassa opintojen aikana: miten EU-kansalaiset rekisteröityvät, kuka tarvitsee oleskeluluvan, paljonko rahaa on näytettävä ja mikä muuttui 1. lokakuuta 2026. Jokaisessa kohdassa mainitaan laki tai sivu, johon se perustuu.",
+    "checkedNote": "Laadittu automaattisesti retsinformation.dk-sivuston laeista ja asetuksista sekä Life in Denmarkin, su.dk:n ja Kööpenhaminan yliopiston sivuista, jotka luimme 24. joulukuuta 2026. Tanskan maahanmuuttoviranomaisten sivusto (nyidanmark.dk) ei vastannut, joten emme ole verranneet tekstiä siihen. Juristikaan ei ole tarkistanut sitä. Jokaisen hakemuksen ratkaisee SIRI; tämä sivu ei korvaa sen ohjeita.",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lait ja sivut",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EU:n, Islannin, Liechtensteinin, Norjan ja Sveitsin kansalaiset eivät tarvitse oleskelulupaa",
+        "text": "Voimassa olevalla henkilökortilla tai passilla he saavat oleskella Tanskassa enintään kolme kuukautta. Opiskelija saa jäädä pidempään, jos hän on kirjoilla korkeakoulutuksessa valtion hyväksymässä tai rahoittamassa oppilaitoksessa ja hänellä on riittävät varat. Työlupaa ei tarvita. Pohjoismaiden kansalaiset saavat asua Tanskassa ilman mitään lupaa.",
+        "source": "Ulkomaalaislaki (953/2026), 1, 2 ja 14 §; EU-oleskeluasetus (1457/2020), 2, 4 ja 7 §"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Yli kolme kuukautta: EU-oleskeluasiakirja",
+        "text": "Hae asiakirjaa Tanskan kansainvälisen rekrytoinnin ja kotouttamisen virastolta (SIRI) kolmen kuukauden kuluessa saapumisesta ja käy sen jälkeen paikan päällä 30 päivän kuluessa verkkohakemuksesta. Tarvitset henkilökortin tai passin, todistuksen opiskelupaikasta sekä todistuksen riittävistä varoista tai oman vakuutuksesi siitä, että sinulla on ne. Asiakirjalla ei ole viimeistä voimassaolopäivää, mutta jos oleskelusi peruste muuttuu, esimerkiksi opinnoista työhön, haet uutta. Pohjoismaiden kansalaiset eivät tarvitse sitä.",
+        "source": "EU-oleskeluasetus (1457/2020), 7, 22, 23 ja 34 §; Life in Denmark, EU/ETA-maiden ja Sveitsin kansalaisten oleskelu"
+      },
+      {
+        "id": "cpr",
+        "title": "CPR-numero ja terveydenhuolto",
+        "text": "Saadaksesi tanskalaisen henkilötunnuksen (CPR) tarvitset EU-oleskeluasiakirjan tai oleskeluluvan. Numeron myötä saat sairausvakuutuskortin, ja hoito on silloin maksutonta muutamin poikkeuksin, joita ovat esimerkiksi hammashoito ja fysioterapia. Siihen asti EU-maasta tuleva opiskelija käyttää eurooppalaista sairaanhoitokorttia, joten hanki se kotimaassasi ennen lähtöä.",
+        "source": "Life in Denmark, EU/ETA-maiden ja Sveitsin kansalaisten oleskelu; Life in Denmark, muiden maiden kansalaisten oleskelu; Kööpenhaminan yliopisto, terveys ja turvallisuus"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kaikki muut: oleskelulupa opintoja varten",
+        "text": "Se tarvitaan, jos oleskelet yli 90 päivää. Korkeakouluopintoihin lupa myönnetään henkilölle, joka on hyväksytty valtion viranomaisen hyväksymään koulutukseen; ilman tällaista hyväksyntää olevassa koulutuksessa ehdot ovat tiukemmat, eikä oikeutta tehdä työtä yleensä ole.",
+        "source": "Ulkomaalaislaki (953/2026), 9 i §; Opiskelija-asetus (829/2026), 1, 6 ja 16 §; Kööpenhaminan yliopisto, Tanskan oleskelulupa"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Latvian ei-kansalaiset, henkilöt, joiden kansalaisuus on Virossa määrittelemätön, ja toisessa EU-maassa pitkään oleskelleet",
+        "text": "EU-kansalaisten säännöt koskevat EU-maiden kansalaisia ja heidän perheenjäseniään. Käsityksemme mukaan kaikki muut tarvitsevat luvan opintoja varten, myös henkilö, jolla on toisen EU-maan myöntämä pitkään oleskelleen oleskelulupa: emme löytäneet ulkomaalaislaista heille erillistä menettelyä. Emme löytäneet asiasta myöskään Tanskan viranomaisten kannanottoa, joten kysy omasta tapauksestasi SIRI:ltä.",
+        "source": "Ulkomaalaislaki (953/2026), 2 ja 9 i §; EU-oleskeluasetus (1457/2020), 2 §"
+      },
+      {
+        "id": "conditions",
+        "title": "Ehdot: todelliset opinnot ja vanhempien suostumus",
+        "text": "Lupa evätään, jos on syytä olettaa, ettei hakija aio opiskella Tanskassa. Huomioon voidaan ottaa aiempi koulutus, kielitaito, aiemmat luvat ja itse oppilaitos. Alle 18-vuotias hakija tarvitsee huoltajiensa suostumuksen ja oppilaitoksen vakuutuksen siitä, että se auttaa varmistamaan asianmukaiset olot oleskelun aikana.",
+        "source": "Opiskelija-asetus (829/2026), 6, 8 ja 9 §"
+      },
+      {
+        "id": "money",
+        "title": "Paljonko rahaa on näytettävä",
+        "text": "Muualla kuin vanhempiensa luona asuvan opiskelijan opintotuki jokaiselta luvan voimassaolokuukaudelta, kuitenkin enintään 12 kuukaudelta. Vuonna 2027 tuki on 7 608 kruunua kuukaudessa, joten 12 kuukaudelta summa on 91 296 kruunua. Omissa nimissäsi olevan pankkitilin tiliote riittää. Rahoja ei tarvitse näyttää, jos olet jo maksanut lukukausimaksun vähintään ensimmäiseltä lukukaudelta. Et saa ottaa vastaan julkista tukea toimeentuloosi.",
+        "source": "Opiskelija-asetus (829/2026), 7 §; Ulkomaalaislaki (953/2026), 9 i §; su.dk, muualla kuin vanhempien luona asuvien opiskelijoiden tuki"
+      },
+      {
+        "id": "submitting",
+        "title": "Missä haetaan ja mitä se maksaa",
+        "text": "Haet lupaa SIRI:ltä verkossa ja käyt 14 päivän kuluessa henkilökohtaisesti valokuvattavana ja antamassa sormenjäljet: tietyissä Tanskan edustustoissa tai hakukeskuksissa ulkomailla tai SIRI:ssä, jos oleskelet jo laillisesti Tanskassa. Maksu on 3 060 kruunua vuonna 2026; vuoden 2027 maksua emme olleet löytäneet 24. joulukuuta 2026. Kööpenhaminan yliopisto kertoo, että käsittely kestää yleensä kahdesta kolmeen kuukautta ja että se lähettää hakulomakkeen itse opiskelijaksi hyväksymisen jälkeen.",
+        "source": "Ulkomaalaislaki (953/2026), 9 h ja 9 i §; Vuoden 2026 maksuasetus (1612/2025); Life in Denmark, muiden maiden kansalaisten oleskelu; Kööpenhaminan yliopisto, Tanskan oleskelulupa"
+      },
+      {
+        "id": "validity",
+        "title": "Kuinka kauan lupa on voimassa",
+        "text": "Enintään koulutuksen ohjeellisen keston ajan. Sitä voidaan jatkaa yhdellä vuodella, jos opiskelet aktiivisesti ja olet jäljessä enintään vuoden. Hae jatkoa ennen luvan päättymistä.",
+        "source": "Opiskelija-asetus (829/2026), 11 §; Ulkomaalaislaki (953/2026), 9 i §"
+      },
+      {
+        "id": "work",
+        "title": "Työnteko opintojen aikana: enintään 90 tuntia kuukaudessa",
+        "text": "Tunnit lasketaan kultakin kalenterikuukaudelta. Kesä-, heinä- ja elokuussa saat tehdä kokoaikatyötä. Myös koulutukseen kuuluva pakollinen harjoittelu voi olla kokoaikaista.",
+        "source": "Opiskelija-asetus (829/2026), 16 §"
+      },
+      {
+        "id": "progress",
+        "title": "Sinun on opiskeltava aktiivisesti",
+        "text": "Oppilaitos ilmoittaa SIRI:lle, jos opiskelija ei opiskele aktiivisesti, ja lupa voidaan silloin peruuttaa. Se voidaan peruuttaa myös, jos rikot sen ehtoja, esimerkiksi teet työtä enemmän kuin on sallittu. Esimerkiksi Kööpenhaminan yliopisto vaatii tämän luvan haltijoilta kursseja vähintään 40 ECTS-opintopisteen verran vuodessa ja vähintään 15 lukukaudessa.",
+        "source": "Ulkomaalaislaki (953/2026), 19 §; Opiskelija-asetus (829/2026), 6 §; Kööpenhaminan yliopisto, Tanskan oleskelulupa"
+      },
+      {
+        "id": "family",
+        "title": "Uutta 1. lokakuuta 2026 alkaen: perheenjäsenet",
+        "text": "Kandidaatti-, maisteri- tai muussa korkeakoulutuksessa opiskeleva ei enää yleensä voi tuoda puolisoa, kumppania tai lapsia oman lupansa perusteella. Poikkeuksia ovat tohtoriopiskelijat ja tapaukset, joissa EU-säännöt sitä edellyttävät. Vanhat säännöt koskevat perheenjäsentä, joka haki lupaa ennen 1. lokakuuta 2026, ja lapsia, jos opiskelija haki lupaa ennen tuota päivää.",
+        "source": "Ulkomaalaislaki (953/2026), 9 n §; Muutoslaki (760/2026), 6 §; Opiskelija-asetus (829/2026), 10 §"
+      },
+      {
+        "id": "after-studies",
+        "title": "Valmistumisen jälkeen: enintään vuosi työnhakuun",
+        "text": "Tanskalaisesta kandidaatti-, ammattikandidaatti- tai maisterikoulutuksesta valmistunut voi saada työnhakuun luvan enintään yhdeksi vuodeksi ja tanskalaisesta tohtorikoulutuksesta valmistunut enintään kolmeksi vuodeksi. Muun korkeakoulutuksen jälkeen aika on enintään kuusi kuukautta, ja se myönnetään yhdessä opiskelijan luvan kanssa. Yhden vuoden raja on ollut voimassa 1. lokakuuta 2026 alkaen; vanhat säännöt koskevat niitä, jotka hakivat opiskelijan lupaa tai saivat sen ennen tuota päivää.",
+        "source": "Opiskelija-asetus (829/2026), 5 ja 17 §; Ulkomaalaislaki (953/2026), 9 i §"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ulkomaalaislaki (udlændingeloven, 953/2026), tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/953"
+      },
+      {
+        "label": "Opiskelija-asetus (studieopholdsbekendtgørelsen, 829/2026), tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/829"
+      },
+      {
+        "label": "EU-oleskeluasetus (EU-opholdsbekendtgørelsen, 1457/2020), tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Muutoslaki (ændringslov, 760/2026), tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/760"
+      },
+      {
+        "label": "Vuoden 2026 maksuasetus (gebyrbekendtgørelse, 1612/2025), tanskaksi",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1612"
+      },
+      {
+        "label": "Life in Denmark, EU/ETA-maiden ja Sveitsin kansalaisten oleskelu",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-eu-eea-swiss-citizens"
+      },
+      {
+        "label": "Life in Denmark, muiden maiden kansalaisten oleskelu",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-non-eu-citizens"
+      },
+      {
+        "label": "su.dk, muualla kuin vanhempien luona asuvien opiskelijoiden tuki, tanskaksi",
+        "url": "https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende"
+      },
+      {
+        "label": "Kööpenhaminan yliopisto, Tanskan oleskelulupa",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit"
+      },
+      {
+        "label": "Kööpenhaminan yliopisto, terveys ja turvallisuus",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark"
+      }
+    ]
   }
 }
