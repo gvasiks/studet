@@ -354,5 +354,128 @@
         "source": "Højskoleloven, kapitel 5, § 1; Højskoleforordningen, kapitel 12, § 2"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Flyt til Sverige for at studere",
+    "intro": "Hvad en studerende fra et andet land skal bruge for at bo i Sverige under studierne: hvad EU-borgere gør, hvem der skal have opholdstilladelse, hvor mange penge der skal vises, og hvilke regler der gælder efter studiestart. Ved hvert punkt står den lov eller den myndighedsside, det bygger på.",
+    "checkedNote": "Udarbejdet automatisk ud fra lovteksterne på riksdagen.se og sider fra Migrationsverket (den svenske migrationsmyndighed) og Skatteverket (den svenske skattemyndighed), som vi læste dem den 24. december 2026. Reglerne blev ændret den 11. juni 2026, så ældre råd kan være forældede. Ingen jurist har kontrolleret teksten. Migrationsverket afgør hver ansøgning; denne side erstatter ikke dets vejledning.",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Love og sider",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Borgere i EU og EØS behøver ikke opholdstilladelse",
+        "text": "Med et gyldigt pas eller nationalt identitetskort må de opholde sig i Sverige i op til tre måneder uden andre betingelser. Ved længere ophold har en studerende opholdsret, hvis vedkommende er indskrevet på en anerkendt uddannelsesinstitution, erklærer at have tilstrækkelige midler til at forsørge sig selv og har en omfattende sygeforsikring, der gælder i Sverige. Man behøver ikke kontakte Migrationsverket.",
+        "source": "Udlændingeloven (2005:716), kapitel 3 a, §§ 1 og 3; migrationsverket.se, EU- og EØS-borgere"
+      },
+      {
+        "id": "population-register",
+        "title": "Hvis du skal bo i Sverige i et år eller længere: folkeregistret",
+        "text": "Du anmelder flytningen til Skatteverket senest en uge efter, at du har været i landet i tre måneder, og møder personligt op til identitetskontrol. En studerende fra EU eller EØS viser pas eller identitetskort, bekræftelse på studierne og sin fulde adresse (en »c/o«-adresse godtages ikke) og oplyser at kunne forsørge sig selv. Når du er registreret, får du et svensk personnummer. Varer studierne under 12 måneder, spørger myndigheden, hvad du har tænkt dig at gøre bagefter.",
+        "source": "Folkeregisterloven (1991:481), §§ 3, 4, 26 og 26 a; skatteverket.se, studier i Sverige"
+      },
+      {
+        "id": "swiss-long-term",
+        "title": "Schweiziske statsborgere og fastboende udlændinge i et andet EU-land: deres egen tilladelse",
+        "text": "Til et ophold på mere end tre måneder skal de have opholdstilladelse, men på særskilte og enklere vilkår: de må søge, mens de allerede er i Sverige. Schweiziske statsborgere må begynde at studere før afgørelsen og betaler intet ansøgningsgebyr. Den anden gruppe er personer med EU-status som fastboende udlænding i en anden medlemsstat. En ikke-borger i Letland eller en person med uafklaret statsborgerskab i Estland hører kun til den, hvis vedkommende har den status.",
+        "source": "Udlændingeforordningen (2006:97), kapitel 4, §§ 9 og 17, og kapitel 8, § 5; Udlændingeloven (2005:716), kapitel 5 b, § 10; migrationsverket.se, schweiziske statsborgere; migrationsverket.se, fastboende udlændinge i et andet EU-land"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alle andre: opholdstilladelse til videregående studier",
+        "text": "Den er nødvendig til studier, der varer mere end tre måneder. Tilladelsen gives til en person, der er optaget på fuldtidsstudier i Sverige og har betalt en eventuel studieafgift; fjernstudier tæller ikke. Som hovedregel skal tilladelsen søges og gives, før du rejser ind i Sverige.",
+        "source": "Udlændingeloven (2005:716), kapitel 2, § 5, og kapitel 5 b, §§ 3 og 15; migrationsverket.se, videregående studier"
+      },
+      {
+        "id": "conditions",
+        "title": "Betingelser: midler, forsikring og gyldigt pas",
+        "text": "Du skal vise, at du har penge nok til at leve i tilladelsens løbetid og til hjemrejsen. Varer opholdet højst et år, skal du også have, eller have søgt om, en omfattende sygeforsikring, der gælder i Sverige. En ansøger under 18 år skal have samtykke fra sine værger. Tilladelsen gælder aldrig længere end passet.",
+        "source": "Udlændingeloven (2005:716), kapitel 5 b, § 9; Udlændingeforordningen (2006:97), kapitel 4, § 23; migrationsverket.se, videregående studier"
+      },
+      {
+        "id": "money",
+        "title": "Hvor mange penge du skal vise, og gebyret",
+        "text": "For ansøgninger i 2026 er det mindst 10.656 svenske kroner om måneden; der fastsættes et nyt beløb for hvert år, og den 24. december 2026 stod beløbet for 2027 endnu ikke på siden. Penge fra slægtninge tæller kun, hvis de står på din egen konto, og du kan bruge dem; en privatperson kan ikke være sponsor. Ansøgningsgebyret er 1.500 svenske kroner for en voksen og 750 for en person under 18 år; visse stipendiater og borgere i Japan betaler det ikke.",
+        "source": "Udlændingeforordningen (2006:97), kapitel 8, § 5; migrationsverket.se, videregående studier"
+      },
+      {
+        "id": "submitting",
+        "title": "Hvor du søger, og hvor lang tid det tager",
+        "text": "Ansøgningen indgives online i Migrationsverkets e-tjeneste, når du er blevet optaget og har betalt en eventuel studieafgift. Før afgørelsen skal du vise dit pas: de fleste gør det i en app, andre på en svensk ambassade eller et generalkonsulat. Afgørelsen skal træffes inden for 90 dage efter ansøgningen; fristen kan forlænges, hvis der mangler dokumenter.",
+        "source": "Udlændingeforordningen (2006:97), kapitel 4 a, § 1; migrationsverket.se, videregående studier"
+      },
+      {
+        "id": "validity",
+        "title": "Hvor længe tilladelsen gælder",
+        "text": "Den gives for mindst et år eller for studiernes varighed, hvis de er kortere. I praksis gælder den i et eller højst to år, afhængigt af universitetet; Migrationsverket har en liste over de universiteter, hvor to år er muligt. Tilladelsen kan forlænges.",
+        "source": "Udlændingeloven (2005:716), kapitel 5 b, §§ 3 og 17; migrationsverket.se, videregående studier"
+      },
+      {
+        "id": "address",
+        "title": "Oplys din adresse inden for 30 dage",
+        "text": "En studerende med opholdstilladelse oplyser adressen på sin bolig i Sverige til Migrationsverket senest 30 dage efter at være rejst ind i landet med tilladelsen og en ny adresse inden for 30 dage efter flytningen. Det gælder ikke dem, der er registreret i folkeregistret.",
+        "source": "Udlændingeforordningen (2006:97), kapitel 4 a, § 8"
+      },
+      {
+        "id": "work",
+        "title": "Arbejde under studierne: op til 15 timer om ugen",
+        "text": "Grænsen gælder bachelor- og masterstuderende, hvis tilladelse er givet den 11. juni 2026 eller senere. Den gælder ikke i juni, juli og august og heller ikke arbejde, der hører til studierne, for eksempel praktik. Arbejder du mere, kan tilladelsen blive inddraget eller ikke forlænget. Borgere i EU og EØS med opholdsret har ingen sådan grænse.",
+        "source": "Udlændingeforordningen (2006:97), kapitel 5, § 2 a; Udlændingeloven (2005:716), kapitel 2, § 8 c, og kapitel 5 b, §§ 18 og 22; migrationsverket.se, videregående studier"
+      },
+      {
+        "id": "progress",
+        "title": "Studiefremdriften påvirker tilladelsen",
+        "text": "Du skal gennemføre 62,5 procent af studierne det første år og 75 procent hvert senere år; ved fuldtidsstudier er det 37,5 og 45 studiepoint. Ellers kan tilladelsen blive inddraget eller ikke forlænget, medmindre der er særlige grunde som sygdom. For tilladelser givet før den 11. juni 2026 gælder de tidligere, lavere krav.",
+        "source": "Udlændingeforordningen (2006:97), kapitel 4 a, § 1 a; Udlændingeloven (2005:716), kapitel 5 b, §§ 18 og 22; migrationsverket.se, forlængelse af tilladelse til studier"
+      },
+      {
+        "id": "after-studies",
+        "title": "Efter eksamen: et år til at søge arbejde",
+        "text": "En færdiguddannet kan få tilladelse i et år til at søge arbejde eller undersøge muligheden for at starte virksomhed. Den gennemførte uddannelse skal have varet mindst to semestre, og du skal have eksamensbeviset, tilstrækkelige midler og ved et kort ophold sygeforsikring. Du skal søge, før tilladelsen til studier udløber.",
+        "source": "Udlændingeloven (2005:716), kapitel 5 b, §§ 8 og 9; migrationsverket.se, jobsøgning efter studierne"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Udlændingeloven (utlänningslagen, 2005:716), på svensk",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningslag-2005716_sfs-2005-716/"
+      },
+      {
+        "label": "Udlændingeforordningen (utlänningsförordningen, 2006:97), på svensk",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningsforordning-200697_sfs-2006-97/"
+      },
+      {
+        "label": "Folkeregisterloven (folkbokföringslagen, 1991:481), på svensk",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1991481_sfs-1991-481/"
+      },
+      {
+        "label": "migrationsverket.se, videregående studier",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, EU- og EØS-borgere",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, schweiziske statsborgere",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/swiss-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, fastboende udlændinge i et andet EU-land",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/long-term-residents-in-another-eu-country.html"
+      },
+      {
+        "label": "migrationsverket.se, forlængelse af tilladelse til studier",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, jobsøgning efter studierne",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html"
+      },
+      {
+        "label": "skatteverket.se, studier i Sverige",
+        "url": "https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/individualsandemployees/movingtosweden/citizenofeueeacountry/youarestudying.4.5a85666214dbad743ffff78.html"
+      }
+    ]
   }
 }

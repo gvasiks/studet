@@ -354,5 +354,128 @@
         "source": "Aukštojo mokslo įstatymas, 5 skyriaus 1 straipsnis; Aukštojo mokslo nuostatai, 12 skyriaus 2 straipsnis"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Persikėlimas studijuoti į Švediją",
+    "intro": "Ko reikia kitos šalies studentui, kad studijų metu gyventų Švedijoje: ką daro ES piliečiai, kam reikia leidimo gyventi, kiek pinigų reikia parodyti ir kokios taisyklės galioja pradėjus studijas. Prie kiekvieno punkto nurodytas įstatymas arba institucijos puslapis, kuriuo jis pagrįstas.",
+    "checkedNote": "Parengta automatiškai pagal įstatymų tekstus svetainėje riksdagen.se ir Švedijos migracijos agentūros bei mokesčių agentūros puslapius, skaitytus 2026 m. gruodžio 24 d. Taisyklės pasikeitė 2026 m. birželio 11 d., todėl senesni patarimai gali būti pasenę. Teisininkas šio teksto netikrino. Dėl kiekvieno prašymo sprendžia Migracijos agentūra; šis puslapis nepakeičia jos nurodymų.",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Įstatymai ir puslapiai",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES ir EEE šalių piliečiams leidimo gyventi nereikia",
+        "text": "Turėdami galiojantį pasą arba asmens tapatybės kortelę, jie gali būti Švedijoje iki trijų mėnesių be kitų sąlygų. Ilgiau studentas turi teisę gyventi, jei yra priimtas į pripažintą švietimo įstaigą, patvirtina, kad turi pakankamai lėšų pragyventi, ir turi visapusišką Švedijoje galiojantį sveikatos draudimą. Kreiptis į Švedijos migracijos agentūrą nereikia.",
+        "source": "Užsieniečių įstatymas (2005:716), 3 a skyriaus 1 ir 3 straipsniai; migrationsverket.se, ES ir EEE piliečiai"
+      },
+      {
+        "id": "population-register",
+        "title": "Jei Švedijoje gyvensite metus ar ilgiau: gyventojų registras",
+        "text": "Apie persikėlimą pranešate Švedijos mokesčių agentūrai ne vėliau kaip per savaitę po to, kai šalyje išbuvote tris mėnesius, ir atvykstate asmeniškai, kad būtų patikrinta tapatybė. Studentas iš ES ar EEE pateikia pasą arba asmens tapatybės kortelę, studijų patvirtinimą, visą adresą („c/o“ adresas netinka) ir nurodo, kad gali save išlaikyti. Užregistravus suteikiamas asmens kodas. Jei studijos trunka trumpiau nei 12 mėnesių, agentūra klausia, ką planuojate daryti vėliau.",
+        "source": "Gyventojų registracijos įstatymas (1991:481), 3, 4, 26 ir 26 a straipsniai; skatteverket.se, studijos Švedijoje"
+      },
+      {
+        "id": "swiss-long-term",
+        "title": "Šveicarijos piliečiai ir kitos ES šalies ilgalaikiai gyventojai: atskiras leidimas",
+        "text": "Jei būna ilgiau nei tris mėnesius, jiems reikia leidimo gyventi, bet atskiromis, paprastesnėmis sąlygomis: prašyti galima jau esant Švedijoje. Šveicarijos piliečiai gali pradėti studijas dar negavę sprendimo ir nemoka prašymo rinkliavos. Antroji grupė – asmenys, turintys ES ilgalaikio gyventojo statusą kitoje valstybėje narėje. Latvijos nepilietis arba neapibrėžtos pilietybės asmuo Estijoje jai priklauso tik tuo atveju, jei turi šį statusą.",
+        "source": "Užsieniečių nuostatai (2006:97), 4 skyriaus 9 ir 17 straipsniai, ir 8 skyriaus 5 straipsnis; Užsieniečių įstatymas (2005:716), 5 b skyriaus 10 straipsnis; migrationsverket.se, Šveicarijos piliečiai; migrationsverket.se, kitos ES šalies ilgalaikiai gyventojai"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Visiems kitiems: leidimas gyventi aukštojo mokslo studijoms",
+        "text": "Jo reikia ilgesnėms nei trijų mėnesių studijoms. Leidimas išduodamas asmeniui, kuris priimtas į viso krūvio studijas Švedijoje ir sumokėjo studijų kainą, jei ji taikoma; nuotolinės studijos neįskaitomos. Paprastai leidimo reikia prašyti ir jį gauti prieš atvykstant į Švediją.",
+        "source": "Užsieniečių įstatymas (2005:716), 2 skyriaus 5 straipsnis, ir 5 b skyriaus 3 ir 15 straipsniai; migrationsverket.se, aukštojo mokslo studijos"
+      },
+      {
+        "id": "conditions",
+        "title": "Sąlygos: lėšos, draudimas ir galiojantis pasas",
+        "text": "Turite įrodyti, kad pinigų užteks pragyventi visą leidimo laiką ir grįžti atgal. Jei būsite ne ilgiau kaip vienus metus, taip pat turite turėti visapusišką Švedijoje galiojantį sveikatos draudimą arba būti pateikę prašymą jį gauti. Jaunesniam nei 18 metų prašytojui reikia globėjų sutikimo. Leidimas niekada negalioja ilgiau nei pasas.",
+        "source": "Užsieniečių įstatymas (2005:716), 5 b skyriaus 9 straipsnis; Užsieniečių nuostatai (2006:97), 4 skyriaus 23 straipsnis; migrationsverket.se, aukštojo mokslo studijos"
+      },
+      {
+        "id": "money",
+        "title": "Kiek pinigų reikia parodyti ir kokia rinkliava",
+        "text": "2026 metais teikiamiems prašymams – ne mažiau kaip 10 656 kronos per mėnesį; kiekvieniems metams nustatoma nauja suma, ir 2026 m. gruodžio 24 d. puslapyje 2027 metų sumos dar nebuvo. Giminaičių pinigai įskaitomi tik tada, jei jie yra jūsų sąskaitoje ir galite jais naudotis; privatus asmuo negali būti rėmėjas. Prašymo rinkliava – 1 500 kronų suaugusiajam ir 750 kronų jaunesniam nei 18 metų asmeniui; kai kurie stipendininkai ir Japonijos piliečiai jos nemoka.",
+        "source": "Užsieniečių nuostatai (2006:97), 8 skyriaus 5 straipsnis; migrationsverket.se, aukštojo mokslo studijos"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur teikti prašymą ir kiek tai trunka",
+        "text": "Prašymas teikiamas internetu, Migracijos agentūros e. paslaugoje, kai jau esate priimti ir sumokėjote studijų kainą, jei ji taikoma. Prieš sprendimą turite parodyti pasą: dauguma tai daro programėlėje, kiti – Švedijos ambasadoje arba generaliniame konsulate. Sprendimas turi būti priimtas per 90 dienų nuo prašymo pateikimo; jei trūksta dokumentų, terminas gali būti pratęstas.",
+        "source": "Užsieniečių nuostatai (2006:97), 4 a skyriaus 1 straipsnis; migrationsverket.se, aukštojo mokslo studijos"
+      },
+      {
+        "id": "validity",
+        "title": "Kiek laiko galioja leidimas",
+        "text": "Jis išduodamas bent vieniems metams arba studijų laikui, jei šis trumpesnis. Praktiškai tai vieni ar daugiausia dveji metai, atsižvelgiant į aukštąją mokyklą; Migracijos agentūra skelbia aukštųjų mokyklų, kuriose galimi dveji metai, sąrašą. Leidimą galima pratęsti.",
+        "source": "Užsieniečių įstatymas (2005:716), 5 b skyriaus 3 ir 17 straipsniai; migrationsverket.se, aukštojo mokslo studijos"
+      },
+      {
+        "id": "address",
+        "title": "Adresą praneškite per 30 dienų",
+        "text": "Studentas, turintis leidimą gyventi, praneša Migracijos agentūrai savo gyvenamosios vietos Švedijoje adresą ne vėliau kaip per 30 dienų nuo atvykimo į šalį su leidimu, o adreso pasikeitimą – per 30 dienų nuo persikėlimo. Tai netaikoma tiems, kurie yra gyventojų registre.",
+        "source": "Užsieniečių nuostatai (2006:97), 4 a skyriaus 8 straipsnis"
+      },
+      {
+        "id": "work",
+        "title": "Darbas studijų metu: iki 15 valandų per savaitę",
+        "text": "Riba taikoma bakalauro ir magistro studentams, kurių leidimas išduotas 2026 m. birželio 11 d. arba vėliau. Ji netaikoma birželį, liepą ir rugpjūtį bei su studijomis susijusiam darbui, pavyzdžiui, praktikai. Dirbant daugiau leidimas gali būti panaikintas arba nepratęstas. ES ir EEE piliečiams, turintiems teisę gyventi, tokios ribos nėra.",
+        "source": "Užsieniečių nuostatai (2006:97), 5 skyriaus 2 a straipsnis; Užsieniečių įstatymas (2005:716), 2 skyriaus 8 c straipsnis, ir 5 b skyriaus 18 ir 22 straipsniai; migrationsverket.se, aukštojo mokslo studijos"
+      },
+      {
+        "id": "progress",
+        "title": "Leidimui turi įtakos studijų pažanga",
+        "text": "Pirmaisiais metais turite baigti 62,5 procento studijų, o kiekvienais vėlesniais – 75 procentus; studijuojant visu krūviu tai 37,5 ir 45 kreditai. Kitaip leidimas gali būti panaikintas arba nepratęstas, nebent yra ypatingų priežasčių, pavyzdžiui, liga. Leidimams, išduotiems iki 2026 m. birželio 11 d., taikomi ankstesni, žemesni reikalavimai.",
+        "source": "Užsieniečių nuostatai (2006:97), 4 a skyriaus 1 a straipsnis; Užsieniečių įstatymas (2005:716), 5 b skyriaus 18 ir 22 straipsniai; migrationsverket.se, studijų leidimo pratęsimas"
+      },
+      {
+        "id": "after-studies",
+        "title": "Baigus studijas: metai darbo paieškai",
+        "text": "Absolventas gali gauti leidimą vieniems metams ieškoti darbo arba išsiaiškinti galimybes pradėti verslą. Baigta programa turi būti trukusi bent du semestrus, be to, reikia jos baigimo diplomo, pakankamai lėšų ir, jei būnama trumpai, sveikatos draudimo. Prašymą turite pateikti, kol galioja leidimas studijoms.",
+        "source": "Užsieniečių įstatymas (2005:716), 5 b skyriaus 8 ir 9 straipsniai; migrationsverket.se, darbo paieška po studijų"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Užsieniečių įstatymas (utlänningslagen, 2005:716), švedų kalba",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningslag-2005716_sfs-2005-716/"
+      },
+      {
+        "label": "Užsieniečių nuostatai (utlänningsförordningen, 2006:97), švedų kalba",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningsforordning-200697_sfs-2006-97/"
+      },
+      {
+        "label": "Gyventojų registracijos įstatymas (folkbokföringslagen, 1991:481), švedų kalba",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1991481_sfs-1991-481/"
+      },
+      {
+        "label": "migrationsverket.se, aukštojo mokslo studijos",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, ES ir EEE piliečiai",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, Šveicarijos piliečiai",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/swiss-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, kitos ES šalies ilgalaikiai gyventojai",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/long-term-residents-in-another-eu-country.html"
+      },
+      {
+        "label": "migrationsverket.se, studijų leidimo pratęsimas",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, darbo paieška po studijų",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html"
+      },
+      {
+        "label": "skatteverket.se, studijos Švedijoje",
+        "url": "https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/individualsandemployees/movingtosweden/citizenofeueeacountry/youarestudying.4.5a85666214dbad743ffff78.html"
+      }
+    ]
   }
 }

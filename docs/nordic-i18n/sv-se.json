@@ -354,5 +354,128 @@
         "source": "Högskolelagen, 5 kap. 1 §; Högskoleförordningen, 12 kap. 2 §"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Flytta till Sverige för att studera",
+    "intro": "Vad en student från ett annat land behöver för att bo i Sverige under studierna: vad EU-medborgare gör, vem som behöver uppehållstillstånd, hur mycket pengar som ska visas och vilka regler som gäller när studierna har börjat. Vid varje punkt anges den lag eller myndighetssida som den bygger på.",
+    "checkedNote": "Sammanställt automatiskt utifrån lagtexterna på riksdagen.se och Migrationsverkets och Skatteverkets sidor, så som vi läste dem den 24 december 2026. Reglerna ändrades den 11 juni 2026, så äldre råd kan vara inaktuella. Ingen jurist har granskat texten. Migrationsverket avgör varje ansökan; den här sidan ersätter inte dess anvisningar.",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Lagar och sidor",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Medborgare i EU och EES behöver inget uppehållstillstånd",
+        "text": "Med ett giltigt pass eller nationellt identitetskort får de vistas i Sverige i upp till tre månader utan andra villkor. För en längre vistelse har en student uppehållsrätt om hen är inskriven vid en erkänd utbildningsanstalt, försäkrar att hen har tillräckliga tillgångar för sin försörjning och har en heltäckande sjukförsäkring som gäller i Sverige. Du behöver inte kontakta Migrationsverket.",
+        "source": "Utlänningslagen (2005:716), 3 a kap. 1 och 3 §§; migrationsverket.se, EU- och EES-medborgare"
+      },
+      {
+        "id": "population-register",
+        "title": "Om du ska bo i Sverige i ett år eller längre: folkbokföringen",
+        "text": "Du anmäler flytten till Skatteverket senast en vecka efter att du har varit i landet i tre månader och kommer dit personligen för en identitetskontroll. En student från EU eller EES visar pass eller identitetskort, bekräftelse på studierna och sin fullständiga adress (en ”c/o”-adress godtas inte) och uppger att hen kan försörja sig. När du är folkbokförd får du ett personnummer. Om studierna varar kortare tid än 12 månader frågar Skatteverket vad du tänker göra efteråt.",
+        "source": "Folkbokföringslagen (1991:481), 3, 4, 26 och 26 a §§; skatteverket.se, studera i Sverige"
+      },
+      {
+        "id": "swiss-long-term",
+        "title": "Schweiziska medborgare och varaktigt bosatta i ett annat EU-land: ett eget tillstånd",
+        "text": "För en vistelse på mer än tre månader behöver de uppehållstillstånd, men på särskilda och enklare villkor: de får ansöka när de redan är i Sverige. Schweiziska medborgare får börja studera före beslutet och betalar ingen ansökningsavgift. Den andra gruppen är personer med ställning som varaktigt bosatt i en annan medlemsstat i EU. En icke-medborgare i Lettland eller en person med obestämt medborgarskap i Estland hör dit bara om hen har den ställningen.",
+        "source": "Utlänningsförordningen (2006:97), 4 kap. 9 och 17 §§, och 8 kap. 5 §; Utlänningslagen (2005:716), 5 b kap. 10 §; migrationsverket.se, schweiziska medborgare; migrationsverket.se, varaktigt bosatta i ett annat EU-land"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alla andra: uppehållstillstånd för studier på högskolenivå",
+        "text": "Det behövs för studier som är längre än tre månader. Tillståndet ges till den som är antagen till heltidsstudier i Sverige och har betalat en eventuell studieavgift; distansstudier räknas inte. Som regel ska tillståndet sökas och beviljas innan du reser in i Sverige.",
+        "source": "Utlänningslagen (2005:716), 2 kap. 5 §, och 5 b kap. 3 och 15 §§; migrationsverket.se, studier på högskolenivå"
+      },
+      {
+        "id": "conditions",
+        "title": "Villkor: försörjning, försäkring och giltigt pass",
+        "text": "Du ska visa att du har pengar nog att leva på under tillståndstiden och till hemresan. Om vistelsen ska vara högst ett år ska du också ha, eller ha ansökt om, en heltäckande sjukförsäkring som gäller i Sverige. En sökande under 18 år behöver sina vårdnadshavares samtycke. Tillståndet gäller aldrig längre än passet.",
+        "source": "Utlänningslagen (2005:716), 5 b kap. 9 §; Utlänningsförordningen (2006:97), 4 kap. 23 §; migrationsverket.se, studier på högskolenivå"
+      },
+      {
+        "id": "money",
+        "title": "Hur mycket pengar du ska visa, och avgiften",
+        "text": "För ansökningar som görs 2026 är det minst 10 656 kronor i månaden; ett nytt belopp bestäms för varje år, och den 24 december 2026 fanns beloppet för 2027 ännu inte på sidan. Pengar från släktingar räknas bara om de finns på ditt eget konto och du kan använda dem; en privatperson kan inte gå i god för din försörjning. Ansökningsavgiften är 1 500 kronor för en vuxen och 750 kronor för den som är under 18 år; vissa stipendiater och medborgare i Japan betalar den inte.",
+        "source": "Utlänningsförordningen (2006:97), 8 kap. 5 §; migrationsverket.se, studier på högskolenivå"
+      },
+      {
+        "id": "submitting",
+        "title": "Var du ansöker och hur lång tid det tar",
+        "text": "Ansökan lämnas på nätet i Migrationsverkets e-tjänst, när du har blivit antagen och betalat en eventuell studieavgift. Före beslutet måste du visa ditt pass: de flesta gör det i en app, andra på en svensk ambassad eller ett generalkonsulat. Beslutet ska komma inom 90 dagar från ansökan; tiden kan förlängas om handlingar saknas.",
+        "source": "Utlänningsförordningen (2006:97), 4 a kap. 1 §; migrationsverket.se, studier på högskolenivå"
+      },
+      {
+        "id": "validity",
+        "title": "Hur länge tillståndet gäller",
+        "text": "Det ges för minst ett år, eller för studietiden om den är kortare. I praktiken gäller det i ett eller högst två år, beroende på lärosätet; Migrationsverket har en lista över de lärosäten där två år är möjligt. Tillståndet kan förlängas.",
+        "source": "Utlänningslagen (2005:716), 5 b kap. 3 och 17 §§; migrationsverket.se, studier på högskolenivå"
+      },
+      {
+        "id": "address",
+        "title": "Anmäl din adress inom 30 dagar",
+        "text": "En student med uppehållstillstånd anmäler adressen till sin bostad i Sverige till Migrationsverket senast 30 dagar efter att ha rest in i landet med tillståndet, och en ny adress inom 30 dagar från flytten. Det gäller inte den som är folkbokförd.",
+        "source": "Utlänningsförordningen (2006:97), 4 a kap. 8 §"
+      },
+      {
+        "id": "work",
+        "title": "Arbete under studierna: upp till 15 timmar i veckan",
+        "text": "Gränsen gäller studenter på grundnivå och avancerad nivå vars tillstånd beviljades den 11 juni 2026 eller senare. Den gäller inte i juni, juli och augusti och inte för arbete som hör till studierna, till exempel praktik. Om du arbetar mer kan tillståndet återkallas eller inte förlängas. Medborgare i EU och EES med uppehållsrätt har ingen sådan gräns.",
+        "source": "Utlänningsförordningen (2006:97), 5 kap. 2 a §; Utlänningslagen (2005:716), 2 kap. 8 c §, och 5 b kap. 18 och 22 §§; migrationsverket.se, studier på högskolenivå"
+      },
+      {
+        "id": "progress",
+        "title": "Studietakten påverkar tillståndet",
+        "text": "Du ska klara 62,5 procent av studierna det första året och 75 procent varje senare år; för heltidsstudier är det 37,5 och 45 högskolepoäng. Annars kan tillståndet återkallas eller inte förlängas, om det inte finns särskilda skäl som sjukdom. För tillstånd som beviljades före den 11 juni 2026 gäller de tidigare, lägre kraven.",
+        "source": "Utlänningsförordningen (2006:97), 4 a kap. 1 a §; Utlänningslagen (2005:716), 5 b kap. 18 och 22 §§; migrationsverket.se, förlänga tillstånd för studier"
+      },
+      {
+        "id": "after-studies",
+        "title": "Efter examen: ett år för att söka arbete",
+        "text": "Den som har slutfört sina studier kan få tillstånd i ett år för att söka arbete eller undersöka möjligheten att starta företag. Utbildningen ska ha varat i minst två terminer, och du behöver examensbeviset, tillräcklig försörjning och, vid en kort vistelse, sjukförsäkring. Du måste ansöka innan tillståndet för studier går ut.",
+        "source": "Utlänningslagen (2005:716), 5 b kap. 8 och 9 §§; migrationsverket.se, söka arbete efter studierna"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Utlänningslagen (2005:716)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningslag-2005716_sfs-2005-716/"
+      },
+      {
+        "label": "Utlänningsförordningen (2006:97)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningsforordning-200697_sfs-2006-97/"
+      },
+      {
+        "label": "Folkbokföringslagen (1991:481)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1991481_sfs-1991-481/"
+      },
+      {
+        "label": "migrationsverket.se, studier på högskolenivå",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, EU- och EES-medborgare",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, schweiziska medborgare",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/swiss-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, varaktigt bosatta i ett annat EU-land",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/long-term-residents-in-another-eu-country.html"
+      },
+      {
+        "label": "migrationsverket.se, förlänga tillstånd för studier",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, söka arbete efter studierna",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html"
+      },
+      {
+        "label": "skatteverket.se, studera i Sverige",
+        "url": "https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/individualsandemployees/movingtosweden/citizenofeueeacountry/youarestudying.4.5a85666214dbad743ffff78.html"
+      }
+    ]
   }
 }

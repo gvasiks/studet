@@ -354,5 +354,128 @@
         "source": "Augstākās izglītības likums, 5. nodaļas 1. pants; Augstākās izglītības noteikumi, 12. nodaļas 2. pants"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Pārcelšanās uz Zviedriju studijām",
+    "intro": "Kas vajadzīgs citas valsts studentam, lai studiju laikā dzīvotu Zviedrijā: ko dara ES pilsoņi, kam vajadzīga uzturēšanās atļauja, cik daudz naudas jāuzrāda un kādi noteikumi ir spēkā pēc studiju sākuma. Pie katra punkta norādīts likums vai iestādes lapa, uz ko tas balstās.",
+    "checkedNote": "Sagatavots automātiski pēc likumu tekstiem vietnē riksdagen.se un Zviedrijas Migrācijas pārvaldes un Nodokļu pārvaldes lapām, kas lasītas 2026. gada 24. decembrī. Noteikumi mainījās 2026. gada 11. jūnijā, tāpēc agrāki padomi var būt novecojuši. Jurists šo tekstu nav pārbaudījis. Par katru pieteikumu lemj Migrācijas pārvalde; šī lapa neaizstāj tās norādījumus.",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Likumi un lapas",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES un EEZ valstu pilsoņiem uzturēšanās atļauja nav vajadzīga",
+        "text": "Ar derīgu pasi vai personas apliecību Zviedrijā var uzturēties līdz trim mēnešiem bez citiem nosacījumiem. Ilgāk students drīkst uzturēties, ja ir uzņemts atzītā izglītības iestādē, apliecina, ka viņam ir pietiekami līdzekļi iztikai, un viņam ir visaptveroša veselības apdrošināšana, kas derīga Zviedrijā. Sazināties ar Zviedrijas Migrācijas pārvaldi nav vajadzīgs.",
+        "source": "Ārvalstnieku likums (2005:716), 3.a nodaļas 1. un 3. pants; migrationsverket.se, ES/EEZ pilsoņi"
+      },
+      {
+        "id": "population-register",
+        "title": "Ja Zviedrijā paredzēts dzīvot gadu vai ilgāk: iedzīvotāju reģistrs",
+        "text": "Par pārcelšanos jāpaziņo Zviedrijas Nodokļu pārvaldei ne vēlāk kā nedēļu pēc tam, kad valstī pavadīti trīs mēneši, un jāierodas personīgi, lai pārbaudītu identitāti. Students no ES vai EEZ uzrāda pasi vai personas apliecību, apstiprinājumu par studijām, pilnu adresi («c/o» adrese neder) un norāda, ka spēj sevi uzturēt. Pēc reģistrācijas piešķir personas numuru. Ja studijas ilgst mazāk nekā 12 mēnešus, pārvalde jautā, ko students plāno darīt pēc tām.",
+        "source": "Iedzīvotāju reģistrācijas likums (1991:481), 3., 4., 26. un 26.a pants; skatteverket.se, studijas Zviedrijā"
+      },
+      {
+        "id": "swiss-long-term",
+        "title": "Šveices pilsoņi un citas ES valsts pastāvīgie iedzīvotāji: sava atļauja",
+        "text": "Ja uzturēšanās ilgst vairāk nekā trīs mēnešus, viņiem vajadzīga uzturēšanās atļauja, taču ar atsevišķiem, vienkāršākiem nosacījumiem: pieteikties drīkst, jau atrodoties Zviedrijā. Šveices pilsoņi drīkst sākt studijas pirms lēmuma un nemaksā pieteikuma nodevu. Otrā grupa ir personas ar ES pastāvīgā iedzīvotāja statusu citā dalībvalstī. Latvijas nepilsonis vai persona ar nenoteiktu pilsonību Igaunijā pieder pie tās tikai tad, ja tai ir šis statuss.",
+        "source": "Ārvalstnieku noteikumi (2006:97), 4. nodaļas 9. un 17. pants, un 8. nodaļas 5. pants; Ārvalstnieku likums (2005:716), 5.b nodaļas 10. pants; migrationsverket.se, Šveices pilsoņi; migrationsverket.se, citas ES valsts pastāvīgie iedzīvotāji"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Visiem pārējiem: uzturēšanās atļauja augstskolas studijām",
+        "text": "Tā vajadzīga studijām, kas ilgst vairāk nekā trīs mēnešus. Atļauju piešķir personai, kas uzņemta pilna laika studijās Zviedrijā un samaksājusi studiju maksu, ja tāda ir; tālmācību neieskaita. Parasti atļauja jālūdz un jāsaņem pirms ieceļošanas Zviedrijā.",
+        "source": "Ārvalstnieku likums (2005:716), 2. nodaļas 5. pants, un 5.b nodaļas 3. un 15. pants; migrationsverket.se, studijas augstskolā"
+      },
+      {
+        "id": "conditions",
+        "title": "Nosacījumi: līdzekļi, apdrošināšana un derīga pase",
+        "text": "Jāpierāda, ka naudas pietiks iztikai visā atļaujas laikā un atpakaļceļam. Ja uzturēšanās nepārsniegs vienu gadu, vajadzīga arī visaptveroša veselības apdrošināšana, kas derīga Zviedrijā, vai jābūt iesniegtam pieteikumam par to. Pieteikuma iesniedzējam, kas jaunāks par 18 gadiem, vajadzīga aizbildņu piekrišana. Atļauja nekad nav ilgāka par pases derīguma termiņu.",
+        "source": "Ārvalstnieku likums (2005:716), 5.b nodaļas 9. pants; Ārvalstnieku noteikumi (2006:97), 4. nodaļas 23. pants; migrationsverket.se, studijas augstskolā"
+      },
+      {
+        "id": "money",
+        "title": "Cik daudz naudas jāuzrāda un cik liela ir nodeva",
+        "text": "Pieteikumiem, kas iesniegti 2026. gadā, tie ir vismaz 10 656 kronas mēnesī; katram gadam nosaka jaunu summu, un 2026. gada 24. decembrī 2027. gada summas lapā vēl nebija. Radinieku naudu ņem vērā tikai tad, ja tā ir pieteikuma iesniedzēja kontā un viņš var to izmantot; privātpersona nevar būt galvotājs. Pieteikuma nodeva ir 1500 kronu pieaugušajam un 750 kronu personai, kas jaunāka par 18 gadiem; daži stipendiāti un Japānas pilsoņi to nemaksā.",
+        "source": "Ārvalstnieku noteikumi (2006:97), 8. nodaļas 5. pants; migrationsverket.se, studijas augstskolā"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur jāpiesakās un cik ilgi jāgaida",
+        "text": "Pieteikumu iesniedz tiešsaistē Migrācijas pārvaldes e-pakalpojumā, kad students jau ir uzņemts un samaksājis studiju maksu, ja tāda ir. Pirms lēmuma jāuzrāda pase: vairums to dara lietotnē, pārējie — Zviedrijas vēstniecībā vai ģenerālkonsulātā. Lēmums jāpieņem 90 dienu laikā pēc pieteikuma iesniegšanas; ja trūkst dokumentu, termiņu var pagarināt.",
+        "source": "Ārvalstnieku noteikumi (2006:97), 4.a nodaļas 1. pants; migrationsverket.se, studijas augstskolā"
+      },
+      {
+        "id": "validity",
+        "title": "Cik ilgi atļauja ir derīga",
+        "text": "To piešķir vismaz uz vienu gadu vai uz studiju laiku, ja tas ir īsāks. Praksē tas ir viens vai augstākais divi gadi atkarībā no augstskolas; Migrācijas pārvalde publicē sarakstu ar augstskolām, kurām iespējami divi gadi. Atļauju var pagarināt.",
+        "source": "Ārvalstnieku likums (2005:716), 5.b nodaļas 3. un 17. pants; migrationsverket.se, studijas augstskolā"
+      },
+      {
+        "id": "address",
+        "title": "Adrese jāpaziņo 30 dienu laikā",
+        "text": "Students ar uzturēšanās atļauju paziņo Migrācijas pārvaldei savas dzīvesvietas adresi Zviedrijā ne vēlāk kā 30 dienas pēc ieceļošanas ar atļauju, bet adreses maiņu — 30 dienu laikā pēc pārcelšanās. Tas neattiecas uz tiem, kas ir iedzīvotāju reģistrā.",
+        "source": "Ārvalstnieku noteikumi (2006:97), 4.a nodaļas 8. pants"
+      },
+      {
+        "id": "work",
+        "title": "Darbs studiju laikā: līdz 15 stundām nedēļā",
+        "text": "Ierobežojums attiecas uz bakalaura un maģistra studentiem, kuru atļauja piešķirta 2026. gada 11. jūnijā vai vēlāk. Tas neattiecas uz jūniju, jūliju un augustu un uz darbu, kas saistīts ar studijām, piemēram, praksi. Ja strādā vairāk, atļauju var atcelt vai nepagarināt. ES un EEZ pilsoņiem ar uzturēšanās tiesībām šāda ierobežojuma nav.",
+        "source": "Ārvalstnieku noteikumi (2006:97), 5. nodaļas 2.a pants; Ārvalstnieku likums (2005:716), 2. nodaļas 8.c pants, un 5.b nodaļas 18. un 22. pants; migrationsverket.se, studijas augstskolā"
+      },
+      {
+        "id": "progress",
+        "title": "Atļauju ietekmē sekmes studijās",
+        "text": "Pirmajā gadā jāapgūst 62,5 procenti studiju, katrā nākamajā gadā — 75 procenti; pilna laika studijās tie ir 37,5 un 45 kredītpunkti. Citādi atļauju var atcelt vai nepagarināt, ja vien nav īpašu iemeslu, piemēram, slimības. Atļaujām, kas piešķirtas pirms 2026. gada 11. jūnija, ir spēkā agrākās, zemākās prasības.",
+        "source": "Ārvalstnieku noteikumi (2006:97), 4.a nodaļas 1.a pants; Ārvalstnieku likums (2005:716), 5.b nodaļas 18. un 22. pants; migrationsverket.se, studiju atļaujas pagarināšana"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pēc absolvēšanas: gads darba meklēšanai",
+        "text": "Absolvents var saņemt atļauju uz vienu gadu, lai meklētu darbu vai izpētītu iespēju sākt uzņēmējdarbību. Pabeigtajai programmai jābūt ilgušai vismaz divus semestrus, un vajadzīgs diploms par to, pietiekami līdzekļi un, ja uzturēšanās ir īsa, veselības apdrošināšana. Pieteikums jāiesniedz, pirms beidzas studiju atļauja.",
+        "source": "Ārvalstnieku likums (2005:716), 5.b nodaļas 8. un 9. pants; migrationsverket.se, darba meklēšana pēc studijām"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ārvalstnieku likums (utlänningslagen, 2005:716), zviedru valodā",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningslag-2005716_sfs-2005-716/"
+      },
+      {
+        "label": "Ārvalstnieku noteikumi (utlänningsförordningen, 2006:97), zviedru valodā",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningsforordning-200697_sfs-2006-97/"
+      },
+      {
+        "label": "Iedzīvotāju reģistrācijas likums (folkbokföringslagen, 1991:481), zviedru valodā",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1991481_sfs-1991-481/"
+      },
+      {
+        "label": "migrationsverket.se, studijas augstskolā",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, ES/EEZ pilsoņi",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, Šveices pilsoņi",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/swiss-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, citas ES valsts pastāvīgie iedzīvotāji",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/long-term-residents-in-another-eu-country.html"
+      },
+      {
+        "label": "migrationsverket.se, studiju atļaujas pagarināšana",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, darba meklēšana pēc studijām",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html"
+      },
+      {
+        "label": "skatteverket.se, studijas Zviedrijā",
+        "url": "https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/individualsandemployees/movingtosweden/citizenofeueeacountry/youarestudying.4.5a85666214dbad743ffff78.html"
+      }
+    ]
   }
 }

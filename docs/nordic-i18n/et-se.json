@@ -354,5 +354,128 @@
         "source": "Kõrgharidusseadus, 5. peatüki § 1; Kõrgharidusmäärus, 12. peatüki § 2"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Rootsi õppima asumine",
+    "intro": "Mida on teise riigi üliõpilasel vaja, et õpingute ajal Rootsis elada: mida teevad EL-i kodanikud, kellel on vaja elamisluba, kui palju raha tuleb näidata ja millised reeglid kehtivad pärast õpingute algust. Iga punkti juures on nimetatud seadus või ametiasutuse leht, millel see põhineb.",
+    "checkedNote": "Koostatud automaatselt riksdagen.se seadusetekstide ning Rootsi migratsiooniameti ja maksuameti lehtede põhjal, mida loeti 24. detsembril 2026. Reeglid muutusid 11. juunil 2026, seega võivad varasemad nõuanded olla aegunud. Jurist ei ole seda teksti kontrollinud. Iga taotluse otsustab migratsiooniamet; see leht ei asenda tema juhiseid.",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Seadused ja lehed",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EL-i ja EMP riikide kodanikel ei ole elamisluba vaja",
+        "text": "Kehtiva passi või isikutunnistusega võib Rootsis viibida kuni kolm kuud ilma muude tingimusteta. Pikemaks ajaks on üliõpilasel elamisõigus, kui ta on vastu võetud tunnustatud õppeasutusse, kinnitab, et tal on elamiseks piisavalt raha, ja tal on Rootsis kehtiv täielik ravikindlustus. Rootsi migratsiooniametiga ei ole vaja ühendust võtta.",
+        "source": "Välismaalaste seadus (2005:716), 3 a peatüki §-d 1 ja 3; migrationsverket.se, EL-i ja EMP kodanikud"
+      },
+      {
+        "id": "population-register",
+        "title": "Kes elab Rootsis aasta või kauem: rahvastikuregister",
+        "text": "Kolimisest tuleb Rootsi maksuametile teatada hiljemalt nädal pärast seda, kui riigis on oldud kolm kuud, ja tulla isiklikult isikusamasust kontrollima. EL-i või EMP riigi üliõpilane esitab passi või isikutunnistuse, õpingute kinnituse ja täieliku aadressi („c/o“ aadress ei sobi) ning teatab, et suudab end ülal pidada. Pärast registreerimist antakse isikukood. Kui õpingud kestavad alla 12 kuu, küsib amet, mida kavatsetakse teha pärast neid.",
+        "source": "Rahvastiku registreerimise seadus (1991:481), §-d 3, 4, 26 ja 26 a; skatteverket.se, õppimine Rootsis"
+      },
+      {
+        "id": "swiss-long-term",
+        "title": "Šveitsi kodanikud ja teise EL-i riigi pikaajalised elanikud: omaette luba",
+        "text": "Üle kolme kuu viibimiseks on neil vaja elamisluba, kuid eraldi, lihtsamatel tingimustel: taotleda võib juba Rootsis olles. Šveitsi kodanikud võivad alustada õpinguid enne otsust ega maksa taotluslõivu. Teine rühm on inimesed, kellel on teises liikmesriigis EL-i pikaajalise elaniku staatus. Läti mittekodanik või määratlemata kodakondsusega isik Eestis kuulub sinna ainult siis, kui tal on see staatus.",
+        "source": "Välismaalaste määrus (2006:97), 4. peatüki §-d 9 ja 17, ja 8. peatüki § 5; Välismaalaste seadus (2005:716), 5 b peatüki § 10; migrationsverket.se, Šveitsi kodanikud; migrationsverket.se, teise EL-i riigi pikaajalised elanikud"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kõik teised: elamisluba kõrgkoolis õppimiseks",
+        "text": "Seda on vaja üle kolme kuu kestvateks õpinguteks. Luba antakse inimesele, kes on vastu võetud täiskoormusega õppesse Rootsis ja on tasunud õppemaksu, kui see on ette nähtud; kaugõpe ei lähe arvesse. Üldjuhul tuleb luba taotleda ja saada enne Rootsi sisenemist.",
+        "source": "Välismaalaste seadus (2005:716), 2. peatüki § 5, ja 5 b peatüki §-d 3 ja 15; migrationsverket.se, õpingud kõrgkoolis"
+      },
+      {
+        "id": "conditions",
+        "title": "Tingimused: raha, kindlustus ja kehtiv pass",
+        "text": "Tuleb tõendada, et raha jätkub elamiseks kogu loa kehtivuse ajal ja tagasisõiduks. Kui viibimine kestab kuni ühe aasta, peab olemas olema või taotletud olema ka Rootsis kehtiv täielik ravikindlustus. Alla 18-aastane taotleja vajab eestkostjate nõusolekut. Luba ei kehti kunagi kauem kui pass.",
+        "source": "Välismaalaste seadus (2005:716), 5 b peatüki § 9; Välismaalaste määrus (2006:97), 4. peatüki § 23; migrationsverket.se, õpingud kõrgkoolis"
+      },
+      {
+        "id": "money",
+        "title": "Kui palju raha tuleb näidata ja kui suur on lõiv",
+        "text": "2026. aastal esitatud taotluste puhul vähemalt 10 656 krooni kuus; igaks aastaks määratakse uus summa ja 24. detsembril 2026 ei olnud lehel 2027. aasta summat veel. Sugulaste raha läheb arvesse ainult siis, kui see on taotleja enda kontol ja ta saab seda kasutada; eraisik ei saa olla ülalpidaja. Taotluslõiv on täiskasvanul 1500 krooni ja alla 18-aastasel 750 krooni; mõned stipendiaadid ja Jaapani kodanikud seda ei maksa.",
+        "source": "Välismaalaste määrus (2006:97), 8. peatüki § 5; migrationsverket.se, õpingud kõrgkoolis"
+      },
+      {
+        "id": "submitting",
+        "title": "Kus taotleda ja kui kaua läheb",
+        "text": "Taotlus esitatakse veebis migratsiooniameti e-teenuses, kui õppekoht on olemas ja õppemaks, kui see on ette nähtud, on tasutud. Enne otsust tuleb näidata passi: enamik teeb seda rakenduses, teised Rootsi saatkonnas või peakonsulaadis. Otsus tuleb teha 90 päeva jooksul pärast taotluse esitamist; kui dokumente on puudu, võib tähtaega pikendada.",
+        "source": "Välismaalaste määrus (2006:97), 4 a peatüki § 1; migrationsverket.se, õpingud kõrgkoolis"
+      },
+      {
+        "id": "validity",
+        "title": "Kui kaua luba kehtib",
+        "text": "See antakse vähemalt üheks aastaks või õpingute ajaks, kui need on lühemad. Tegelikult on see üks või kõige rohkem kaks aastat, olenevalt kõrgkoolist; migratsiooniamet avaldab nimekirja kõrgkoolidest, mille puhul on võimalik kaks aastat. Luba saab pikendada.",
+        "source": "Välismaalaste seadus (2005:716), 5 b peatüki §-d 3 ja 17; migrationsverket.se, õpingud kõrgkoolis"
+      },
+      {
+        "id": "address",
+        "title": "Aadress tuleb teatada 30 päeva jooksul",
+        "text": "Elamisloaga üliõpilane teatab migratsiooniametile oma elukoha aadressi Rootsis hiljemalt 30 päeva pärast loaga riiki sisenemist ja aadressi muutuse 30 päeva jooksul pärast kolimist. See ei kehti neile, kes on rahvastikuregistris.",
+        "source": "Välismaalaste määrus (2006:97), 4 a peatüki § 8"
+      },
+      {
+        "id": "work",
+        "title": "Töötamine õpingute ajal: kuni 15 tundi nädalas",
+        "text": "Piir kehtib bakalaureuse- ja magistriõppe üliõpilastele, kelle luba on antud 11. juunil 2026 või hiljem. See ei kehti juunis, juulis ja augustis ega õpingutega seotud töö, näiteks praktika kohta. Kes töötab rohkem, selle loa võib tühistada või jätta pikendamata. Elamisõigusega EL-i ja EMP kodanikel sellist piiri ei ole.",
+        "source": "Välismaalaste määrus (2006:97), 5. peatüki § 2 a; Välismaalaste seadus (2005:716), 2. peatüki § 8 c, ja 5 b peatüki §-d 18 ja 22; migrationsverket.se, õpingud kõrgkoolis"
+      },
+      {
+        "id": "progress",
+        "title": "Luba mõjutab õppeedukus",
+        "text": "Esimesel aastal tuleb läbida 62,5 protsenti õpingutest ja igal järgmisel aastal 75 protsenti; täiskoormusega õppes on see 37,5 ja 45 ainepunkti. Muidu võib loa tühistada või jätta pikendamata, kui ei ole erilisi põhjusi, näiteks haigust. Enne 11. juunit 2026 antud lubade kohta kehtivad varasemad, madalamad nõuded.",
+        "source": "Välismaalaste määrus (2006:97), 4 a peatüki § 1 a; Välismaalaste seadus (2005:716), 5 b peatüki §-d 18 ja 22; migrationsverket.se, õppimiseks antud loa pikendamine"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pärast lõpetamist: aasta töö otsimiseks",
+        "text": "Lõpetaja võib saada üheks aastaks loa töö otsimiseks või ettevõtluse alustamise võimaluste uurimiseks. Lõpetatud õppekava peab olema kestnud vähemalt kaks semestrit ning vaja on selle lõputunnistust, piisavalt raha ja lühikese viibimise korral ravikindlustust. Taotlus tuleb esitada enne õppimiseks antud loa lõppemist.",
+        "source": "Välismaalaste seadus (2005:716), 5 b peatüki §-d 8 ja 9; migrationsverket.se, töö otsimine pärast õpinguid"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Välismaalaste seadus (utlänningslagen, 2005:716), rootsi keeles",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningslag-2005716_sfs-2005-716/"
+      },
+      {
+        "label": "Välismaalaste määrus (utlänningsförordningen, 2006:97), rootsi keeles",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningsforordning-200697_sfs-2006-97/"
+      },
+      {
+        "label": "Rahvastiku registreerimise seadus (folkbokföringslagen, 1991:481), rootsi keeles",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1991481_sfs-1991-481/"
+      },
+      {
+        "label": "migrationsverket.se, õpingud kõrgkoolis",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, EL-i ja EMP kodanikud",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, Šveitsi kodanikud",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/swiss-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, teise EL-i riigi pikaajalised elanikud",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/long-term-residents-in-another-eu-country.html"
+      },
+      {
+        "label": "migrationsverket.se, õppimiseks antud loa pikendamine",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, töö otsimine pärast õpinguid",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html"
+      },
+      {
+        "label": "skatteverket.se, õppimine Rootsis",
+        "url": "https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/individualsandemployees/movingtosweden/citizenofeueeacountry/youarestudying.4.5a85666214dbad743ffff78.html"
+      }
+    ]
   }
 }

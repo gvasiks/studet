@@ -354,5 +354,128 @@
         "source": "Korkeakoululaki, 5 luvun 1 §; Korkeakouluasetus, 12 luvun 2 §"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Muutto Ruotsiin opiskelemaan",
+    "intro": "Mitä toisesta maasta tuleva opiskelija tarvitsee asuakseen Ruotsissa opintojen aikana: mitä EU-kansalaiset tekevät, kuka tarvitsee oleskeluluvan, paljonko rahaa on näytettävä ja mitä sääntöjä noudatetaan opintojen alettua. Jokaisessa kohdassa mainitaan laki tai viranomaisen sivu, johon se perustuu.",
+    "checkedNote": "Laadittu automaattisesti riksdagen.se-sivuston lakiteksteistä sekä Ruotsin maahanmuuttoviraston (Migrationsverket) ja veroviraston (Skatteverket) sivuista, jotka luimme 24. joulukuuta 2026. Säännöt muuttuivat 11. kesäkuuta 2026, joten vanhemmat neuvot voivat olla vanhentuneita. Juristi ei ole tarkistanut tekstiä. Jokaisen hakemuksen ratkaisee Migrationsverket; tämä sivu ei korvaa sen ohjeita.",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lait ja sivut",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EU- ja ETA-maiden kansalaiset eivät tarvitse oleskelulupaa",
+        "text": "Voimassa olevalla passilla tai henkilökortilla he saavat oleskella Ruotsissa enintään kolme kuukautta ilman muita ehtoja. Pidempään oleskeluun opiskelijalla on oikeus, jos hän on kirjoilla tunnustetussa oppilaitoksessa, vakuuttaa, että hänellä on riittävät varat elämiseen, ja hänellä on Ruotsissa voimassa oleva kattava sairausvakuutus. Ruotsin maahanmuuttovirastoon ei tarvitse ottaa yhteyttä.",
+        "source": "Ulkomaalaislaki (2005:716), 3 a luvun 1 ja 3 §; migrationsverket.se, EU- ja ETA-maiden kansalaiset"
+      },
+      {
+        "id": "population-register",
+        "title": "Jos asut Ruotsissa vuoden tai pidempään: väestörekisteri",
+        "text": "Ilmoita muutosta Ruotsin verovirastolle viimeistään viikon kuluttua siitä, kun olet ollut maassa kolme kuukautta, ja käy henkilökohtaisesti todistamassa henkilöllisyytesi. EU- tai ETA-maasta tuleva opiskelija esittää passin tai henkilökortin, vahvistuksen opinnoista ja täydellisen osoitteensa (”c/o”-osoitetta ei hyväksytä) ja ilmoittaa pystyvänsä elättämään itsensä. Rekisteröinnin jälkeen saat ruotsalaisen henkilötunnuksen. Jos opinnot kestävät alle 12 kuukautta, virasto kysyy, mitä aiot tehdä niiden jälkeen.",
+        "source": "Väestörekisterilaki (1991:481), 3, 4, 26 ja 26 a §; skatteverket.se, opiskelu Ruotsissa"
+      },
+      {
+        "id": "swiss-long-term",
+        "title": "Sveitsin kansalaiset ja toisessa EU-maassa pitkään oleskelleet: oma lupa",
+        "text": "Yli kolmen kuukauden oleskeluun he tarvitsevat oleskeluluvan, mutta erillisin, yksinkertaisemmin ehdoin: sitä saa hakea jo Ruotsissa ollessaan. Sveitsin kansalaiset saavat aloittaa opinnot ennen päätöstä eivätkä maksa hakemusmaksua. Toinen ryhmä ovat henkilöt, joilla on pitkään oleskelleen EU-asema toisessa jäsenvaltiossa. Latvian ei-kansalainen tai henkilö, jonka kansalaisuus on Virossa määrittelemätön, kuuluu siihen vain, jos hänellä on tämä asema.",
+        "source": "Ulkomaalaisasetus (2006:97), 4 luvun 9 ja 17 §, ja 8 luvun 5 §; Ulkomaalaislaki (2005:716), 5 b luvun 10 §; migrationsverket.se, Sveitsin kansalaiset; migrationsverket.se, toisessa EU-maassa pitkään oleskelleet"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kaikki muut: oleskelulupa korkeakouluopintoja varten",
+        "text": "Se tarvitaan yli kolme kuukautta kestäviin opintoihin. Lupa myönnetään henkilölle, joka on hyväksytty kokopäiväisiin opintoihin Ruotsissa ja on maksanut mahdollisen lukukausimaksun; etäopintoja ei lasketa mukaan. Lupaa on yleensä haettava ja se on saatava ennen Ruotsiin tuloa.",
+        "source": "Ulkomaalaislaki (2005:716), 2 luvun 5 §, ja 5 b luvun 3 ja 15 §; migrationsverket.se, korkeakouluopinnot"
+      },
+      {
+        "id": "conditions",
+        "title": "Ehdot: varat, vakuutus ja voimassa oleva passi",
+        "text": "Sinun on osoitettava, että rahasi riittävät elämiseen luvan voimassaoloaikana ja paluumatkaan. Jos oleskelu kestää enintään vuoden, sinulla on oltava myös Ruotsissa voimassa oleva kattava sairausvakuutus tai vireillä oleva hakemus sen saamiseksi. Alle 18-vuotias hakija tarvitsee huoltajiensa suostumuksen. Lupa ei ole koskaan voimassa pidempään kuin passi.",
+        "source": "Ulkomaalaislaki (2005:716), 5 b luvun 9 §; Ulkomaalaisasetus (2006:97), 4 luvun 23 §; migrationsverket.se, korkeakouluopinnot"
+      },
+      {
+        "id": "money",
+        "title": "Paljonko rahaa on näytettävä ja mikä on maksu",
+        "text": "Vuonna 2026 tehtävissä hakemuksissa vähintään 10 656 Ruotsin kruunua kuukaudessa; joka vuodelle vahvistetaan uusi summa, eikä vuoden 2027 summa ollut sivulla vielä 24. joulukuuta 2026. Sukulaisilta saadut rahat otetaan huomioon vain, jos ne ovat omalla tililläsi ja voit käyttää niitä; yksityishenkilö ei voi olla takaajana. Hakemusmaksu on aikuiselta 1 500 kruunua ja alle 18-vuotiaalta 750 kruunua; jotkin stipendiaatit ja Japanin kansalaiset eivät maksa sitä.",
+        "source": "Ulkomaalaisasetus (2006:97), 8 luvun 5 §; migrationsverket.se, korkeakouluopinnot"
+      },
+      {
+        "id": "submitting",
+        "title": "Missä haetaan ja kauanko se kestää",
+        "text": "Hakemus tehdään verkossa Ruotsin maahanmuuttoviraston sähköisessä palvelussa, kun sinut on hyväksytty ja olet maksanut mahdollisen lukukausimaksun. Ennen päätöstä sinun on näytettävä passisi: useimmat tekevät sen sovelluksessa, muut Ruotsin suurlähetystössä tai pääkonsulaatissa. Päätös on tehtävä 90 päivän kuluessa hakemuksesta; aikaa voidaan pidentää, jos asiakirjoja puuttuu.",
+        "source": "Ulkomaalaisasetus (2006:97), 4 a luvun 1 §; migrationsverket.se, korkeakouluopinnot"
+      },
+      {
+        "id": "validity",
+        "title": "Kuinka kauan lupa on voimassa",
+        "text": "Se myönnetään vähintään vuodeksi tai opintojen ajaksi, jos ne ovat lyhyemmät. Käytännössä se on voimassa yhden tai enintään kaksi vuotta korkeakoulun mukaan; Ruotsin maahanmuuttovirasto luettelee korkeakoulut, joissa kaksi vuotta on mahdollista. Lupaa voidaan jatkaa.",
+        "source": "Ulkomaalaislaki (2005:716), 5 b luvun 3 ja 17 §; migrationsverket.se, korkeakouluopinnot"
+      },
+      {
+        "id": "address",
+        "title": "Ilmoita osoitteesi 30 päivän kuluessa",
+        "text": "Opiskelija, jolla on oleskelulupa, ilmoittaa asuntonsa osoitteen Ruotsissa maahanmuuttovirastolle viimeistään 30 päivän kuluttua siitä, kun hän on tullut maahan luvalla, ja osoitteen muutoksen 30 päivän kuluessa muutosta. Tämä ei koske niitä, jotka ovat väestörekisterissä.",
+        "source": "Ulkomaalaisasetus (2006:97), 4 a luvun 8 §"
+      },
+      {
+        "id": "work",
+        "title": "Työnteko opintojen aikana: enintään 15 tuntia viikossa",
+        "text": "Raja koskee kandidaatti- ja maisteriopiskelijoita, joiden lupa on myönnetty 11. kesäkuuta 2026 tai myöhemmin. Se ei koske kesä-, heinä- ja elokuuta eikä opintoihin liittyvää työtä, kuten harjoittelua. Jos teet työtä enemmän, lupa voidaan peruuttaa tai jättää jatkamatta. EU- ja ETA-maiden kansalaisilla, joilla on oleskeluoikeus, ei ole tällaista rajaa.",
+        "source": "Ulkomaalaisasetus (2006:97), 5 luvun 2 a §; Ulkomaalaislaki (2005:716), 2 luvun 8 c §, ja 5 b luvun 18 ja 22 §; migrationsverket.se, korkeakouluopinnot"
+      },
+      {
+        "id": "progress",
+        "title": "Opintojen eteneminen vaikuttaa lupaan",
+        "text": "Sinun on suoritettava ensimmäisenä vuonna 62,5 prosenttia opinnoista ja jokaisena myöhempänä vuonna 75 prosenttia; kokopäiväisissä opinnoissa se on 37,5 ja 45 opintopistettä. Muuten lupa voidaan peruuttaa tai jättää jatkamatta, jollei siihen ole erityistä syytä, kuten sairautta. Ennen 11. kesäkuuta 2026 myönnettyihin lupiin sovelletaan aiempia, matalampia vaatimuksia.",
+        "source": "Ulkomaalaisasetus (2006:97), 4 a luvun 1 a §; Ulkomaalaislaki (2005:716), 5 b luvun 18 ja 22 §; migrationsverket.se, opintoja varten myönnetyn luvan jatkaminen"
+      },
+      {
+        "id": "after-studies",
+        "title": "Valmistumisen jälkeen: vuosi työnhakuun",
+        "text": "Valmistunut voi saada vuodeksi luvan etsiä työtä tai selvittää yrityksen perustamista. Suoritetun koulutuksen on pitänyt kestää vähintään kaksi lukukautta, ja tarvitset siitä tutkintotodistuksen, riittävät varat ja lyhyeen oleskeluun sairausvakuutuksen. Lupaa on haettava ennen kuin opintoja varten myönnetty lupa päättyy.",
+        "source": "Ulkomaalaislaki (2005:716), 5 b luvun 8 ja 9 §; migrationsverket.se, työnhaku opintojen jälkeen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ulkomaalaislaki (utlänningslagen, 2005:716), ruotsiksi",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningslag-2005716_sfs-2005-716/"
+      },
+      {
+        "label": "Ulkomaalaisasetus (utlänningsförordningen, 2006:97), ruotsiksi",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningsforordning-200697_sfs-2006-97/"
+      },
+      {
+        "label": "Väestörekisterilaki (folkbokföringslagen, 1991:481), ruotsiksi",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1991481_sfs-1991-481/"
+      },
+      {
+        "label": "migrationsverket.se, korkeakouluopinnot",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, EU- ja ETA-maiden kansalaiset",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, Sveitsin kansalaiset",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/swiss-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, toisessa EU-maassa pitkään oleskelleet",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/long-term-residents-in-another-eu-country.html"
+      },
+      {
+        "label": "migrationsverket.se, opintoja varten myönnetyn luvan jatkaminen",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, työnhaku opintojen jälkeen",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html"
+      },
+      {
+        "label": "skatteverket.se, opiskelu Ruotsissa",
+        "url": "https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/individualsandemployees/movingtosweden/citizenofeueeacountry/youarestudying.4.5a85666214dbad743ffff78.html"
+      }
+    ]
   }
 }
