@@ -1,0 +1,358 @@
+{
+  "rights": {
+    "title": "Kandidaadi õigused kõrgkooli astumisel",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Allikad",
+    "glossaryLink": "Mõistete selgitused — sõnastikus",
+    "intro": "Mida Rootsi eeskirjad kandidaadile ja üliõpilasele ette näevad: kuidas kohti jagatakse, kes õpib tasuta, millal tuleb pakkumisele vastata ja mida saab vaidlustada. Siin viidatud seadused kehtivad riiklike kõrgkoolide kohta. Erakõrgkoolidel, näiteks Chalmersil, Stockholmi Majanduskõrgkoolil ja Jönköpingi Ülikoolil, on oma reeglid; seda selgitab viimane kirje.",
+    "checkedNote": "Koostatud automaatselt saidil riksdagen.se avaldatud seaduste tekstide ja riikliku vastuvõtuteenistuse lehtede põhjal, mida lugesime 23. detsembril 2026. Jurist ei ole seda teksti kontrollinud. Kuupäevad kehtivad 2027. aasta sügissemestri kohta. See ei ole õigusnõu: määravad on rootsikeelsed tekstid ja iga kõrgkooli enda nõuded.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Välisriigi tunnistus võib anda õiguse kandideerida",
+        "text": "Vaja on üldist sobivust: lõpetatud keskharidust Rootsist või mujalt, mis vastab Rootsi nõuetele. Kui lõpuhinded on saadud pärast 2009. aastat, kuulub selle juurde ka matemaatika Rootsi kursuse „Matemaatika 1“ mahus. Enamikul õppekavadel on lisaks erinõuded, tavaliselt kindlad ained kindlal tasemel. Erinõuded peavad olema õpinguteks tingimata vajalikud.",
+        "source": "Kõrgharidusmäärus, 7. peatüki §-d 5 a ja 8; universityadmissions.se, bakalaureuseõppe nõuded"
+      },
+      {
+        "id": "language",
+        "title": "Ingliskeelsed õppekavad nõuavad taset „Inglise keel 6“",
+        "text": "Bakalaureuseõppeks on vaja inglise keelt Rootsi gümnaasiumi kursuse „Inglise keel 6“ mahus (uute nimetuste järgi inglise keele 2. tase). Mõne riigi koolihinnetest piisab; muidu on vaja tunnustatud testi. Rootsikeelsetel õppekavadel tuleb piisavalt osata ka rootsi keelt.",
+        "source": "universityadmissions.se, inglise keele nõuded; Kõrgharidusmäärus, 7. peatüki § 6"
+      },
+      {
+        "id": "exception",
+        "title": "Kõrgkool peab tegema erandi, kui kandidaat tuleb õpingutega toime",
+        "text": "Kui kandidaat on võimeline õppekava läbima, kuigi mõni vastuvõtunõue on täitmata, peab kõrgkool sellest nõudest loobuma. Keeldumist saab vaidlustada.",
+        "source": "Kõrgharidusmäärus, 7. peatüki § 3; Kõrgharidusmäärus, 12. peatüki § 2"
+      },
+      {
+        "id": "two-rounds",
+        "title": "2027. aasta sügiseks on kaks vooru",
+        "text": "Esimene voor on mõeldud välisüliõpilastele ja lõpeb 15. jaanuaril 2027. Teine voor on avatud 15. märtsist 15. aprillini 2027; paljusid ingliskeelseid õppekavu selles enam ei ole.",
+        "source": "universityadmissions.se, sügissemestri kuupäevad"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Kui kool lõpeb 2027. aastal",
+        "text": "Teises voorus tuleb dokumendid esitada 21. juuniks. Kes lõpetab keskkooli 2027. aasta kevadel mõne teise EL-i või EMP riigi või Šveitsi õppekava järgi või IB- või EB-õppekaval, saab lõpetamise dokumendid saata 5. juulini.",
+        "source": "universityadmissions.se, sügissemestri kuupäevad"
+      },
+      {
+        "id": "ranking",
+        "title": "Kuni kaheksa valikut ja järjekord loeb",
+        "text": "Bakalaureuseastmes saab valida kuni kaheksa kursust ja õppekava. Kohti pakutakse kõige rohkem 45 ainepunkti ulatuses, alustades nimekirja algusest; tagapool olevad valikud kustutatakse seejärel. Järjekorda saab muuta ainult avalduste esitamise tähtajani.",
+        "source": "universityadmissions.se, valikute järjestamine"
+      },
+      {
+        "id": "selection",
+        "title": "Kuidas kohti jagatakse",
+        "text": "Kui nõuetele vastavaid kandidaate on rohkem kui kohti, antakse vähemalt kolmandik kohtadest hinnete, vähemalt kolmandik Rootsi kõrgkoolide sisseastumistesti ja kõige rohkem kolmandik kõrgkooli enda kehtestatud kriteeriumide järgi. Need kriteeriumid peavad olema objektiivsed ja õpingutega seotud. On erandeid, näiteks kunstiõppekavadel.",
+        "source": "Kõrgharidusmäärus, 7. peatüki §-d 13, 14 ja 23"
+      },
+      {
+        "id": "reply",
+        "title": "Teises voorus tuleb pakkumisele vastata",
+        "text": "Teise vooru esimesed tulemused tulevad 9. juulil 2027. Vastata tuleb 16. juuliks: vastuseta lähevad kaotsi nii pakutud koht kui ka koht ootenimekirjas. Teised tulemused tulevad 22. juulil. Esimeses voorus ei ole vastuvõtusaidil vaja vastata, kuid vastust võib küsida kõrgkool.",
+        "source": "universityadmissions.se, sügissemestri kuupäevad; universityadmissions.se, pakkumisele vastamine; universityadmissions.se, vastuvõtu tulemused"
+      },
+      {
+        "id": "free-study",
+        "title": "EL-i, EMP ja Šveitsi kodanikud ei maksa",
+        "text": "Riiklikes kõrgkoolides on bakalaureuse- ja magistriõpe EMP riikide ja Šveitsi kodanikele tasuta. Määrab kodakondsus, mitte elukoht.",
+        "source": "Kõrgharidusseadus, 4. peatüki § 4"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kes maksab õppemaksu ja avaldustasu",
+        "text": "Teiste riikide kodanikud maksavad avaldustasu 900 krooni ja õppemaksu. Mitu rühma on vabastatud, näiteks Rootsi alalise elamisloaga isikud ja EMP kodanike pereliikmed, kellel on Rootsis elamisõigus. Avaldustasuta avaldust ei menetleta ning õppemaksu või selle esimese osa tasumata jätmisel vastu ei võeta.",
+        "source": "Tasude määrus (2010:543), §-d 2, 3, 5 ja 8"
+      },
+      {
+        "id": "reasons",
+        "title": "Otsus peab olema põhjendatud",
+        "text": "Isikut märgatavalt mõjutavas otsuses peab olema kirjas, milliseid norme kohaldati ja millised asjaolud olid määravad, kui see ei ole ilmselgelt tarbetu. Kui otsust saab vaidlustada, tuleb selgitada, kuidas.",
+        "source": "Haldusmenetluse seadus, §-d 32 ja 33"
+      },
+      {
+        "id": "appeal",
+        "title": "Vaidlustamiseks on kolm nädalat",
+        "text": "Vaidlustada saab otsust, et kandidaat ei vasta vastuvõtunõuetele. Kaebus peab kohale jõudma kolme nädala jooksul alates otsuse kättesaamise päevast. Kõigepealt vaatab selle üle kõrgkool ise, seejärel läheb see kõrghariduse apellatsioonikomisjoni, mille otsus on lõplik.",
+        "source": "Kõrgharidusmäärus, 12. peatüki § 2; Haldusmenetluse seadus, §-d 43 ja 44; Kõrgharidusseadus, 5. peatüki § 1; antagning.se, vaidlustamine"
+      },
+      {
+        "id": "no-appeal",
+        "title": "Mida vaidlustada ei saa",
+        "text": "Koht pingereas ja eksamihinne ei kuulu nende otsuste loetellu, mida saab komisjonis vaidlustada. Eksamineerijalt saab paluda hinde ülevaatamist. Kui avaldus on registreeritud veaga, näiteks vale hindega, tuleb vaidlustamise asemel pöörduda vastuvõtuteenistuse poole.",
+        "source": "Kõrgharidusmäärus, 12. peatüki §-d 2 ja 4; uka.se, otsuste vaidlustamine; antagning.se, vaidlustamine"
+      },
+      {
+        "id": "defer",
+        "title": "Õpingute algust saab paluda edasi lükata",
+        "text": "Erilistel põhjustel võib kõrgkool lubada alustada hiljem või naasta pärast õpingute katkestust. See ei toimu automaatselt: põhjuseid tuleb selgitada. Keeldumist saab vaidlustada.",
+        "source": "Kõrgharidusmäärus, 7. peatüki § 33; Kõrgharidusmäärus, 12. peatüki § 2; antagning.se, õpingute alguse edasilükkamine"
+      },
+      {
+        "id": "credit",
+        "title": "Varasemaid õpinguid saab arvesse võtta",
+        "text": "Üliõpilasel on õigus varasemate teadmiste ja oskuste, sealhulgas välismaal õpitu arvestamisele, kui need ei erine oluliselt õppekava eesmärkidest. Kõrgkool peab taotluse läbi vaatama ja tema otsust saab vaidlustada.",
+        "source": "Kõrgharidusmäärus, 6. peatüki §-d 7 ja 8; Kõrgharidusmäärus, 12. peatüki § 2"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Vähemalt viis eksamikatset",
+        "text": "Kui kõrgkool piirab katsete arvu, peab ta lubama vähemalt viis. Kohustusliku praktika puhul on miinimum kaks.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 21"
+      },
+      {
+        "id": "another-examiner",
+        "title": "Pärast kaht ebaõnnestunud katset teine eksamineerija",
+        "text": "Kui sama kursuse või selle osa eksam on kaks korda sooritamata jäänud, on õigus teisele eksamineerijale, kui selle vastu ei ole erilisi põhjuseid.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 22"
+      },
+      {
+        "id": "grade-correction",
+        "title": "Ilmselgelt vale hinne tuleb parandada",
+        "text": "Kui eksamineerija leiab, et hinne on ilmselgelt vale, peab ta seda muutma, kui seda saab teha kiiresti ja lihtsalt. Hinnet sel viisil alandada ei saa.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 24"
+      },
+      {
+        "id": "support",
+        "title": "Nõustamine, tervishoid ja kindlustus",
+        "text": "Kõrgkool peab tagama üliõpilastele õppe- ja karjäärinõustamise ning tervishoiu, eelkõige ennetava. Samuti peab ta kindlustama nad Rootsis toimuvate õpingutega seotud isikukahju vastu.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 3; Kõrgharidusmäärus, 1. peatüki §-d 11 ja 11 a"
+      },
+      {
+        "id": "discipline",
+        "title": "Petmise eest võib õpingutest ajutiselt kõrvaldada",
+        "text": "Petmise, õppetöö häirimise või ahistamise eest võib kõrgkool teha hoiatuse või kõrvaldada üliõpilase kokku kuni kuueks kuuks. Üliõpilasele tuleb anda võimalus vastata. Meedet ei saa kohaldada hiljem kui kaks aastat pärast rikkumist. Hoiatust ja kõrvaldamist saab vaidlustada halduskohtus.",
+        "source": "Kõrgharidusmäärus, 10. peatüki §-d 1, 2 ja 9; Kõrgharidusmäärus, 12. peatüki § 3; uka.se, otsuste vaidlustamine"
+      },
+      {
+        "id": "diploma",
+        "title": "Diplom taotluse alusel",
+        "text": "Kui kraadi nõuded on täidetud, peab kõrgkool üliõpilase taotlusel diplomi väljastama. Keeldumist saab vaidlustada.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 9; Kõrgharidusmäärus, 12. peatüki § 2"
+      },
+      {
+        "id": "private",
+        "title": "Erakõrgkoolidel on oma reeglid",
+        "text": "Enamik siin loetletud reegleid erakõrgkoolide kohta ei kehti. Kas EL-i kodanikud õpivad seal tasuta ja kuidas kaevata, on kirjas kõrgkooli enda lehel. Nende otsuseid ei saa vaidlustada kõrghariduse apellatsioonikomisjonis.",
+        "source": "uka.se, erakõrgkoolid; uka.se, otsuste vaidlustamine; antagning.se, vaidlustamine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kõrgharidusseadus (högskolelagen, 1992:1434), rootsi keeles",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/"
+      },
+      {
+        "label": "Kõrgharidusmäärus (högskoleförordningen, 1993:100), rootsi keeles",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/"
+      },
+      {
+        "label": "Kõrgkoolide tasude määrus (2010:543), rootsi keeles",
+        "url": "https://data.riksdagen.se/dokument/sfs-2010-543.html"
+      },
+      {
+        "label": "Haldusmenetluse seadus (förvaltningslagen, 2017:900), rootsi keeles",
+        "url": "https://data.riksdagen.se/dokument/sfs-2017-900.html"
+      },
+      {
+        "label": "universityadmissions.se, bakalaureuseõppe nõuded",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, inglise keele nõuded",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, sügissemestri kuupäevad",
+        "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+      },
+      {
+        "label": "universityadmissions.se, valikute järjestamine",
+        "url": "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, valikumenetlus",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/selection-process-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, vastuvõtu tulemused",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/admissions-results/"
+      },
+      {
+        "label": "universityadmissions.se, pakkumisele vastamine",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/replying-to-your-offer---second-round/"
+      },
+      {
+        "label": "antagning.se, valikute järjekord, rootsi keeles",
+        "url": "https://www.antagning.se/sv/anmal-dig-sa-har/prioritera---tank-pa-ordningen/"
+      },
+      {
+        "label": "antagning.se, valik, rootsi keeles",
+        "url": "https://www.antagning.se/sv/efter-anmalan/platsfordelning-och-urval/"
+      },
+      {
+        "label": "antagning.se, tulemused ja vastused, rootsi keeles",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/"
+      },
+      {
+        "label": "antagning.se, vaidlustamine, rootsi keeles",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/att-overklaga/"
+      },
+      {
+        "label": "antagning.se, õpingute alguse edasilükkamine, rootsi keeles",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/skjuta-upp-studiestarten/"
+      },
+      {
+        "label": "uka.se, erakõrgkoolid, rootsi keeles",
+        "url": "https://www.uka.se/sa-fungerar-hogskolan/sa-styrs-hogskolesektorn/lagar-och-regler-som-styr-enskilda-utbildningsanordnare"
+      },
+      {
+        "label": "uka.se, otsuste vaidlustamine, rootsi keeles",
+        "url": "https://www.uka.se/juridisk-tillsyn-och-studentratt/studenters-rattssakerhet/fragor-och-svar-om-studentratt/overklaga-beslut"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Vastuvõtu sõnastik",
+    "sourceLabel": "Allikas",
+    "rightsLink": "Kandidaadi õigused vastuvõtul",
+    "intro": "Sõnad, mis esinevad Rootsi vastuvõtueeskirjades ja sellel saidil. Sulgudes on rootsikeelne termin nii, nagu see dokumentides kirjas on. Määratlused on võetud kõrghariduse seadustest ja riikliku vastuvõtuteenistuse lehtedelt, mida lugesime 23. detsembril 2026; iga juures on allikas.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Ülikool ja kõrgkool (universitet, högskola)",
+        "definition": "Mõlemad pakuvad kõrgharidust ja seadustes nimetatakse mõlemat sõnaga högskola. Kui need on riiklikud, on vastuvõtu- ja eksamireeglid mõlemal samad.",
+        "source": "Kõrgharidusseadus, 1. peatüki § 1"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bakalaureusekraad (kandidatexamen)",
+        "definition": "Esimene kraad mahus 180 ainepunkti ehk kolm aastat täiskoormusega õpet.",
+        "source": "Kõrgharidusmäärus, 2. lisa; Kõrgharidusmäärus, 6. peatüki § 2"
+      },
+      {
+        "id": "credits",
+        "term": "Ainepunktid (högskolepoäng, hp)",
+        "definition": "Õpingute mahu ühik. 60 ainepunkti vastab ühele aastale täiskoormusega õppele, 30 ühele semestrile.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 2; antagning.se, valikute järjekord"
+      },
+      {
+        "id": "course-programme",
+        "term": "Kursus ja õppekava (kurs, program)",
+        "definition": "Kogu õpe toimub kursustena. Õppekava koosneb mitmest kokku pandud kursusest. Kandideerida saab mõlemale.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 13; Kõrgharidusmäärus, 7. peatüki § 1"
+      },
+      {
+        "id": "syllabus",
+        "term": "Kursuse kava (kursplan)",
+        "definition": "Dokument, mis määrab kursuse taseme, ainepunktid, eesmärgid, vastuvõtunõuded ja hindamisviisid. See peab olema igal kursusel.",
+        "source": "Kõrgharidusmäärus, 6. peatüki §-d 14 ja 15"
+      },
+      {
+        "id": "admissions-site",
+        "term": "antagning.se ja universityadmissions.se",
+        "definition": "Riiklik vastuvõtuteenistus rootsi ja inglise keeles. Avaldus, tulemused ja vastused käivad sealse konto kaudu.",
+        "source": "universityadmissions.se, sügissemestri kuupäevad; antagning.se, tulemused ja vastused"
+      },
+      {
+        "id": "general-eligibility",
+        "term": "Üldine sobivus (grundläggande behörighet)",
+        "definition": "Nõuded, mis on kogu bakalaureuseõppes ühesugused, eelkõige lõpetatud keskharidus.",
+        "source": "Kõrgharidusmäärus, 7. peatüki §-d 5 ja 5 a"
+      },
+      {
+        "id": "specific-eligibility",
+        "term": "Erisobivus (särskild behörighet)",
+        "definition": "Konkreetse õppekava lisanõuded, näiteks matemaatika kindlal tasemel.",
+        "source": "Kõrgharidusmäärus, 7. peatüki § 8"
+      },
+      {
+        "id": "selection-term",
+        "term": "Valik (urval)",
+        "definition": "Nõuetele vastavate kandidaatide järjestamine, kui neid on rohkem kui kohti.",
+        "source": "Kõrgharidusseadus, 4. peatüki § 3; Kõrgharidusmäärus, 7. peatüki § 12"
+      },
+      {
+        "id": "selection-group",
+        "term": "Valikurühm (urvalsgrupp)",
+        "definition": "Sama liiki kvalifikatsiooniga kandidaadid, kes konkureerivad omavahel. Korraga võib olla mitmes rühmas, näiteks hinnete ja sisseastumistesti järgi.",
+        "source": "antagning.se, valik"
+      },
+      {
+        "id": "merit-rating",
+        "term": "Hinnete punktisumma (meritvärde)",
+        "definition": "Arv, mille järgi kandidaadid hinnete alusel järjestatakse, skaalal 10 kuni 22,5. Selle arvutab vastuvõtuteenistus ja see on nähtav kontol.",
+        "source": "universityadmissions.se, valikumenetlus"
+      },
+      {
+        "id": "admission-test",
+        "term": "Rootsi kõrgkoolide sisseastumistest (högskoleprovet, HP)",
+        "definition": "Üleriigiline test, mis toimub vähemalt kord poolaastas. See maksab 550 krooni ja tulemus kehtib kaheksa aastat. Test on vabatahtlik; tulemus annab ühe valikurühma juurde.",
+        "source": "Kõrgharidusmäärus, 7. peatüki §-d 20 ja 21; antagning.se, valik"
+      },
+      {
+        "id": "alternative-selection",
+        "term": "Alternatiivne valik (alternativt urval)",
+        "definition": "Valik kõrgkooli enda kehtestatud kriteeriumide järgi, kõige rohkem kolmandikule kohtadest.",
+        "source": "Kõrgharidusmäärus, 7. peatüki §-d 13 ja 23; antagning.se, valik"
+      },
+      {
+        "id": "lottery",
+        "term": "Loosimine (lottning)",
+        "definition": "Kõige tavalisem viis valida võrdse punktisummaga kandidaatide vahel.",
+        "source": "antagning.se, valik"
+      },
+      {
+        "id": "results-notice",
+        "term": "Teade valiku tulemuste kohta (antagningsbesked)",
+        "definition": "Dokument kontol, kust on iga valiku kohta näha, kas kandidaat on vastu võetud, ootenimekirjas või on valik kustutatud.",
+        "source": "universityadmissions.se, vastuvõtu tulemused"
+      },
+      {
+        "id": "reserve",
+        "term": "Koht ootenimekirjas (reservplats)",
+        "definition": "Kui keegi kohast loobub, läheb see järjekorras ootenimekirjas olijatele. Teises voorus tuleb nimekirja koha säilitamiseks vastata.",
+        "source": "antagning.se, tulemused ja vastused; universityadmissions.se, pakkumisele vastamine"
+      },
+      {
+        "id": "late-application",
+        "term": "Hilinenud avaldus (sen anmälan)",
+        "definition": "Avaldus või lisatud valik pärast tähtaega. Seda kaalutakse ainult siis, kui kohti on järel, ja otsustab kõrgkool.",
+        "source": "universityadmissions.se, vastuvõtu tulemused; universityadmissions.se, valikute järjestamine"
+      },
+      {
+        "id": "deferral",
+        "term": "Edasilükatud algus (anstånd)",
+        "definition": "Luba alustada õpinguid hiljem kui semestril, millele kandidaat vastu võeti.",
+        "source": "Kõrgharidusmäärus, 7. peatüki § 33; antagning.se, õpingute alguse edasilükkamine"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Varasemate õpingute arvestamine (tillgodoräknande)",
+        "definition": "Varasemate õpingute või oskuste tunnustamine kraadi osana.",
+        "source": "Kõrgharidusmäärus, 6. peatüki §-d 7 ja 8"
+      },
+      {
+        "id": "examiner",
+        "term": "Eksamineerija (examinator)",
+        "definition": "Kõrgkooli määratud õppejõud, kes otsustab hinde.",
+        "source": "Kõrgharidusmäärus, 6. peatüki § 18"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Õppemaks (studieavgift)",
+        "definition": "Tasu, mida riiklikud kõrgkoolid võtavad väljastpoolt EMP-d ja Šveitsi pärit riikide kodanikelt, kes ei kuulu vabastatud rühma.",
+        "source": "Tasude määrus (2010:543), §-d 2 ja 5"
+      },
+      {
+        "id": "appeals-board",
+        "term": "Kõrghariduse apellatsioonikomisjon (Överklagandenämnden för högskolan, ÖNH)",
+        "definition": "Asutus, mis lahendab kaebusi riiklike kõrgkoolide teatud otsuste peale, näiteks vastuvõtunõuete kohta.",
+        "source": "Kõrgharidusseadus, 5. peatüki § 1; Kõrgharidusmäärus, 12. peatüki § 2"
+      }
+    ]
+  }
+}

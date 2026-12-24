@@ -1,0 +1,358 @@
+{
+  "rights": {
+    "title": "Jūsų teisės stojant į aukštąją mokyklą",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Šaltiniai",
+    "glossaryLink": "Nežinomi žodžiai? Žiūrėkite žodynėlį",
+    "intro": "Ką Švedijos taisyklės numato stojančiajam ir studentui: kaip skirstomos vietos, kas studijuoja nemokamai, kada atsakyti į pasiūlymą ir ką galima apskųsti. Čia cituojami įstatymai taikomi valstybinėms aukštosioms mokykloms. Privačios, pavyzdžiui, Chalmers, Stokholmo ekonomikos mokykla ir Jonšiopingo universitetas, turi savo taisykles; tai paaiškinta paskutiniame įraše.",
+    "checkedNote": "Parengta automatiškai pagal įstatymų tekstus svetainėje riksdagen.se ir nacionalinės priėmimo tarnybos puslapius, skaitytus 2026 m. gruodžio 23 d. Teisininkas šio teksto netikrino. Datos skirtos 2027 m. rudens semestrui. Tai nėra teisinė konsultacija: lemia tekstai švedų kalba ir kiekvienos aukštosios mokyklos reikalavimai.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Užsienio atestatas gali suteikti teisę stoti",
+        "text": "Reikia bendrojo tinkamumo: baigto vidurinio išsilavinimo, įgyto Švedijoje ar kitoje šalyje, kuris atitinka Švedijos reikalavimus. Jei galutinius pažymius gavote po 2009 m., reikia ir matematikos, atitinkančios Švedijos kursą „Matematika 1“. Dauguma programų turi ir specialiųjų reikalavimų, paprastai tam tikrų dalykų tam tikru lygiu. Specialieji reikalavimai turi būti studijoms tikrai būtini.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 5 a ir 8 straipsniai; universityadmissions.se, reikalavimai bakalauro studijoms"
+      },
+      {
+        "id": "language",
+        "title": "Programoms anglų kalba reikia lygio „Anglų kalba 6“",
+        "text": "Bakalauro studijoms anglų kalbą reikia mokėti Švedijos vidurinės mokyklos kurso „Anglų kalba 6“ lygiu (pagal naujus pavadinimus — anglų kalbos 2 lygis). Kai kurių šalių mokyklos pažymių pakanka; kitais atvejais reikia pripažįstamo testo. Programoms švedų kalba reikia pakankamai mokėti ir švedų kalbą.",
+        "source": "universityadmissions.se, anglų kalbos reikalavimai; Aukštojo mokslo nuostatai, 7 skyriaus 6 straipsnis"
+      },
+      {
+        "id": "exception",
+        "title": "Aukštoji mokykla turi daryti išimtį, jei studijas įveiktumėte",
+        "text": "Jei gebate studijuoti programoje, nors kurio nors priėmimo reikalavimo neatitinkate, aukštoji mokykla turi to reikalavimo netaikyti. Atsisakymą galite apskųsti.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 3 straipsnis; Aukštojo mokslo nuostatai, 12 skyriaus 2 straipsnis"
+      },
+      {
+        "id": "two-rounds",
+        "title": "Du etapai 2027 m. rudeniui",
+        "text": "Pirmasis etapas skirtas užsienio studentams ir baigiasi 2027 m. sausio 15 d. Antrasis etapas vyksta nuo 2027 m. kovo 15 d. iki balandžio 15 d.; daugelio programų anglų kalba jame jau nebėra.",
+        "source": "universityadmissions.se, rudens semestro datos"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Jei mokyklą baigiate 2027 m.",
+        "text": "Antrajame etape dokumentus reikia pateikti iki birželio 21 d. Jei vidurinę mokyklą 2027 m. pavasarį baigiate pagal kitos ES ar EEE valstybės arba Šveicarijos ugdymo programą arba pagal IB ar EB programą, baigimo dokumentus galite atsiųsti iki liepos 5 d.",
+        "source": "universityadmissions.se, rudens semestro datos"
+      },
+      {
+        "id": "ranking",
+        "title": "Iki aštuonių pasirinkimų, ir eiliškumas svarbus",
+        "text": "Bakalauro lygmeniu galite pasirinkti iki aštuonių kursų ir programų. Vietų gali būti pasiūlyta ne daugiau kaip už 45 kreditus, pradedant nuo sąrašo viršaus; žemesni pasirinkimai tada išbraukiami. Eiliškumą galima keisti tik iki prašymų teikimo termino.",
+        "source": "universityadmissions.se, pasirinkimų eiliškumas"
+      },
+      {
+        "id": "selection",
+        "title": "Kaip skirstomos vietos",
+        "text": "Jei reikalavimus atitinkančių stojančiųjų daugiau nei vietų, bent trečdalis vietų skiriama pagal pažymius, bent trečdalis — pagal Švedijos stojimo į aukštąsias mokyklas testą ir ne daugiau kaip trečdalis — pagal aukštosios mokyklos nustatytus kriterijus. Jie turi būti objektyvūs ir susiję su studijomis. Yra išimčių, pavyzdžiui, meno programoms.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 13, 14 ir 23 straipsniai"
+      },
+      {
+        "id": "reply",
+        "title": "Antrajame etape į pasiūlymą reikia atsakyti",
+        "text": "Pirmieji antrojo etapo rezultatai skelbiami 2027 m. liepos 9 d. Atsakykite iki liepos 16 d.: neatsakę prarasite ir pasiūlytą vietą, ir vietą laukiančiųjų sąraše. Antrieji rezultatai skelbiami liepos 22 d. Pirmajame etape priėmimo svetainėje atsakyti nereikia, bet to gali paprašyti aukštoji mokykla.",
+        "source": "universityadmissions.se, rudens semestro datos; universityadmissions.se, atsakymas į pasiūlymą; universityadmissions.se, priėmimo rezultatai"
+      },
+      {
+        "id": "free-study",
+        "title": "ES, EEE ir Šveicarijos piliečiai nemoka",
+        "text": "Valstybinėse aukštosiose mokyklose bakalauro ir magistrantūros studijos EEE valstybių ir Šveicarijos piliečiams nemokamos. Lemia pilietybė, o ne gyvenamoji vieta.",
+        "source": "Aukštojo mokslo įstatymas, 4 skyriaus 4 straipsnis"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kas moka studijų ir prašymo mokestį",
+        "text": "Kitų šalių piliečiai moka 900 kronų prašymo mokestį ir studijų mokestį. Kelios grupės atleistos, pavyzdžiui, turintieji Švedijos nuolatinį leidimą gyventi ir EEE piliečių šeimos nariai, turintys teisę gyventi Švedijoje. Nesumokėjus prašymo mokesčio, prašymas nenagrinėjamas, o nesumokėjus studijų mokesčio ar pirmosios jo dalies, nepriimama.",
+        "source": "Studijų mokesčių nuostatai (2010:543), 2, 3, 5 ir 8 straipsniai"
+      },
+      {
+        "id": "reasons",
+        "title": "Sprendimas turi būti pagrįstas",
+        "text": "Sprendime, kuris jus pastebimai paveikia, turi būti nurodyta, kokios normos taikytos ir kokios aplinkybės lėmė, nebent tai akivaizdžiai nereikalinga. Jei sprendimą galima apskųsti, turi būti paaiškinta kaip.",
+        "source": "Administracinio proceso įstatymas, 32 ir 33 straipsniai"
+      },
+      {
+        "id": "appeal",
+        "title": "Apskųsti galima per tris savaites",
+        "text": "Galite apskųsti sprendimą, kad neatitinkate priėmimo reikalavimų. Skundas turi būti gautas per tris savaites nuo dienos, kai gavote sprendimą. Pirmiausia jį peržiūri pati aukštoji mokykla, paskui jis perduodamas Aukštojo mokslo apeliacinei komisijai, kurios sprendimas galutinis.",
+        "source": "Aukštojo mokslo nuostatai, 12 skyriaus 2 straipsnis; Administracinio proceso įstatymas, 43 ir 44 straipsniai; Aukštojo mokslo įstatymas, 5 skyriaus 1 straipsnis; antagning.se, apskundimas"
+      },
+      {
+        "id": "no-appeal",
+        "title": "Ko apskųsti negalima",
+        "text": "Jūsų vieta stojančiųjų eilėje ir egzamino pažymys neįtraukti į sprendimų, kuriuos galima skųsti komisijai, sąrašą. Galite prašyti egzaminuotojo pažymį peržiūrėti. Jei prašymas užregistruotas su klaida, pavyzdžiui, su neteisingu pažymiu, ne skųskite, o kreipkitės į priėmimo tarnybą.",
+        "source": "Aukštojo mokslo nuostatai, 12 skyriaus 2 ir 4 straipsniai; uka.se, sprendimų apskundimas; antagning.se, apskundimas"
+      },
+      {
+        "id": "defer",
+        "title": "Studijų pradžią galima prašyti atidėti",
+        "text": "Jei turite ypatingų priežasčių, aukštoji mokykla gali leisti pradėti studijas vėliau arba grįžti po pertraukos. Tai nevyksta savaime: priežastis reikia paaiškinti. Atsisakymą galima apskųsti.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 33 straipsnis; Aukštojo mokslo nuostatai, 12 skyriaus 2 straipsnis; antagning.se, studijų pradžios atidėjimas"
+      },
+      {
+        "id": "credit",
+        "title": "Ankstesnes studijas galima įskaityti",
+        "text": "Studentas turi teisę, kad būtų įskaitytos anksčiau įgytos žinios ir gebėjimai, taip pat studijos užsienyje, nebent jie iš esmės skiriasi nuo programos tikslų. Aukštoji mokykla privalo prašymą išnagrinėti, o jos sprendimą galima apskųsti.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 7 ir 8 straipsniai; Aukštojo mokslo nuostatai, 12 skyriaus 2 straipsnis"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Bent penki bandymai laikyti egzaminą",
+        "text": "Jei aukštoji mokykla riboja bandymų skaičių, ji turi leisti bent penkis. Privalomai praktikai mažiausias skaičius — du.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 21 straipsnis"
+      },
+      {
+        "id": "another-examiner",
+        "title": "Kitas egzaminuotojas po dviejų nesėkmingų bandymų",
+        "text": "Jei to paties kurso ar jo dalies egzamino neišlaikėte du kartus, turite teisę į kitą egzaminuotoją, nebent tam prieštarauja ypatingos priežastys.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 22 straipsnis"
+      },
+      {
+        "id": "grade-correction",
+        "title": "Akivaizdžiai klaidingas pažymys turi būti ištaisytas",
+        "text": "Jei egzaminuotojas nustato, kad pažymys akivaizdžiai klaidingas, jis turi jį pakeisti, kai tai galima padaryti greitai ir paprastai. Taip pažymio sumažinti negalima.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 24 straipsnis"
+      },
+      {
+        "id": "support",
+        "title": "Konsultavimas, sveikatos priežiūra ir draudimas",
+        "text": "Aukštoji mokykla turi užtikrinti studentams studijų ir karjeros konsultacijas bei sveikatos priežiūrą, pirmiausia prevencinę. Ji taip pat turi apdrausti juos nuo sužalojimų, susijusių su studijomis Švedijoje.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 3 straipsnis; Aukštojo mokslo nuostatai, 1 skyriaus 11 ir 11 a straipsniai"
+      },
+      {
+        "id": "discipline",
+        "title": "Už sukčiavimą gali laikinai pašalinti",
+        "text": "Už sukčiavimą, trukdymą mokytis ar priekabiavimą aukštoji mokykla gali įspėti studentą arba laikinai pašalinti iš viso ne ilgiau kaip šešiems mėnesiams. Studentui turi būti suteikta galimybė pasiaiškinti. Priemonių negalima taikyti praėjus daugiau kaip dvejiems metams po pažeidimo. Įspėjimą ir laikiną pašalinimą galima apskųsti administraciniam teismui.",
+        "source": "Aukštojo mokslo nuostatai, 10 skyriaus 1, 2 ir 9 straipsniai; Aukštojo mokslo nuostatai, 12 skyriaus 3 straipsnis; uka.se, sprendimų apskundimas"
+      },
+      {
+        "id": "diploma",
+        "title": "Diplomas paprašius",
+        "text": "Kai įvykdote laipsnio reikalavimus, aukštoji mokykla jūsų prašymu turi išduoti diplomą. Atsisakymą galima apskųsti.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 9 straipsnis; Aukštojo mokslo nuostatai, 12 skyriaus 2 straipsnis"
+      },
+      {
+        "id": "private",
+        "title": "Privačios aukštosios mokyklos turi savo taisykles",
+        "text": "Dauguma čia išvardytų taisyklių privačioms aukštosioms mokykloms netaikomos. Ar ES piliečiai jose studijuoja nemokamai ir kaip skųstis, nurodyta pačios aukštosios mokyklos puslapyje. Jų sprendimų negalima apskųsti Aukštojo mokslo apeliacinei komisijai.",
+        "source": "uka.se, privačios aukštosios mokyklos; uka.se, sprendimų apskundimas; antagning.se, apskundimas"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aukštojo mokslo įstatymas (högskolelagen, 1992:1434), švedų kalba",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/"
+      },
+      {
+        "label": "Aukštojo mokslo nuostatai (högskoleförordningen, 1993:100), švedų kalba",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/"
+      },
+      {
+        "label": "Aukštųjų mokyklų mokesčių nuostatai (2010:543), švedų kalba",
+        "url": "https://data.riksdagen.se/dokument/sfs-2010-543.html"
+      },
+      {
+        "label": "Administracinio proceso įstatymas (förvaltningslagen, 2017:900), švedų kalba",
+        "url": "https://data.riksdagen.se/dokument/sfs-2017-900.html"
+      },
+      {
+        "label": "universityadmissions.se, reikalavimai bakalauro studijoms",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, anglų kalbos reikalavimai",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, rudens semestro datos",
+        "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+      },
+      {
+        "label": "universityadmissions.se, pasirinkimų eiliškumas",
+        "url": "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, atrankos tvarka",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/selection-process-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, priėmimo rezultatai",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/admissions-results/"
+      },
+      {
+        "label": "universityadmissions.se, atsakymas į pasiūlymą",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/replying-to-your-offer---second-round/"
+      },
+      {
+        "label": "antagning.se, pasirinkimų eiliškumas, švedų kalba",
+        "url": "https://www.antagning.se/sv/anmal-dig-sa-har/prioritera---tank-pa-ordningen/"
+      },
+      {
+        "label": "antagning.se, atranka, švedų kalba",
+        "url": "https://www.antagning.se/sv/efter-anmalan/platsfordelning-och-urval/"
+      },
+      {
+        "label": "antagning.se, rezultatai ir atsakymai, švedų kalba",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/"
+      },
+      {
+        "label": "antagning.se, apskundimas, švedų kalba",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/att-overklaga/"
+      },
+      {
+        "label": "antagning.se, studijų pradžios atidėjimas, švedų kalba",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/skjuta-upp-studiestarten/"
+      },
+      {
+        "label": "uka.se, privačios aukštosios mokyklos, švedų kalba",
+        "url": "https://www.uka.se/sa-fungerar-hogskolan/sa-styrs-hogskolesektorn/lagar-och-regler-som-styr-enskilda-utbildningsanordnare"
+      },
+      {
+        "label": "uka.se, sprendimų apskundimas, švedų kalba",
+        "url": "https://www.uka.se/juridisk-tillsyn-och-studentratt/studenters-rattssakerhet/fragor-och-svar-om-studentratt/overklaga-beslut"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Priėmimo žodynėlis",
+    "sourceLabel": "Šaltinis",
+    "rightsLink": "Jūsų teisės stojant",
+    "intro": "Žodžiai, kuriuos sutiksite Švedijos priėmimo taisyklėse ir šioje svetainėje. Skliausteliuose — terminas švedų kalba, kaip jis rašomas dokumentuose. Apibrėžtys paimtos iš aukštojo mokslo įstatymų ir nacionalinės priėmimo tarnybos puslapių, skaitytų 2026 m. gruodžio 23 d.; prie kiekvienos nurodytas šaltinis.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitetas ir aukštoji mokykla (universitet, högskola)",
+        "definition": "Abu teikia aukštąjį išsilavinimą, ir įstatymuose abu vadinami högskola. Kai jie valstybiniai, priėmimo ir egzaminų taisyklės vienodos.",
+        "source": "Aukštojo mokslo įstatymas, 1 skyriaus 1 straipsnis"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bakalauro laipsnis (kandidatexamen)",
+        "definition": "Pirmasis laipsnis, 180 kreditų, tai yra treji metai nuolatinių studijų.",
+        "source": "Aukštojo mokslo nuostatai, 2 priedas; Aukštojo mokslo nuostatai, 6 skyriaus 2 straipsnis"
+      },
+      {
+        "id": "credits",
+        "term": "Kreditai (högskolepoäng, hp)",
+        "definition": "Studijų apimties vienetas. 60 kreditų atitinka vienus nuolatinių studijų metus, 30 — vieną semestrą.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 2 straipsnis; antagning.se, pasirinkimų eiliškumas"
+      },
+      {
+        "id": "course-programme",
+        "term": "Kursas ir programa (kurs, program)",
+        "definition": "Visos studijos vyksta kursais. Programa — tai keli sujungti kursai. Galima stoti ir į kursą, ir į programą.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 13 straipsnis; Aukštojo mokslo nuostatai, 7 skyriaus 1 straipsnis"
+      },
+      {
+        "id": "syllabus",
+        "term": "Kurso aprašas (kursplan)",
+        "definition": "Dokumentas, nustatantis kurso lygį, kreditus, tikslus, priėmimo reikalavimus ir vertinimo formas. Jį turi turėti kiekvienas kursas.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 14 ir 15 straipsniai"
+      },
+      {
+        "id": "admissions-site",
+        "term": "antagning.se ir universityadmissions.se",
+        "definition": "Nacionalinė priėmimo tarnyba švedų ir anglų kalbomis. Prašymas, rezultatai ir atsakymai tvarkomi jūsų paskyroje.",
+        "source": "universityadmissions.se, rudens semestro datos; antagning.se, rezultatai ir atsakymai"
+      },
+      {
+        "id": "general-eligibility",
+        "term": "Bendrasis tinkamumas (grundläggande behörighet)",
+        "definition": "Visoms bakalauro studijoms vienodi reikalavimai, pirmiausia baigtas vidurinis išsilavinimas.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 5 ir 5 a straipsniai"
+      },
+      {
+        "id": "specific-eligibility",
+        "term": "Specialusis tinkamumas (särskild behörighet)",
+        "definition": "Papildomi konkrečios programos reikalavimai, pavyzdžiui, tam tikro lygio matematika.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 8 straipsnis"
+      },
+      {
+        "id": "selection-term",
+        "term": "Atranka (urval)",
+        "definition": "Reikalavimus atitinkančių stojančiųjų rikiavimas, kai jų daugiau nei vietų.",
+        "source": "Aukštojo mokslo įstatymas, 4 skyriaus 3 straipsnis; Aukštojo mokslo nuostatai, 7 skyriaus 12 straipsnis"
+      },
+      {
+        "id": "selection-group",
+        "term": "Atrankos grupė (urvalsgrupp)",
+        "definition": "To paties tipo kvalifikaciją turintys stojantieji, kurie konkuruoja tarpusavyje. Galite būti keliose grupėse vienu metu, pavyzdžiui, pagal pažymius ir pagal stojimo testą.",
+        "source": "antagning.se, atranka"
+      },
+      {
+        "id": "merit-rating",
+        "term": "Pažymių balas (meritvärde)",
+        "definition": "Skaičius, pagal kurį stojantieji rikiuojami pagal pažymius, skalėje nuo 10 iki 22,5. Jį apskaičiuoja priėmimo tarnyba, o matote jį savo paskyroje.",
+        "source": "universityadmissions.se, atrankos tvarka"
+      },
+      {
+        "id": "admission-test",
+        "term": "Švedijos stojimo į aukštąsias mokyklas testas (högskoleprovet, HP)",
+        "definition": "Nacionalinis testas, rengiamas bent kartą per pusmetį. Jis kainuoja 550 kronų, o rezultatas galioja aštuonerius metus. Testas savanoriškas; rezultatas suteikia dar vieną atrankos grupę.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 20 ir 21 straipsniai; antagning.se, atranka"
+      },
+      {
+        "id": "alternative-selection",
+        "term": "Alternatyvioji atranka (alternativt urval)",
+        "definition": "Atranka pagal kriterijus, kuriuos nustato pati aukštoji mokykla, ne daugiau kaip trečdaliui vietų.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 13 ir 23 straipsniai; antagning.se, atranka"
+      },
+      {
+        "id": "lottery",
+        "term": "Burtai (lottning)",
+        "definition": "Dažniausias būdas pasirinkti iš stojančiųjų, kurių pažymių balas vienodas.",
+        "source": "antagning.se, atranka"
+      },
+      {
+        "id": "results-notice",
+        "term": "Pranešimas apie atrankos rezultatus (antagningsbesked)",
+        "definition": "Dokumentas jūsų paskyroje, kuriame prie kiekvieno pasirinkimo matyti, ar esate priimti, įrašyti į laukiančiųjų sąrašą, ar pasirinkimas išbrauktas.",
+        "source": "universityadmissions.se, priėmimo rezultatai"
+      },
+      {
+        "id": "reserve",
+        "term": "Vieta laukiančiųjų sąraše (reservplats)",
+        "definition": "Jei kas nors vietos atsisako, ji iš eilės atitenka laukiantiesiems sąraše. Antrajame etape, kad vietą sąraše išlaikytumėte, turite atsakyti.",
+        "source": "antagning.se, rezultatai ir atsakymai; universityadmissions.se, atsakymas į pasiūlymą"
+      },
+      {
+        "id": "late-application",
+        "term": "Pavėluotas prašymas (sen anmälan)",
+        "definition": "Prašymas arba papildomas pasirinkimas po termino. Jis svarstomas tik tada, jei lieka vietų, o sprendžia aukštoji mokykla.",
+        "source": "universityadmissions.se, priėmimo rezultatai; universityadmissions.se, pasirinkimų eiliškumas"
+      },
+      {
+        "id": "deferral",
+        "term": "Atidėta studijų pradžia (anstånd)",
+        "definition": "Leidimas pradėti studijas vėliau nei tą semestrą, į kurį buvote priimti.",
+        "source": "Aukštojo mokslo nuostatai, 7 skyriaus 33 straipsnis; antagning.se, studijų pradžios atidėjimas"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Studijų rezultatų įskaitymas (tillgodoräknande)",
+        "definition": "Ankstesnių studijų ar gebėjimų pripažinimas laipsnio dalimi.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 7 ir 8 straipsniai"
+      },
+      {
+        "id": "examiner",
+        "term": "Egzaminuotojas (examinator)",
+        "definition": "Aukštosios mokyklos paskirtas dėstytojas, kuris nustato pažymį.",
+        "source": "Aukštojo mokslo nuostatai, 6 skyriaus 18 straipsnis"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studijų mokestis (studieavgift)",
+        "definition": "Mokestis, kurį valstybinės aukštosios mokyklos ima iš šalių, nepriklausančių EEE, ir ne Šveicarijos piliečių, jei jie nepriklauso atleistai grupei.",
+        "source": "Studijų mokesčių nuostatai (2010:543), 2 ir 5 straipsniai"
+      },
+      {
+        "id": "appeals-board",
+        "term": "Aukštojo mokslo apeliacinė komisija (Överklagandenämnden för högskolan, ÖNH)",
+        "definition": "Institucija, nagrinėjanti skundus dėl tam tikrų valstybinių aukštųjų mokyklų sprendimų, pavyzdžiui, dėl priėmimo reikalavimų.",
+        "source": "Aukštojo mokslo įstatymas, 5 skyriaus 1 straipsnis; Aukštojo mokslo nuostatai, 12 skyriaus 2 straipsnis"
+      }
+    ]
+  }
+}

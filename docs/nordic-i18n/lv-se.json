@@ -1,0 +1,358 @@
+{
+  "rights": {
+    "title": "Reflektanta tiesības, iestājoties augstskolā",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Avoti",
+    "glossaryLink": "Terminu skaidrojumi — vārdnīcā",
+    "intro": "Ko Zviedrijas noteikumi paredz reflektantam un studentam: kā sadala vietas, kas studē bez maksas, kad jāatbild uz piedāvājumu un ko var pārsūdzēt. Šeit minētie likumi attiecas uz valsts augstskolām. Privātajām, piemēram, Chalmers, Stokholmas Ekonomikas augstskolai un Jēnšēpingas Universitātei, ir savi noteikumi; tas paskaidrots pēdējā ierakstā.",
+    "checkedNote": "Sagatavots automātiski pēc likumu tekstiem vietnē riksdagen.se un valsts uzņemšanas dienesta lapām, kas lasītas 2026. gada 23. decembrī. Jurists šo tekstu nav pārbaudījis. Datumi attiecas uz 2027. gada rudens semestri. Tas nav juridisks padoms: noteicošie ir teksti zviedru valodā un katras augstskolas prasības.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ārvalstu atestāts var dot tiesības pretendēt",
+        "text": "Vajadzīga vispārējā atbilstība: pabeigta vidējā izglītība Zviedrijā vai citā valstī, kas atbilst Zviedrijas prasībām. Ja gala vērtējumi saņemti pēc 2009. gada, tajā jābūt arī matemātikai Zviedrijas kursa «Matemātika 1» apjomā. Vairumam programmu ir arī īpašās prasības, parasti noteikti priekšmeti noteiktā līmenī. Īpašajām prasībām jābūt studijām noteikti nepieciešamām.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 5.a un 8. pants; universityadmissions.se, prasības bakalaura studijām"
+      },
+      {
+        "id": "language",
+        "title": "Programmām angļu valodā vajadzīgs līmenis «Angļu valoda 6»",
+        "text": "Bakalaura studijām angļu valoda jāzina Zviedrijas vidusskolas kursa «Angļu valoda 6» apjomā (pēc jaunajiem nosaukumiem — angļu valodas 2. līmenis). Dažu valstu skolas vērtējumi ir pietiekami; citos gadījumos vajadzīgs atzīts tests. Programmām zviedru valodā jāprot pietiekami labi arī zviedru valoda.",
+        "source": "universityadmissions.se, angļu valodas prasības; Augstākās izglītības noteikumi, 7. nodaļas 6. pants"
+      },
+      {
+        "id": "exception",
+        "title": "Augstskolai jāpieļauj izņēmums, ja reflektants studijas spēj apgūt",
+        "text": "Ja reflektants spēj apgūt programmu, kaut arī neatbilst kādai uzņemšanas prasībai, augstskolai no šīs prasības jāatkāpjas. Atteikumu var pārsūdzēt.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 3. pants; Augstākās izglītības noteikumi, 12. nodaļas 2. pants"
+      },
+      {
+        "id": "two-rounds",
+        "title": "Divas kārtas 2027. gada rudenim",
+        "text": "Pirmā kārta paredzēta ārvalstu studentiem un beidzas 2027. gada 15. janvārī. Otrā kārta ir atvērta no 2027. gada 15. marta līdz 15. aprīlim; daudzas programmas angļu valodā tajā vairs nav pieejamas.",
+        "source": "universityadmissions.se, rudens semestra datumi"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Ja skolu pabeidz 2027. gadā",
+        "text": "Otrajā kārtā dokumenti jāiesniedz līdz 21. jūnijam. Ja vidusskolu 2027. gada pavasarī pabeidz pēc citas ES vai EEZ valsts vai Šveices mācību programmas vai pēc IB vai EB programmas, dokumentus par tās pabeigšanu var iesniegt līdz 5. jūlijam.",
+        "source": "universityadmissions.se, rudens semestra datumi"
+      },
+      {
+        "id": "ranking",
+        "title": "Līdz astoņām izvēlēm, un secībai ir nozīme",
+        "text": "Bakalaura līmenī var izvēlēties līdz astoņiem kursiem un programmām. Vietas piedāvā ne vairāk kā 45 kredītpunktu apjomā, sākot no saraksta augšas; zemākās izvēles pēc tam svītro. Secību var mainīt tikai līdz pieteikšanās termiņam.",
+        "source": "universityadmissions.se, izvēļu secība"
+      },
+      {
+        "id": "selection",
+        "title": "Kā sadala vietas",
+        "text": "Ja prasībām atbilst vairāk reflektantu, nekā ir vietu, vismaz trešdaļu vietu piešķir pēc vērtējumiem, vismaz trešdaļu — pēc Zviedrijas augstskolu uzņemšanas testa un ne vairāk kā trešdaļu — pēc augstskolas noteiktiem kritērijiem. Tiem jābūt objektīviem un saistītiem ar studijām. Ir izņēmumi, piemēram, mākslas programmām.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 13., 14. un 23. pants"
+      },
+      {
+        "id": "reply",
+        "title": "Otrajā kārtā uz piedāvājumu jāatbild",
+        "text": "Otrās kārtas pirmie rezultāti ir 2027. gada 9. jūlijā. Jāatbild līdz 16. jūlijam: bez atbildes zūd gan piedāvātā vieta, gan vieta gaidīšanas sarakstā. Otrie rezultāti ir 22. jūlijā. Pirmajā kārtā uzņemšanas vietnē atbilde nav vajadzīga, bet to var prasīt augstskola.",
+        "source": "universityadmissions.se, rudens semestra datumi; universityadmissions.se, atbilde uz piedāvājumu; universityadmissions.se, uzņemšanas rezultāti"
+      },
+      {
+        "id": "free-study",
+        "title": "ES, EEZ un Šveices pilsoņi nemaksā",
+        "text": "Valsts augstskolās bakalaura un maģistra studijas EEZ valstu un Šveices pilsoņiem ir bez maksas. Izšķir pilsonība, nevis dzīvesvieta.",
+        "source": "Augstākās izglītības likums, 4. nodaļas 4. pants"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kas maksā par studijām un pieteikumu",
+        "text": "Citu valstu pilsoņi maksā pieteikuma maksu 900 kronu un studiju maksu. Vairākas grupas ir atbrīvotas, piemēram, personas ar Zviedrijas pastāvīgās uzturēšanās atļauju un EEZ pilsoņu ģimenes locekļi, kuriem ir uzturēšanās tiesības Zviedrijā. Bez pieteikuma maksas pieteikumu neizskata, un bez studiju maksas vai tās pirmās daļas neuzņem.",
+        "source": "Noteikumi par maksām (2010:543), 2., 3., 5. un 8. pants"
+      },
+      {
+        "id": "reasons",
+        "title": "Lēmumam jābūt pamatotam",
+        "text": "Lēmumā, kas personu jūtami ietekmē, jānorāda, kādas normas piemērotas un kādi apstākļi bijuši izšķirīgi, ja vien tas nav acīmredzami lieki. Ja lēmumu var pārsūdzēt, jāpaskaidro, kā to izdarīt.",
+        "source": "Administratīvā procesa likums, 32. un 33. pants"
+      },
+      {
+        "id": "appeal",
+        "title": "Pārsūdzēšanai ir trīs nedēļas",
+        "text": "Var pārsūdzēt lēmumu, ka reflektants neatbilst uzņemšanas prasībām. Pārsūdzībai jābūt saņemtai trīs nedēļu laikā no dienas, kad saņemts lēmums. Vispirms to pārskata pati augstskola, pēc tam lieta nonāk Augstākās izglītības apelācijas padomē, kuras lēmums ir galīgs.",
+        "source": "Augstākās izglītības noteikumi, 12. nodaļas 2. pants; Administratīvā procesa likums, 43. un 44. pants; Augstākās izglītības likums, 5. nodaļas 1. pants; antagning.se, pārsūdzēšana"
+      },
+      {
+        "id": "no-appeal",
+        "title": "Ko nevar pārsūdzēt",
+        "text": "Vieta reflektantu sarindojumā un eksāmena vērtējums nav to lēmumu sarakstā, kurus var pārsūdzēt padomē. Eksaminētājam var lūgt vērtējumu pārskatīt. Ja pieteikums reģistrēts ar kļūdu, piemēram, ar nepareizu atzīmi, nevis jāpārsūdz, bet jāsazinās ar uzņemšanas dienestu.",
+        "source": "Augstākās izglītības noteikumi, 12. nodaļas 2. un 4. pants; uka.se, lēmumu pārsūdzēšana; antagning.se, pārsūdzēšana"
+      },
+      {
+        "id": "defer",
+        "title": "Studiju sākumu var lūgt atlikt",
+        "text": "Ja ir īpaši iemesli, augstskola var atļaut sākt studijas vēlāk vai atgriezties pēc pārtraukuma. Tas nenotiek automātiski: iemesli jāpaskaidro. Atteikumu var pārsūdzēt.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 33. pants; Augstākās izglītības noteikumi, 12. nodaļas 2. pants; antagning.se, studiju sākuma atlikšana"
+      },
+      {
+        "id": "credit",
+        "title": "Agrākas studijas var ieskaitīt",
+        "text": "Studentam ir tiesības uz agrāk iegūtu zināšanu un prasmju ieskaitīšanu, arī par studijām ārvalstīs, ja vien tās būtiski neatšķiras no programmas mērķiem. Augstskolai iesniegums jāizskata, un tās lēmumu var pārsūdzēt.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 7. un 8. pants; Augstākās izglītības noteikumi, 12. nodaļas 2. pants"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Vismaz pieci mēģinājumi eksāmenā",
+        "text": "Ja augstskola ierobežo mēģinājumu skaitu, tai jāatļauj vismaz pieci. Obligātajai praksei minimums ir divi.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 21. pants"
+      },
+      {
+        "id": "another-examiner",
+        "title": "Cits eksaminētājs pēc diviem neveiksmīgiem mēģinājumiem",
+        "text": "Ja viena un tā paša kursa vai kursa daļas eksāmens nav nokārtots divas reizes, ir tiesības uz citu eksaminētāju, ja vien pret to nav īpašu iemeslu.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 22. pants"
+      },
+      {
+        "id": "grade-correction",
+        "title": "Acīmredzami nepareizs vērtējums jālabo",
+        "text": "Ja eksaminētājs konstatē, ka vērtējums ir acīmredzami nepareizs, tas jāmaina, ja to var izdarīt ātri un vienkārši. Šādā kārtā vērtējumu nevar pazemināt.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 24. pants"
+      },
+      {
+        "id": "support",
+        "title": "Konsultācijas, veselības aprūpe un apdrošināšana",
+        "text": "Augstskolai jānodrošina studentiem studiju un karjeras konsultācijas un veselības aprūpe, vispirms profilaktiskā. Tai arī jāapdrošina studenti pret nelaimes gadījumiem saistībā ar studijām Zviedrijā.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 3. pants; Augstākās izglītības noteikumi, 1. nodaļas 11. un 11.a pants"
+      },
+      {
+        "id": "discipline",
+        "title": "Par krāpšanos var atstādināt no studijām",
+        "text": "Par krāpšanos, nodarbību traucēšanu vai aizskarošu izturēšanos augstskola var izteikt brīdinājumu vai atstādināt studentu uz laiku, kas kopā nepārsniedz sešus mēnešus. Studentam jādod iespēja paskaidrot. Sodu nevar piemērot vēlāk kā divus gadus pēc pārkāpuma. Brīdinājumu un atstādināšanu var pārsūdzēt administratīvajā tiesā.",
+        "source": "Augstākās izglītības noteikumi, 10. nodaļas 1., 2. un 9. pants; Augstākās izglītības noteikumi, 12. nodaļas 3. pants; uka.se, lēmumu pārsūdzēšana"
+      },
+      {
+        "id": "diploma",
+        "title": "Diploms pēc pieprasījuma",
+        "text": "Kad grāda prasības ir izpildītas, augstskolai pēc studenta pieprasījuma jāizsniedz diploms. Atteikumu var pārsūdzēt.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 9. pants; Augstākās izglītības noteikumi, 12. nodaļas 2. pants"
+      },
+      {
+        "id": "private",
+        "title": "Privātajām augstskolām ir savi noteikumi",
+        "text": "Vairums šeit uzskaitīto noteikumu uz privātajām augstskolām neattiecas. Vai ES pilsoņi tajās studē bez maksas un kā sūdzēties, norādīts pašas augstskolas lapā. To lēmumus nevar pārsūdzēt Augstākās izglītības apelācijas padomē.",
+        "source": "uka.se, privātās augstskolas; uka.se, lēmumu pārsūdzēšana; antagning.se, pārsūdzēšana"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Augstākās izglītības likums (högskolelagen, 1992:1434), zviedru valodā",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/"
+      },
+      {
+        "label": "Augstākās izglītības noteikumi (högskoleförordningen, 1993:100), zviedru valodā",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/"
+      },
+      {
+        "label": "Noteikumi par maksām augstskolās (2010:543), zviedru valodā",
+        "url": "https://data.riksdagen.se/dokument/sfs-2010-543.html"
+      },
+      {
+        "label": "Administratīvā procesa likums (förvaltningslagen, 2017:900), zviedru valodā",
+        "url": "https://data.riksdagen.se/dokument/sfs-2017-900.html"
+      },
+      {
+        "label": "universityadmissions.se, prasības bakalaura studijām",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, angļu valodas prasības",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, rudens semestra datumi",
+        "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+      },
+      {
+        "label": "universityadmissions.se, izvēļu secība",
+        "url": "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, atlases kārtība",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/selection-process-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, uzņemšanas rezultāti",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/admissions-results/"
+      },
+      {
+        "label": "universityadmissions.se, atbilde uz piedāvājumu",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/replying-to-your-offer---second-round/"
+      },
+      {
+        "label": "antagning.se, izvēļu secība, zviedru valodā",
+        "url": "https://www.antagning.se/sv/anmal-dig-sa-har/prioritera---tank-pa-ordningen/"
+      },
+      {
+        "label": "antagning.se, atlase, zviedru valodā",
+        "url": "https://www.antagning.se/sv/efter-anmalan/platsfordelning-och-urval/"
+      },
+      {
+        "label": "antagning.se, rezultāti un atbildes, zviedru valodā",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/"
+      },
+      {
+        "label": "antagning.se, pārsūdzēšana, zviedru valodā",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/att-overklaga/"
+      },
+      {
+        "label": "antagning.se, studiju sākuma atlikšana, zviedru valodā",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/skjuta-upp-studiestarten/"
+      },
+      {
+        "label": "uka.se, privātās augstskolas, zviedru valodā",
+        "url": "https://www.uka.se/sa-fungerar-hogskolan/sa-styrs-hogskolesektorn/lagar-och-regler-som-styr-enskilda-utbildningsanordnare"
+      },
+      {
+        "label": "uka.se, lēmumu pārsūdzēšana, zviedru valodā",
+        "url": "https://www.uka.se/juridisk-tillsyn-och-studentratt/studenters-rattssakerhet/fragor-och-svar-om-studentratt/overklaga-beslut"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Uzņemšanas vārdnīca",
+    "sourceLabel": "Avots",
+    "rightsLink": "Reflektanta tiesības uzņemšanā",
+    "intro": "Vārdi, kas sastopami Zviedrijas uzņemšanas noteikumos un šajā vietnē. Iekavās — termins zviedru valodā, kā to raksta dokumentos. Definīcijas ņemtas no augstākās izglītības likumiem un valsts uzņemšanas dienesta lapām, kas lasītas 2026. gada 23. decembrī; pie katras norādīts avots.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitāte un augstskola (universitet, högskola)",
+        "definition": "Abas piedāvā augstāko izglītību, un likumos abas sauc par högskola. Ja tās ir valsts dibinātas, uzņemšanas un eksāmenu noteikumi abām ir vienādi.",
+        "source": "Augstākās izglītības likums, 1. nodaļas 1. pants"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bakalaura grāds (kandidatexamen)",
+        "definition": "Pirmais grāds ar 180 kredītpunktiem jeb trīs gadiem pilna laika studiju.",
+        "source": "Augstākās izglītības noteikumi, 2. pielikums; Augstākās izglītības noteikumi, 6. nodaļas 2. pants"
+      },
+      {
+        "id": "credits",
+        "term": "Kredītpunkti (högskolepoäng, hp)",
+        "definition": "Studiju apjoma vienība. 60 kredītpunkti atbilst vienam pilna laika studiju gadam, 30 — vienam semestrim.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 2. pants; antagning.se, izvēļu secība"
+      },
+      {
+        "id": "course-programme",
+        "term": "Kurss un programma (kurs, program)",
+        "definition": "Visas studijas notiek kursu veidā. Programma ir vairāki kopā apvienoti kursi. Pieteikties var gan uz kursu, gan uz programmu.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 13. pants; Augstākās izglītības noteikumi, 7. nodaļas 1. pants"
+      },
+      {
+        "id": "syllabus",
+        "term": "Kursa apraksts (kursplan)",
+        "definition": "Dokuments, kas nosaka kursa līmeni, kredītpunktus, mērķus, uzņemšanas prasības un pārbaudes formas. Tādam jābūt katram kursam.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 14. un 15. pants"
+      },
+      {
+        "id": "admissions-site",
+        "term": "antagning.se un universityadmissions.se",
+        "definition": "Valsts uzņemšanas dienests zviedru un angļu valodā. Pieteikums, rezultāti un atbildes tiek kārtoti tā lietotāja kontā.",
+        "source": "universityadmissions.se, rudens semestra datumi; antagning.se, rezultāti un atbildes"
+      },
+      {
+        "id": "general-eligibility",
+        "term": "Vispārējā atbilstība (grundläggande behörighet)",
+        "definition": "Prasības, kas ir vienādas visām bakalaura studijām, pirmkārt pabeigta vidējā izglītība.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 5. un 5.a pants"
+      },
+      {
+        "id": "specific-eligibility",
+        "term": "Īpašā atbilstība (särskild behörighet)",
+        "definition": "Konkrētas programmas papildu prasības, piemēram, matemātika noteiktā līmenī.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 8. pants"
+      },
+      {
+        "id": "selection-term",
+        "term": "Atlase (urval)",
+        "definition": "Prasībām atbilstošo reflektantu sarindošana, ja to ir vairāk nekā vietu.",
+        "source": "Augstākās izglītības likums, 4. nodaļas 3. pants; Augstākās izglītības noteikumi, 7. nodaļas 12. pants"
+      },
+      {
+        "id": "selection-group",
+        "term": "Atlases grupa (urvalsgrupp)",
+        "definition": "Reflektanti ar vienāda veida kvalifikāciju, kuri konkurē savā starpā. Var būt vairākās grupās reizē, piemēram, pēc vērtējumiem un pēc uzņemšanas testa.",
+        "source": "antagning.se, atlase"
+      },
+      {
+        "id": "merit-rating",
+        "term": "Vērtējumu punkti (meritvärde)",
+        "definition": "Skaitlis, pēc kura reflektantus sarindo pēc vērtējumiem, skalā no 10 līdz 22,5. To aprēķina uzņemšanas dienests, un tas redzams lietotāja kontā.",
+        "source": "universityadmissions.se, atlases kārtība"
+      },
+      {
+        "id": "admission-test",
+        "term": "Zviedrijas augstskolu uzņemšanas tests (högskoleprovet, HP)",
+        "definition": "Valsts mēroga tests, kas notiek vismaz reizi pusgadā. Tas maksā 550 kronu, un rezultāts ir derīgs astoņus gadus. Tests ir brīvprātīgs; rezultāts dod vēl vienu atlases grupu.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 20. un 21. pants; antagning.se, atlase"
+      },
+      {
+        "id": "alternative-selection",
+        "term": "Alternatīvā atlase (alternativt urval)",
+        "definition": "Atlase pēc kritērijiem, ko nosaka pati augstskola, ne vairāk kā trešdaļai vietu.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 13. un 23. pants; antagning.se, atlase"
+      },
+      {
+        "id": "lottery",
+        "term": "Izloze (lottning)",
+        "definition": "Biežākais veids, kā izvēlēties starp reflektantiem ar vienādiem vērtējumu punktiem.",
+        "source": "antagning.se, atlase"
+      },
+      {
+        "id": "results-notice",
+        "term": "Paziņojums par atlases rezultātiem (antagningsbesked)",
+        "definition": "Dokuments lietotāja kontā, kurā par katru izvēli redzams, vai reflektants ir uzņemts, iekļauts gaidīšanas sarakstā vai izvēle svītrota.",
+        "source": "universityadmissions.se, uzņemšanas rezultāti"
+      },
+      {
+        "id": "reserve",
+        "term": "Vieta gaidīšanas sarakstā (reservplats)",
+        "definition": "Ja kāds no vietas atsakās, to pēc kārtas piedāvā gaidīšanas sarakstā esošajiem. Lai otrajā kārtā vietu sarakstā saglabātu, jāatbild.",
+        "source": "antagning.se, rezultāti un atbildes; universityadmissions.se, atbilde uz piedāvājumu"
+      },
+      {
+        "id": "late-application",
+        "term": "Novēlots pieteikums (sen anmälan)",
+        "definition": "Pieteikums vai pievienota izvēle pēc termiņa. To izskata tikai tad, ja palikušas vietas, un lemj augstskola.",
+        "source": "universityadmissions.se, uzņemšanas rezultāti; universityadmissions.se, izvēļu secība"
+      },
+      {
+        "id": "deferral",
+        "term": "Atlikts studiju sākums (anstånd)",
+        "definition": "Atļauja sākt studijas vēlāk nekā semestrī, kurā reflektants uzņemts.",
+        "source": "Augstākās izglītības noteikumi, 7. nodaļas 33. pants; antagning.se, studiju sākuma atlikšana"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Studiju rezultātu ieskaitīšana (tillgodoräknande)",
+        "definition": "Agrāku studiju vai prasmju atzīšana par grāda daļu.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 7. un 8. pants"
+      },
+      {
+        "id": "examiner",
+        "term": "Eksaminētājs (examinator)",
+        "definition": "Augstskolas iecelts mācībspēks, kas nosaka vērtējumu.",
+        "source": "Augstākās izglītības noteikumi, 6. nodaļas 18. pants"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studiju maksa (studieavgift)",
+        "definition": "Maksa, ko valsts augstskolas prasa no to valstu pilsoņiem, kas nav EEZ vai Šveice, ja persona neietilpst atbrīvotā grupā.",
+        "source": "Noteikumi par maksām (2010:543), 2. un 5. pants"
+      },
+      {
+        "id": "appeals-board",
+        "term": "Augstākās izglītības apelācijas padome (Överklagandenämnden för högskolan, ÖNH)",
+        "definition": "Iestāde, kas izskata sūdzības par noteiktiem valsts augstskolu lēmumiem, piemēram, par uzņemšanas prasībām.",
+        "source": "Augstākās izglītības likums, 5. nodaļas 1. pants; Augstākās izglītības noteikumi, 12. nodaļas 2. pants"
+      }
+    ]
+  }
+}

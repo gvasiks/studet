@@ -1,0 +1,358 @@
+{
+  "rights": {
+    "title": "Dina rättigheter när du söker till högskolan",
+    "sourceLabel": "Källa",
+    "sourcesTitle": "Källor",
+    "glossaryLink": "Obekanta ord? Se ordlistan",
+    "intro": "Vad de svenska reglerna ger sökande och studenter: hur platserna fördelas, vem som studerar utan avgift, när du måste svara på ett erbjudande och vad som kan överklagas. Lagarna som anges här gäller statliga lärosäten. Privata lärosäten, som Chalmers, Handelshögskolan i Stockholm och Jönköping University, har egna regler; det förklaras i den sista punkten.",
+    "checkedNote": "Sammanställt automatiskt utifrån lagtexterna på riksdagen.se och den nationella antagningsservicens sidor, så som vi läste dem den 23 december 2026. Ingen jurist har granskat texten. Datumen gäller höstterminen 2027. Detta är inte juridisk rådgivning: det är författningarna och varje lärosätes egna krav som gäller.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ett utländskt betyg kan ge behörighet",
+        "text": "Du behöver grundläggande behörighet: en avslutad gymnasieutbildning, svensk eller utländsk, som motsvarar de svenska kraven. Om du fick dina slutbetyg efter 2009 ingår matematik som motsvarar den svenska kursen Matematik 1. De flesta program har också särskilda krav, oftast vissa ämnen på en viss nivå. De särskilda kraven ska vara helt nödvändiga för studierna.",
+        "source": "Högskoleförordningen, 7 kap. 5 a och 8 §§; universityadmissions.se, krav för kandidatstudier"
+      },
+      {
+        "id": "language",
+        "title": "Program på engelska kräver Engelska 6",
+        "text": "För studier på grundnivå behöver du engelska som motsvarar gymnasiekursen Engelska 6 (Engelska nivå 2 enligt de nya benämningarna). Skolbetyg från vissa länder räcker; annars krävs ett godkänt språktest. För program på svenska behöver du dessutom tillräckliga kunskaper i svenska.",
+        "source": "universityadmissions.se, krav på engelska; Högskoleförordningen, 7 kap. 6 §"
+      },
+      {
+        "id": "exception",
+        "title": "Lärosätet ska göra undantag om du kan klara studierna",
+        "text": "Om du har förutsättningar att klara utbildningen utan att uppfylla något behörighetsvillkor ska lärosätet göra undantag från det villkoret. Du kan överklaga om det säger nej.",
+        "source": "Högskoleförordningen, 7 kap. 3 §; Högskoleförordningen, 12 kap. 2 §"
+      },
+      {
+        "id": "two-rounds",
+        "title": "Två omgångar för hösten 2027",
+        "text": "Den första omgången är tänkt för internationella studenter och stänger den 15 januari 2027. Den andra är öppen från den 15 mars till den 15 april 2027; många program på engelska finns inte längre med då.",
+        "source": "universityadmissions.se, datum för höstterminen"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Om du går ut skolan 2027",
+        "text": "I den andra omgången ska handlingarna vara inne senast den 21 juni. Om du avslutar gymnasiet våren 2027 enligt läroplanen i ett annat EU- eller EES-land eller Schweiz, eller i ett IB- eller EB-program, har du till den 5 juli på dig att skicka slutbetyget.",
+        "source": "universityadmissions.se, datum för höstterminen"
+      },
+      {
+        "id": "ranking",
+        "title": "Upp till åtta val, och ordningen spelar roll",
+        "text": "På grundnivå kan du välja upp till åtta kurser och program. Du kan erbjudas platser på högst 45 högskolepoäng, räknat från toppen av din lista; val längre ner stryks då. Ordningen kan bara ändras fram till sista anmälningsdag.",
+        "source": "universityadmissions.se, rangordna dina val"
+      },
+      {
+        "id": "selection",
+        "title": "Så fördelas platserna",
+        "text": "Om det finns fler behöriga sökande än platser fördelas minst en tredjedel av platserna efter betyg, minst en tredjedel efter högskoleprovet och högst en tredjedel efter kriterier som lärosätet bestämmer. De kriterierna ska vara sakliga och relevanta för utbildningen. Det finns undantag, till exempel för konstnärliga utbildningar.",
+        "source": "Högskoleförordningen, 7 kap. 13, 14 och 23 §§"
+      },
+      {
+        "id": "reply",
+        "title": "I den andra omgången måste du svara på erbjudandet",
+        "text": "Det första beskedet i den andra omgången kommer den 9 juli 2027. Svara senast den 16 juli: utan svar förlorar du både en erbjuden plats och en reservplats. Det andra beskedet kommer den 22 juli. I den första omgången behövs inget svar på antagningssidan, men lärosätet kan begära ett.",
+        "source": "universityadmissions.se, datum för höstterminen; universityadmissions.se, svara på erbjudandet; universityadmissions.se, antagningsbesked"
+      },
+      {
+        "id": "free-study",
+        "title": "Medborgare i EU, EES och Schweiz betalar inte",
+        "text": "Vid statliga lärosäten är studier på grundnivå och avancerad nivå avgiftsfria för medborgare i EES-länder och Schweiz. Det är medborgarskapet som avgör, inte var du bor.",
+        "source": "Högskolelagen, 4 kap. 4 §"
+      },
+      {
+        "id": "who-pays",
+        "title": "Vem som betalar studieavgift och anmälningsavgift",
+        "text": "Medborgare i andra länder betalar en anmälningsavgift på 900 kronor och en studieavgift. Flera grupper är undantagna, till exempel den som har permanent uppehållstillstånd i Sverige och familjemedlemmar till EES-medborgare med uppehållsrätt i Sverige. Utan anmälningsavgift prövas inte anmälan, och utan studieavgiften eller dess första del blir du inte antagen.",
+        "source": "Avgiftsförordningen (2010:543), 2, 3, 5 och 8 §§"
+      },
+      {
+        "id": "reasons",
+        "title": "Ett beslut ska vara motiverat",
+        "text": "Ett beslut som påverkar dig på ett inte obetydligt sätt ska ange vilka föreskrifter som har tillämpats och vilka omständigheter som har varit avgörande, om det inte är uppenbart obehövligt. Om det kan överklagas ska du få veta hur.",
+        "source": "Förvaltningslagen, 32 och 33 §§"
+      },
+      {
+        "id": "appeal",
+        "title": "Tre veckor att överklaga",
+        "text": "Du kan överklaga ett beslut om att du inte uppfyller behörighetskraven. Överklagandet ska ha kommit in inom tre veckor från den dag du fick del av beslutet. Lärosätet prövar det först självt, och sedan går det till Överklagandenämnden för högskolan, vars beslut är slutgiltigt.",
+        "source": "Högskoleförordningen, 12 kap. 2 §; Förvaltningslagen, 43 och 44 §§; Högskolelagen, 5 kap. 1 §; antagning.se, att överklaga"
+      },
+      {
+        "id": "no-appeal",
+        "title": "Vad som inte kan överklagas",
+        "text": "Din plats i rangordningen och ett betyg på en examination finns inte på listan över beslut som kan överklagas till nämnden. Du kan be examinatorn att ompröva ett betyg. Om din anmälan har registrerats med ett fel, till exempel ett felaktigt betyg, ska du kontakta antagningsservicen i stället för att överklaga.",
+        "source": "Högskoleförordningen, 12 kap. 2 och 4 §§; uka.se, överklaga beslut; antagning.se, att överklaga"
+      },
+      {
+        "id": "defer",
+        "title": "Du kan begära att få börja senare",
+        "text": "Om du har särskilda skäl får lärosätet låta dig börja senare eller återuppta studierna efter ett uppehåll. Det sker inte automatiskt: förklara dina skäl. Ett avslag kan överklagas.",
+        "source": "Högskoleförordningen, 7 kap. 33 §; Högskoleförordningen, 12 kap. 2 §; antagning.se, skjuta upp studiestarten"
+      },
+      {
+        "id": "credit",
+        "title": "Tidigare studier kan tillgodoräknas",
+        "text": "Som student har du rätt att få tidigare kunskaper och färdigheter tillgodoräknade, även från studier utomlands, om de inte väsentligt skiljer sig från utbildningens mål. Lärosätet ska pröva din ansökan, och beslutet kan överklagas.",
+        "source": "Högskoleförordningen, 6 kap. 7 och 8 §§; Högskoleförordningen, 12 kap. 2 §"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Minst fem försök på ett prov",
+        "text": "Om ett lärosäte begränsar antalet försök ska det tillåta minst fem. För obligatorisk praktik är minimum två.",
+        "source": "Högskoleförordningen, 6 kap. 21 §"
+      },
+      {
+        "id": "another-examiner",
+        "title": "En annan examinator efter två underkända försök",
+        "text": "Om du har underkänts två gånger på provet i samma kurs eller del av en kurs har du rätt till en annan examinator, om inte särskilda skäl talar emot det.",
+        "source": "Högskoleförordningen, 6 kap. 22 §"
+      },
+      {
+        "id": "grade-correction",
+        "title": "Ett uppenbart felaktigt betyg ska ändras",
+        "text": "Om examinatorn finner att ett betyg är uppenbart oriktigt ska det ändras när det kan ske snabbt och enkelt. Betyget får inte sänkas på det sättet.",
+        "source": "Högskoleförordningen, 6 kap. 24 §"
+      },
+      {
+        "id": "support",
+        "title": "Vägledning, hälsovård och försäkring",
+        "text": "Lärosätet ska ge studenterna tillgång till studie- och yrkesvägledning och till hälsovård, särskilt förebyggande. Det ska också försäkra dem mot personskador i samband med studierna i Sverige.",
+        "source": "Högskoleförordningen, 6 kap. 3 §; Högskoleförordningen, 1 kap. 11 och 11 a §§"
+      },
+      {
+        "id": "discipline",
+        "title": "Fusk kan leda till avstängning",
+        "text": "För fusk, störande av undervisningen eller trakasserier kan ett lärosäte varna en student eller stänga av studenten i högst sex månader sammanlagt. Studenten ska få möjlighet att yttra sig. Åtgärder får inte vidtas senare än två år efter förseelsen. Varningar och avstängningar kan överklagas till förvaltningsdomstol.",
+        "source": "Högskoleförordningen, 10 kap. 1, 2 och 9 §§; Högskoleförordningen, 12 kap. 3 §; uka.se, överklaga beslut"
+      },
+      {
+        "id": "diploma",
+        "title": "Examensbevis på begäran",
+        "text": "När du har uppfyllt kraven för en examen ska lärosätet på din begäran utfärda ett examensbevis. Ett avslag kan överklagas.",
+        "source": "Högskoleförordningen, 6 kap. 9 §; Högskoleförordningen, 12 kap. 2 §"
+      },
+      {
+        "id": "private",
+        "title": "Privata lärosäten har egna regler",
+        "text": "De flesta regler som räknas upp här gäller inte privata lärosäten. Om medborgare i EU studerar där utan avgift och hur man klagar står på lärosätets egen webbplats. Deras beslut kan inte överklagas till Överklagandenämnden för högskolan.",
+        "source": "uka.se, enskilda utbildningsanordnare; uka.se, överklaga beslut; antagning.se, att överklaga"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Högskolelagen (1992:1434)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/"
+      },
+      {
+        "label": "Högskoleförordningen (1993:100)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/"
+      },
+      {
+        "label": "Förordningen om anmälningsavgift och studieavgift vid universitet och högskolor (2010:543)",
+        "url": "https://data.riksdagen.se/dokument/sfs-2010-543.html"
+      },
+      {
+        "label": "Förvaltningslagen (2017:900)",
+        "url": "https://data.riksdagen.se/dokument/sfs-2017-900.html"
+      },
+      {
+        "label": "universityadmissions.se, krav för kandidatstudier",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, krav på engelska",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, datum för höstterminen",
+        "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+      },
+      {
+        "label": "universityadmissions.se, rangordna dina val",
+        "url": "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, urvalsprocessen",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/selection-process-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, antagningsbesked",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/admissions-results/"
+      },
+      {
+        "label": "universityadmissions.se, svara på erbjudandet",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/replying-to-your-offer---second-round/"
+      },
+      {
+        "label": "antagning.se, prioritera dina val",
+        "url": "https://www.antagning.se/sv/anmal-dig-sa-har/prioritera---tank-pa-ordningen/"
+      },
+      {
+        "label": "antagning.se, platsfördelning och urval",
+        "url": "https://www.antagning.se/sv/efter-anmalan/platsfordelning-och-urval/"
+      },
+      {
+        "label": "antagning.se, antagningsbesked och svar",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/"
+      },
+      {
+        "label": "antagning.se, att överklaga",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/att-overklaga/"
+      },
+      {
+        "label": "antagning.se, skjuta upp studiestarten",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/skjuta-upp-studiestarten/"
+      },
+      {
+        "label": "uka.se, enskilda utbildningsanordnare",
+        "url": "https://www.uka.se/sa-fungerar-hogskolan/sa-styrs-hogskolesektorn/lagar-och-regler-som-styr-enskilda-utbildningsanordnare"
+      },
+      {
+        "label": "uka.se, överklaga beslut",
+        "url": "https://www.uka.se/juridisk-tillsyn-och-studentratt/studenters-rattssakerhet/fragor-och-svar-om-studentratt/overklaga-beslut"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordlista för antagningen",
+    "sourceLabel": "Källa",
+    "rightsLink": "Dina rättigheter när du söker",
+    "intro": "Ord som du möter i svenska antagningsregler och på den här webbplatsen. Definitionerna kommer från lagarna om högre utbildning och den nationella antagningsservicens sidor, lästa den 23 december 2026; vid varje ord anges källan.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet och högskola",
+        "definition": "Båda ger högre utbildning, och i författningarna kallas båda högskola. Reglerna om antagning och prov är desamma för båda när de är statliga.",
+        "source": "Högskolelagen, 1 kap. 1 §"
+      },
+      {
+        "id": "bachelor",
+        "term": "Kandidatexamen",
+        "definition": "En första examen på 180 högskolepoäng, vilket är tre års heltidsstudier.",
+        "source": "Högskoleförordningen, bilaga 2; Högskoleförordningen, 6 kap. 2 §"
+      },
+      {
+        "id": "credits",
+        "term": "Högskolepoäng (hp)",
+        "definition": "Måttet på studiernas omfattning. 60 högskolepoäng motsvarar ett läsårs heltidsstudier, 30 en termin.",
+        "source": "Högskoleförordningen, 6 kap. 2 §; antagning.se, prioritera dina val"
+      },
+      {
+        "id": "course-programme",
+        "term": "Kurs och program",
+        "definition": "All undervisning ges som kurser. Ett program är flera kurser som satts samman. Du kan söka till båda.",
+        "source": "Högskoleförordningen, 6 kap. 13 §; Högskoleförordningen, 7 kap. 1 §"
+      },
+      {
+        "id": "syllabus",
+        "term": "Kursplan",
+        "definition": "Dokumentet som anger en kurs nivå, högskolepoäng, mål, behörighetskrav och examinationsformer. Varje kurs ska ha en.",
+        "source": "Högskoleförordningen, 6 kap. 14 och 15 §§"
+      },
+      {
+        "id": "admissions-site",
+        "term": "antagning.se och universityadmissions.se",
+        "definition": "Den nationella antagningsservicen på svenska och engelska. Anmälan, besked och svar går via ditt konto där.",
+        "source": "universityadmissions.se, datum för höstterminen; antagning.se, antagningsbesked och svar"
+      },
+      {
+        "id": "general-eligibility",
+        "term": "Grundläggande behörighet",
+        "definition": "Kraven som är lika för all utbildning på grundnivå, framför allt en avslutad gymnasieutbildning.",
+        "source": "Högskoleförordningen, 7 kap. 5 och 5 a §§"
+      },
+      {
+        "id": "specific-eligibility",
+        "term": "Särskild behörighet",
+        "definition": "Extra krav för en viss utbildning, till exempel matematik på en viss nivå.",
+        "source": "Högskoleförordningen, 7 kap. 8 §"
+      },
+      {
+        "id": "selection-term",
+        "term": "Urval",
+        "definition": "Rangordningen av behöriga sökande när de är fler än platserna.",
+        "source": "Högskolelagen, 4 kap. 3 §; Högskoleförordningen, 7 kap. 12 §"
+      },
+      {
+        "id": "selection-group",
+        "term": "Urvalsgrupp",
+        "definition": "Sökande med samma slags meriter, som konkurrerar med varandra. Du kan vara med i flera grupper samtidigt, till exempel med betyg och med högskoleprovet.",
+        "source": "antagning.se, platsfördelning och urval"
+      },
+      {
+        "id": "merit-rating",
+        "term": "Meritvärde",
+        "definition": "Talet som sökande rangordnas efter på betyg, på en skala från 10 till 22,5. Antagningsservicen räknar ut det, och du ser det på ditt konto.",
+        "source": "universityadmissions.se, urvalsprocessen"
+      },
+      {
+        "id": "admission-test",
+        "term": "Högskoleprovet (HP)",
+        "definition": "Ett nationellt prov som ges minst en gång per halvår. Det kostar 550 kronor, och resultatet gäller i åtta år. Provet är frivilligt; resultatet ger dig en urvalsgrupp till.",
+        "source": "Högskoleförordningen, 7 kap. 20 och 21 §§; antagning.se, platsfördelning och urval"
+      },
+      {
+        "id": "alternative-selection",
+        "term": "Alternativt urval",
+        "definition": "Urval efter kriterier som lärosätet självt bestämmer, för högst en tredjedel av platserna.",
+        "source": "Högskoleförordningen, 7 kap. 13 och 23 §§; antagning.se, platsfördelning och urval"
+      },
+      {
+        "id": "lottery",
+        "term": "Lottning",
+        "definition": "Det vanligaste sättet att välja mellan sökande med samma meritvärde.",
+        "source": "antagning.se, platsfördelning och urval"
+      },
+      {
+        "id": "results-notice",
+        "term": "Antagningsbesked",
+        "definition": "Dokumentet på ditt konto som visar om du har blivit antagen, fått en reservplats eller strukits för varje val.",
+        "source": "universityadmissions.se, antagningsbesked"
+      },
+      {
+        "id": "reserve",
+        "term": "Reservplats",
+        "definition": "Om någon tackar nej till en plats går den i tur och ordning till dem som står som reserver. I den andra omgången måste du svara för att behålla din reservplats.",
+        "source": "antagning.se, antagningsbesked och svar; universityadmissions.se, svara på erbjudandet"
+      },
+      {
+        "id": "late-application",
+        "term": "Sen anmälan",
+        "definition": "En anmälan eller ett tillagt val efter sista anmälningsdag. Den prövas bara om det finns platser kvar, och lärosätet bestämmer.",
+        "source": "universityadmissions.se, antagningsbesked; universityadmissions.se, rangordna dina val"
+      },
+      {
+        "id": "deferral",
+        "term": "Anstånd",
+        "definition": "Tillstånd att börja studierna senare än den termin du blev antagen till.",
+        "source": "Högskoleförordningen, 7 kap. 33 §; antagning.se, skjuta upp studiestarten"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Tillgodoräknande",
+        "definition": "Att tidigare studier eller färdigheter räknas som en del av din examen.",
+        "source": "Högskoleförordningen, 6 kap. 7 och 8 §§"
+      },
+      {
+        "id": "examiner",
+        "term": "Examinator",
+        "definition": "Läraren som lärosätet har utsett och som bestämmer betyget.",
+        "source": "Högskoleförordningen, 6 kap. 18 §"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studieavgift",
+        "definition": "Avgiften som statliga lärosäten tar ut av medborgare i länder utanför EES och Schweiz som inte hör till en undantagen grupp.",
+        "source": "Avgiftsförordningen (2010:543), 2 och 5 §§"
+      },
+      {
+        "id": "appeals-board",
+        "term": "Överklagandenämnden för högskolan (ÖNH)",
+        "definition": "Myndigheten som prövar överklaganden av vissa beslut vid statliga lärosäten, till exempel om behörighetskrav.",
+        "source": "Högskolelagen, 5 kap. 1 §; Högskoleförordningen, 12 kap. 2 §"
+      }
+    ]
+  }
+}

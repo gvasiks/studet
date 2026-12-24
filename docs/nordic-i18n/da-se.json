@@ -1,0 +1,358 @@
+{
+  "rights": {
+    "title": "Dine rettigheder, når du søger en videregående uddannelse",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Kilder",
+    "glossaryLink": "Ukendte ord? Se ordlisten",
+    "intro": "Hvad de svenske regler giver ansøgere og studerende: hvordan pladserne fordeles, hvem der studerer uden betaling, hvornår du skal svare på et tilbud, og hvad der kan klages over. De love, der henvises til her, gælder for statslige universiteter og højskoler. Private, for eksempel Chalmers, Handelshøjskolen i Stockholm og Jönköping University, har deres egne regler; det forklares i det sidste punkt.",
+    "checkedNote": "Udarbejdet automatisk ud fra lovteksterne på riksdagen.se og den nationale optagelsestjenestes sider, som vi læste dem den 23. december 2026. Ingen jurist har gennemgået teksten. Datoerne gælder efterårssemestret 2027. Dette er ikke juridisk rådgivning: det er de svenske tekster og den enkelte institutions egne krav, der gælder.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Et udenlandsk eksamensbevis kan give adgang",
+        "text": "Du skal opfylde de generelle adgangskrav: en afsluttet gymnasial uddannelse, svensk eller udenlandsk, der svarer til de svenske krav. Hvis du har fået dine afsluttende karakterer efter 2009, hører matematik svarende til det svenske kursus Matematik 1 med. De fleste uddannelser har også specifikke krav, som regel bestemte fag på et bestemt niveau. De specifikke krav skal være strengt nødvendige for studierne.",
+        "source": "Højskoleforordningen, kapitel 7, §§ 5 a og 8; universityadmissions.se, krav til bacheloruddannelser"
+      },
+      {
+        "id": "language",
+        "title": "Uddannelser på engelsk kræver Engelsk 6",
+        "text": "Til bachelorstudier skal du have engelsk svarende til det svenske gymnasiekursus Engelsk 6 (Engelsk niveau 2 efter de nye betegnelser). Skolekarakterer fra nogle lande er nok; ellers kræves en anerkendt test. Til uddannelser på svensk skal du også have tilstrækkeligt kendskab til svensk.",
+        "source": "universityadmissions.se, krav til engelsk; Højskoleforordningen, kapitel 7, § 6"
+      },
+      {
+        "id": "exception",
+        "title": "Institutionen skal gøre en undtagelse, hvis du kan klare studierne",
+        "text": "Hvis du er i stand til at gennemføre uddannelsen uden at opfylde et bestemt adgangskrav, skal institutionen se bort fra det krav. Du kan klage, hvis den afslår.",
+        "source": "Højskoleforordningen, kapitel 7, § 3; Højskoleforordningen, kapitel 12, § 2"
+      },
+      {
+        "id": "two-rounds",
+        "title": "To runder til efteråret 2027",
+        "text": "Den første runde er beregnet på internationale studerende og lukker den 15. januar 2027. Den anden runde er åben fra den 15. marts til den 15. april 2027; mange uddannelser på engelsk er ikke længere med i den.",
+        "source": "universityadmissions.se, datoer for efterårssemestret"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Hvis du bliver færdig med skolen i 2027",
+        "text": "I den anden runde skal dokumenterne være indsendt senest den 21. juni. Hvis du afslutter en gymnasial uddannelse i foråret 2027 efter læseplanen i et andet EU- eller EØS-land eller Schweiz eller på et IB- eller EB-program, har du frist til den 5. juli til at sende beviset for det.",
+        "source": "universityadmissions.se, datoer for efterårssemestret"
+      },
+      {
+        "id": "ranking",
+        "title": "Op til otte valg, og rækkefølgen betyder noget",
+        "text": "På bachelorniveau kan du vælge op til otte kurser og uddannelser. Du kan få tilbudt pladser svarende til højst 45 point, regnet fra toppen af din liste; valg længere nede slettes derefter. Rækkefølgen kan kun ændres indtil ansøgningsfristen.",
+        "source": "universityadmissions.se, prioritering af dine valg"
+      },
+      {
+        "id": "selection",
+        "title": "Sådan fordeles pladserne",
+        "text": "Hvis der er flere kvalificerede ansøgere end pladser, går mindst en tredjedel af pladserne efter karakterer, mindst en tredjedel efter den svenske højskoleprøve og højst en tredjedel efter kriterier, som institutionen fastsætter. De kriterier skal være saglige og relevante for studierne. Der er undtagelser, for eksempel for kunstneriske uddannelser.",
+        "source": "Højskoleforordningen, kapitel 7, §§ 13, 14 og 23"
+      },
+      {
+        "id": "reply",
+        "title": "I den anden runde skal du svare på tilbuddet",
+        "text": "De første resultater i den anden runde kommer den 9. juli 2027. Svar senest den 16. juli: uden svar mister du både en tilbudt plads og en plads på ventelisten. De næste resultater kommer den 22. juli. I den første runde kræves der ikke svar på optagelsessiden, men institutionen kan bede om det.",
+        "source": "universityadmissions.se, datoer for efterårssemestret; universityadmissions.se, svar på dit tilbud; universityadmissions.se, optagelsesresultater"
+      },
+      {
+        "id": "free-study",
+        "title": "Statsborgere i EU, EØS og Schweiz betaler ikke",
+        "text": "Ved statslige universiteter og højskoler er bachelor- og masterstudier gratis for statsborgere i EØS-lande og Schweiz. Det er statsborgerskabet, der afgør det, ikke hvor du bor.",
+        "source": "Højskoleloven, kapitel 4, § 4"
+      },
+      {
+        "id": "who-pays",
+        "title": "Hvem der betaler studieafgift og ansøgningsgebyr",
+        "text": "Statsborgere i andre lande betaler et ansøgningsgebyr på 900 kronor og en studieafgift. Flere grupper er fritaget, for eksempel personer med permanent opholdstilladelse i Sverige og familiemedlemmer til EØS-borgere med opholdsret i Sverige. Uden ansøgningsgebyret bliver en ansøgning ikke behandlet, og uden studieafgiften eller den første del af den bliver du ikke optaget.",
+        "source": "Gebyrforordningen (2010:543), §§ 2, 3, 5 og 8"
+      },
+      {
+        "id": "reasons",
+        "title": "En afgørelse skal begrundes",
+        "text": "En afgørelse, der påvirker dig mærkbart, skal angive, hvilke regler der er anvendt, og hvilke omstændigheder der var afgørende, medmindre det er åbenlyst unødvendigt. Hvis der kan klages over den, skal du have at vide hvordan.",
+        "source": "Forvaltningsloven, §§ 32 og 33"
+      },
+      {
+        "id": "appeal",
+        "title": "Tre uger til at klage",
+        "text": "Du kan klage over en afgørelse om, at du ikke opfylder adgangskravene. Klagen skal være modtaget inden for tre uger fra den dag, du fik afgørelsen. Institutionen vurderer den først selv, og derefter går den til det svenske klagenævn for videregående uddannelse, hvis afgørelse er endelig.",
+        "source": "Højskoleforordningen, kapitel 12, § 2; Forvaltningsloven, §§ 43 og 44; Højskoleloven, kapitel 5, § 1; antagning.se, klager"
+      },
+      {
+        "id": "no-appeal",
+        "title": "Hvad der ikke kan klages over",
+        "text": "Din plads i rangordenen og en eksamenskarakter står ikke på listen over afgørelser, der kan indbringes for nævnet. Du kan bede eksaminatoren om at genoverveje en karakter. Hvis din ansøgning er registreret med en fejl, for eksempel en forkert karakter, skal du kontakte optagelsestjenesten i stedet for at klage.",
+        "source": "Højskoleforordningen, kapitel 12, §§ 2 og 4; uka.se, klage over afgørelser; antagning.se, klager"
+      },
+      {
+        "id": "defer",
+        "title": "Du kan bede om at begynde senere",
+        "text": "Hvis du har særlige grunde, kan institutionen lade dig begynde senere eller vende tilbage efter en pause i studierne. Det sker ikke automatisk: forklar dine grunde. Der kan klages over et afslag.",
+        "source": "Højskoleforordningen, kapitel 7, § 33; Højskoleforordningen, kapitel 12, § 2; antagning.se, udskudt studiestart"
+      },
+      {
+        "id": "credit",
+        "title": "Tidligere studier kan tælle med",
+        "text": "Som studerende har du ret til at få tidligere viden og færdigheder godskrevet, også fra studier i udlandet, medmindre de afviger væsentligt fra uddannelsens mål. Institutionen skal behandle din ansøgning, og der kan klages over dens afgørelse.",
+        "source": "Højskoleforordningen, kapitel 6, §§ 7 og 8; Højskoleforordningen, kapitel 12, § 2"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Mindst fem forsøg til en eksamen",
+        "text": "Hvis en institution begrænser antallet af forsøg, skal den tillade mindst fem. Til obligatorisk praktik er minimum to.",
+        "source": "Højskoleforordningen, kapitel 6, § 21"
+      },
+      {
+        "id": "another-examiner",
+        "title": "En anden eksaminator efter to ikke beståede forsøg",
+        "text": "Hvis du to gange ikke har bestået eksamen i det samme kursus eller en del af det, har du ret til en anden eksaminator, medmindre særlige grunde taler imod det.",
+        "source": "Højskoleforordningen, kapitel 6, § 22"
+      },
+      {
+        "id": "grade-correction",
+        "title": "En åbenlyst forkert karakter skal rettes",
+        "text": "Hvis eksaminatoren finder, at en karakter er åbenlyst forkert, skal den ændres, når det kan gøres hurtigt og enkelt. Karakteren kan ikke sættes ned på den måde.",
+        "source": "Højskoleforordningen, kapitel 6, § 24"
+      },
+      {
+        "id": "support",
+        "title": "Vejledning, sundhedspleje og forsikring",
+        "text": "Institutionen skal give de studerende adgang til studie- og karrierevejledning og til sundhedspleje, især forebyggende. Den skal også forsikre dem mod personskade i forbindelse med studierne i Sverige.",
+        "source": "Højskoleforordningen, kapitel 6, § 3; Højskoleforordningen, kapitel 1, §§ 11 og 11 a"
+      },
+      {
+        "id": "discipline",
+        "title": "Snyd kan føre til midlertidig udelukkelse",
+        "text": "For snyd, forstyrrelse af undervisningen eller chikane kan en institution give en advarsel eller udelukke en studerende i højst seks måneder i alt. Den studerende skal have mulighed for at udtale sig. Der kan ikke gribes ind senere end to år efter forseelsen. Advarsler og udelukkelser kan indbringes for en forvaltningsdomstol.",
+        "source": "Højskoleforordningen, kapitel 10, §§ 1, 2 og 9; Højskoleforordningen, kapitel 12, § 3; uka.se, klage over afgørelser"
+      },
+      {
+        "id": "diploma",
+        "title": "Eksamensbevis efter anmodning",
+        "text": "Når du har opfyldt kravene til en grad, skal institutionen udstede et eksamensbevis, hvis du beder om det. Der kan klages over et afslag.",
+        "source": "Højskoleforordningen, kapitel 6, § 9; Højskoleforordningen, kapitel 12, § 2"
+      },
+      {
+        "id": "private",
+        "title": "Private institutioner har deres egne regler",
+        "text": "De fleste af de regler, der er nævnt her, gælder ikke for private institutioner. Om statsborgere i EU studerer gratis der, og hvordan man klager, står på institutionens egen side. Deres afgørelser kan ikke indbringes for det svenske klagenævn for videregående uddannelse.",
+        "source": "uka.se, private uddannelsesinstitutioner; uka.se, klage over afgørelser; antagning.se, klager"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Højskoleloven (högskolelagen, 1992:1434), på svensk",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/"
+      },
+      {
+        "label": "Højskoleforordningen (högskoleförordningen, 1993:100), på svensk",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/"
+      },
+      {
+        "label": "Forordningen om gebyrer ved universiteter og højskoler (2010:543), på svensk",
+        "url": "https://data.riksdagen.se/dokument/sfs-2010-543.html"
+      },
+      {
+        "label": "Forvaltningsloven (förvaltningslagen, 2017:900), på svensk",
+        "url": "https://data.riksdagen.se/dokument/sfs-2017-900.html"
+      },
+      {
+        "label": "universityadmissions.se, krav til bacheloruddannelser",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, krav til engelsk",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, datoer for efterårssemestret",
+        "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+      },
+      {
+        "label": "universityadmissions.se, prioritering af dine valg",
+        "url": "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, udvælgelsesprocessen",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/selection-process-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, optagelsesresultater",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/admissions-results/"
+      },
+      {
+        "label": "universityadmissions.se, svar på dit tilbud",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/replying-to-your-offer---second-round/"
+      },
+      {
+        "label": "antagning.se, rækkefølgen af valg, på svensk",
+        "url": "https://www.antagning.se/sv/anmal-dig-sa-har/prioritera---tank-pa-ordningen/"
+      },
+      {
+        "label": "antagning.se, udvælgelse, på svensk",
+        "url": "https://www.antagning.se/sv/efter-anmalan/platsfordelning-och-urval/"
+      },
+      {
+        "label": "antagning.se, resultater og svar, på svensk",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/"
+      },
+      {
+        "label": "antagning.se, klager, på svensk",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/att-overklaga/"
+      },
+      {
+        "label": "antagning.se, udskudt studiestart, på svensk",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/skjuta-upp-studiestarten/"
+      },
+      {
+        "label": "uka.se, private uddannelsesinstitutioner, på svensk",
+        "url": "https://www.uka.se/sa-fungerar-hogskolan/sa-styrs-hogskolesektorn/lagar-och-regler-som-styr-enskilda-utbildningsanordnare"
+      },
+      {
+        "label": "uka.se, klage over afgørelser, på svensk",
+        "url": "https://www.uka.se/juridisk-tillsyn-och-studentratt/studenters-rattssakerhet/fragor-och-svar-om-studentratt/overklaga-beslut"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Ordliste om optagelse",
+    "sourceLabel": "Kilde",
+    "rightsLink": "Dine rettigheder, når du søger",
+    "intro": "Ord, du møder i de svenske adgangsregler og på dette websted. I parentes står det svenske begreb, som det skrives i dokumenterne. Definitionerne kommer fra lovene om videregående uddannelse og den nationale optagelsestjenestes sider, læst den 23. december 2026; ved hvert ord står kilden.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Universitet og højskole (universitet, högskola)",
+        "definition": "Begge udbyder videregående uddannelse, og i lovene kaldes begge högskola. Reglerne om optagelse og eksamen er de samme for begge, når de er statslige.",
+        "source": "Højskoleloven, kapitel 1, § 1"
+      },
+      {
+        "id": "bachelor",
+        "term": "Bachelorgrad (kandidatexamen)",
+        "definition": "En første grad på 180 point, som er tre års fuldtidsstudier.",
+        "source": "Højskoleforordningen, bilag 2; Højskoleforordningen, kapitel 6, § 2"
+      },
+      {
+        "id": "credits",
+        "term": "Point (högskolepoäng, hp)",
+        "definition": "Måleenheden for studiernes omfang. 60 point svarer til et studieår på fuld tid, 30 til et semester.",
+        "source": "Højskoleforordningen, kapitel 6, § 2; antagning.se, rækkefølgen af valg"
+      },
+      {
+        "id": "course-programme",
+        "term": "Kursus og uddannelse (kurs, program)",
+        "definition": "Al undervisning gives som kurser. En uddannelse er flere kurser sat sammen. Du kan søge begge dele.",
+        "source": "Højskoleforordningen, kapitel 6, § 13; Højskoleforordningen, kapitel 7, § 1"
+      },
+      {
+        "id": "syllabus",
+        "term": "Kursusbeskrivelse (kursplan)",
+        "definition": "Dokumentet, der fastsætter et kursus' niveau, point, mål, adgangskrav og eksamensformer. Hvert kursus skal have en.",
+        "source": "Højskoleforordningen, kapitel 6, §§ 14 og 15"
+      },
+      {
+        "id": "admissions-site",
+        "term": "antagning.se og universityadmissions.se",
+        "definition": "Den nationale optagelsestjeneste på svensk og engelsk. Ansøgning, resultater og svar går gennem din konto der.",
+        "source": "universityadmissions.se, datoer for efterårssemestret; antagning.se, resultater og svar"
+      },
+      {
+        "id": "general-eligibility",
+        "term": "Generelle adgangskrav (grundläggande behörighet)",
+        "definition": "De krav, der er ens for alle bachelorstudier, først og fremmest en afsluttet gymnasial uddannelse.",
+        "source": "Højskoleforordningen, kapitel 7, §§ 5 og 5 a"
+      },
+      {
+        "id": "specific-eligibility",
+        "term": "Specifikke adgangskrav (särskild behörighet)",
+        "definition": "Ekstra krav til en bestemt uddannelse, for eksempel matematik på et bestemt niveau.",
+        "source": "Højskoleforordningen, kapitel 7, § 8"
+      },
+      {
+        "id": "selection-term",
+        "term": "Udvælgelse (urval)",
+        "definition": "Rangordningen af kvalificerede ansøgere, når der er flere af dem end pladser.",
+        "source": "Højskoleloven, kapitel 4, § 3; Højskoleforordningen, kapitel 7, § 12"
+      },
+      {
+        "id": "selection-group",
+        "term": "Udvælgelsesgruppe (urvalsgrupp)",
+        "definition": "Ansøgere med samme type kvalifikationer, som konkurrerer med hinanden. Du kan være i flere grupper på én gang, for eksempel med karakterer og med højskoleprøven.",
+        "source": "antagning.se, udvælgelse"
+      },
+      {
+        "id": "merit-rating",
+        "term": "Meritværdi (meritvärde)",
+        "definition": "Det tal, ansøgerne rangordnes efter på karakterer, på en skala fra 10 til 22,5. Optagelsestjenesten beregner det, og du kan se det på din konto.",
+        "source": "universityadmissions.se, udvælgelsesprocessen"
+      },
+      {
+        "id": "admission-test",
+        "term": "Den svenske højskoleprøve (högskoleprovet, HP)",
+        "definition": "En national prøve, der holdes mindst én gang hvert halve år. Den koster 550 kronor, og resultatet gælder i otte år. Prøven er frivillig; resultatet giver dig én udvælgelsesgruppe mere.",
+        "source": "Højskoleforordningen, kapitel 7, §§ 20 og 21; antagning.se, udvælgelse"
+      },
+      {
+        "id": "alternative-selection",
+        "term": "Alternativ udvælgelse (alternativt urval)",
+        "definition": "Udvælgelse efter kriterier, som institutionen selv fastsætter, til højst en tredjedel af pladserne.",
+        "source": "Højskoleforordningen, kapitel 7, §§ 13 og 23; antagning.se, udvælgelse"
+      },
+      {
+        "id": "lottery",
+        "term": "Lodtrækning (lottning)",
+        "definition": "Den mest almindelige måde at vælge mellem ansøgere med samme meritværdi på.",
+        "source": "antagning.se, udvælgelse"
+      },
+      {
+        "id": "results-notice",
+        "term": "Besked om optagelse (antagningsbesked)",
+        "definition": "Dokumentet på din konto, der for hvert valg viser, om du er optaget, står på venteliste eller er slettet.",
+        "source": "universityadmissions.se, optagelsesresultater"
+      },
+      {
+        "id": "reserve",
+        "term": "Plads på venteliste (reservplats)",
+        "definition": "Hvis nogen giver afkald på en plads, går den efter tur til dem på ventelisten. I den anden runde skal du svare for at beholde din plads på listen.",
+        "source": "antagning.se, resultater og svar; universityadmissions.se, svar på dit tilbud"
+      },
+      {
+        "id": "late-application",
+        "term": "Sen ansøgning (sen anmälan)",
+        "definition": "En ansøgning eller et tilføjet valg efter fristen. Den behandles kun, hvis der er pladser tilbage, og institutionen bestemmer.",
+        "source": "universityadmissions.se, optagelsesresultater; universityadmissions.se, prioritering af dine valg"
+      },
+      {
+        "id": "deferral",
+        "term": "Udskudt studiestart (anstånd)",
+        "definition": "Tilladelse til at begynde studierne senere end det semester, du blev optaget til.",
+        "source": "Højskoleforordningen, kapitel 7, § 33; antagning.se, udskudt studiestart"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Godskrivning (tillgodoräknande)",
+        "definition": "Anerkendelse af tidligere studier eller færdigheder som en del af din grad.",
+        "source": "Højskoleforordningen, kapitel 6, §§ 7 og 8"
+      },
+      {
+        "id": "examiner",
+        "term": "Eksaminator (examinator)",
+        "definition": "Den underviser, institutionen har udpeget, og som bestemmer karakteren.",
+        "source": "Højskoleforordningen, kapitel 6, § 18"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Studieafgift (studieavgift)",
+        "definition": "Den betaling, som statslige institutioner opkræver af statsborgere i lande uden for EØS og Schweiz, der ikke hører til en fritaget gruppe.",
+        "source": "Gebyrforordningen (2010:543), §§ 2 og 5"
+      },
+      {
+        "id": "appeals-board",
+        "term": "Klagenævnet for videregående uddannelse (Överklagandenämnden för högskolan, ÖNH)",
+        "definition": "Den myndighed, der behandler klager over visse afgørelser fra statslige institutioner, for eksempel om adgangskrav.",
+        "source": "Højskoleloven, kapitel 5, § 1; Højskoleforordningen, kapitel 12, § 2"
+      }
+    ]
+  }
+}

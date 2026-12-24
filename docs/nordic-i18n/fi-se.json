@@ -1,0 +1,358 @@
+{
+  "rights": {
+    "title": "Oikeutesi, kun haet korkeakouluun",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lähteet",
+    "glossaryLink": "Outoja sanoja? Katso sanasto",
+    "intro": "Mitä Ruotsin säännöt antavat hakijalle ja opiskelijalle: miten paikat jaetaan, kuka opiskelee maksutta, milloin tarjoukseen on vastattava ja mistä voi valittaa. Tässä mainitut lait koskevat valtion korkeakouluja. Yksityisillä, kuten Chalmersilla, Tukholman kauppakorkeakoululla ja Jönköping Universityllä, on omat sääntönsä; siitä kerrotaan viimeisessä kohdassa.",
+    "checkedNote": "Laadittu automaattisesti riksdagen.se-sivuston lakiteksteistä ja kansallisen hakupalvelun sivuista, jotka luimme 23. joulukuuta 2026. Juristi ei ole tarkistanut tekstiä. Päivämäärät koskevat syyslukukautta 2027. Tämä ei ole oikeudellista neuvontaa: ratkaisevia ovat ruotsinkieliset tekstit ja kunkin korkeakoulun omat vaatimukset.",
+    "items": [
+      {
+        "id": "who-can-apply",
+        "title": "Ulkomainen todistus voi antaa kelpoisuuden",
+        "text": "Tarvitset yleisen kelpoisuuden: suoritetun toisen asteen koulutuksen Ruotsissa tai muualla, ja sen on vastattava Ruotsin vaatimuksia. Jos sait päättöarvosanasi vuoden 2009 jälkeen, siihen kuuluu Ruotsin kurssia Matematiikka 1 vastaava matematiikka. Useimmilla ohjelmilla on lisäksi erityisvaatimuksia, yleensä tiettyjä aineita tietyllä tasolla. Erityisvaatimusten on oltava opinnoille ehdottoman välttämättömiä.",
+        "source": "Korkeakouluasetus, 7 luvun 5 a ja 8 §; universityadmissions.se, kandidaattiopintojen vaatimukset"
+      },
+      {
+        "id": "language",
+        "title": "Englanninkieliset ohjelmat vaativat kurssin Englanti 6",
+        "text": "Kandidaattiopintoihin tarvitset englantia Ruotsin lukiokurssin Englanti 6 verran (uusien nimien mukaan englannin taso 2). Joidenkin maiden kouluarvosanat riittävät; muuten tarvitaan hyväksytty kielitesti. Ruotsinkielisiin ohjelmiin on osattava riittävästi myös ruotsia.",
+        "source": "universityadmissions.se, englannin kielen vaatimukset; Korkeakouluasetus, 7 luvun 6 §"
+      },
+      {
+        "id": "exception",
+        "title": "Korkeakoulun on tehtävä poikkeus, jos selviydyt opinnoista",
+        "text": "Jos pystyt suorittamaan ohjelman, vaikka et täytä jotakin pääsyvaatimusta, korkeakoulun on luovuttava siitä vaatimuksesta. Voit valittaa, jos se kieltäytyy.",
+        "source": "Korkeakouluasetus, 7 luvun 3 §; Korkeakouluasetus, 12 luvun 2 §"
+      },
+      {
+        "id": "two-rounds",
+        "title": "Kaksi hakukierrosta syksylle 2027",
+        "text": "Ensimmäinen kierros on tarkoitettu kansainvälisille opiskelijoille ja päättyy 15. tammikuuta 2027. Toinen kierros on auki 15. maaliskuuta – 15. huhtikuuta 2027; monet englanninkieliset ohjelmat eivät ole siinä enää mukana.",
+        "source": "universityadmissions.se, syyslukukauden päivämäärät"
+      },
+      {
+        "id": "certificate-later",
+        "title": "Jos päätät koulun vuonna 2027",
+        "text": "Toisella kierroksella asiakirjat on toimitettava viimeistään 21. kesäkuuta. Jos päätät toisen asteen koulutuksen keväällä 2027 toisen EU- tai ETA-maan tai Sveitsin opetussuunnitelman mukaan tai IB- tai EB-ohjelmassa, voit lähettää päättöasiakirjat 5. heinäkuuta asti.",
+        "source": "universityadmissions.se, syyslukukauden päivämäärät"
+      },
+      {
+        "id": "ranking",
+        "title": "Enintään kahdeksan hakutoivetta, ja järjestyksellä on väliä",
+        "text": "Kandidaattitasolla voit valita enintään kahdeksan kurssia ja ohjelmaa. Sinulle voidaan tarjota paikkoja enintään 45 opintopisteen verran listasi alusta lähtien; alempana olevat toiveet poistetaan silloin. Järjestystä voi muuttaa vain hakuajan päättymiseen asti.",
+        "source": "universityadmissions.se, hakutoiveiden järjestys"
+      },
+      {
+        "id": "selection",
+        "title": "Miten paikat jaetaan",
+        "text": "Jos kelpoisia hakijoita on enemmän kuin paikkoja, vähintään kolmannes paikoista jaetaan arvosanojen, vähintään kolmannes Ruotsin korkeakoulukokeen ja enintään kolmannes korkeakoulun määräämien perusteiden mukaan. Näiden perusteiden on oltava asiallisia ja opintojen kannalta olennaisia. Poikkeuksia on esimerkiksi taidealan ohjelmissa.",
+        "source": "Korkeakouluasetus, 7 luvun 13, 14 ja 23 §"
+      },
+      {
+        "id": "reply",
+        "title": "Toisella kierroksella tarjoukseen on vastattava",
+        "text": "Toisen kierroksen ensimmäiset tulokset tulevat 9. heinäkuuta 2027. Vastaa viimeistään 16. heinäkuuta: ilman vastausta menetät sekä tarjotun paikan että paikan varasijalistalla. Toiset tulokset tulevat 22. heinäkuuta. Ensimmäisellä kierroksella hakusivustolla ei tarvitse vastata, mutta korkeakoulu voi pyytää vastausta.",
+        "source": "universityadmissions.se, syyslukukauden päivämäärät; universityadmissions.se, tarjoukseen vastaaminen; universityadmissions.se, valinnan tulokset"
+      },
+      {
+        "id": "free-study",
+        "title": "EU:n, ETA:n ja Sveitsin kansalaiset eivät maksa",
+        "text": "Valtion korkeakouluissa kandidaatti- ja maisteriopinnot ovat maksuttomia ETA-maiden ja Sveitsin kansalaisille. Ratkaisevaa on kansalaisuus, ei asuinpaikka.",
+        "source": "Korkeakoululaki, 4 luvun 4 §"
+      },
+      {
+        "id": "who-pays",
+        "title": "Kuka maksaa lukukausimaksun ja hakemusmaksun",
+        "text": "Muiden maiden kansalaiset maksavat 900 kruunun hakemusmaksun ja lukukausimaksun. Useat ryhmät on vapautettu, esimerkiksi ne, joilla on pysyvä oleskelulupa Ruotsissa, ja ETA-kansalaisten perheenjäsenet, joilla on oleskeluoikeus Ruotsissa. Ilman hakemusmaksua hakemusta ei käsitellä, ja ilman lukukausimaksua tai sen ensimmäistä erää sinua ei oteta opiskelijaksi.",
+        "source": "Maksuasetus (2010:543), 2, 3, 5 ja 8 §"
+      },
+      {
+        "id": "reasons",
+        "title": "Päätös on perusteltava",
+        "text": "Päätöksessä, joka vaikuttaa sinuun tuntuvasti, on kerrottava, mitä säännöksiä on sovellettu ja mitkä seikat ratkaisivat asian, ellei se ole selvästi tarpeetonta. Jos päätöksestä voi valittaa, sinulle on kerrottava miten.",
+        "source": "Hallintolaki, 32 ja 33 §"
+      },
+      {
+        "id": "appeal",
+        "title": "Kolme viikkoa aikaa valittaa",
+        "text": "Voit valittaa päätöksestä, jonka mukaan et täytä pääsyvaatimuksia. Valituksen on oltava perillä kolmen viikon kuluessa siitä päivästä, jona sait päätöksen. Korkeakoulu arvioi sen ensin itse, minkä jälkeen se menee Ruotsin korkeakoulujen valituslautakunnalle, jonka päätös on lopullinen.",
+        "source": "Korkeakouluasetus, 12 luvun 2 §; Hallintolaki, 43 ja 44 §; Korkeakoululaki, 5 luvun 1 §; antagning.se, valittaminen"
+      },
+      {
+        "id": "no-appeal",
+        "title": "Mistä ei voi valittaa",
+        "text": "Sijaasi hakijoiden järjestyksessä ja tentin arvosanaa ei ole niiden päätösten luettelossa, joista voi valittaa lautakuntaan. Voit pyytää tentaattoria harkitsemaan arvosanaa uudelleen. Jos hakemuksesi on kirjattu väärin, esimerkiksi väärällä arvosanalla, ota yhteyttä hakupalveluun valittamisen sijaan.",
+        "source": "Korkeakouluasetus, 12 luvun 2 ja 4 §; uka.se, päätöksistä valittaminen; antagning.se, valittaminen"
+      },
+      {
+        "id": "defer",
+        "title": "Voit pyytää lupaa aloittaa myöhemmin",
+        "text": "Jos sinulla on erityisiä syitä, korkeakoulu voi antaa sinun aloittaa myöhemmin tai palata opintojen keskeytyksen jälkeen. Se ei tapahdu automaattisesti: kerro syysi. Kielteisestä päätöksestä voi valittaa.",
+        "source": "Korkeakouluasetus, 7 luvun 33 §; Korkeakouluasetus, 12 luvun 2 §; antagning.se, opintojen aloituksen lykkääminen"
+      },
+      {
+        "id": "credit",
+        "title": "Aiemmat opinnot voidaan hyväksilukea",
+        "text": "Opiskelijana sinulla on oikeus saada aiemmat tiedot ja taidot hyväksiluetuiksi, myös ulkomailla suoritetut opinnot, elleivät ne poikkea olennaisesti ohjelman tavoitteista. Korkeakoulun on käsiteltävä hakemuksesi, ja sen päätöksestä voi valittaa.",
+        "source": "Korkeakouluasetus, 6 luvun 7 ja 8 §; Korkeakouluasetus, 12 luvun 2 §"
+      },
+      {
+        "id": "exam-attempts",
+        "title": "Vähintään viisi yritystä tentissä",
+        "text": "Jos korkeakoulu rajoittaa yritysten määrää, sen on sallittava vähintään viisi. Pakollisessa harjoittelussa vähimmäismäärä on kaksi.",
+        "source": "Korkeakouluasetus, 6 luvun 21 §"
+      },
+      {
+        "id": "another-examiner",
+        "title": "Toinen tentaattori kahden hylätyn yrityksen jälkeen",
+        "text": "Jos sinut on hylätty kaksi kertaa saman kurssin tai sen osan tentissä, sinulla on oikeus toiseen tentaattoriin, elleivät erityiset syyt puhu sitä vastaan.",
+        "source": "Korkeakouluasetus, 6 luvun 22 §"
+      },
+      {
+        "id": "grade-correction",
+        "title": "Selvästi väärä arvosana on korjattava",
+        "text": "Jos tentaattori toteaa, että arvosana on selvästi väärä, se on muutettava, kun sen voi tehdä nopeasti ja helposti. Arvosanaa ei voi tällä tavalla laskea.",
+        "source": "Korkeakouluasetus, 6 luvun 24 §"
+      },
+      {
+        "id": "support",
+        "title": "Ohjaus, terveydenhuolto ja vakuutus",
+        "text": "Korkeakoulun on tarjottava opiskelijoille opinto- ja uraohjausta sekä terveydenhuoltoa, etenkin ennaltaehkäisevää. Sen on myös vakuutettava heidät Ruotsissa suoritettaviin opintoihin liittyvien henkilövahinkojen varalta.",
+        "source": "Korkeakouluasetus, 6 luvun 3 §; Korkeakouluasetus, 1 luvun 11 ja 11 a §"
+      },
+      {
+        "id": "discipline",
+        "title": "Vilpistä voi seurata määräaikainen erottaminen",
+        "text": "Vilpistä, opetuksen häirinnästä tai ahdistelusta korkeakoulu voi antaa varoituksen tai erottaa opiskelijan yhteensä enintään kuudeksi kuukaudeksi. Opiskelijalle on annettava tilaisuus vastata. Toimiin ei voi ryhtyä myöhemmin kuin kahden vuoden kuluttua rikkomuksesta. Varoituksesta ja erottamisesta voi valittaa hallintotuomioistuimeen.",
+        "source": "Korkeakouluasetus, 10 luvun 1, 2 ja 9 §; Korkeakouluasetus, 12 luvun 3 §; uka.se, päätöksistä valittaminen"
+      },
+      {
+        "id": "diploma",
+        "title": "Tutkintotodistus pyynnöstä",
+        "text": "Kun olet täyttänyt tutkinnon vaatimukset, korkeakoulun on annettava pyynnöstäsi tutkintotodistus. Kielteisestä päätöksestä voi valittaa.",
+        "source": "Korkeakouluasetus, 6 luvun 9 §; Korkeakouluasetus, 12 luvun 2 §"
+      },
+      {
+        "id": "private",
+        "title": "Yksityisillä korkeakouluilla on omat sääntönsä",
+        "text": "Useimmat tässä luetellut säännöt eivät koske yksityisiä korkeakouluja. Korkeakoulun omilla sivuilla kerrotaan, opiskelevatko EU-kansalaiset siellä maksutta ja miten valitetaan. Niiden päätöksistä ei voi valittaa Ruotsin korkeakoulujen valituslautakuntaan.",
+        "source": "uka.se, yksityiset korkeakoulut; uka.se, päätöksistä valittaminen; antagning.se, valittaminen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Korkeakoululaki (högskolelagen, 1992:1434), ruotsiksi",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/"
+      },
+      {
+        "label": "Korkeakouluasetus (högskoleförordningen, 1993:100), ruotsiksi",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/"
+      },
+      {
+        "label": "Asetus korkeakoulujen maksuista (2010:543), ruotsiksi",
+        "url": "https://data.riksdagen.se/dokument/sfs-2010-543.html"
+      },
+      {
+        "label": "Hallintolaki (förvaltningslagen, 2017:900), ruotsiksi",
+        "url": "https://data.riksdagen.se/dokument/sfs-2017-900.html"
+      },
+      {
+        "label": "universityadmissions.se, kandidaattiopintojen vaatimukset",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/bachelors-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, englannin kielen vaatimukset",
+        "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"
+      },
+      {
+        "label": "universityadmissions.se, syyslukukauden päivämäärät",
+        "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+      },
+      {
+        "label": "universityadmissions.se, hakutoiveiden järjestys",
+        "url": "https://www.universityadmissions.se/en/apply-to-bachelors/rank-your-selections-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, valintaprosessi",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/selection-process-bachelors/"
+      },
+      {
+        "label": "universityadmissions.se, valinnan tulokset",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/admissions-results/"
+      },
+      {
+        "label": "universityadmissions.se, tarjoukseen vastaaminen",
+        "url": "https://www.universityadmissions.se/en/selection-and-admissions-results/replying-to-your-offer---second-round/"
+      },
+      {
+        "label": "antagning.se, hakutoiveiden järjestäminen, ruotsiksi",
+        "url": "https://www.antagning.se/sv/anmal-dig-sa-har/prioritera---tank-pa-ordningen/"
+      },
+      {
+        "label": "antagning.se, valinta, ruotsiksi",
+        "url": "https://www.antagning.se/sv/efter-anmalan/platsfordelning-och-urval/"
+      },
+      {
+        "label": "antagning.se, tulokset ja vastaukset, ruotsiksi",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/"
+      },
+      {
+        "label": "antagning.se, valittaminen, ruotsiksi",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/att-overklaga/"
+      },
+      {
+        "label": "antagning.se, opintojen aloituksen lykkääminen, ruotsiksi",
+        "url": "https://www.antagning.se/sv/efter-anmalan/antagningsbesked-och-svar/skjuta-upp-studiestarten/"
+      },
+      {
+        "label": "uka.se, yksityiset korkeakoulut, ruotsiksi",
+        "url": "https://www.uka.se/sa-fungerar-hogskolan/sa-styrs-hogskolesektorn/lagar-och-regler-som-styr-enskilda-utbildningsanordnare"
+      },
+      {
+        "label": "uka.se, päätöksistä valittaminen, ruotsiksi",
+        "url": "https://www.uka.se/juridisk-tillsyn-och-studentratt/studenters-rattssakerhet/fragor-och-svar-om-studentratt/overklaga-beslut"
+      }
+    ]
+  },
+  "glossary": {
+    "title": "Hakusanasto",
+    "sourceLabel": "Lähde",
+    "rightsLink": "Oikeutesi, kun haet",
+    "intro": "Sanoja, joita kohtaat Ruotsin hakusäännöissä ja tällä sivustolla. Suluissa on ruotsinkielinen termi niin kuin se kirjoitetaan asiakirjoissa. Määritelmät ovat korkeakoulutusta koskevista laeista ja kansallisen hakupalvelun sivuilta, jotka luimme 23. joulukuuta 2026; jokaisen kohdalla on lähde.",
+    "items": [
+      {
+        "id": "university",
+        "term": "Yliopisto ja korkeakoulu (universitet, högskola)",
+        "definition": "Molemmat antavat korkeakoulutusta, ja laeissa molemmista käytetään sanaa högskola. Valinnan ja tenttien säännöt ovat molemmissa samat, kun ne ovat valtion ylläpitämiä.",
+        "source": "Korkeakoululaki, 1 luvun 1 §"
+      },
+      {
+        "id": "bachelor",
+        "term": "Kandidaatin tutkinto (kandidatexamen)",
+        "definition": "Ensimmäinen tutkinto, 180 opintopistettä eli kolme vuotta päätoimista opiskelua.",
+        "source": "Korkeakouluasetus, liite 2; Korkeakouluasetus, 6 luvun 2 §"
+      },
+      {
+        "id": "credits",
+        "term": "Opintopisteet (högskolepoäng, hp)",
+        "definition": "Opintojen laajuuden yksikkö. 60 opintopistettä vastaa yhtä lukuvuotta päätoimista opiskelua, 30 yhtä lukukautta.",
+        "source": "Korkeakouluasetus, 6 luvun 2 §; antagning.se, hakutoiveiden järjestäminen"
+      },
+      {
+        "id": "course-programme",
+        "term": "Kurssi ja ohjelma (kurs, program)",
+        "definition": "Kaikki opetus annetaan kursseina. Ohjelma on useita yhteen koottuja kursseja. Voit hakea kumpaankin.",
+        "source": "Korkeakouluasetus, 6 luvun 13 §; Korkeakouluasetus, 7 luvun 1 §"
+      },
+      {
+        "id": "syllabus",
+        "term": "Kurssisuunnitelma (kursplan)",
+        "definition": "Asiakirja, jossa määrätään kurssin taso, opintopisteet, tavoitteet, pääsyvaatimukset ja arviointitavat. Jokaisella kurssilla on oltava sellainen.",
+        "source": "Korkeakouluasetus, 6 luvun 14 ja 15 §"
+      },
+      {
+        "id": "admissions-site",
+        "term": "antagning.se ja universityadmissions.se",
+        "definition": "Kansallinen hakupalvelu ruotsiksi ja englanniksi. Hakemus, tulokset ja vastaukset hoidetaan siellä oman tilisi kautta.",
+        "source": "universityadmissions.se, syyslukukauden päivämäärät; antagning.se, tulokset ja vastaukset"
+      },
+      {
+        "id": "general-eligibility",
+        "term": "Yleinen kelpoisuus (grundläggande behörighet)",
+        "definition": "Vaatimukset, jotka ovat samat kaikissa kandidaattiopinnoissa, ennen kaikkea suoritettu toisen asteen koulutus.",
+        "source": "Korkeakouluasetus, 7 luvun 5 ja 5 a §"
+      },
+      {
+        "id": "specific-eligibility",
+        "term": "Erityinen kelpoisuus (särskild behörighet)",
+        "definition": "Tietyn ohjelman lisävaatimukset, esimerkiksi matematiikka tietyllä tasolla.",
+        "source": "Korkeakouluasetus, 7 luvun 8 §"
+      },
+      {
+        "id": "selection-term",
+        "term": "Valinta (urval)",
+        "definition": "Kelpoisten hakijoiden asettaminen järjestykseen, kun heitä on enemmän kuin paikkoja.",
+        "source": "Korkeakoululaki, 4 luvun 3 §; Korkeakouluasetus, 7 luvun 12 §"
+      },
+      {
+        "id": "selection-group",
+        "term": "Valintaryhmä (urvalsgrupp)",
+        "definition": "Hakijat, joilla on samanlaiset ansiot ja jotka kilpailevat keskenään. Voit olla useassa ryhmässä yhtä aikaa, esimerkiksi arvosanoilla ja korkeakoulukokeella.",
+        "source": "antagning.se, valinta"
+      },
+      {
+        "id": "merit-rating",
+        "term": "Ansioarvo (meritvärde)",
+        "definition": "Luku, jonka mukaan hakijat asetetaan järjestykseen arvosanojen perusteella, asteikolla 10–22,5. Hakupalvelu laskee sen, ja näet sen tililläsi.",
+        "source": "universityadmissions.se, valintaprosessi"
+      },
+      {
+        "id": "admission-test",
+        "term": "Ruotsin korkeakoulukoe (högskoleprovet, HP)",
+        "definition": "Valtakunnallinen koe, joka järjestetään vähintään kerran puolessa vuodessa. Se maksaa 550 kruunua, ja tulos on voimassa kahdeksan vuotta. Koe on vapaaehtoinen; tulos antaa sinulle yhden valintaryhmän lisää.",
+        "source": "Korkeakouluasetus, 7 luvun 20 ja 21 §; antagning.se, valinta"
+      },
+      {
+        "id": "alternative-selection",
+        "term": "Vaihtoehtoinen valinta (alternativt urval)",
+        "definition": "Valinta korkeakoulun itse määräämien perusteiden mukaan, enintään kolmannekseen paikoista.",
+        "source": "Korkeakouluasetus, 7 luvun 13 ja 23 §; antagning.se, valinta"
+      },
+      {
+        "id": "lottery",
+        "term": "Arvonta (lottning)",
+        "definition": "Yleisin tapa valita niiden hakijoiden välillä, joilla on sama ansioarvo.",
+        "source": "antagning.se, valinta"
+      },
+      {
+        "id": "results-notice",
+        "term": "Valintailmoitus (antagningsbesked)",
+        "definition": "Tililläsi oleva asiakirja, josta näet jokaisen hakutoiveen kohdalta, oletko tullut valituksi, varasijalla vai onko toive poistettu.",
+        "source": "universityadmissions.se, valinnan tulokset"
+      },
+      {
+        "id": "reserve",
+        "term": "Varasija (reservplats)",
+        "definition": "Jos joku luopuu paikasta, se siirtyy järjestyksessä varasijalla oleville. Toisella kierroksella sinun on vastattava, jotta säilytät varasijasi.",
+        "source": "antagning.se, tulokset ja vastaukset; universityadmissions.se, tarjoukseen vastaaminen"
+      },
+      {
+        "id": "late-application",
+        "term": "Myöhästynyt hakemus (sen anmälan)",
+        "definition": "Hakemus tai lisätty hakutoive määräajan jälkeen. Se käsitellään vain, jos paikkoja on jäljellä, ja korkeakoulu päättää.",
+        "source": "universityadmissions.se, valinnan tulokset; universityadmissions.se, hakutoiveiden järjestys"
+      },
+      {
+        "id": "deferral",
+        "term": "Aloituksen lykkäys (anstånd)",
+        "definition": "Lupa aloittaa opinnot myöhemmin kuin sillä lukukaudella, jolle sinut valittiin.",
+        "source": "Korkeakouluasetus, 7 luvun 33 §; antagning.se, opintojen aloituksen lykkääminen"
+      },
+      {
+        "id": "credit-transfer",
+        "term": "Hyväksilukeminen (tillgodoräknande)",
+        "definition": "Aiempien opintojen tai taitojen tunnustaminen osaksi tutkintoa.",
+        "source": "Korkeakouluasetus, 6 luvun 7 ja 8 §"
+      },
+      {
+        "id": "examiner",
+        "term": "Tentaattori (examinator)",
+        "definition": "Korkeakoulun nimeämä opettaja, joka päättää arvosanan.",
+        "source": "Korkeakouluasetus, 6 luvun 18 §"
+      },
+      {
+        "id": "tuition-fee",
+        "term": "Lukukausimaksu (studieavgift)",
+        "definition": "Maksu, jonka valtion korkeakoulut perivät ETA:n ja Sveitsin ulkopuolisten maiden kansalaisilta, jotka eivät kuulu vapautettuun ryhmään.",
+        "source": "Maksuasetus (2010:543), 2 ja 5 §"
+      },
+      {
+        "id": "appeals-board",
+        "term": "Korkeakoulujen valituslautakunta (Överklagandenämnden för högskolan, ÖNH)",
+        "definition": "Viranomainen, joka käsittelee valituksia tietyistä valtion korkeakoulujen päätöksistä, esimerkiksi pääsyvaatimuksista.",
+        "source": "Korkeakoululaki, 5 luvun 1 §; Korkeakouluasetus, 12 luvun 2 §"
+      }
+    ]
+  }
+}
