@@ -216,6 +216,11 @@ def _parse_facts(text: str) -> dict[str, str]:
     return facts
 
 
+# Решение владельца 2026-12-25: у магистратуры две страницы, «…-lv» (Latvian) и
+# «…-en» (Latvian, English) с другой ценой — вторая описывает английский поток.
+ENGLISH_STREAMS = {"cultural-and-social-anthropology-en-master"}
+
+
 def _language_from(text: str) -> str | None:
     """Названы оба языка — берётся первый («Latvian, English» — латышская
     программа). Не назван ни один — пусто, а не «латышский» (до 2026-10-10
@@ -360,7 +365,7 @@ def _scrape_programme(page: Page, url: str, link_text: str, level: str) -> Progr
         slug=slug,
         name_en=name_en,
         degree_level=level,
-        language_of_instruction=_language_from(language_text),
+        language_of_instruction="en" if slug in ENGLISH_STREAMS and "English" in language_text else _language_from(language_text),
         study_mode=_extract_mode(f"{facts.get('form', '')} {duration_text}"),
         city=_city_from(facts.get("location", "")),
         funding_type=_funding_from(places_text),
