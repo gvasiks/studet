@@ -31,6 +31,16 @@ EXACT: dict[tuple[str, str], dict[str, object]] = {
     ("lu", "translate-to-anglu-specialas-izglitibas-skolotajs-vai-skolotajs-logopeds-master"): {"funding_type": None},
     # «four (4) semesters» при 180 ECTS
     ("lu", "optometry-lv"): {"duration_years": None},
+    # «two (2) semesters/ four (4) semesters»
+    ("lu", "computer-science-master"): {"duration_years": None},
+    # «full time – 2,5 semesters», 75 ECTS
+    ("lu", "educational-sciences-en-master"): {"duration_years": 1.3},
+    # в реестре РТУ цена только в колонках заочной формы
+    ("rtu", "iku-22000"): {"study_mode": "part_time", "tuition_fee_amount": 1760},
+    ("rtu", "iga-22000"): {"study_mode": "part_time", "tuition_fee_amount": 2000},
+    ("rtu", "igt-22000"): {"study_mode": "part_time", "tuition_fee_amount": 2200},
+    ("rtu", "uiv-0j000-riga"): {"study_mode": "part_time", "tuition_fee_amount": 10040},
+    ("rtu", "jcr-0r000"): {"study_mode": "part_time", "tuition_fee_amount": 1980},
     # «2027/2028 will not be admitted»: скрыть сразу, как после двух пропусков
     ("lu", "epidemiology-and-medical-statistics-en-master"): {"missed_runs": 2},
     # «Valsts budžets un maksas: 10 085 EUR gadā (2026./27.)»
@@ -60,7 +70,7 @@ def main(apply: bool) -> None:
     rows = fetch_all(
         lambda: client.table("programme")
         .select("id, university_id, slug, source_key, funding_type, tuition_fee_amount, duration_years, "
-                "missed_runs, niid_url, details_source_url")
+                "study_mode, missed_runs, niid_url, details_source_url")
         .order("id")
     )
     totals: Counter = Counter()

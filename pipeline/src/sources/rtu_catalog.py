@@ -107,6 +107,7 @@ _DISCOVER_JS = """
       venues: extractVenues(note),
       budget: cells[1] ? cells[1].textContent.trim() : '',
       price: cells[2] ? cells[2].textContent.trim() : '',
+      partTimePrices: cells.slice(3, 5).map(cell => cell.textContent.trim()),
     };
   }
   const panels = Array.from(document.querySelectorAll('.collapse-panel'));
@@ -150,6 +151,19 @@ def _parse_price(text: str) -> float | None:
         return None
     digits = re.sub(r"[\s ]", "", match.group(1))
     return float(digits) if digits else None
+
+
+def _mode_and_price(full_time: str, part_time: list[str]) -> tuple[str, float | None]:
+    """Форма и цена. Очная — если у неё есть цена в реестре; иначе заочная.
+    До 2026-12-24 форма всегда была очной, и пять только заочных программ
+    (Darba aizsardzība, Robežapsardze…) стояли очными и без цены."""
+    price = _parse_price(full_time)
+    if price is not None:
+        return "full_time", price
+    prices = [value for value in map(_parse_price, part_time) if value is not None]
+    if not prices:
+        return "full_time", None
+    return "part_time", prices[0] if len(set(prices)) == 1 else None
 
 
 def _code_and_department(href: str) -> tuple[str, str]:
@@ -250,6 +264,7 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
             base_slug = f"{code}-{department}".lower() if department else code.lower()
             legacy = _is_legacy(row)
             registry_budget = _parse_budget(row["budget"])
+            study_mode, price = _mode_and_price(row["price"], row["partTimePrices"])
             duration_years, languages = _scrape_detail(page, url)  # одна карточка на все города
 
             for city in fresh:
@@ -259,10 +274,10 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
                         name_lv=row["name"],
                         degree_level=_map_level(row["level"]),
                         language_of_instruction=card_language(languages),
-                        study_mode="full_time",
+                        study_mode=study_mode,
                         city=city,
                         funding_type="both" if registry_budget else "paid",
-                        tuition_fee_amount=_parse_price(row["price"]),
+                        tuition_fee_amount=price,
                         budget_places=None if shared else registry_budget,
                         duration_years=duration_years,
                         source_url=url,

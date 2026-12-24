@@ -237,12 +237,17 @@ def _extract_mode(text: str) -> str:
 
 
 def _parse_duration_years(text: str) -> float | None:
+    # «two (2) semesters/ four (4) semesters»: две длительности одной формы, верной
+    # одной нет. Очная и заочная рядом — другое дело, там берётся первая, очная.
+    if re.search(r"semesters?\s*/\s*\w+ \(\d+\) semester", text.lower()):
+        return None
     # "4 semesters" и "six (6) semesters"
-    match = re.search(r"(\d+)\)?\s*semester", text.lower())
+    match = re.search(r"(\d+(?:[.,]\d+)?)\)?\s*semester", text.lower())
     if match:
-        return int(match.group(1)) / 2
-    match = re.search(r"(\d+(?:\.\d+)?)\s*year", text.lower())
-    return float(match.group(1)) if match else None
+        # в базе один знак после запятой: 2,5 семестра = 1,25 -> 1,3 (так пишет и сама ЛУ)
+        return int(float(match.group(1).replace(",", ".")) * 5 + 0.5) / 10
+    match = re.search(r"(\d+(?:[.,]\d+)?)\s*year", text.lower())
+    return float(match.group(1).replace(",", ".")) if match else None
 
 
 class NotAdmitting(Exception):
@@ -438,6 +443,9 @@ def selftest() -> None:
     assert _parse_price("free") is None
     places = _parse_facts("Number of student places : 220 state-funded/ 80 for tuition fee")["places"]
     assert _budget_places_from(places) == (220, True) and _funding_from(places) == "both"
+    assert _parse_duration_years("two (2) semesters/ four (4) semesters") is None
+    assert _parse_duration_years("full time – 2,5 semesters") == 1.3 and _parse_duration_years("3 semesters") == 1.5
+    assert _parse_duration_years("full-time - 6 semesters, part-time - 7 semesters") == 3.0
     assert _consistent_duration(2.0, "180 ECTS", "bachelor") is None and _consistent_duration(3.0, "180 ECTS", "bachelor") == 3.0
     assert _consistent_duration(2.0, "180 ECTS", "master") == 2.0 and _consistent_duration(2.0, "", "bachelor") == 2.0
     assert _funding_from("20 for tuition fee") == "paid"
