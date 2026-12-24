@@ -254,5 +254,138 @@
         "source": "Universitetų įstatymas, 36 straipsnis; Taikomųjų mokslų universitetų įstatymas, 28 straipsnis"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Persikėlimas studijuoti į Suomiją",
+    "intro": "Ko reikia kitos šalies studentui, kad studijų metu gyventų Suomijoje: ką daro ES piliečiai, kam reikia leidimo gyventi, kiek pinigų reikia parodyti ir kas keičiasi 2027 metais. Prie kiekvieno punkto nurodytas įstatymas arba institucijos puslapis, kuriuo jis pagrįstas.",
+    "checkedNote": "Parengta automatiškai pagal įstatymų tekstus svetainėje finlex.fi ir Suomijos imigracijos tarnybos bei kitų institucijų puslapius, skaitytus 2026 m. gruodžio 24 d. Taisyklės studentams keičiasi 2027 m. balandžio 5 d. ir spalio 4 d., o rinkliavos – 2027 m. sausio 1 d. Teisininkas šio teksto netikrino. Dėl kiekvieno prašymo sprendžia Suomijos imigracijos tarnyba; šis puslapis nepakeičia jos nurodymų.",
+    "sourceLabel": "Šaltinis",
+    "sourcesTitle": "Įstatymai ir puslapiai",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES, Islandijos, Lichtenšteino, Norvegijos ir Šveicarijos piliečiams leidimo gyventi nereikia",
+        "text": "Turėdami galiojančią asmens tapatybės kortelę arba pasą, jie gali būti Suomijoje iki trijų mėnesių be kitų formalumų. Ilgiau studentas turi teisę gyventi, jei yra priimtas į pripažintą švietimo įstaigą, turi pakankamai lėšų ir, jei reikia, sveikatos draudimą. Dirbti galima be apribojimų.",
+        "source": "Užsieniečių įstatymas (301/2004), 153, 158, 158 a ir 164 straipsniai; Tyrėjų ir studentų įstatymas (719/2018), 4 straipsnis"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Ilgiau nei trys mėnesiai: užregistruokite teisę gyventi",
+        "text": "Prašymą Suomijos imigracijos tarnybai (Migri) teikiate per tris mėnesius nuo atvykimo. Jį pateikti galite tik jau būdami Suomijoje, o teisę užregistruoti galima tik prasidėjus studijoms. Reikia asmens tapatybės kortelės arba paso, pažymos apie studijas (priėmimo laiško nepakanka), pakankamo sveikatos draudimo ir jūsų pačių patvirtinimo, kad lėšų pakanka; reikalauti nurodyti konkrečią sumą negalima. Rinkliava 2026 metais – 53 eurai. Šiaurės šalių piliečiai registruojasi ne Migri, o Skaitmeninių ir gyventojų duomenų paslaugų agentūroje.",
+        "source": "Užsieniečių įstatymas (301/2004), 159 ir 159 a straipsniai; migri.fi, ES piliečio teisės gyventi registracija"
+      },
+      {
+        "id": "municipality",
+        "title": "Gyvenamosios vietos savivaldybė",
+        "text": "Jei Suomijoje ketinate gyventi bent metus, Skaitmeninių ir gyventojų duomenų paslaugų agentūros galite prašyti gyvenamosios vietos savivaldybės; ji paprastai suteikia teisę naudotis savivaldybės paslaugomis. ES pilietis ją gali gauti tik po to, kai Migri užregistruoja jo teisę gyventi, o kitos šalies studentas – turėdamas tęstinį (jatkuva) leidimą gyventi.",
+        "source": "Gyvenamosios vietos savivaldybės įstatymas (201/1994), 4 straipsnis; dvv.fi, gyvenamosios vietos savivaldybė"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Visiems kitiems: leidimas gyventi studijoms",
+        "text": "Jo reikia, jei studijos trunka ilgiau nei 90 dienų. Leidimas išduodamas asmeniui, kuris priimtas į Suomijos aukštąją mokyklą ir sumokėjo jos reikalaujamus mokesčius. Jis neišduodamas studijoms, kurios daugiausia vyksta nuotoliniu būdu.",
+        "source": "Tyrėjų ir studentų įstatymas (719/2018), 7 ir 7 a straipsniai; migri.fi, leidimas gyventi studijoms; migri.fi, informacija studentams"
+      },
+      {
+        "id": "long-term-residents",
+        "title": "Kitos ES šalies ilgalaikiai gyventojai: kita tvarka",
+        "text": "Asmeniui, turinčiam kitos valstybės narės išduotą ES ilgalaikio gyventojo leidimą gyventi, taip pat reikia Suomijos leidimo gyventi, bet pagal Užsieniečių įstatymą, ir jo reikia prašyti per tris mėnesius nuo atvykimo; prašyti galima ir prieš atvykstant – šalyje, kuri suteikė statusą. Latvijos nepilietis arba neapibrėžtos pilietybės asmuo Estijoje priklauso šiai grupei tik tuo atveju, jei turi šį statusą; kitaip taikomos įprastos taisyklės kitų šalių piliečiams.",
+        "source": "Užsieniečių įstatymas (301/2004), 49 a ir 60 a straipsniai; Tyrėjų ir studentų įstatymas (719/2018), 2 straipsnis"
+      },
+      {
+        "id": "conditions",
+        "title": "Sąlygos: draudimas ir galiojantis pasas",
+        "text": "Reikia privataus draudimo, kuris galioja visą buvimo laiką ir kurio išskaita ne didesnė kaip 300 eurų. Jei studijos trunka trumpiau nei dvejus metus, jis turi padengti gydymo išlaidas iki 120 000 eurų; jei dvejus metus ar ilgiau – išlaidas vaistams iki 40 000 eurų. Jį pakeičia galiojanti Europos sveikatos draudimo kortelė. Paprastai reikia galiojančio savo šalies paso, o jaunesniam nei 18 metų prašytojui – globėjo sutikimo.",
+        "source": "Tyrėjų ir studentų įstatymas (719/2018), 7 ir 7 a straipsniai; migri.fi, leidimas gyventi studijoms; migri.fi, informacija studentams"
+      },
+      {
+        "id": "money",
+        "title": "Kiek pinigų reikia parodyti",
+        "text": "Ne mažiau kaip 800 eurų per mėnesį. Jei studijos trunka metus ar ilgiau, teikdami prašymą savo banko sąskaitoje turite turėti 9 600 eurų ir dar pinigų studijų kainai, jei jos nesumokėjote. Giminaičių, draugų ar darbdavio įsipareigojimas jus išlaikyti nepriimamas. Nuo 2027 m. balandžio 5 d. suma nustatoma vyriausybės dekretu; kaip nurodo Migri, dėl to suma nesikeičia.",
+        "source": "Užsieniečių įstatymas (301/2004), 39 straipsnis; Tyrėjų ir studentų įstatymas (719/2018), 7 ir 7 a straipsniai; migri.fi, informacija studentams; migri.fi, pakeitimai studentams 2027 metais"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur teikti prašymą, kiek tai kainuoja ir kiek trunka",
+        "text": "Prašymą teikiate prieš atvykdami į Suomiją, internetinėje sistemoje „Enter Finland“, o paskui patvirtinate tapatybę Suomijos ambasadoje arba konsulate. Rinkliava 2026 metais – 600 eurų internetu ir 750 eurų popieriuje; jaunesniam nei 18 metų asmeniui – 400 ir 430 eurų. Nuo 2027 m. sausio 1 d. galioja naujos rinkliavos, ir dauguma rinkliavų už leidimus gyventi didėja. Sprendimas turi būti priimtas per 90 dienų nuo išsamaus prašymo gavimo.",
+        "source": "Užsieniečių įstatymas (301/2004), 60 straipsnis; Tyrėjų ir studentų įstatymas (719/2018), 28 straipsnis; migri.fi, leidimas gyventi studijoms; Suomijos vyriausybė, imigracijos rinkliavos 2027 metais"
+      },
+      {
+        "id": "validity",
+        "title": "Kiek laiko galioja leidimas",
+        "text": "Leidimas studijoms, kuriomis siekiama aukštojo mokslo laipsnio, yra tęstinis (jatkuva) ir išduodamas numatomai studijų trukmei. Jei laiku nebaigiate, pratęsti leidimą galite prašyti Suomijoje, kol galioja dabartinis.",
+        "source": "Tyrėjų ir studentų įstatymas (719/2018), 7 ir 7 a straipsniai; migri.fi, leidimas gyventi studijoms; migri.fi, studijų leidimo pratęsimas"
+      },
+      {
+        "id": "work",
+        "title": "Darbas studijų metu: vidutiniškai 30 valandų per savaitę",
+        "text": "Vidurkis skaičiuojamas per kalendorinius metus, todėl kai kuriomis savaitėmis galite dirbti daugiau. Riba netaikoma praktikai, kuri yra studijų programos dalis, ir baigiamajam darbui, rengiamam kaip apmokamas darbas.",
+        "source": "Tyrėjų ir studentų įstatymas (719/2018), 14 straipsnis; migri.fi, leidimas gyventi studijoms"
+      },
+      {
+        "id": "progress",
+        "title": "Leidimui turi įtakos studijų pažanga ir socialinė parama",
+        "text": "Migri tikisi maždaug 45 kreditų per studijų metus; jei jų mažiau, prašydami pratęsti leidimą turite paaiškinti priežastį. Nuo 2026 m. gruodžio 8 d. socialinės paramos (toimeentulotuki) gavimas leidimo galiojimo metu yra pagrindas jį panaikinti arba nepratęsti; atsižvelgiama į kiekvieno atvejo aplinkybes.",
+        "source": "Tyrėjų ir studentų įstatymas (719/2018), 12 straipsnis; migri.fi, studijų leidimo pratęsimas"
+      },
+      {
+        "id": "changes-2027",
+        "title": "Nauja nuo 2027 metų: kalbos mokėjimas ir šeimos nariai",
+        "text": "Nuo 2027 m. spalio 4 d. turite įrodyti, kad jūsų kalbos mokėjimo studijoms pakanka. Tai taikoma ir anksčiau pateiktiems prašymams, dėl kurių tą dieną dar nenuspręsta. Jei prašymas pateiktas 2027 m. balandžio 5 d. arba vėliau, šeimos narys paprastai gali gauti leidimą gyventi tik po to, kai studentas su leidimu gyventi Suomijoje pragyveno bent metus.",
+        "source": "Tyrėjų ir studentų įstatymas (719/2018), 7, 7 a ir 16 straipsniai, su pakeitimais, padarytais įstatymu 1231/2026; migri.fi, pakeitimai studentams 2027 metais"
+      },
+      {
+        "id": "after-studies",
+        "title": "Baigus studijas: iki dvejų metų darbo paieškai",
+        "text": "Absolventas gali gauti leidimą iki dvejų metų ieškoti darbo arba pradėti verslą ir su juo dirbti be apribojimų. Jo reikia prašyti per penkerius metus nuo dienos, kai baigė galioti leidimas gyventi studijoms, ir reikia turėti pakankamai lėšų.",
+        "source": "Tyrėjų ir studentų įstatymas (719/2018), 10 ir 14 straipsniai; migri.fi, leidimas ieškoti darbo po studijų"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tyrėjų ir studentų įstatymas (tutkija- ja opiskelijalaki, 719/2018), suomių kalba",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2018/719"
+      },
+      {
+        "label": "Užsieniečių įstatymas (ulkomaalaislaki, 301/2004), suomių kalba",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2004/301"
+      },
+      {
+        "label": "Gyvenamosios vietos savivaldybės įstatymas (kotikuntalaki, 201/1994), suomių kalba",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/1994/201"
+      },
+      {
+        "label": "migri.fi, leidimas gyventi studijoms",
+        "url": "https://migri.fi/en/residence-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, informacija studentams",
+        "url": "https://migri.fi/en/information-for-students"
+      },
+      {
+        "label": "migri.fi, ES piliečio teisės gyventi registracija",
+        "url": "https://migri.fi/en/registration-of-right-of-residence"
+      },
+      {
+        "label": "migri.fi, studijų leidimo pratęsimas",
+        "url": "https://migri.fi/en/extended-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, leidimas ieškoti darbo po studijų",
+        "url": "https://migri.fi/en/extended-permit-to-look-for-work-or-to-start-a-business-after-studies"
+      },
+      {
+        "label": "migri.fi, pakeitimai studentams 2027 metais, suomių kalba",
+        "url": "https://migri.fi/-/opiskelijoita-ja-heidan-perheenjaseniaan-koskevat-lakimuutokset-voimaan-vuonna-2027"
+      },
+      {
+        "label": "Suomijos vyriausybė, imigracijos rinkliavos 2027 metais",
+        "url": "https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027"
+      },
+      {
+        "label": "dvv.fi, gyvenamosios vietos savivaldybė",
+        "url": "https://dvv.fi/en/municipality-of-residence"
+      }
+    ]
   }
 }

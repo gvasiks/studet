@@ -254,5 +254,138 @@
         "source": "Ülikooliseadus, § 36; Rakenduskõrgkoolide seadus, § 28"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Soome õppima asumine",
+    "intro": "Mida on teise riigi üliõpilasel vaja, et õpingute ajal Soomes elada: mida teevad EL-i kodanikud, kellel on vaja elamisluba, kui palju raha tuleb näidata ja mis muutub 2027. aastal. Iga punkti juures on nimetatud seadus või ametiasutuse leht, millel see põhineb.",
+    "checkedNote": "Koostatud automaatselt finlex.fi seadusetekstide ning Soome migratsiooniameti ja teiste asutuste lehtede põhjal, mida loeti 24. detsembril 2026. Üliõpilaste reeglid muutuvad 5. aprillil ja 4. oktoobril 2027 ning lõivud 1. jaanuaril 2027. Jurist ei ole seda teksti kontrollinud. Iga taotluse otsustab Soome migratsiooniamet; see leht ei asenda tema juhiseid.",
+    "sourceLabel": "Allikas",
+    "sourcesTitle": "Seadused ja lehed",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EL-i, Islandi, Liechtensteini, Norra ja Šveitsi kodanikel ei ole elamisluba vaja",
+        "text": "Kehtiva isikutunnistuse või passiga võib Soomes viibida kuni kolm kuud ilma muude formaalsusteta. Pikemaks ajaks on üliõpilasel elamisõigus, kui ta on vastu võetud tunnustatud õppeasutusse, tal on piisavalt raha ja vajaduse korral ravikindlustus. Töötada võib piiranguteta.",
+        "source": "Välismaalaste seadus (301/2004), §-d 153, 158, 158 a ja 164; Teadlaste ja üliõpilaste seadus (719/2018), § 4"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Üle kolme kuu: elamisõigus tuleb registreerida",
+        "text": "Taotlus esitatakse Soome migratsiooniametile (Migri) kolme kuu jooksul pärast saabumist. Seda saab esitada alles Soomes olles ja õiguse saab registreerida alles siis, kui õpingud on alanud. Vaja on isikutunnistust või passi, õppimistõendit (vastuvõtukirjast ei piisa), piisavat ravikindlustust ja enda kinnitust, et raha on piisavalt; kindla summa nimetamist nõuda ei tohi. Lõiv on 2026. aastal 53 eurot. Põhjamaade kodanikud registreerivad end hoopis Digi- ja rahvastikuandmete ametis.",
+        "source": "Välismaalaste seadus (301/2004), §-d 159 ja 159 a; migri.fi, EL-i kodaniku elamisõiguse registreerimine"
+      },
+      {
+        "id": "municipality",
+        "title": "Elukohajärgne omavalitsus (kotikunta)",
+        "text": "Kes kavatseb Soomes elada vähemalt aasta, saab Digi- ja rahvastikuandmete ametilt taotleda elukohajärgset omavalitsust; see annab tavaliselt õiguse kasutada omavalitsuse teenuseid. EL-i kodanik saab selle alles siis, kui Migri on tema elamisõiguse registreerinud, teise riigi üliõpilane aga jätkuva (jatkuva) elamisloa alusel.",
+        "source": "Elukohaomavalitsuse seadus (201/1994), § 4; dvv.fi, elukohajärgne omavalitsus"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kõik teised: elamisluba õppimiseks",
+        "text": "Seda on vaja, kui õpingud kestavad üle 90 päeva. Luba antakse inimesele, kes on vastu võetud Soome kõrgkooli ja on tasunud selle nõutud tasud. Luba ei anta õpinguteks, mis toimuvad peamiselt kaugõppes.",
+        "source": "Teadlaste ja üliõpilaste seadus (719/2018), §-d 7 ja 7 a; migri.fi, elamisluba õppimiseks; migri.fi, teave üliõpilastele"
+      },
+      {
+        "id": "long-term-residents",
+        "title": "Teise EL-i riigi pikaajalised elanikud: teistsugune kord",
+        "text": "Ka inimesel, kellel on teise liikmesriigi antud pikaajalise elaniku EL-i elamisluba, on vaja Soome elamisluba, kuid välismaalaste seaduse alusel, ja seda tuleb taotleda kolme kuu jooksul pärast saabumist; taotleda saab ka enne saabumist riigis, mis staatuse andis. Läti mittekodanik või määratlemata kodakondsusega isik Eestis kuulub sellesse rühma ainult siis, kui tal on see staatus; muidu kehtivad teiste riikide kodanike tavalised reeglid.",
+        "source": "Välismaalaste seadus (301/2004), §-d 49 a ja 60 a; Teadlaste ja üliõpilaste seadus (719/2018), § 2"
+      },
+      {
+        "id": "conditions",
+        "title": "Tingimused: kindlustus ja kehtiv pass",
+        "text": "Vaja on erakindlustust, mis kehtib kogu viibimise aja ja mille omavastutus on kuni 300 eurot. Kui õpingud kestavad alla kahe aasta, peab see katma ravikulud kuni 120 000 euro ulatuses, kui kaks aastat või kauem, siis ravimikulud kuni 40 000 euro ulatuses. Seda asendab kehtiv Euroopa ravikindlustuskaart. Tavaliselt on vaja oma riigi kehtivat passi ja alla 18-aastasel taotlejal eestkostja nõusolekut.",
+        "source": "Teadlaste ja üliõpilaste seadus (719/2018), §-d 7 ja 7 a; migri.fi, elamisluba õppimiseks; migri.fi, teave üliõpilastele"
+      },
+      {
+        "id": "money",
+        "title": "Kui palju raha tuleb näidata",
+        "text": "Vähemalt 800 eurot kuus. Kui õpingud kestavad aasta või kauem, peab taotlemise ajal olema oma pangakontol 9600 eurot ja lisaks raha õppemaksuks, kui see on veel tasumata. Sugulaste, sõprade või tööandja ülalpidamislepingut ei arvestata. Alates 5. aprillist 2027 määratakse summa valitsuse määrusega; Migri teatel summa sellega ei muutu.",
+        "source": "Välismaalaste seadus (301/2004), § 39; Teadlaste ja üliõpilaste seadus (719/2018), §-d 7 ja 7 a; migri.fi, teave üliõpilastele; migri.fi, muudatused üliõpilastele 2027. aastal"
+      },
+      {
+        "id": "submitting",
+        "title": "Kus taotleda, kui suur on lõiv ja kui kaua läheb",
+        "text": "Taotlus esitatakse enne Soome tulekut veebiteenuses Enter Finland ja seejärel tuleb tõendada isikusamasust Soome saatkonnas või konsulaadis. Lõiv on 2026. aastal veebis 600 eurot ja paberil 750 eurot, alla 18-aastasel 400 ja 430 eurot. Alates 1. jaanuarist 2027 kehtivad uued lõivud ja enamik elamislubade lõive tõuseb. Otsus tuleb teha 90 päeva jooksul pärast täieliku taotluse saamist.",
+        "source": "Välismaalaste seadus (301/2004), § 60; Teadlaste ja üliõpilaste seadus (719/2018), § 28; migri.fi, elamisluba õppimiseks; Soome valitsus, migratsioonilõivud 2027. aastal"
+      },
+      {
+        "id": "validity",
+        "title": "Kui kaua luba kehtib",
+        "text": "Luba õpinguteks kõrghariduse astme omandamiseks on jätkuv (jatkuva) ja antakse õpingute eeldatavaks kestuseks. Kui õpingud ei lõpe õigel ajal, saab pikendust taotleda Soomes enne praeguse loa lõppemist.",
+        "source": "Teadlaste ja üliõpilaste seadus (719/2018), §-d 7 ja 7 a; migri.fi, elamisluba õppimiseks; migri.fi, õppimiseks antud loa pikendamine"
+      },
+      {
+        "id": "work",
+        "title": "Töötamine õpingute ajal: keskmiselt 30 tundi nädalas",
+        "text": "Keskmist arvestatakse kalendriaasta kohta, nii et mõnel nädalal võib töötada rohkem. Piir ei kehti praktikale, mis kuulub õppekavasse, ega lõputööle, mida tehakse palgatööna.",
+        "source": "Teadlaste ja üliõpilaste seadus (719/2018), § 14; migri.fi, elamisluba õppimiseks"
+      },
+      {
+        "id": "progress",
+        "title": "Luba mõjutavad õppeedukus ja toimetulekutoetus",
+        "text": "Migri eeldab umbes 45 ainepunkti õppeaastas; kui neid on vähem, tuleb pikendust taotledes põhjust selgitada. Alates 8. detsembrist 2026 on toimetulekutoetuse (toimeentulotuki) saamine loa kehtivuse ajal alus luba tühistada või jätta pikendamata; arvestatakse iga juhtumi asjaolusid.",
+        "source": "Teadlaste ja üliõpilaste seadus (719/2018), § 12; migri.fi, õppimiseks antud loa pikendamine"
+      },
+      {
+        "id": "changes-2027",
+        "title": "Uus alates 2027. aastast: keeleoskus ja pereliikmed",
+        "text": "Alates 4. oktoobrist 2027 tuleb tõendada, et keeleoskus on õpinguteks piisav. See kehtib ka varem esitatud taotluste kohta, mille osas ei ole selleks päevaks veel otsust tehtud. Kui taotlus on esitatud 5. aprillil 2027 või hiljem, saab pereliige elamisloa üldjuhul alles siis, kui üliõpilane on elamisloaga Soomes elanud vähemalt aasta.",
+        "source": "Teadlaste ja üliõpilaste seadus (719/2018), §-d 7, 7 a ja 16, muudetud seadusega 1231/2026; migri.fi, muudatused üliõpilastele 2027. aastal"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pärast lõpetamist: kuni kaks aastat töö otsimiseks",
+        "text": "Lõpetaja võib saada kuni kaheks aastaks loa töö otsimiseks või ettevõtlusega alustamiseks ja sellega võib töötada piiranguteta. Seda tuleb taotleda viie aasta jooksul päevast, mil õppimiseks antud elamisluba lõppes, ja vaja on piisavalt raha.",
+        "source": "Teadlaste ja üliõpilaste seadus (719/2018), §-d 10 ja 14; migri.fi, luba töö otsimiseks pärast õpinguid"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Teadlaste ja üliõpilaste seadus (tutkija- ja opiskelijalaki, 719/2018), soome keeles",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2018/719"
+      },
+      {
+        "label": "Välismaalaste seadus (ulkomaalaislaki, 301/2004), soome keeles",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2004/301"
+      },
+      {
+        "label": "Elukohaomavalitsuse seadus (kotikuntalaki, 201/1994), soome keeles",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/1994/201"
+      },
+      {
+        "label": "migri.fi, elamisluba õppimiseks",
+        "url": "https://migri.fi/en/residence-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, teave üliõpilastele",
+        "url": "https://migri.fi/en/information-for-students"
+      },
+      {
+        "label": "migri.fi, EL-i kodaniku elamisõiguse registreerimine",
+        "url": "https://migri.fi/en/registration-of-right-of-residence"
+      },
+      {
+        "label": "migri.fi, õppimiseks antud loa pikendamine",
+        "url": "https://migri.fi/en/extended-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, luba töö otsimiseks pärast õpinguid",
+        "url": "https://migri.fi/en/extended-permit-to-look-for-work-or-to-start-a-business-after-studies"
+      },
+      {
+        "label": "migri.fi, muudatused üliõpilastele 2027. aastal, soome keeles",
+        "url": "https://migri.fi/-/opiskelijoita-ja-heidan-perheenjaseniaan-koskevat-lakimuutokset-voimaan-vuonna-2027"
+      },
+      {
+        "label": "Soome valitsus, migratsioonilõivud 2027. aastal",
+        "url": "https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027"
+      },
+      {
+        "label": "dvv.fi, elukohajärgne omavalitsus",
+        "url": "https://dvv.fi/en/municipality-of-residence"
+      }
+    ]
   }
 }

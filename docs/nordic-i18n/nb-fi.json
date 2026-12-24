@@ -254,5 +254,138 @@
         "source": "Universitetsloven, § 36; Loven om yrkeshøyskoler, § 28"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Flytte til Finland for å studere",
+    "intro": "Hva en student fra et annet land trenger for å bo i Finland under studiene: hva EU-borgere gjør, hvem som trenger oppholdstillatelse, hvor mye penger som må vises, og hva som endres i 2027. Ved hvert punkt står loven eller myndighetssiden det bygger på.",
+    "checkedNote": "Utarbeidet automatisk fra lovtekstene på finlex.fi og sidene til den finske innvandringsmyndigheten og andre myndigheter, slik vi leste dem 24. desember 2026. Reglene for studenter endres 5. april og 4. oktober 2027 og gebyrene 1. januar 2027. Ingen jurist har kontrollert teksten. Den finske innvandringsmyndigheten avgjør hver søknad; denne siden erstatter ikke veiledningen derfra.",
+    "sourceLabel": "Kilde",
+    "sourcesTitle": "Lover og sider",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Borgere av EU, Island, Liechtenstein, Norge og Sveits trenger ikke oppholdstillatelse",
+        "text": "Med gyldig identitetskort eller pass kan de oppholde seg i Finland i opptil tre måneder uten andre formaliteter. For et lengre opphold har en student oppholdsrett hvis vedkommende er tatt opp ved en anerkjent utdanningsinstitusjon, har tilstrekkelige midler og om nødvendig helseforsikring. De kan arbeide uten begrensninger.",
+        "source": "Utlendingsloven (301/2004), §§ 153, 158, 158 a og 164; Forsker- og studentloven (719/2018), § 4"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Lenger enn tre måneder: registrer oppholdsretten din",
+        "text": "Du søker til den finske innvandringsmyndigheten (Migri) innen tre måneder etter ankomst. Du kan søke først når du er i Finland, og retten kan registreres først når studiene har begynt. Du trenger identitetskort eller pass, en studiebekreftelse (et opptaksbrev er ikke nok), tilstrekkelig helseforsikring og din egen erklæring om at du har tilstrekkelige midler; ingen kan kreve at du oppgir et bestemt beløp. Gebyret i 2026 er 53 euro. Nordiske borgere registrerer seg i stedet hos Myndigheten for digitalisering og befolkningsdata.",
+        "source": "Utlendingsloven (301/2004), §§ 159 og 159 a; migri.fi, registrering av EU-borgeres oppholdsrett"
+      },
+      {
+        "id": "municipality",
+        "title": "Bostedskommune",
+        "text": "Hvis du skal bo i Finland i minst ett år, kan du søke Myndigheten for digitalisering og befolkningsdata om bostedskommune, og den gir deg vanligvis rett til å bruke kommunens tjenester. En EU-borger kan få det først når Migri har registrert oppholdsretten; en student fra et annet land får det på grunnlag av en kontinuerlig oppholdstillatelse (jatkuva).",
+        "source": "Bostedskommuneloven (201/1994), § 4; dvv.fi, bostedskommune"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Alle andre: oppholdstillatelse for studier",
+        "text": "Den trengs hvis studiene tar mer enn 90 dager. Tillatelsen gis til en person som er tatt opp ved en finsk høyere utdanningsinstitusjon og har betalt avgiftene den krever. Den gis ikke for studier som i hovedsak gjennomføres på nett eller som fjernstudium.",
+        "source": "Forsker- og studentloven (719/2018), §§ 7 og 7 a; migri.fi, oppholdstillatelse for studier; migri.fi, informasjon til studenter"
+      },
+      {
+        "id": "long-term-residents",
+        "title": "Langtidsbosatte i et annet EU-land: en annen fremgangsmåte",
+        "text": "En person med EU-oppholdstillatelse for langtidsbosatte fra en annen medlemsstat trenger også finsk oppholdstillatelse, men etter utlendingsloven, og må søke om den innen tre måneder etter ankomst; det er også mulig å søke før ankomst, i landet som ga statusen. En ikke-borger i Latvia eller en person med uavklart statsborgerskap i Estland hører til denne gruppen bare hvis vedkommende har den statusen; ellers gjelder de vanlige reglene for borgere av andre land.",
+        "source": "Utlendingsloven (301/2004), §§ 49 a og 60 a; Forsker- og studentloven (719/2018), § 2"
+      },
+      {
+        "id": "conditions",
+        "title": "Vilkår: forsikring og gyldig pass",
+        "text": "Du trenger en privat forsikring som gjelder under hele oppholdet, med en egenandel på høyst 300 euro. Varer studiene under to år, må den dekke behandlingsutgifter opptil 120 000 euro; varer de to år eller lenger, legemiddelutgifter opptil 40 000 euro. Et gyldig europeisk helsetrygdkort erstatter den. Du trenger vanligvis et gyldig nasjonalt pass, og en søker under 18 år trenger samtykke fra sin verge.",
+        "source": "Forsker- og studentloven (719/2018), §§ 7 og 7 a; migri.fi, oppholdstillatelse for studier; migri.fi, informasjon til studenter"
+      },
+      {
+        "id": "money",
+        "title": "Hvor mye penger du må vise",
+        "text": "Minst 800 euro i måneden. Varer studiene ett år eller lenger, må du ha 9 600 euro på din egen bankkonto når du søker, og i tillegg penger til studieavgiften hvis du ikke har betalt den ennå. En avtale om underhold fra slektninger, venner eller en arbeidsgiver godtas ikke. Fra 5. april 2027 fastsettes beløpet ved regjeringsforordning; ifølge Migri endrer ikke dette beløpet.",
+        "source": "Utlendingsloven (301/2004), § 39; Forsker- og studentloven (719/2018), §§ 7 og 7 a; migri.fi, informasjon til studenter; migri.fi, endringer for studenter i 2027"
+      },
+      {
+        "id": "submitting",
+        "title": "Hvor du søker, gebyret og hvor lang tid det tar",
+        "text": "Du søker før du kommer til Finland, i nettjenesten Enter Finland, og dokumenterer deretter identiteten din ved en finsk ambassade eller et konsulat. Gebyret i 2026 er 600 euro på nett og 750 euro på papir; for en person under 18 år 400 og 430 euro. Nye gebyrer gjelder fra 1. januar 2027, og de fleste gebyrene for oppholdstillatelse øker. Avgjørelsen skal komme innen 90 dager etter en fullstendig søknad.",
+        "source": "Utlendingsloven (301/2004), § 60; Forsker- og studentloven (719/2018), § 28; migri.fi, oppholdstillatelse for studier; Finlands regjering, innvandringsgebyrer i 2027"
+      },
+      {
+        "id": "validity",
+        "title": "Hvor lenge tillatelsen gjelder",
+        "text": "Tillatelsen for studier som fører til en grad i høyere utdanning, er kontinuerlig (jatkuva) og gis for den tiden studiene er ventet å ta. Blir du ikke ferdig i tide, kan du søke om forlengelse i Finland før den nåværende utløper.",
+        "source": "Forsker- og studentloven (719/2018), §§ 7 og 7 a; migri.fi, oppholdstillatelse for studier; migri.fi, forlengelse av tillatelse for studier"
+      },
+      {
+        "id": "work",
+        "title": "Arbeid under studiene: i gjennomsnitt 30 timer i uken",
+        "text": "Gjennomsnittet regnes over kalenderåret, så noen uker kan du arbeide mer. Grensen gjelder ikke praksis som er en del av graden, eller en avsluttende oppgave som gjøres som lønnet arbeid.",
+        "source": "Forsker- og studentloven (719/2018), § 14; migri.fi, oppholdstillatelse for studier"
+      },
+      {
+        "id": "progress",
+        "title": "Studieprogresjon og sosialhjelp påvirker tillatelsen",
+        "text": "Migri forventer omtrent 45 studiepoeng i et studieår; har du færre, må du forklare hvorfor når du søker om forlengelse. Siden 8. desember 2026 er det grunnlag for å trekke tillatelsen tilbake eller ikke forlenge den hvis du mottar sosialhjelp (toimeentulotuki) mens du har den; det tas hensyn til omstendighetene i hver sak.",
+        "source": "Forsker- og studentloven (719/2018), § 12; migri.fi, forlengelse av tillatelse for studier"
+      },
+      {
+        "id": "changes-2027",
+        "title": "Nytt fra 2027: språkkunnskaper og familiemedlemmer",
+        "text": "Fra 4. oktober 2027 må du vise at språkkunnskapene dine er tilstrekkelige for studiene. Det gjelder også søknader som er sendt inn tidligere, men ikke avgjort den dagen. For søknader som sendes inn 5. april 2027 eller senere, kan et familiemedlem som hovedregel få oppholdstillatelse først når studenten har bodd i Finland med oppholdstillatelse i minst ett år.",
+        "source": "Forsker- og studentloven (719/2018), §§ 7, 7 a og 16, som endret ved lov 1231/2026; migri.fi, endringer for studenter i 2027"
+      },
+      {
+        "id": "after-studies",
+        "title": "Etter fullført grad: opptil to år til å søke arbeid",
+        "text": "En ferdig utdannet kan få tillatelse i opptil to år til å søke arbeid eller starte virksomhet, og kan med den arbeide uten begrensninger. Den må søkes om innen fem år etter datoen da oppholdstillatelsen for studier utløp, og du trenger tilstrekkelige midler.",
+        "source": "Forsker- og studentloven (719/2018), §§ 10 og 14; migri.fi, tillatelse til å søke arbeid etter studiene"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Forsker- og studentloven (tutkija- ja opiskelijalaki, 719/2018), på finsk",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2018/719"
+      },
+      {
+        "label": "Utlendingsloven (ulkomaalaislaki, 301/2004), på finsk",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2004/301"
+      },
+      {
+        "label": "Bostedskommuneloven (kotikuntalaki, 201/1994), på finsk",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/1994/201"
+      },
+      {
+        "label": "migri.fi, oppholdstillatelse for studier",
+        "url": "https://migri.fi/en/residence-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, informasjon til studenter",
+        "url": "https://migri.fi/en/information-for-students"
+      },
+      {
+        "label": "migri.fi, registrering av EU-borgeres oppholdsrett",
+        "url": "https://migri.fi/en/registration-of-right-of-residence"
+      },
+      {
+        "label": "migri.fi, forlengelse av tillatelse for studier",
+        "url": "https://migri.fi/en/extended-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, tillatelse til å søke arbeid etter studiene",
+        "url": "https://migri.fi/en/extended-permit-to-look-for-work-or-to-start-a-business-after-studies"
+      },
+      {
+        "label": "migri.fi, endringer for studenter i 2027, på finsk",
+        "url": "https://migri.fi/-/opiskelijoita-ja-heidan-perheenjaseniaan-koskevat-lakimuutokset-voimaan-vuonna-2027"
+      },
+      {
+        "label": "Finlands regjering, innvandringsgebyrer i 2027",
+        "url": "https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027"
+      },
+      {
+        "label": "dvv.fi, bostedskommune",
+        "url": "https://dvv.fi/en/municipality-of-residence"
+      }
+    ]
   }
 }

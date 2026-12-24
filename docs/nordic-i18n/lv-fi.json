@@ -254,5 +254,138 @@
         "source": "Universitāšu likums, 36. pants; Lietišķo zinātņu augstskolu likums, 28. pants"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Pārcelšanās uz Somiju studijām",
+    "intro": "Kas vajadzīgs citas valsts studentam, lai studiju laikā dzīvotu Somijā: ko dara ES pilsoņi, kam vajadzīga uzturēšanās atļauja, cik daudz naudas jāuzrāda un kas mainās 2027. gadā. Pie katra punkta norādīts likums vai iestādes lapa, uz ko tas balstās.",
+    "checkedNote": "Sagatavots automātiski pēc likumu tekstiem vietnē finlex.fi un Somijas Imigrācijas dienesta un citu iestāžu lapām, kas lasītas 2026. gada 24. decembrī. Noteikumi studentiem mainās 2027. gada 5. aprīlī un 4. oktobrī, bet nodevas — 2027. gada 1. janvārī. Jurists šo tekstu nav pārbaudījis. Par katru pieteikumu lemj Somijas Imigrācijas dienests; šī lapa neaizstāj tā norādījumus.",
+    "sourceLabel": "Avots",
+    "sourcesTitle": "Likumi un lapas",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "ES, Islandes, Lihtenšteinas, Norvēģijas un Šveices pilsoņiem uzturēšanās atļauja nav vajadzīga",
+        "text": "Ar derīgu personas apliecību vai pasi Somijā var uzturēties līdz trim mēnešiem bez citām formalitātēm. Ilgāk students drīkst uzturēties, ja ir uzņemts atzītā izglītības iestādē un viņam ir pietiekami līdzekļi un, ja nepieciešams, veselības apdrošināšana. Strādāt drīkst bez ierobežojumiem.",
+        "source": "Ārvalstnieku likums (301/2004), 153., 158., 158.a un 164. pants; Pētnieku un studentu likums (719/2018), 4. pants"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Uzturēšanās ilgāk par trim mēnešiem: jāreģistrē uzturēšanās tiesības",
+        "text": "Pieteikums jāiesniedz Somijas Imigrācijas dienestam (Migri) trīs mēnešu laikā pēc ierašanās. To var iesniegt, tikai jau atrodoties Somijā, un tiesības var reģistrēt tikai pēc studiju sākuma. Vajadzīga personas apliecība vai pase, izziņa par studijām (ar uzņemšanas vēstuli nepietiek), pietiekama veselības apdrošināšana un pašrocīgs apliecinājums, ka līdzekļu pietiek; konkrētu summu norādīt nedrīkst prasīt. Nodeva 2026. gadā ir 53 eiro. Ziemeļvalstu pilsoņi reģistrējas nevis Migri, bet Digitālo un iedzīvotāju datu pakalpojumu aģentūrā.",
+        "source": "Ārvalstnieku likums (301/2004), 159. un 159.a pants; migri.fi, ES pilsoņa uzturēšanās tiesību reģistrācija"
+      },
+      {
+        "id": "municipality",
+        "title": "Dzīvesvietas pašvaldība",
+        "text": "Ja Somijā paredzēts dzīvot vismaz gadu, Digitālo un iedzīvotāju datu pakalpojumu aģentūrā var pieteikties dzīvesvietas pašvaldībai; tā parasti dod tiesības izmantot pašvaldības pakalpojumus. ES pilsonis to var iegūt tikai pēc tam, kad Migri ir reģistrējis viņa uzturēšanās tiesības, bet citas valsts students — uz nepārtrauktas (jatkuva) uzturēšanās atļaujas pamata.",
+        "source": "Dzīvesvietas pašvaldības likums (201/1994), 4. pants; dvv.fi, dzīvesvietas pašvaldība"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Visiem pārējiem: uzturēšanās atļauja studijām",
+        "text": "Tā vajadzīga, ja studijas ilgst vairāk nekā 90 dienas. Atļauju piešķir personai, kas uzņemta Somijas augstskolā un ir samaksājusi tās prasīto maksu. To nepiešķir studijām, kuras galvenokārt notiek attālināti.",
+        "source": "Pētnieku un studentu likums (719/2018), 7. un 7.a pants; migri.fi, uzturēšanās atļauja studijām; migri.fi, informācija studentiem"
+      },
+      {
+        "id": "long-term-residents",
+        "title": "Citas ES valsts pastāvīgie iedzīvotāji: cita kārtība",
+        "text": "Personai, kurai ir citas dalībvalsts izsniegta ES pastāvīgā iedzīvotāja uzturēšanās atļauja, arī vajadzīga Somijas uzturēšanās atļauja, taču saskaņā ar Ārvalstnieku likumu, un tā jālūdz trīs mēnešu laikā pēc ierašanās; pieteikties var arī pirms ierašanās — valstī, kas piešķīrusi statusu. Latvijas nepilsonis vai persona ar nenoteiktu pilsonību Igaunijā pieder pie šīs grupas tikai tad, ja tai ir šis statuss; citādi attiecas parastie noteikumi citu valstu pilsoņiem.",
+        "source": "Ārvalstnieku likums (301/2004), 49.a un 60.a pants; Pētnieku un studentu likums (719/2018), 2. pants"
+      },
+      {
+        "id": "conditions",
+        "title": "Nosacījumi: apdrošināšana un derīga pase",
+        "text": "Vajadzīga privāta apdrošināšana, kas ir spēkā visu uzturēšanās laiku un kuras pašrisks nepārsniedz 300 eiro. Ja studijas ilgst mazāk nekā divus gadus, tai jāsedz ārstēšanās izdevumi līdz 120 000 eiro; ja divus gadus vai ilgāk — izdevumi par zālēm līdz 40 000 eiro. To aizstāj derīga Eiropas veselības apdrošināšanas karte. Parasti vajadzīga derīga savas valsts pase, un pieteikuma iesniedzējam, kas jaunāks par 18 gadiem, — aizbildņa piekrišana.",
+        "source": "Pētnieku un studentu likums (719/2018), 7. un 7.a pants; migri.fi, uzturēšanās atļauja studijām; migri.fi, informācija studentiem"
+      },
+      {
+        "id": "money",
+        "title": "Cik daudz naudas jāuzrāda",
+        "text": "Vismaz 800 eiro mēnesī. Ja studijas ilgst gadu vai ilgāk, pieteikuma iesniegšanas brīdī savā bankas kontā jābūt 9600 eiro un arī naudai studiju maksai, ja tā vēl nav samaksāta. Radinieku, draugu vai darba devēja apņemšanos segt izdevumus nepieņem. No 2027. gada 5. aprīļa summu nosaka ar valdības dekrētu; kā norāda Migri, summa tādēļ nemainās.",
+        "source": "Ārvalstnieku likums (301/2004), 39. pants; Pētnieku un studentu likums (719/2018), 7. un 7.a pants; migri.fi, informācija studentiem; migri.fi, izmaiņas studentiem 2027. gadā"
+      },
+      {
+        "id": "submitting",
+        "title": "Kur jāpiesakās, cik tas maksā un cik ilgi jāgaida",
+        "text": "Pieteikums jāiesniedz pirms ierašanās Somijā tiešsaistes pakalpojumā Enter Finland, un pēc tam jāapliecina identitāte Somijas vēstniecībā vai konsulātā. Nodeva 2026. gadā ir 600 eiro tiešsaistē un 750 eiro uz papīra; personai, kas jaunāka par 18 gadiem, — 400 un 430 eiro. No 2027. gada 1. janvāra ir jaunas nodevas, un lielākā daļa uzturēšanās atļauju nodevu pieaug. Lēmums jāpieņem 90 dienu laikā pēc pilnīga pieteikuma saņemšanas.",
+        "source": "Ārvalstnieku likums (301/2004), 60. pants; Pētnieku un studentu likums (719/2018), 28. pants; migri.fi, uzturēšanās atļauja studijām; Somijas valdība, imigrācijas nodevas 2027. gadā"
+      },
+      {
+        "id": "validity",
+        "title": "Cik ilgi atļauja ir derīga",
+        "text": "Atļauja studijām augstākās izglītības grāda iegūšanai ir nepārtraukta (jatkuva), un to piešķir uz paredzamo studiju laiku. Ja studijas netiek pabeigtas laikā, pagarinājumu var lūgt Somijā, pirms beidzas pašreizējā atļauja.",
+        "source": "Pētnieku un studentu likums (719/2018), 7. un 7.a pants; migri.fi, uzturēšanās atļauja studijām; migri.fi, studiju atļaujas pagarinājums"
+      },
+      {
+        "id": "work",
+        "title": "Darbs studiju laikā: vidēji 30 stundas nedēļā",
+        "text": "Vidējo rēķina kalendārajā gadā, tāpēc atsevišķās nedēļās var strādāt vairāk. Ierobežojums neattiecas uz praksi, kas ir daļa no studiju programmas, un uz noslēguma darbu, ko izstrādā kā algotu darbu.",
+        "source": "Pētnieku un studentu likums (719/2018), 14. pants; migri.fi, uzturēšanās atļauja studijām"
+      },
+      {
+        "id": "progress",
+        "title": "Atļauju ietekmē sekmes studijās un sociālā palīdzība",
+        "text": "Migri sagaida aptuveni 45 kredītpunktus studiju gadā; ja to ir mazāk, iemesls jāpaskaidro, lūdzot atļaujas pagarinājumu. Kopš 2026. gada 8. decembra sociālās palīdzības (toimeentulotuki) saņemšana atļaujas laikā ir pamats to atcelt vai nepagarināt; ņem vērā katra gadījuma apstākļus.",
+        "source": "Pētnieku un studentu likums (719/2018), 12. pants; migri.fi, studiju atļaujas pagarinājums"
+      },
+      {
+        "id": "changes-2027",
+        "title": "Jaunums no 2027. gada: valodas prasme un ģimenes locekļi",
+        "text": "No 2027. gada 4. oktobra jāpierāda, ka valodas prasme ir studijām pietiekama. Tas attiecas arī uz agrāk iesniegtiem pieteikumiem, par kuriem tajā dienā vēl nav lēmuma. Ja pieteikums iesniegts 2027. gada 5. aprīlī vai vēlāk, ģimenes loceklis uzturēšanās atļauju parasti var saņemt tikai pēc tam, kad students ar uzturēšanās atļauju Somijā nodzīvojis vismaz gadu.",
+        "source": "Pētnieku un studentu likums (719/2018), 7., 7.a un 16. pants, ar grozījumiem likumā 1231/2026; migri.fi, izmaiņas studentiem 2027. gadā"
+      },
+      {
+        "id": "after-studies",
+        "title": "Pēc absolvēšanas: līdz diviem gadiem darba meklēšanai",
+        "text": "Absolvents var saņemt atļauju uz laiku līdz diviem gadiem, lai meklētu darbu vai sāktu uzņēmējdarbību, un ar to drīkst strādāt bez ierobežojumiem. Tā jālūdz piecu gadu laikā pēc dienas, kad beigusies studiju uzturēšanās atļauja, un vajadzīgi pietiekami līdzekļi.",
+        "source": "Pētnieku un studentu likums (719/2018), 10. un 14. pants; migri.fi, atļauja darba meklēšanai pēc studijām"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pētnieku un studentu likums (tutkija- ja opiskelijalaki, 719/2018), somu valodā",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2018/719"
+      },
+      {
+        "label": "Ārvalstnieku likums (ulkomaalaislaki, 301/2004), somu valodā",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2004/301"
+      },
+      {
+        "label": "Dzīvesvietas pašvaldības likums (kotikuntalaki, 201/1994), somu valodā",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/1994/201"
+      },
+      {
+        "label": "migri.fi, uzturēšanās atļauja studijām",
+        "url": "https://migri.fi/en/residence-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, informācija studentiem",
+        "url": "https://migri.fi/en/information-for-students"
+      },
+      {
+        "label": "migri.fi, ES pilsoņa uzturēšanās tiesību reģistrācija",
+        "url": "https://migri.fi/en/registration-of-right-of-residence"
+      },
+      {
+        "label": "migri.fi, studiju atļaujas pagarinājums",
+        "url": "https://migri.fi/en/extended-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, atļauja darba meklēšanai pēc studijām",
+        "url": "https://migri.fi/en/extended-permit-to-look-for-work-or-to-start-a-business-after-studies"
+      },
+      {
+        "label": "migri.fi, izmaiņas studentiem 2027. gadā, somu valodā",
+        "url": "https://migri.fi/-/opiskelijoita-ja-heidan-perheenjaseniaan-koskevat-lakimuutokset-voimaan-vuonna-2027"
+      },
+      {
+        "label": "Somijas valdība, imigrācijas nodevas 2027. gadā",
+        "url": "https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027"
+      },
+      {
+        "label": "dvv.fi, dzīvesvietas pašvaldība",
+        "url": "https://dvv.fi/en/municipality-of-residence"
+      }
+    ]
   }
 }

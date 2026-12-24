@@ -254,5 +254,138 @@
         "source": "Yliopistolaki, 36 §; Ammattikorkeakoululaki, 28 §"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Muutto Suomeen opiskelemaan",
+    "intro": "Mitä toisesta maasta tuleva opiskelija tarvitsee asuakseen Suomessa opintojen aikana: mitä EU-kansalaiset tekevät, kuka tarvitsee oleskeluluvan, paljonko rahaa on näytettävä ja mikä muuttuu vuonna 2027. Jokaisessa kohdassa mainitaan laki tai viranomaisen sivu, johon se perustuu.",
+    "checkedNote": "Laadittu automaattisesti finlex.fi-sivuston lakiteksteistä sekä Maahanmuuttoviraston ja muiden viranomaisten sivuista, jotka luimme 24. joulukuuta 2026. Opiskelijoita koskevat säännöt muuttuvat 5. huhtikuuta ja 4. lokakuuta 2027 ja maksut 1. tammikuuta 2027. Juristi ei ole tarkistanut tekstiä. Jokaisen hakemuksen ratkaisee Maahanmuuttovirasto; tämä sivu ei korvaa sen ohjeita.",
+    "sourceLabel": "Lähde",
+    "sourcesTitle": "Lait ja sivut",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "EU:n, Islannin, Liechtensteinin, Norjan ja Sveitsin kansalaiset eivät tarvitse oleskelulupaa",
+        "text": "Voimassa olevalla henkilökortilla tai passilla he saavat oleskella Suomessa enintään kolme kuukautta ilman muita muodollisuuksia. Pidempään oleskeluun opiskelijalla on oikeus, jos hänet on hyväksytty tunnustettuun oppilaitokseen ja hänellä on riittävät varat ja tarvittaessa sairausvakuutus. Työtä saa tehdä rajoituksetta.",
+        "source": "Ulkomaalaislaki (301/2004), 153, 158, 158 a ja 164 §; Tutkija- ja opiskelijalaki (719/2018), 4 §"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Yli kolme kuukautta: rekisteröi oleskeluoikeutesi",
+        "text": "Hae rekisteröintiä Maahanmuuttovirastolta (Migri) kolmen kuukauden kuluessa saapumisesta. Voit hakea vasta, kun olet Suomessa, ja oikeuden voi rekisteröidä vasta, kun opinnot ovat alkaneet. Tarvitset henkilökortin tai passin, opiskelutodistuksen (hyväksymiskirje ei riitä), riittävän sairausvakuutuksen ja oman vakuutuksesi siitä, että varasi riittävät; tietyn summan ilmoittamista ei saa vaatia. Maksu on 53 euroa vuonna 2026. Pohjoismaiden kansalaiset rekisteröityvät sen sijaan Digi- ja väestötietovirastossa.",
+        "source": "Ulkomaalaislaki (301/2004), 159 ja 159 a §; migri.fi, EU-kansalaisen oleskeluoikeuden rekisteröinti"
+      },
+      {
+        "id": "municipality",
+        "title": "Kotikunta",
+        "text": "Jos aiot asua Suomessa vähintään vuoden, voit hakea kotikuntaa Digi- ja väestötietovirastolta, ja se antaa yleensä oikeuden käyttää kunnan palveluja. EU-kansalainen voi saada kotikunnan vasta, kun Migri on rekisteröinyt hänen oleskeluoikeutensa, ja muun maan opiskelija jatkuvan oleskeluluvan perusteella.",
+        "source": "Kotikuntalaki (201/1994), 4 §; dvv.fi, kotikunta"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Kaikki muut: oleskelulupa opintoja varten",
+        "text": "Se tarvitaan, jos opinnot kestävät yli 90 päivää. Lupa myönnetään henkilölle, joka on hyväksytty suomalaiseen korkeakouluun ja on maksanut sen vaatimat maksut. Sitä ei myönnetä opintoihin, jotka suoritetaan pääosin etänä.",
+        "source": "Tutkija- ja opiskelijalaki (719/2018), 7 ja 7 a §; migri.fi, oleskelulupa opintoja varten; migri.fi, tietoa opiskelijalle"
+      },
+      {
+        "id": "long-term-residents",
+        "title": "Toisessa EU-maassa pitkään oleskelleet: eri menettely",
+        "text": "Myös henkilö, jolla on toisen jäsenvaltion myöntämä pitkään oleskelleen EU-oleskelulupa, tarvitsee suomalaisen oleskeluluvan, mutta ulkomaalaislain nojalla, ja sitä on haettava kolmen kuukauden kuluessa saapumisesta; hakea voi myös ennen saapumista maassa, joka on myöntänyt aseman. Latvian ei-kansalainen tai henkilö, jonka kansalaisuus on Virossa määrittelemätön, kuuluu tähän ryhmään vain, jos hänellä on tämä asema; muuten sovelletaan muiden maiden kansalaisten tavallisia sääntöjä.",
+        "source": "Ulkomaalaislaki (301/2004), 49 a ja 60 a §; Tutkija- ja opiskelijalaki (719/2018), 2 §"
+      },
+      {
+        "id": "conditions",
+        "title": "Ehdot: vakuutus ja voimassa oleva passi",
+        "text": "Tarvitset yksityisen vakuutuksen, joka on voimassa koko oleskelun ajan ja jonka omavastuu on enintään 300 euroa. Jos opinnot kestävät alle kaksi vuotta, sen on katettava sairaanhoitokuluja 120 000 euroon asti; jos kaksi vuotta tai pidempään, lääkekuluja 40 000 euroon asti. Voimassa oleva eurooppalainen sairaanhoitokortti korvaa sen. Tarvitset yleensä voimassa olevan kansallisen passin, ja alle 18-vuotias hakija tarvitsee huoltajansa suostumuksen.",
+        "source": "Tutkija- ja opiskelijalaki (719/2018), 7 ja 7 a §; migri.fi, oleskelulupa opintoja varten; migri.fi, tietoa opiskelijalle"
+      },
+      {
+        "id": "money",
+        "title": "Paljonko rahaa on näytettävä",
+        "text": "Vähintään 800 euroa kuukaudessa. Jos opinnot kestävät vuoden tai pidempään, omalla pankkitililläsi on hakiessasi oltava 9 600 euroa ja lisäksi rahat lukuvuosimaksuun, jos et ole vielä maksanut sitä. Sukulaisten, ystävien tai työnantajan sitoumusta elättää sinut ei hyväksytä. Summa säädetään 5. huhtikuuta 2027 alkaen valtioneuvoston asetuksella; Migrin mukaan määrä ei tästä muutu.",
+        "source": "Ulkomaalaislaki (301/2004), 39 §; Tutkija- ja opiskelijalaki (719/2018), 7 ja 7 a §; migri.fi, tietoa opiskelijalle; migri.fi, opiskelijoita koskevat muutokset vuonna 2027"
+      },
+      {
+        "id": "submitting",
+        "title": "Missä haetaan, mitä se maksaa ja kauanko se kestää",
+        "text": "Haet lupaa ennen Suomeen tuloa Enter Finland -verkkopalvelussa ja todistat sitten henkilöllisyytesi Suomen suurlähetystössä tai konsulaatissa. Maksu on vuonna 2026 verkossa 600 euroa ja paperilla 750 euroa, alle 18-vuotiaalla 400 ja 430 euroa. Uudet maksut tulevat voimaan 1. tammikuuta 2027, ja useimmat oleskelulupamaksut nousevat. Päätös on tehtävä 90 päivän kuluessa täydellisestä hakemuksesta.",
+        "source": "Ulkomaalaislaki (301/2004), 60 §; Tutkija- ja opiskelijalaki (719/2018), 28 §; migri.fi, oleskelulupa opintoja varten; Valtioneuvosto, maahanmuuton maksut vuonna 2027"
+      },
+      {
+        "id": "validity",
+        "title": "Kuinka kauan lupa on voimassa",
+        "text": "Korkeakoulututkintoon johtavien opintojen lupa on jatkuva, ja se myönnetään opintojen arvioidun keston ajaksi. Jos et valmistu ajoissa, voit hakea jatkolupaa Suomessa ennen nykyisen luvan päättymistä.",
+        "source": "Tutkija- ja opiskelijalaki (719/2018), 7 ja 7 a §; migri.fi, oleskelulupa opintoja varten; migri.fi, jatkolupa opintoja varten"
+      },
+      {
+        "id": "work",
+        "title": "Työnteko opintojen aikana: keskimäärin 30 tuntia viikossa",
+        "text": "Keskiarvo lasketaan kalenterivuodelta, joten joillakin viikoilla voit tehdä enemmän työtä. Raja ei koske tutkintoon kuuluvaa harjoittelua eikä palkkatyönä tehtävää lopputyötä.",
+        "source": "Tutkija- ja opiskelijalaki (719/2018), 14 §; migri.fi, oleskelulupa opintoja varten"
+      },
+      {
+        "id": "progress",
+        "title": "Opintojen eteneminen ja toimeentulotuki vaikuttavat lupaan",
+        "text": "Migri odottaa noin 45 opintopistettä lukuvuodessa; jos niitä on vähemmän, sinun on selitettävä syy jatkolupaa hakiessasi. Toimeentulotuen saaminen luvan aikana on 8. joulukuuta 2026 alkaen ollut peruste peruuttaa lupa tai jättää se jatkamatta; kunkin tapauksen olosuhteet otetaan huomioon.",
+        "source": "Tutkija- ja opiskelijalaki (719/2018), 12 §; migri.fi, jatkolupa opintoja varten"
+      },
+      {
+        "id": "changes-2027",
+        "title": "Uutta vuodesta 2027 alkaen: kielitaito ja perheenjäsenet",
+        "text": "Sinun on 4. lokakuuta 2027 alkaen osoitettava, että kielitaitosi riittää opintoihin. Tämä koskee myös aiemmin jätettyjä hakemuksia, joita ei ole siihen päivään mennessä ratkaistu. Jos hakemus jätetään 5. huhtikuuta 2027 tai myöhemmin, perheenjäsen voi yleensä saada oleskeluluvan vasta, kun opiskelija on asunut Suomessa oleskeluluvalla vähintään vuoden.",
+        "source": "Tutkija- ja opiskelijalaki (719/2018), 7, 7 a ja 16 §, sellaisina kuin ne ovat laissa 1231/2026; migri.fi, opiskelijoita koskevat muutokset vuonna 2027"
+      },
+      {
+        "id": "after-studies",
+        "title": "Valmistumisen jälkeen: enintään kaksi vuotta työnhakuun",
+        "text": "Valmistunut voi saada enintään kahdeksi vuodeksi luvan työnhakuun tai yrityksen perustamiseen, ja sillä saa tehdä työtä rajoituksetta. Sitä on haettava viiden vuoden kuluessa päivästä, jona opintoja varten myönnetty oleskelulupa päättyi, ja tarvitset riittävät varat.",
+        "source": "Tutkija- ja opiskelijalaki (719/2018), 10 ja 14 §; migri.fi, lupa työnhakuun opintojen jälkeen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tutkija- ja opiskelijalaki (719/2018)",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2018/719"
+      },
+      {
+        "label": "Ulkomaalaislaki (301/2004)",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/2004/301"
+      },
+      {
+        "label": "Kotikuntalaki (201/1994)",
+        "url": "https://www.finlex.fi/fi/lainsaadanto/1994/201"
+      },
+      {
+        "label": "migri.fi, oleskelulupa opintoja varten",
+        "url": "https://migri.fi/en/residence-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, tietoa opiskelijalle",
+        "url": "https://migri.fi/en/information-for-students"
+      },
+      {
+        "label": "migri.fi, EU-kansalaisen oleskeluoikeuden rekisteröinti",
+        "url": "https://migri.fi/en/registration-of-right-of-residence"
+      },
+      {
+        "label": "migri.fi, jatkolupa opintoja varten",
+        "url": "https://migri.fi/en/extended-permit-for-studies"
+      },
+      {
+        "label": "migri.fi, lupa työnhakuun opintojen jälkeen",
+        "url": "https://migri.fi/en/extended-permit-to-look-for-work-or-to-start-a-business-after-studies"
+      },
+      {
+        "label": "migri.fi, opiskelijoita koskevat muutokset vuonna 2027",
+        "url": "https://migri.fi/-/opiskelijoita-ja-heidan-perheenjaseniaan-koskevat-lakimuutokset-voimaan-vuonna-2027"
+      },
+      {
+        "label": "Valtioneuvosto, maahanmuuton maksut vuonna 2027",
+        "url": "https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027"
+      },
+      {
+        "label": "dvv.fi, kotikunta",
+        "url": "https://dvv.fi/en/municipality-of-residence"
+      }
+    ]
   }
 }
