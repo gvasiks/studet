@@ -442,5 +442,162 @@
         "source": "University of Oslo, ombud for students"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Moving to Norway to study",
+    "intro": "What a student from another country needs in order to live in Norway during studies: how citizens of the EU register, who needs a study permit, how much money to show, and how much you may work. Each point names the authority’s page it is based on.",
+    "checkedNote": "Prepared automatically from the pages of the Norwegian Directorate of Immigration (UDI), the Tax Administration, Helsenorge and the University of Oslo, as we read them on 24 December 2026. The sums and fees are those shown on that day and may change. We have not read the text of the laws, and a lawyer has not checked this page. UDI or the police decide on every application; this page does not replace their instructions.",
+    "sourceLabel": "Source",
+    "sourcesTitle": "Pages",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Citizens of the EU, Iceland, Liechtenstein and Switzerland do not need a residence permit",
+        "text": "You may stay in Norway for up to three months after entry without further formalities. You may stay longer if, for example, you are a student. You may also work, and you need a tax deduction card for that. It is free of charge to register or to move to Norway under these rules.",
+        "source": "UDI, EU/EEA regulations; UDI, fees for EU/EEA citizens; Norwegian Tax Administration, international students"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Staying longer than three months: register with the police",
+        "text": "You fill in the form in UDI’s application portal within three months of arriving and then go to an appointment with the police or at a service centre for foreign workers (SUA). You need an identity card or passport, confirmation of admission, a European Health Insurance Card or private health insurance, and your own declaration that you have enough money to support yourself. Documents in other languages must be translated into Norwegian or English. You register only once. Citizens of the Nordic countries do not register with the police.",
+        "source": "UDI, registration scheme for EU/EEA nationals; UDI, checklists for registration; University of Oslo, registration with the police"
+      },
+      {
+        "id": "report-move",
+        "title": "Staying six months or longer: report your move to Norway",
+        "text": "Citizens of EU and Nordic countries book an appointment with the Tax Administration and bring, among other things, a rental agreement and the form RF-1401. If the move is approved, you receive a national identity number. If your police appointment is at a service centre for foreign workers in Oslo, Bergen, Trondheim or Stavanger, you do not need a separate one: you are sent on to the Tax Administration after it. A student with a residence permit does not need this appointment: if the permit is for more than nine months, they are registered as resident.",
+        "source": "Norwegian Tax Administration, international students"
+      },
+      {
+        "id": "health-insurance",
+        "title": "Health insurance",
+        "text": "A student from an EU country is, in principle, not considered resident in Norway and uses the European Health Insurance Card. Ask in your home country whether the card remains valid during long studies; if it does not, you need private insurance for the first 12 months. A student from another country should check with the Norwegian Labour and Welfare Administration (Nav) whether they can join the national insurance scheme; without it and without insurance from home, comprehensive private insurance is needed.",
+        "source": "UDI, checklists for registration; Helsenorge, students from the EU/EEA or Switzerland; Helsenorge, students from other countries"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Everyone else: a study permit",
+        "text": "It is needed if the studies take more than three months. A residence permit from another EU or EEA country does not replace it and does not give the right to work in Norway.",
+        "source": "UDI, study permit; UDI, residence in another EU/EEA country"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Non-citizens of Latvia and people of undetermined citizenship in Estonia",
+        "text": "They do not have the citizenship of an EU country, so in our reading they need a study permit. We have not found a page where UDI says how it treats them. For applicants who choose “Stateless”, UDI warns that a study permit may be very difficult to get because of the circumstances in the home country, although it looks at each situation. Ask UDI which citizenship to choose before you pay the fee.",
+        "source": "UDI, EU/EEA regulations; UDI, study permit"
+      },
+      {
+        "id": "conditions",
+        "title": "Conditions: full-time studies, housing and return home",
+        "text": "You must be admitted to full-time studies at an accredited university or university college and have somewhere to live: a rental contract, or a letter of admission that says the institution arranges housing. UDI also assesses whether the circumstances in your home country indicate that you can return there after your studies. An applicant aged 15 to 18 needs the consent of their parents.",
+        "source": "UDI, study permit; UDI, checklist for students"
+      },
+      {
+        "id": "money",
+        "title": "How much money to show",
+        "text": "At least 15,488 kroner a month, or 170,368 kroner a year. For one semester only, it is 77,440 kroner in autumn and 92,928 kroner in spring. The money may come from a loan, a grant or your own funds; your own funds must be in a Norwegian bank account or in the institution’s deposit account. Income from a part-time job already offered to you in Norway may be counted. If you pay tuition fees, you must show that money in addition, or that the fees are already paid.",
+        "source": "UDI, study permit; UDI, checklist for students"
+      },
+      {
+        "id": "submitting",
+        "title": "Where to apply and the fee",
+        "text": "You register the application in UDI’s application portal, pay the fee and then hand in the documents, usually at a Norwegian embassy or consulate. The fee is 5,400 kroner, and 2,700 kroner for a person under 18; UDI’s page does not say for which year. A visa application centre charges an extra service fee. If you apply in a country other than your home country, you must show that you have held a residence permit there for the last six months.",
+        "source": "UDI, fees for work and study permits; UDI, checklist for students"
+      },
+      {
+        "id": "arrival",
+        "title": "Before and after you travel",
+        "text": "Usually you wait for the decision before travelling. Some people may come earlier or apply in Norway, for example participants in an exchange programme between institutions, if they do not need a visa or already have a visa or residence permit in a Schengen country. Immediately after arriving, you book an appointment with the police to get a residence card.",
+        "source": "UDI, who can travel to Norway before a decision; Norwegian Tax Administration, international students"
+      },
+      {
+        "id": "work",
+        "title": "Working during studies: up to 20 hours a week",
+        "text": "Permission comes with the study permit. Remote work counts too. During ordinary holidays, such as summer, Christmas and Easter, you may work full time. You may not be self-employed or run your own business.",
+        "source": "UDI, study permit"
+      },
+      {
+        "id": "renewal",
+        "title": "Renewal and study progress",
+        "text": "Apply for renewal at least one month before the permit expires. The institution fills in a statement on your study progress; if you are delayed, you must document the reason. You also show the money again, and bank statements for the last six months. UDI may revoke the permit if, for example, you do not study, work more than allowed, or live outside Norway for more than six months in total in a year.",
+        "source": "UDI, renewal of a student permit; UDI, checklist for renewal; UDI, losing a residence permit"
+      },
+      {
+        "id": "after-studies",
+        "title": "After graduation: up to one year to look for work",
+        "text": "A graduate of a Norwegian university or university college can apply for a permit to look for skilled work. Apply before the study permit expires, preferably at least one month before. You need at least 28,448 kroner a month, or 341,373 kroner a year, of your own money, usually in a Norwegian bank account. While you look, you may do any job, but you may not run your own business.",
+        "source": "UDI, job seekers who have recently graduated"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UDI, EU/EEA regulations",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/"
+      },
+      {
+        "label": "UDI, registration scheme for EU/EEA nationals",
+        "url": "https://www.udi.no/en/word-definitions/eueea-national/what-is-the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, checklists for registration",
+        "url": "https://www.udi.no/en/word-definitions/checklists-which-explain-which-documents-you-must-hand-in-with-your-application/the-registration-scheme-for-eueea-nationals/"
+      },
+      {
+        "label": "UDI, fees for EU/EEA citizens",
+        "url": "https://www.udi.no/en/word-definitions/fees/eueeu-citizens/"
+      },
+      {
+        "label": "UDI, study permit",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/"
+      },
+      {
+        "label": "UDI, fees for work and study permits",
+        "url": "https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/"
+      },
+      {
+        "label": "UDI, checklist for students",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-student/"
+      },
+      {
+        "label": "UDI, who can travel to Norway before a decision",
+        "url": "https://www.udi.no/en/word-definitions/students-and-pupils-who-can-travel-to-norway-before-their-application-for-a-study-permit-has-been-decided/"
+      },
+      {
+        "label": "UDI, residence in another EU/EEA country",
+        "url": "https://www.udi.no/en/answer-pages/answers-eueea/residency-another-eueea-country/"
+      },
+      {
+        "label": "UDI, renewal of a student permit",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/how-can-i-apply-for-renewal-of-my-student-permit/"
+      },
+      {
+        "label": "UDI, checklist for renewal",
+        "url": "https://www.udi.no/en/checklists-container/studies-au-pair/checklist-for-renewal-for-students/"
+      },
+      {
+        "label": "UDI, losing a residence permit",
+        "url": "https://www.udi.no/en/answer-pages/answers-study-permits/can-I-lose-my-permit/"
+      },
+      {
+        "label": "UDI, job seekers who have recently graduated",
+        "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/a-job-seeker-who-has-recently-graduated-or-is-a-researcher/"
+      },
+      {
+        "label": "Norwegian Tax Administration, international students",
+        "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study/"
+      },
+      {
+        "label": "University of Oslo, registration with the police",
+        "url": "https://www.uio.no/english/studies/international-students/on-arrival/policeregistration-eu.html"
+      },
+      {
+        "label": "Helsenorge, students from the EU/EEA or Switzerland",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-the-eu-eea-or-switzerland/"
+      },
+      {
+        "label": "Helsenorge, students from other countries",
+        "url": "https://www.helsenorge.no/en/foreigners-in-norway/students-from-countries-outside-the-eu-eea-or-switzerland-studying-in-norway/"
+      }
+    ]
   }
 }
