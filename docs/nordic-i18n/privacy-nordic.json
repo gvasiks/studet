@@ -1,0 +1,210 @@
+{
+  "en": {
+    "fi": {
+      "authorityLabel": "Office of the Data Protection Ombudsman of Finland (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/en/front-page/",
+      "minors": "The site is mainly for school pupils and young people. In Finland a child can give consent to an information society service from the age of 13; for a younger child the consent of a parent or guardian is needed (Data Protection Act (1050/2018), § 5; General Data Protection Regulation, Article 8).",
+      "rights": "Write to {email} — we will answer within one month. If you believe your rights have been violated, you can complain to the Office of the Data Protection Ombudsman of Finland (Tietosuojavaltuutetun toimisto, tietosuoja.fi) or to the supervisory authority of the controller's country, the Data State Inspectorate of Latvia (Elijas iela 17, Riga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Danish Data Protection Agency (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/english",
+      "minors": "The site is mainly for school pupils and young people. In Denmark a child can give consent to an information society service from the age of 15; for a younger child the consent of a parent or guardian is needed (Data Protection Act, § 6; General Data Protection Regulation, Article 8).",
+      "rights": "Write to {email} — we will answer within one month. If you believe your rights have been violated, you can complain to the Danish Data Protection Agency (Datatilsynet, datatilsynet.dk) or to the supervisory authority of the controller's country, the Data State Inspectorate of Latvia (Elijas iela 17, Riga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Swedish Authority for Privacy Protection (imy.se)",
+      "authorityUrl": "https://www.imy.se/en/",
+      "minors": "The site is mainly for school pupils and young people. In Sweden a child can give consent to an information society service from the age of 13; for a younger child the consent of a parent or guardian is needed (Act with supplementary provisions to the EU General Data Protection Regulation (2018:218), chapter 2, § 4; General Data Protection Regulation, Article 8).",
+      "rights": "Write to {email} — we will answer within one month. If you believe your rights have been violated, you can complain to the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, imy.se) or to the supervisory authority of the controller's country, the Data State Inspectorate of Latvia (Elijas iela 17, Riga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Norwegian Data Protection Authority (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/",
+      "minors": "The site is mainly for school pupils and young people. In Norway the law lets a child give consent to an information society service from the age of 13, but the government has proposed raising the age to 15. We therefore apply 15: for a younger child the consent of a parent or guardian is needed (Personal Data Act, § 5; General Data Protection Regulation, Article 8, which applies in Norway through the EEA Agreement).",
+      "rights": "Write to {email} — we will answer within one month. If you believe your rights have been violated, you can complain to the Norwegian Data Protection Authority (Datatilsynet, datatilsynet.no) or to the supervisory authority of the controller's country, the Data State Inspectorate of Latvia (Elijas iela 17, Riga, LV-1050)."
+    }
+  },
+  "lv": {
+    "fi": {
+      "authorityLabel": "Somijas Datu aizsardzības ombuda birojs (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/en/front-page/",
+      "minors": "Vietnes auditorija galvenokārt ir skolēni un jaunieši. Somijā bērns pats var dot piekrišanu informācijas sabiedrības pakalpojumam no 13 gadu vecuma; jaunākam bērnam vajadzīga vecāka vai aizbildņa piekrišana (Somijas Datu aizsardzības likuma (1050/2018) 5. pants; Vispārīgās datu aizsardzības regulas 8. pants).",
+      "rights": "Pieprasījumi sūtāmi uz {email} — atbildēsim viena mēneša laikā. Ja persona uzskata, ka tās tiesības ir pārkāptas, tā var iesniegt sūdzību Somijas Datu aizsardzības ombuda birojam (Tietosuojavaltuutetun toimisto, tietosuoja.fi) vai pārziņa valsts uzraudzības iestādei — Datu valsts inspekcijai (Elijas iela 17, Rīga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Dānijas Datu aizsardzības aģentūra (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/english",
+      "minors": "Vietnes auditorija galvenokārt ir skolēni un jaunieši. Dānijā bērns pats var dot piekrišanu informācijas sabiedrības pakalpojumam no 15 gadu vecuma; jaunākam bērnam vajadzīga vecāka vai aizbildņa piekrišana (Dānijas Datu aizsardzības likuma 6. pants; Vispārīgās datu aizsardzības regulas 8. pants).",
+      "rights": "Pieprasījumi sūtāmi uz {email} — atbildēsim viena mēneša laikā. Ja persona uzskata, ka tās tiesības ir pārkāptas, tā var iesniegt sūdzību Dānijas Datu aizsardzības aģentūrai (Datatilsynet, datatilsynet.dk) vai pārziņa valsts uzraudzības iestādei — Datu valsts inspekcijai (Elijas iela 17, Rīga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Zviedrijas Privātuma aizsardzības iestāde (imy.se)",
+      "authorityUrl": "https://www.imy.se/en/",
+      "minors": "Vietnes auditorija galvenokārt ir skolēni un jaunieši. Zviedrijā bērns pats var dot piekrišanu informācijas sabiedrības pakalpojumam no 13 gadu vecuma; jaunākam bērnam vajadzīga vecāka vai aizbildņa piekrišana (Zviedrijas likuma (2018:218), kas papildina ES Vispārīgo datu aizsardzības regulu, 2. nodaļas 4. pants; Vispārīgās datu aizsardzības regulas 8. pants).",
+      "rights": "Pieprasījumi sūtāmi uz {email} — atbildēsim viena mēneša laikā. Ja persona uzskata, ka tās tiesības ir pārkāptas, tā var iesniegt sūdzību Zviedrijas Privātuma aizsardzības iestādei (Integritetsskyddsmyndigheten, imy.se) vai pārziņa valsts uzraudzības iestādei — Datu valsts inspekcijai (Elijas iela 17, Rīga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Norvēģijas Datu aizsardzības iestāde (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/",
+      "minors": "Vietnes auditorija galvenokārt ir skolēni un jaunieši. Norvēģijā likums ļauj bērnam pašam dot piekrišanu informācijas sabiedrības pakalpojumam no 13 gadu vecuma, bet valdība ir ierosinājusi šo vecumu paaugstināt līdz 15 gadiem. Tāpēc šajā vietnē piemērojam 15 gadu robežu: jaunākam bērnam vajadzīga vecāka vai aizbildņa piekrišana (Norvēģijas Personas datu likuma 5. pants; Vispārīgās datu aizsardzības regulas 8. pants, kas Norvēģijā ir spēkā saskaņā ar EEZ līgumu).",
+      "rights": "Pieprasījumi sūtāmi uz {email} — atbildēsim viena mēneša laikā. Ja persona uzskata, ka tās tiesības ir pārkāptas, tā var iesniegt sūdzību Norvēģijas Datu aizsardzības iestādei (Datatilsynet, datatilsynet.no) vai pārziņa valsts uzraudzības iestādei — Datu valsts inspekcijai (Elijas iela 17, Rīga, LV-1050)."
+    }
+  },
+  "lt": {
+    "fi": {
+      "authorityLabel": "Suomijos duomenų apsaugos ombudsmeno biuras (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/en/front-page/",
+      "minors": "Svetainė daugiausia skirta moksleiviams ir jaunimui. Suomijoje vaikas pats gali duoti sutikimą informacinės visuomenės paslaugai nuo 13 metų; jaunesniam vaikui reikia vieno iš tėvų arba globėjo sutikimo (Suomijos duomenų apsaugos įstatymo (1050/2018) 5 straipsnis; Bendrojo duomenų apsaugos reglamento 8 straipsnis).",
+      "rights": "Rašykite {email} — atsakysime per vieną mėnesį. Jei manote, kad jūsų teisės pažeistos, galite pateikti skundą Suomijos duomenų apsaugos ombudsmeno biurui (Tietosuojavaltuutetun toimisto, tietosuoja.fi) arba duomenų valdytojo šalies priežiūros institucijai — Latvijos duomenų valstybinei inspekcijai (Datu valsts inspekcija, Elijas iela 17, Ryga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Danijos duomenų apsaugos agentūra (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/english",
+      "minors": "Svetainė daugiausia skirta moksleiviams ir jaunimui. Danijoje vaikas pats gali duoti sutikimą informacinės visuomenės paslaugai nuo 15 metų; jaunesniam vaikui reikia vieno iš tėvų arba globėjo sutikimo (Danijos duomenų apsaugos įstatymo 6 straipsnis; Bendrojo duomenų apsaugos reglamento 8 straipsnis).",
+      "rights": "Rašykite {email} — atsakysime per vieną mėnesį. Jei manote, kad jūsų teisės pažeistos, galite pateikti skundą Danijos duomenų apsaugos agentūrai (Datatilsynet, datatilsynet.dk) arba duomenų valdytojo šalies priežiūros institucijai — Latvijos duomenų valstybinei inspekcijai (Datu valsts inspekcija, Elijas iela 17, Ryga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Švedijos privatumo apsaugos institucija (imy.se)",
+      "authorityUrl": "https://www.imy.se/en/",
+      "minors": "Svetainė daugiausia skirta moksleiviams ir jaunimui. Švedijoje vaikas pats gali duoti sutikimą informacinės visuomenės paslaugai nuo 13 metų; jaunesniam vaikui reikia vieno iš tėvų arba globėjo sutikimo (Švedijos įstatymo (2018:218), papildančio ES bendrąjį duomenų apsaugos reglamentą, 2 skyriaus 4 straipsnis; Bendrojo duomenų apsaugos reglamento 8 straipsnis).",
+      "rights": "Rašykite {email} — atsakysime per vieną mėnesį. Jei manote, kad jūsų teisės pažeistos, galite pateikti skundą Švedijos privatumo apsaugos institucijai (Integritetsskyddsmyndigheten, imy.se) arba duomenų valdytojo šalies priežiūros institucijai — Latvijos duomenų valstybinei inspekcijai (Datu valsts inspekcija, Elijas iela 17, Ryga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Norvegijos duomenų apsaugos institucija (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/",
+      "minors": "Svetainė daugiausia skirta moksleiviams ir jaunimui. Norvegijoje pagal įstatymą vaikas pats gali duoti sutikimą informacinės visuomenės paslaugai nuo 13 metų, bet vyriausybė pasiūlė šį amžių padidinti iki 15 metų. Todėl taikome 15 metų ribą: jaunesniam vaikui reikia vieno iš tėvų arba globėjo sutikimo (Norvegijos asmens duomenų įstatymo 5 straipsnis; Bendrojo duomenų apsaugos reglamento 8 straipsnis, Norvegijoje taikomas pagal EEE susitarimą).",
+      "rights": "Rašykite {email} — atsakysime per vieną mėnesį. Jei manote, kad jūsų teisės pažeistos, galite pateikti skundą Norvegijos duomenų apsaugos institucijai (Datatilsynet, datatilsynet.no) arba duomenų valdytojo šalies priežiūros institucijai — Latvijos duomenų valstybinei inspekcijai (Datu valsts inspekcija, Elijas iela 17, Ryga, LV-1050)."
+    }
+  },
+  "et": {
+    "fi": {
+      "authorityLabel": "Soome andmekaitsevoliniku büroo (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/en/front-page/",
+      "minors": "Saidi külastajad on peamiselt õpilased ja noored. Soomes võib laps ise anda nõusoleku infoühiskonna teenuse kasutamiseks alates 13. eluaastast; nooremale lapsele on vaja vanema või eestkostja nõusolekut (Soome andmekaitseseaduse (1050/2018) § 5; isikuandmete kaitse üldmääruse artikkel 8).",
+      "rights": "Taotlused tuleb saata aadressil {email} — vastame ühe kuu jooksul. Kui isik leiab, et tema õigusi on rikutud, võib ta esitada kaebuse Soome andmekaitsevoliniku büroole (Tietosuojavaltuutetun toimisto, tietosuoja.fi) või vastutava töötleja riigi järelevalveasutusele — Läti Andmekaitse Inspektsioonile (Datu valsts inspekcija, Elijas iela 17, Rīga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Taani Andmekaitseamet (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/english",
+      "minors": "Saidi külastajad on peamiselt õpilased ja noored. Taanis võib laps ise anda nõusoleku infoühiskonna teenuse kasutamiseks alates 15. eluaastast; nooremale lapsele on vaja vanema või eestkostja nõusolekut (Taani andmekaitseseaduse § 6; isikuandmete kaitse üldmääruse artikkel 8).",
+      "rights": "Taotlused tuleb saata aadressil {email} — vastame ühe kuu jooksul. Kui isik leiab, et tema õigusi on rikutud, võib ta esitada kaebuse Taani Andmekaitseametile (Datatilsynet, datatilsynet.dk) või vastutava töötleja riigi järelevalveasutusele — Läti Andmekaitse Inspektsioonile (Datu valsts inspekcija, Elijas iela 17, Rīga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Rootsi Eraelu Kaitse Amet (imy.se)",
+      "authorityUrl": "https://www.imy.se/en/",
+      "minors": "Saidi külastajad on peamiselt õpilased ja noored. Rootsis võib laps ise anda nõusoleku infoühiskonna teenuse kasutamiseks alates 13. eluaastast; nooremale lapsele on vaja vanema või eestkostja nõusolekut (Rootsi seaduse (2018:218), mis täiendab EL-i isikuandmete kaitse üldmäärust, 2. peatüki § 4; isikuandmete kaitse üldmääruse artikkel 8).",
+      "rights": "Taotlused tuleb saata aadressil {email} — vastame ühe kuu jooksul. Kui isik leiab, et tema õigusi on rikutud, võib ta esitada kaebuse Rootsi Eraelu Kaitse Ametile (Integritetsskyddsmyndigheten, imy.se) või vastutava töötleja riigi järelevalveasutusele — Läti Andmekaitse Inspektsioonile (Datu valsts inspekcija, Elijas iela 17, Rīga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Norra Andmekaitseamet (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/",
+      "minors": "Saidi külastajad on peamiselt õpilased ja noored. Norra seaduse järgi võib laps ise anda nõusoleku infoühiskonna teenuse kasutamiseks alates 13. eluaastast, kuid valitsus on teinud ettepaneku tõsta vanusepiir 15 aastale. Seepärast lähtume 15 aasta piirist: nooremale lapsele on vaja vanema või eestkostja nõusolekut (Norra isikuandmete seaduse § 5; isikuandmete kaitse üldmääruse artikkel 8, mis kehtib Norras EMP lepingu alusel).",
+      "rights": "Taotlused tuleb saata aadressil {email} — vastame ühe kuu jooksul. Kui isik leiab, et tema õigusi on rikutud, võib ta esitada kaebuse Norra Andmekaitseametile (Datatilsynet, datatilsynet.no) või vastutava töötleja riigi järelevalveasutusele — Läti Andmekaitse Inspektsioonile (Datu valsts inspekcija, Elijas iela 17, Rīga, LV-1050)."
+    }
+  },
+  "sv": {
+    "fi": {
+      "authorityLabel": "Dataombudsmannens byrå i Finland (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/en/front-page/",
+      "minors": "Webbplatsen riktar sig främst till skolelever och unga. I Finland kan ett barn självt samtycka till en informationssamhällestjänst från 13 års ålder; för yngre barn krävs samtycke från en förälder eller vårdnadshavare (dataskyddslagen (1050/2018), 5 §; dataskyddsförordningen, artikel 8).",
+      "rights": "Skriv till {email} – vi svarar inom en månad. Om du anser att dina rättigheter har kränkts kan du klaga hos Dataombudsmannens byrå i Finland (Tietosuojavaltuutetun toimisto, tietosuoja.fi) eller hos tillsynsmyndigheten i den personuppgiftsansvariges land, Lettlands dataskyddsmyndighet (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Danmarks dataskyddsmyndighet (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/english",
+      "minors": "Webbplatsen riktar sig främst till skolelever och unga. I Danmark kan ett barn självt samtycka till en informationssamhällestjänst från 15 års ålder; för yngre barn krävs samtycke från en förälder eller vårdnadshavare (den danska dataskyddslagen, 6 §; dataskyddsförordningen, artikel 8).",
+      "rights": "Skriv till {email} – vi svarar inom en månad. Om du anser att dina rättigheter har kränkts kan du klaga hos Danmarks dataskyddsmyndighet (Datatilsynet, datatilsynet.dk) eller hos tillsynsmyndigheten i den personuppgiftsansvariges land, Lettlands dataskyddsmyndighet (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Integritetsskyddsmyndigheten (imy.se)",
+      "authorityUrl": "https://www.imy.se/",
+      "minors": "Webbplatsen riktar sig främst till skolelever och unga. I Sverige kan ett barn självt samtycka till en informationssamhällestjänst från 13 års ålder; för yngre barn krävs samtycke från en förälder eller vårdnadshavare (lagen (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning, 2 kap. 4 §; dataskyddsförordningen, artikel 8).",
+      "rights": "Skriv till {email} – vi svarar inom en månad. Om du anser att dina rättigheter har kränkts kan du klaga hos Integritetsskyddsmyndigheten (imy.se) eller hos tillsynsmyndigheten i den personuppgiftsansvariges land, Lettlands dataskyddsmyndighet (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Norges dataskyddsmyndighet (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/",
+      "minors": "Webbplatsen riktar sig främst till skolelever och unga. I Norge låter lagen ett barn självt samtycka till en informationssamhällestjänst från 13 års ålder, men regeringen har föreslagit att åldern höjs till 15 år. Vi tillämpar därför 15 år: för yngre barn krävs samtycke från en förälder eller vårdnadshavare (den norska personuppgiftslagen, 5 §; dataskyddsförordningen, artikel 8, som gäller i Norge genom EES-avtalet).",
+      "rights": "Skriv till {email} – vi svarar inom en månad. Om du anser att dina rättigheter har kränkts kan du klaga hos Norges dataskyddsmyndighet (Datatilsynet, datatilsynet.no) eller hos tillsynsmyndigheten i den personuppgiftsansvariges land, Lettlands dataskyddsmyndighet (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    }
+  },
+  "da": {
+    "fi": {
+      "authorityLabel": "Den finske databeskyttelsesombudsmands kontor (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/en/front-page/",
+      "minors": "Webstedet er især for skoleelever og unge. I Finland kan et barn selv give samtykke til en informationssamfundstjeneste fra 13 år; for yngre børn kræves samtykke fra en forælder eller værge (den finske databeskyttelseslov (1050/2018), § 5; databeskyttelsesforordningen, artikel 8).",
+      "rights": "Skriv til {email} – vi svarer inden for en måned. Hvis du mener, at dine rettigheder er krænket, kan du klage til den finske databeskyttelsesombudsmands kontor (Tietosuojavaltuutetun toimisto, tietosuoja.fi) eller til tilsynsmyndigheden i den dataansvarliges land, Letlands datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Datatilsynet (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/",
+      "minors": "Webstedet er især for skoleelever og unge. I Danmark kan et barn selv give samtykke til en informationssamfundstjeneste fra 15 år; for yngre børn kræves samtykke fra en forælder eller værge (databeskyttelsesloven, § 6; databeskyttelsesforordningen, artikel 8).",
+      "rights": "Skriv til {email} – vi svarer inden for en måned. Hvis du mener, at dine rettigheder er krænket, kan du klage til Datatilsynet (datatilsynet.dk) eller til tilsynsmyndigheden i den dataansvarliges land, Letlands datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Sveriges databeskyttelsesmyndighed (imy.se)",
+      "authorityUrl": "https://www.imy.se/en/",
+      "minors": "Webstedet er især for skoleelever og unge. I Sverige kan et barn selv give samtykke til en informationssamfundstjeneste fra 13 år; for yngre børn kræves samtykke fra en forælder eller værge (den svenske lov (2018:218) med supplerende bestemmelser til EU's databeskyttelsesforordning, kapitel 2, § 4; databeskyttelsesforordningen, artikel 8).",
+      "rights": "Skriv til {email} – vi svarer inden for en måned. Hvis du mener, at dine rettigheder er krænket, kan du klage til Sveriges databeskyttelsesmyndighed (Integritetsskyddsmyndigheten, imy.se) eller til tilsynsmyndigheden i den dataansvarliges land, Letlands datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Norges datatilsyn (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/",
+      "minors": "Webstedet er især for skoleelever og unge. I Norge kan et barn efter loven selv give samtykke til en informationssamfundstjeneste fra 13 år, men regeringen har foreslået at hæve alderen til 15 år. Vi anvender derfor 15 år: for yngre børn kræves samtykke fra en forælder eller værge (den norske lov om personoplysninger, § 5; databeskyttelsesforordningen, artikel 8, som gælder i Norge gennem EØS-aftalen).",
+      "rights": "Skriv til {email} – vi svarer inden for en måned. Hvis du mener, at dine rettigheder er krænket, kan du klage til Norges datatilsyn (Datatilsynet, datatilsynet.no) eller til tilsynsmyndigheden i den dataansvarliges land, Letlands datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    }
+  },
+  "nb": {
+    "fi": {
+      "authorityLabel": "Finlands personvernombud (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/en/front-page/",
+      "minors": "Nettstedet er først og fremst for skoleelever og unge. I Finland kan et barn selv samtykke til en informasjonssamfunnstjeneste fra det er 13 år; for yngre barn kreves samtykke fra en forelder eller verge (den finske personvernloven (1050/2018), § 5; personvernforordningen, artikkel 8).",
+      "rights": "Skriv til {email} – vi svarer innen én måned. Hvis du mener at rettighetene dine er krenket, kan du klage til Finlands personvernombud (Tietosuojavaltuutetun toimisto, tietosuoja.fi) eller til tilsynsmyndigheten i den behandlingsansvarliges land, Latvias datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Danmarks datatilsyn (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/english",
+      "minors": "Nettstedet er først og fremst for skoleelever og unge. I Danmark kan et barn selv samtykke til en informasjonssamfunnstjeneste fra det er 15 år; for yngre barn kreves samtykke fra en forelder eller verge (den danske databeskyttelsesloven, § 6; personvernforordningen, artikkel 8).",
+      "rights": "Skriv til {email} – vi svarer innen én måned. Hvis du mener at rettighetene dine er krenket, kan du klage til Danmarks datatilsyn (Datatilsynet, datatilsynet.dk) eller til tilsynsmyndigheten i den behandlingsansvarliges land, Latvias datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Sveriges datatilsyn (imy.se)",
+      "authorityUrl": "https://www.imy.se/en/",
+      "minors": "Nettstedet er først og fremst for skoleelever og unge. I Sverige kan et barn selv samtykke til en informasjonssamfunnstjeneste fra det er 13 år; for yngre barn kreves samtykke fra en forelder eller verge (den svenske loven (2018:218) med utfyllende bestemmelser til EUs personvernforordning, kapittel 2, § 4; personvernforordningen, artikkel 8).",
+      "rights": "Skriv til {email} – vi svarer innen én måned. Hvis du mener at rettighetene dine er krenket, kan du klage til Sveriges datatilsyn (Integritetsskyddsmyndigheten, imy.se) eller til tilsynsmyndigheten i den behandlingsansvarliges land, Latvias datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Datatilsynet (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/om-datatilsynet/kontakt-oss/klage-til-datatilsynet/",
+      "minors": "Nettstedet er først og fremst for skoleelever og unge. I Norge kan et barn etter loven selv samtykke til en informasjonssamfunnstjeneste fra det er 13 år, men regjeringen har foreslått å heve alderen til 15 år. Vi bruker derfor 15 år: for yngre barn kreves samtykke fra en forelder eller verge (personopplysningsloven, § 5; personvernforordningen, artikkel 8, som gjelder i Norge gjennom EØS-avtalen).",
+      "rights": "Skriv til {email} – vi svarer innen én måned. Hvis du mener at rettighetene dine er krenket, kan du klage til Datatilsynet (datatilsynet.no) eller til tilsynsmyndigheten i den behandlingsansvarliges land, Latvias datatilsyn (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    }
+  },
+  "fi": {
+    "fi": {
+      "authorityLabel": "Tietosuojavaltuutetun toimisto (tietosuoja.fi)",
+      "authorityUrl": "https://www.tietosuoja.fi/",
+      "minors": "Sivusto on tarkoitettu ennen kaikkea koululaisille ja nuorille. Suomessa lapsi voi itse antaa suostumuksen tietoyhteiskunnan palveluun 13 vuoden iästä alkaen; nuoremman lapsen osalta tarvitaan vanhemman tai huoltajan suostumus (tietosuojalaki (1050/2018), 5 §; yleinen tietosuoja-asetus, 8 artikla).",
+      "rights": "Kirjoita osoitteeseen {email} – vastaamme kuukauden kuluessa. Jos katsot, että oikeuksiasi on loukattu, voit tehdä valituksen Tietosuojavaltuutetun toimistolle (tietosuoja.fi) tai rekisterinpitäjän maan valvontaviranomaiselle, Latvian tietosuojaviranomaiselle (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "dk": {
+      "authorityLabel": "Tanskan tietosuojaviranomainen (datatilsynet.dk)",
+      "authorityUrl": "https://www.datatilsynet.dk/english",
+      "minors": "Sivusto on tarkoitettu ennen kaikkea koululaisille ja nuorille. Tanskassa lapsi voi itse antaa suostumuksen tietoyhteiskunnan palveluun 15 vuoden iästä alkaen; nuoremman lapsen osalta tarvitaan vanhemman tai huoltajan suostumus (Tanskan tietosuojalaki, 6 §; yleinen tietosuoja-asetus, 8 artikla).",
+      "rights": "Kirjoita osoitteeseen {email} – vastaamme kuukauden kuluessa. Jos katsot, että oikeuksiasi on loukattu, voit tehdä valituksen Tanskan tietosuojaviranomaiselle (Datatilsynet, datatilsynet.dk) tai rekisterinpitäjän maan valvontaviranomaiselle, Latvian tietosuojaviranomaiselle (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "se": {
+      "authorityLabel": "Ruotsin tietosuojaviranomainen (imy.se)",
+      "authorityUrl": "https://www.imy.se/en/",
+      "minors": "Sivusto on tarkoitettu ennen kaikkea koululaisille ja nuorille. Ruotsissa lapsi voi itse antaa suostumuksen tietoyhteiskunnan palveluun 13 vuoden iästä alkaen; nuoremman lapsen osalta tarvitaan vanhemman tai huoltajan suostumus (Ruotsin laki EU:n yleistä tietosuoja-asetusta täydentävistä säännöksistä (2018:218), 2 luvun 4 §; yleinen tietosuoja-asetus, 8 artikla).",
+      "rights": "Kirjoita osoitteeseen {email} – vastaamme kuukauden kuluessa. Jos katsot, että oikeuksiasi on loukattu, voit tehdä valituksen Ruotsin tietosuojaviranomaiselle (Integritetsskyddsmyndigheten, imy.se) tai rekisterinpitäjän maan valvontaviranomaiselle, Latvian tietosuojaviranomaiselle (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    },
+    "no": {
+      "authorityLabel": "Norjan tietosuojaviranomainen (datatilsynet.no)",
+      "authorityUrl": "https://www.datatilsynet.no/en/about-us/contact-us/how-to-complain-to-the-norwegian-dpa/",
+      "minors": "Sivusto on tarkoitettu ennen kaikkea koululaisille ja nuorille. Norjassa lapsi voi lain mukaan itse antaa suostumuksen tietoyhteiskunnan palveluun 13 vuoden iästä alkaen, mutta hallitus on ehdottanut iän nostamista 15 vuoteen. Siksi noudatamme 15 vuoden rajaa: nuoremman lapsen osalta tarvitaan vanhemman tai huoltajan suostumus (Norjan henkilötietolaki, 5 §; yleinen tietosuoja-asetus, 8 artikla, jota sovelletaan Norjassa ETA-sopimuksen nojalla).",
+      "rights": "Kirjoita osoitteeseen {email} – vastaamme kuukauden kuluessa. Jos katsot, että oikeuksiasi on loukattu, voit tehdä valituksen Norjan tietosuojaviranomaiselle (Datatilsynet, datatilsynet.no) tai rekisterinpitäjän maan valvontaviranomaiselle, Latvian tietosuojaviranomaiselle (Datu valsts inspekcija, Elijas iela 17, Riga, LV-1050)."
+    }
+  }
+}
