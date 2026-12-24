@@ -289,7 +289,15 @@ def selftest() -> None:
     assert second["details_extracted_at"] == "2026-10-13T00:00:00+00:00", second
 
     # 7) цена из NIID: тысячи через пробел не обрезаются до последних трёх цифр
-    from sources.rtu_catalog import _mode_and_price
+    from sources.rsu import _parse_study_mode
+    from sources.rtu_catalog import _mode_and_price, _years_for
+
+    assert _parse_study_mode("ECTS: 240\n4 years\nM T W Th F\n8.00-20.00\nPlaces:") == "full_time"
+    assert _parse_study_mode("ECTS: 240\n5,5 years\nFri\nPlaces:") == "part_time"
+    assert _parse_study_mode("ECTS: 120\n2 years\nDistance learning\nPlaces:") == "distance"
+    both_forms = "Pilna laika studijām - 2 gadi\nNepilna laika neklātienes studijām - 2.5 gadi"
+    assert _years_for("full_time", both_forms) == 2.0 and _years_for("part_time", both_forms) == 2.5
+    assert _years_for("part_time", "Pilna laika studijām - 2 gadi") == 2.0
 
     assert _mode_and_price("€\u00a03\u00a0500", ["€ 1 790", "-"]) == ("full_time", 3500.0)
     assert _mode_and_price("-", ["€\u00a01\u00a0760", "-"]) == ("part_time", 1760.0)

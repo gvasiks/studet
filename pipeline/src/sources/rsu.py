@@ -108,7 +108,11 @@ def _parse_study_mode(fact: str) -> str:
     schedule = match.group(1).strip() if match else ""
     if "distance" in schedule.lower():
         return "distance"
-    if not schedule or "weekdays" in schedule.lower():
+    # Очная учёба — 60 ECTS в год. До 2026-12-24 судили по расписанию: всё, где нет
+    # слова «weekdays», считалось заочным, и «M T W Th F» у Midwifery — тоже.
+    ects = _find(r"ECTS:\s*(\d+)", fact)
+    years = _parse_duration(fact)
+    if not ects or not years or int(ects) / years >= 55:
         return "full_time"
     return "part_time"
 

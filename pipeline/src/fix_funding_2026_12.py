@@ -20,6 +20,42 @@ from collections import Counter
 SILENT = ("sources.lka", "sources.lma", "sources.jvlma", "sources.du", "sources.lbtu")
 NIID = "niid.lv/niid_search/program/"
 
+# RSU: 60 ECTS в год — очная учёба; «заочная» стояла из-за неузнанного расписания
+RSU_FULL_TIME = {
+    "art-therapy",
+    "audio-speech-therapy",
+    "biomedicine",
+    "dental-hygiene",
+    "digital-strategy-and-artificial-intelligence-management",
+    "economic-security",
+    "health-management-lv-0",
+    "international-business-and-sustainable-economy",
+    "international-marketing-and-advertising",
+    "international-relations-european-studies",
+    "journalism",
+    "law",
+    "management-international-marketing-and-business",
+    "management-international-marketing-and-business-0",
+    "medical-massage-liepaja-branch",
+    "mfvvm",
+    "midwifery",
+    "nutrition",
+    "nutrition-science",
+    "orthotics-and-prosthetics",
+    "pharmacy-lv-0",
+    "physician-assistant-liepaja-branch",
+    "physiotherapy-0-lv",
+    "psychology-masters",
+    "public-health-0",
+    "public-relations",
+    "rehabilitation-lv",
+    "social-sciences",
+    "sports-coach",
+    "sports-coach-liepaja-branch",
+    "sports-science-ba",
+    "strategic-management-and-public-relations",
+}
+
 EXACT: dict[tuple[str, str], dict[str, object]] = {
     # «220 state-funded/ 80 for tuition fee»
     ("lu", "computer-science"): {"funding_type": "both"},
@@ -36,10 +72,10 @@ EXACT: dict[tuple[str, str], dict[str, object]] = {
     # «full time – 2,5 semesters», 75 ECTS
     ("lu", "educational-sciences-en-master"): {"duration_years": 1.3},
     # в реестре РТУ цена только в колонках заочной формы
-    ("rtu", "iku-22000"): {"study_mode": "part_time", "tuition_fee_amount": 1760},
-    ("rtu", "iga-22000"): {"study_mode": "part_time", "tuition_fee_amount": 2000},
-    ("rtu", "igt-22000"): {"study_mode": "part_time", "tuition_fee_amount": 2200},
-    ("rtu", "uiv-0j000-riga"): {"study_mode": "part_time", "tuition_fee_amount": 10040},
+    ("rtu", "iku-22000"): {"study_mode": "part_time", "tuition_fee_amount": 1760, "duration_years": 2.5},
+    ("rtu", "iga-22000"): {"study_mode": "part_time", "tuition_fee_amount": 2000, "duration_years": 2.5},
+    ("rtu", "igt-22000"): {"study_mode": "part_time", "tuition_fee_amount": 2200, "duration_years": 3},
+    ("rtu", "uiv-0j000-riga"): {"study_mode": "part_time", "tuition_fee_amount": 10040, "duration_years": 3},
     ("rtu", "jcr-0r000"): {"study_mode": "part_time", "tuition_fee_amount": 1980},
     # «2027/2028 will not be admitted»: скрыть сразу, как после двух пропусков
     ("lu", "epidemiology-and-medical-statistics-en-master"): {"missed_runs": 2},
@@ -52,6 +88,8 @@ EXACT: dict[tuple[str, str], dict[str, object]] = {
 def change_for(university: str, row: dict) -> dict[str, object]:
     """Что поменять у программы; пусто — ничего."""
     wanted = EXACT.get((university, row["slug"]), {})
+    if university == "rsu" and row["slug"] in RSU_FULL_TIME:
+        wanted = {"study_mode": "full_time"}
     if row["source_key"] in SILENT and row["funding_type"] == "paid":
         linked = NIID in (row["niid_url"] or "") or NIID in (row["details_source_url"] or "")
         wanted = {"funding_type": "both" if linked else None}

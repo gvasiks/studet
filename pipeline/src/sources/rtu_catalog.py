@@ -192,6 +192,16 @@ def _parse_years(text: str) -> float | None:
     return float(match.group(1).replace(",", ".")) if match else None
 
 
+def _years_for(study_mode: str, text: str) -> float | None:
+    """«Pilna laika studijām - 2 gadi\nNepilna laika neklātienes studijām - 2.5 gadi»:
+    у заочной программы — срок из заочной строки, если она есть."""
+    if study_mode == "part_time":
+        for line in text.splitlines():
+            if line.strip().lower().startswith("nepilna"):
+                return _parse_years(line)
+    return _parse_years(text)
+
+
 def _is_legacy(row: dict) -> bool:
     """Строка, которую сборщик брал с самого начала: программа ровно в
     одном городе — Rīga или Rēzekne. Слаг таких строк не меняется: по нему
@@ -201,7 +211,7 @@ def _is_legacy(row: dict) -> bool:
     return len(row["venues"]) == 1 and row["venues"][0] in ("Rīga", "Rēzekne")
 
 
-def _scrape_detail(page: Page, url: str) -> tuple[float | None, list[str]]:
+def _scrape_detail(page: Page, url: str, study_mode: str) -> tuple[float | None, list[str]]:
     """Срок и языки с карточки программы. Один повтор при сбое: сайт РТУ
     изредка отвечает дольше таймаута. Не вышло и со второго раза — срок
     пустой, список языков пустой: запись (main.py) оставит у программы
@@ -212,7 +222,7 @@ def _scrape_detail(page: Page, url: str) -> tuple[float | None, list[str]]:
         try:
             page.goto(url, wait_until="domcontentloaded")
             facts = _facts(page)
-            duration = _parse_years(facts.get("studiju ilgums", ""))
+            duration = _years_for(study_mode, facts.get("studiju ilgums", ""))
             languages = extract_languages(facts.get("īstenošanas valoda", ""))
             if not languages:
                 print(f"rtu_catalog: язык не распознан на {url}: «{facts.get('īstenošanas valoda', '')}»")
@@ -265,7 +275,7 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
             legacy = _is_legacy(row)
             registry_budget = _parse_budget(row["budget"])
             study_mode, price = _mode_and_price(row["price"], row["partTimePrices"])
-            duration_years, languages = _scrape_detail(page, url)  # одна карточка на все города
+            duration_years, languages = _scrape_detail(page, url, study_mode)  # одна карточка на все города
 
             for city in fresh:
                 programmes.append(
