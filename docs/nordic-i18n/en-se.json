@@ -354,5 +354,128 @@
         "source": "Higher Education Act, chapter 5, § 1; Higher Education Ordinance, chapter 12, § 2"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Moving to Sweden to study",
+    "intro": "What a student from another country needs in order to live in Sweden during studies: what citizens of the EU do, who needs a residence permit, how much money to show, and the rules that apply after enrolment. Each point names the law or the authority’s page it is based on.",
+    "checkedNote": "Prepared automatically from the texts of the laws on riksdagen.se and the pages of the Swedish Migration Agency and the Swedish Tax Agency, as we read them on 24 December 2026. The rules changed on 11 June 2026, so older advice may be out of date. A lawyer has not checked this text. The Migration Agency decides on every application; this page does not replace its instructions.",
+    "sourceLabel": "Source",
+    "sourcesTitle": "Laws and pages",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Citizens of the EU and EEA do not need a residence permit",
+        "text": "With a valid passport or national identity card they may stay in Sweden for up to three months without further conditions. For a longer stay, a student has right of residence if they are enrolled at a recognised educational institution, give an assurance that they have sufficient means to support themselves, and have comprehensive health insurance valid in Sweden. There is no need to contact the Swedish Migration Agency.",
+        "source": "Aliens Act (2005:716), chapter 3 a, §§ 1 and 3; migrationsverket.se, EU/EEA citizens"
+      },
+      {
+        "id": "population-register",
+        "title": "If you will live in Sweden for a year or more: the population register",
+        "text": "You notify the Swedish Tax Agency of your move no later than one week after you have been in the country for three months, and come in person for an identity check. A student from the EU or EEA shows a passport or identity card, confirmation of the studies, their full address (a “c/o” address is not accepted) and states that they can support themselves. Once registered, you receive a personal identity number. If the studies last less than 12 months, the agency asks what you plan to do afterwards.",
+        "source": "Population Registration Act (1991:481), §§ 3, 4, 26 and 26 a; skatteverket.se, studying in Sweden"
+      },
+      {
+        "id": "swiss-long-term",
+        "title": "Citizens of Switzerland and long-term residents of another EU country: a permit of their own",
+        "text": "For a stay of more than three months they need a residence permit, but on separate, simpler terms: they may apply while already in Sweden. Citizens of Switzerland may start studying before the decision and pay no application fee. The second group is people with EU long-term resident status in another member state. A non-citizen of Latvia or a person of undetermined citizenship in Estonia belongs to it only if they hold that status.",
+        "source": "Aliens Ordinance (2006:97), chapter 4, §§ 9 and 17, and chapter 8, § 5; Aliens Act (2005:716), chapter 5 b, § 10; migrationsverket.se, Swiss citizens; migrationsverket.se, long-term residents in another EU country"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Everyone else: a residence permit for higher education",
+        "text": "It is needed for studies longer than three months. The permit is granted to a person admitted to full-time studies in Sweden who has paid any tuition fee; distance studies do not count. As a rule, the permit must be applied for and granted before you enter Sweden.",
+        "source": "Aliens Act (2005:716), chapter 2, § 5, and chapter 5 b, §§ 3 and 15; migrationsverket.se, studies at higher education"
+      },
+      {
+        "id": "conditions",
+        "title": "Conditions: funds, insurance and a valid passport",
+        "text": "You must show that you will have enough money to live on during the permit period and for the return journey. If the stay will last no more than one year, you must also have, or have applied for, comprehensive health insurance valid in Sweden. An applicant under 18 needs the consent of their guardians. The permit is never longer than the passport is valid.",
+        "source": "Aliens Act (2005:716), chapter 5 b, § 9; Aliens Ordinance (2006:97), chapter 4, § 23; migrationsverket.se, studies at higher education"
+      },
+      {
+        "id": "money",
+        "title": "How much money to show, and the fee",
+        "text": "For applications made in 2026 it is at least 10,656 kronor a month; a new amount is set for each year, and on 24 December 2026 the page did not yet give the one for 2027. Money from relatives counts only if it is in your own account and you can use it; a private person cannot act as sponsor. The application fee is 1,500 kronor for an adult and 750 kronor for a person under 18; some scholarship holders and citizens of Japan do not pay it.",
+        "source": "Aliens Ordinance (2006:97), chapter 8, § 5; migrationsverket.se, studies at higher education"
+      },
+      {
+        "id": "submitting",
+        "title": "Where to apply and how long it takes",
+        "text": "The application is submitted online in the Migration Agency’s e-service, once you have been admitted and have paid any tuition fee. Before the decision you must show your passport: most applicants do this in an app, others at a Swedish embassy or consulate-general. The decision is due within 90 days of the application; the time can be extended if documents are missing.",
+        "source": "Aliens Ordinance (2006:97), chapter 4 a, § 1; migrationsverket.se, studies at higher education"
+      },
+      {
+        "id": "validity",
+        "title": "How long the permit is valid",
+        "text": "It is granted for at least one year, or for the length of the studies if they are shorter. In practice it is for one or two years at most, depending on the university; the Migration Agency lists the universities where two years are possible. The permit can be extended.",
+        "source": "Aliens Act (2005:716), chapter 5 b, §§ 3 and 17; migrationsverket.se, studies at higher education"
+      },
+      {
+        "id": "address",
+        "title": "Report your address within 30 days",
+        "text": "A student with a residence permit reports the address of their home in Sweden to the Migration Agency no later than 30 days after entering the country with the permit, and any change of address within 30 days of moving. This does not apply to those who are in the population register.",
+        "source": "Aliens Ordinance (2006:97), chapter 4 a, § 8"
+      },
+      {
+        "id": "work",
+        "title": "Working during studies: up to 15 hours a week",
+        "text": "The limit applies to bachelor’s and master’s students whose permit was granted on or after 11 June 2026. It does not apply in June, July and August, or to work connected with the studies, such as an internship. Working more can lead to the permit being withdrawn or not extended. Citizens of the EU and EEA with right of residence have no such limit.",
+        "source": "Aliens Ordinance (2006:97), chapter 5, § 2 a; Aliens Act (2005:716), chapter 2, § 8 c, and chapter 5 b, §§ 18 and 22; migrationsverket.se, studies at higher education"
+      },
+      {
+        "id": "progress",
+        "title": "Study progress affects the permit",
+        "text": "You must complete 62.5 percent of the studies in the first year and 75 percent in each later year; for full-time studies that is 37.5 and 45 credits. Otherwise the permit may be withdrawn or not extended, unless there are special reasons such as illness. For permits granted before 11 June 2026 the earlier, lower requirements apply.",
+        "source": "Aliens Ordinance (2006:97), chapter 4 a, § 1 a; Aliens Act (2005:716), chapter 5 b, §§ 18 and 22; migrationsverket.se, extending a permit for studies"
+      },
+      {
+        "id": "after-studies",
+        "title": "After graduation: a year to look for work",
+        "text": "A graduate may receive a permit for one year to look for work or explore starting a business. The completed programme must have lasted at least two semesters, and you need the certificate for it, sufficient funds and, for a short stay, health insurance. You must apply before the permit for studies expires.",
+        "source": "Aliens Act (2005:716), chapter 5 b, §§ 8 and 9; migrationsverket.se, looking for work after studies"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aliens Act (utlänningslagen, 2005:716), in Swedish",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningslag-2005716_sfs-2005-716/"
+      },
+      {
+        "label": "Aliens Ordinance (utlänningsförordningen, 2006:97), in Swedish",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/utlanningsforordning-200697_sfs-2006-97/"
+      },
+      {
+        "label": "Population Registration Act (folkbokföringslagen, 1991:481), in Swedish",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1991481_sfs-1991-481/"
+      },
+      {
+        "label": "migrationsverket.se, studies at higher education",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, EU/EEA citizens",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/citizens-of-the-eu-eea-or-nordic-countries/eu-eea-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, Swiss citizens",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/swiss-citizens.html"
+      },
+      {
+        "label": "migrationsverket.se, long-term residents in another EU country",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/long-term-residents-in-another-eu-country.html"
+      },
+      {
+        "label": "migrationsverket.se, extending a permit for studies",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html"
+      },
+      {
+        "label": "migrationsverket.se, looking for work after studies",
+        "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html"
+      },
+      {
+        "label": "skatteverket.se, studying in Sweden",
+        "url": "https://www.skatteverket.se/servicelankar/otherlanguages/englishengelska/individualsandemployees/movingtosweden/citizenofeueeacountry/youarestudying.4.5a85666214dbad743ffff78.html"
+      }
+    ]
   }
 }
