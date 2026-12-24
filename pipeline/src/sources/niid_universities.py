@@ -255,11 +255,12 @@ def _is_residency(entry: dict) -> bool:
 
 def _draft(target: Target, entry: dict, level: str) -> list[ProgrammeDraft]:
     fields = entry["fields"]
-    fee, funding = base._fee_and_funding(fields.get("Mācību/studiju maksa", ""))
+    paid_text = fields.get("Mācību/studiju maksa", "")
     languages = _extract_languages(fields.get("Valoda", ""))
     programme_id = _programme_id(entry["href"])
     source_url = urljoin(BASE_URL, entry["href"])
 
+    # цена у латышского и английского потока бывает разной — считаем на каждый
     return [
         ProgrammeDraft(
             slug=f"niid-{programme_id}-{language}" if len(languages) > 1 else f"niid-{programme_id}",
@@ -274,6 +275,7 @@ def _draft(target: Target, entry: dict, level: str) -> list[ProgrammeDraft]:
             source_url=source_url,
         )
         for language in languages
+        for fee, funding in [base._fee_and_funding(paid_text, language)]
         if (level, entry["name"], language) not in target.covered_languages
     ]
 

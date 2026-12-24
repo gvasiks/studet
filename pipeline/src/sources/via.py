@@ -116,7 +116,34 @@ def _parse_years(value: str) -> float | None:
 
 # Поле оплаты в NIID одно у всех вузов, разбор общий с niid_colleges.py. До
 # 2026-12-24 у ViA был свой: он терял тысячи, и докторантура за 10 085 € стоила 85 €.
-def _fee_and_funding(fee_text: str) -> tuple[float | None, str]:
+#
+# Если цены в поле расписаны по языкам («3600 EUR gadā (studijas latviešu
+# valodā); 4700 EUR gadā (studijas angļu valodā)»), берётся цена того потока,
+# чей язык передан. До 2026-12-24 бралась первая, и английский поток
+# показывался по цене латышского (RISEBA, Turība).
+_LANGUAGE_WORDS = {"lv": "latvie", "en": "angļu"}
+
+
+def _priced_parts(fee_text: str) -> list[str]:
+    """Поле оплаты по кускам «цена + к чему она относится». Делим по «;», «,» и
+    точке после слова; запятые внутри скобок и в «3,5» разделителями не считаются."""
+    flat = re.sub(r"\([^)]*\)", lambda m: re.sub(r"[;,.]\s", " ", m.group(0)), fee_text)
+    return [part for part in re.split(r"[;,]\s|(?<=[^\W\d]|\))\.\s", flat) if "EUR" in part]
+
+
+def _text_for_language(fee_text: str, language: str | None) -> str:
+    word = _LANGUAGE_WORDS.get(language or "")
+    if word is None:
+        return fee_text
+    parts = _priced_parts(fee_text)
+    if own := [part for part in parts if word in part.lower()]:
+        return "; ".join(own)
+    # свой язык не назван: цена, подписанная другим языком, точно не наша
+    others = [other for other in _LANGUAGE_WORDS.values() if other != word]
+    return "; ".join(part for part in parts if not any(other in part.lower() for other in others))
+
+
+def _fee_and_funding(fee_text: str, language: str | None = None) -> tuple[float | None, str]:
     lowered = fee_text.lower()
     has_budget = "budžet" in lowered
     # цена берётся только если она явно за год: "1220 EUR gadā". Цена за
@@ -124,7 +151,7 @@ def _fee_and_funding(fee_text: str) -> tuple[float | None, str]:
     # Тысячи бывают отделены пробелом: "18 500 EUR gadā". До 2026-10-10
     # выражение брало из такой записи только "500" (найдено на магистратуре
     # SSE Riga до записи в базу; в каталоге таких цен не оказалось).
-    per_year = re.search(r"(\d{1,3}(?:[ \u00a0]\d{3})+|\d+)(?:[.,]\d+)?\s*EUR\s*gadā", fee_text)
+    per_year = re.search(r"(\d{1,3}(?:[ \u00a0]\d{3})+|\d+)(?:[.,]\d+)?\s*EUR\s*gadā", _text_for_language(fee_text, language))
     fee = float(re.sub(r"[ \u00a0]", "", per_year.group(0).split("EUR")[0]).replace(",", ".")) if per_year else None
     if has_budget and fee is None and "eur" not in lowered:
         return None, "budget"
@@ -153,13 +180,13 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
 
     for entry in entries:
         fields = entry["fields"]
-        fee, funding = _fee_and_funding(fields.get("Mācību/studiju maksa", ""))
         languages = _extract_languages(fields.get("Valoda", ""))
         multiple = len(languages) > 1
         programme_id = _programme_id(entry["href"])
         source_url = urljoin(BASE_URL, entry["href"])
 
         for language in languages:
+            fee, funding = _fee_and_funding(fields.get("Mācību/studiju maksa", ""), language)
             programmes.append(
                 ProgrammeDraft(
                     slug=f"{programme_id}-{language}" if multiple else programme_id,

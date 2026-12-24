@@ -313,6 +313,26 @@ def selftest() -> None:
     assert _fee_and_funding("600 EUR semestrī") == (None, "paid"), "цена не за год не берётся"
     assert _fee_and_funding("Valsts budžets") == (None, "budget")
 
+    # цена потока берётся по его языку (до 2026-12-24 — всегда первая)
+    by_language = "3600 EUR gadā (studijas latviešu valodā); 4700 EUR gadā (studijas angļu valodā) (2026./27.)"
+    assert [_fee_and_funding(by_language, code)[0] for code in ("lv", "en", None)] == [3600.0, 4700.0, 3600.0]
+    turiba = "2820 EUR gadā (dienas, latviešu val.); 2990 EUR gadā (dienas, angļu val.); 2520 EUR gadā (vakara), 2420 EUR gadā (neklātiene)"
+    assert [_fee_and_funding(turiba, code)[0] for code in ("lv", "en")] == [2820.0, 2990.0]
+    label_first = "Pilna laika studijas dienā (angļu valodā) - 3090 EUR gadā; nepilna laika studijas vakarā (latviešu valodā) - 2620 EUR gadā"
+    assert [_fee_and_funding(label_first, code)[0] for code in ("lv", "en")] == [2620.0, 3090.0]
+    sentences = "Pilna laika dienas studijas: 3700 EUR gadā. Pilna laika studijas angļu valodā - 3900 EUR gadā. Nepilna laika studijas: 3200 EUR gadā (2026./27.)"
+    assert [_fee_and_funding(sentences, code)[0] for code in ("lv", "en")] == [3700.0, 3900.0]
+    assert _fee_and_funding("3300 EUR gadā (latviešu valodā), 4100 EUR semestrī (angļu valodā)", "en")[0] is None, "чужая цена не берётся"
+    assert _fee_and_funding("2990 EUR gadā (latviešu vai angļu) (2026./27.)", "en")[0] == 2990.0
+    assert _fee_and_funding("37 000 EUR - visa programma (18 500 EUR gadā) (2026./27.)", "en")[0] == 18500.0
+    assert _fee_and_funding("1 220,50 EUR gadā", "lv")[0] == 1220.5
+
+    # дробный срок с запятой: «1,5 years» до 2026-12-24 читался как 1 год
+    from sources import lbtu, rgsl, riseba, rnu, rtu_liepaja, turiba as turiba_site, venta
+
+    for site in (lbtu, rgsl, riseba, rnu, rtu_liepaja, turiba_site, venta):
+        assert site._parse_years("1,5 years") == site._parse_years("1.5 years") == 1.5, site.__name__
+
     # 8) срок обучения из NIID: месяцы и во множественном числе («mēneši»),
     #    а в черновике — один знак, как хранит база (numeric(3, 1)), с
     #    округлением половины вверх, как у Postgres. Иначе каждый сбор видел
@@ -321,6 +341,8 @@ def selftest() -> None:
 
     assert _duration_years("3 gadi un 3 mēneši") == 3.25
     assert _duration_years("2 gadi un 1 mēnesis") == 2 + 1 / 12
+    assert _duration_years("Pilna laika – 2 gadi; Nepilna laika – 2 gadi un 3 mēneši") == 2.0, "месяцы чужой формы"
+    assert _duration_years("3 mēneši") == 0.25 and _duration_years("4 gadi 6 mēneši (nepilna)") == 4.5
     assert _duration_years("4 gadi") == 4.0 and _duration_years("") is None
     assert fake_programme("x", duration_years=2 + 1 / 12).duration_years == 2.1
     assert fake_programme("x", duration_years=3.25).duration_years == 3.3

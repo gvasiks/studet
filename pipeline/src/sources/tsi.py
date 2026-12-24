@@ -107,8 +107,8 @@ def _first_mode_and_duration(study_form_text: str) -> tuple[str, float | None]:
     else:
         mode = "full_time"
 
-    match = re.search(r"(\d+(?:\.\d+)?)", first_line)
-    duration = float(match.group(1)) if match else None
+    match = re.search(r"(\d+(?:[.,]\d+)?)", first_line)
+    duration = float(match.group(1).replace(",", ".")) if match else None
     return mode, duration
 
 

@@ -152,10 +152,13 @@ def _college_level(programme_type: str) -> str | None:
 
 def _duration_years(value: str) -> float | None:
     """"2,5 gadi" -> 2.5; "3 gadi un 3 mēneši" -> 3.25."""
-    years = re.search(r"(\d+(?:[.,]\d+)?)\s*gad", value)
+    # Месяцы прибавляются, только если стоят сразу за годами. До 2026-12-24
+    # брались из любого места строки: «Pilna laika – 2 gadi; nepilna laika –
+    # 2 gadi un 3 mēneši» давало очной программе 2,3 года (Ārstnieciskā masāža).
+    years = re.search(r"(\d+(?:[.,]\d+)?)\s*gad\w*(?P<rest>[\s,]*(?:un\s+)?\d+\s*mēne[sš])?", value)
     # «mēnes» не ловит множественное «mēneši» (š) — до 2026-11-16 месяцы
     # в нём терялись: «3 gadi un 3 mēneši» давало 3.0
-    months = re.search(r"(\d+)\s*mēne[sš]", value)
+    months = re.search(r"(\d+)\s*mēne[sš]", (years["rest"] or "") if years else value)
     if not years and not months:
         return None
     total = float(years.group(1).replace(",", ".")) if years else 0.0
@@ -212,10 +215,10 @@ def _programmes_from(entries: list[dict], city: str) -> list[ProgrammeDraft]:
         level = _college_level(fields.get("Programmas veids", ""))
         if level is None:
             continue
-        fee, funding = _fee_and_funding(fields.get("Mācību/studiju maksa", ""))
         languages = _extract_languages(fields.get("Valoda", ""))
         programme_id = _programme_id(entry["href"])
         for language in languages:
+            fee, funding = _fee_and_funding(fields.get("Mācību/studiju maksa", ""), language)
             programmes.append(
                 ProgrammeDraft(
                     slug=f"{programme_id}-{language}" if len(languages) > 1 else programme_id,

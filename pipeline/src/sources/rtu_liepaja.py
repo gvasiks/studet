@@ -78,8 +78,8 @@ def _parse_price(text: str) -> float | None:
 
 
 def _parse_years(text: str) -> float | None:
-    match = re.search(r"(\d+(?:\.\d+)?)", text)
-    return float(match.group(1)) if match else None
+    match = re.search(r"(\d+(?:[.,]\d+)?)", text)
+    return float(match.group(1).replace(",", ".")) if match else None
 
 
 def _extract_mode(text: str) -> str:

@@ -117,8 +117,8 @@ def _parse_eu_tuition_variants(fee_text: str) -> list[tuple[str, str, float]]:
 
 
 def _parse_years(text: str) -> float | None:
-    match = re.search(r"(\d+(?:\.\d+)?)", text)
-    return float(match.group(1)) if match else None
+    match = re.search(r"(\d+(?:[.,]\d+)?)", text)
+    return float(match.group(1).replace(",", ".")) if match else None
 
 
 def _scrape_programme(page: Page, slug: str) -> list[ProgrammeDraft]:

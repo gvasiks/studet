@@ -82,6 +82,17 @@ EXACT: dict[tuple[str, str], dict[str, object]] = {
     # «Valsts budžets un maksas: 10 085 EUR gadā (2026./27.)»
     ("via", "17239-lv"): {"tuition_fee_amount": 10085},
     ("via", "17239-en"): {"tuition_fee_amount": 10085},
+    # NIID: цена английского потока; стояла цена латышского
+    ("riseba", "niid-24939-en"): {"tuition_fee_amount": 4700},
+    ("riseba", "niid-26808-en"): {"tuition_fee_amount": 4700},
+    ("riseba", "niid-16400-en"): {"tuition_fee_amount": 4500},
+    ("turiba", "niid-24840-en"): {"tuition_fee_amount": 2990},
+    # «Pilna laika studijām – 2 gadi; Nepilna laika studijām – 2 gadi un 3 mēneši»
+    ("turiba", "niid-24736"): {"duration_years": 2},
+    # то же у колледжей
+    ("hotel-school", "18667-en"): {"tuition_fee_amount": 3500},
+    ("gfk", "110"): {"duration_years": 2},
+    ("novikonta", "15744"): {"duration_years": 3},
 }
 
 
