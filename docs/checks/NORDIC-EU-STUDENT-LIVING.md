@@ -89,11 +89,12 @@
 | Швеция | 1 500 SEK | 10 656 SEK в месяц (заявления 2026 года); работа — до 15 часов в неделю, если разрешение выдано с 11.06.2026 ([Migrationsverket](https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html)) |
 | Норвегия | 5 400 NOK, до 18 лет 2 700 NOK (год не указан; [UDI](https://www.udi.no/en/word-definitions/fees/work-studies-and-au-pair/), 2026-12-24) | 170 368 NOK в год (2026/27); работа — до 20 часов в неделю, в каникулы полностью ([UDI](https://www.udi.no/en/want-to-apply/studies/studietillatelse/)) |
 | Финляндия | 600 € онлайн, 750 € на бумаге (2026); с 1.01.2027 сборы новые, [большинство растёт](https://valtioneuvosto.fi/en/-/1410869/fees-charged-by-the-finnish-immigration-service-to-change-in-2027) | 800 € в месяц, 9 600 € в год; сбор за заявление в вуз 100 €; работа — в среднем до 30 часов в неделю ([Migri](https://migri.fi/en/residence-permit-for-studies)) |
-| Дания | не прочитано: сайты SIRI (`newtodenmark.dk`, `nyidanmark.dk`) не ответили | — |
+| Дания | 3 060 DKK (2026, [приказ 1612/2025](https://www.retsinformation.dk/eli/lta/2025/1612)); за 2027 год не найдено | [7 608 DKK](https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende) в месяц (2027), не больше чем за 12 месяцев, или оплаченный первый семестр; работа — до 90 часов в месяц, летом полностью ([приказ 829/2026](https://www.retsinformation.dk/eli/lta/2026/829)) |
 
 ## Что открыто
 
-1. Дания: сбор за документ ЕС и официальный список документов (сайты SIRI не отвечают); суммы для граждан не из ЕС.
+1. Дания: список документов для гражданина ЕС и суммы для остальных найдены в законах (2026-12-24, черновик `studentPermit` в `en-dk.json`); сверить с
+   сайтом SIRI, когда он ответит. Берут ли сбор за документ ЕС, прямой фразы не найдено.
 2. Финляндия: меняет ли работа правила о EHIC.
 3. Сборы и нормативы 2027 года — перечитать перед выпуском каждой страны.
 

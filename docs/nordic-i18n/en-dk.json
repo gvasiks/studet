@@ -314,5 +314,130 @@
         "source": "Order 871/2026, § 51"
       }
     ]
+  },
+  "studentPermit": {
+    "title": "Moving to Denmark to study",
+    "intro": "What a student from another country needs in order to live in Denmark during studies: how citizens of the EU register, who needs a residence permit, how much money to show, and what changed on 1 October 2026. Each point names the law or the page it is based on.",
+    "checkedNote": "Prepared automatically from the texts of the laws and orders on retsinformation.dk and the pages of Life in Denmark, su.dk and the University of Copenhagen, as we read them on 24 December 2026. The website of the Danish immigration authorities (nyidanmark.dk) did not respond, so we have not checked this text against it. A lawyer has not checked it either. SIRI decides on every application; this page does not replace its instructions.",
+    "sourceLabel": "Source",
+    "sourcesTitle": "Laws and pages",
+    "items": [
+      {
+        "id": "eu-citizens",
+        "title": "Citizens of the EU, Iceland, Liechtenstein, Norway and Switzerland do not need a residence permit",
+        "text": "With a valid identity card or passport they may stay in Denmark for up to three months. A student may stay longer if they are enrolled in higher education at an institution approved or financed by the state and have sufficient funds. No work permit is needed. Citizens of the Nordic countries may live in Denmark without any permit.",
+        "source": "Aliens Act (953/2026), sections 1, 2 and 14; EU Residence Order (1457/2020), sections 2, 4 and 7"
+      },
+      {
+        "id": "eu-registration",
+        "title": "Staying longer than three months: an EU residence document",
+        "text": "You apply to the Danish Agency for International Recruitment and Integration (SIRI) within three months of arriving and then appear in person within 30 days of the online application. You need an identity card or passport, proof of enrolment, and proof of sufficient funds or your own declaration that you have them. The document has no expiry date, but if the ground for your stay changes, for example from studies to work, you apply for a new one. Citizens of the Nordic countries do not need it.",
+        "source": "EU Residence Order (1457/2020), sections 7, 22, 23 and 34; Life in Denmark, residence for EU/EEA/Swiss citizens"
+      },
+      {
+        "id": "cpr",
+        "title": "CPR number and health care",
+        "text": "To get a civil registration number (CPR) you need an EU residence document or a residence permit. With the number you receive a health insurance card, and treatment is then free of charge with some exceptions, such as dental care and physiotherapy. Until then, a student from an EU country uses the European Health Insurance Card, so get one at home before you leave.",
+        "source": "Life in Denmark, residence for EU/EEA/Swiss citizens; Life in Denmark, residence for non-EU citizens; University of Copenhagen, health and safety"
+      },
+      {
+        "id": "who-needs-permit",
+        "title": "Everyone else: a residence permit for studies",
+        "text": "It is needed if you stay longer than 90 days. For higher education, the permit is granted to a person admitted to a programme approved by a state authority; for a programme without such approval the conditions are stricter, and there is usually no right to work.",
+        "source": "Aliens Act (953/2026), section 9 i; Student Order (829/2026), sections 1, 6 and 16; University of Copenhagen, Danish residence permit"
+      },
+      {
+        "id": "non-citizens",
+        "title": "Non-citizens of Latvia, people of undetermined citizenship in Estonia, and long-term residents of another EU country",
+        "text": "The rules for EU citizens apply to citizens of EU countries and to their family members. In our reading, everyone else needs a permit for studies, including a person who has a long-term resident’s permit from another EU country: we have not found a separate procedure for them in the Aliens Act. We have not found a statement by the Danish authorities on this either, so ask SIRI about your own case.",
+        "source": "Aliens Act (953/2026), sections 2 and 9 i; EU Residence Order (1457/2020), section 2"
+      },
+      {
+        "id": "conditions",
+        "title": "Conditions: real studies and the consent of parents",
+        "text": "The permit is refused if there is reason to presume that the applicant does not intend to study in Denmark. Education so far, language skills, earlier permits and the institution itself may be taken into account. An applicant under 18 needs the consent of their guardians and a declaration by the institution that it will help to ensure proper conditions for the stay.",
+        "source": "Student Order (829/2026), sections 6, 8 and 9"
+      },
+      {
+        "id": "money",
+        "title": "How much money to show",
+        "text": "The student grant for a person living away from home, for each month of the permit, but for no more than 12 months. In 2027 the grant is 7,608 kroner a month, which makes 91,296 kroner for 12 months. A statement of a bank account in your own name is enough. You do not need to show the money if you have already paid the tuition fee for at least the first semester. You may not receive public support for your maintenance.",
+        "source": "Student Order (829/2026), section 7; Aliens Act (953/2026), section 9 i; su.dk, rates for students living away from home"
+      },
+      {
+        "id": "submitting",
+        "title": "Where to apply and the fee",
+        "text": "You apply to SIRI online and within 14 days appear in person to have your photo and fingerprints taken: at certain Danish diplomatic missions or application centres abroad, or at SIRI if you are already legally in Denmark. The fee in 2026 is 3,060 kroner; on 24 December 2026 we had not found the fee for 2027. The University of Copenhagen says that the process typically takes two to three months and that it sends the application form itself after admission.",
+        "source": "Aliens Act (953/2026), sections 9 h and 9 i; Fee Order for 2026 (1612/2025); Life in Denmark, residence for non-EU citizens; University of Copenhagen, Danish residence permit"
+      },
+      {
+        "id": "validity",
+        "title": "How long the permit is valid",
+        "text": "At most for the standard length of the programme. It can be extended by one year if you are actively studying and are no more than one year behind. Apply for an extension before the permit expires.",
+        "source": "Student Order (829/2026), section 11; Aliens Act (953/2026), section 9 i"
+      },
+      {
+        "id": "work",
+        "title": "Working during studies: up to 90 hours a month",
+        "text": "The hours are counted for each calendar month. In June, July and August you may work full time. Compulsory internships that are part of the programme may also be full time.",
+        "source": "Student Order (829/2026), section 16"
+      },
+      {
+        "id": "progress",
+        "title": "You must be actively studying",
+        "text": "The institution reports to SIRI if a student is not actively studying, and the permit may then be withdrawn. It may also be withdrawn if you break its conditions, for example by working more than allowed. The University of Copenhagen, for example, requires courses worth at least 40 ECTS credits a year and at least 15 a semester from holders of this permit.",
+        "source": "Aliens Act (953/2026), section 19; Student Order (829/2026), section 6; University of Copenhagen, Danish residence permit"
+      },
+      {
+        "id": "family",
+        "title": "New from 1 October 2026: family members",
+        "text": "A student on a bachelor’s, master’s or other higher education programme can no longer, as a rule, bring a spouse, partner or children on the basis of their own permit. The exceptions are PhD students and cases where EU rules require it. The old rules apply to those who applied for or received their student permit before 1 October 2026.",
+        "source": "Aliens Act (953/2026), section 9 n; Student Order (829/2026), sections 10 and 17"
+      },
+      {
+        "id": "after-studies",
+        "title": "After graduation: up to one year to look for work",
+        "text": "A graduate of a Danish bachelor’s, professional bachelor’s or master’s programme can receive a permit for up to one year to look for work, and a graduate of a Danish PhD programme for up to three years. After other higher education programmes it is up to six months and is granted together with the student permit. The one-year limit has applied since 1 October 2026; the old rules apply to those who applied for or received their student permit before that date.",
+        "source": "Student Order (829/2026), sections 5 and 17; Aliens Act (953/2026), section 9 i"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aliens Act (udlændingeloven, 953/2026), in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/953"
+      },
+      {
+        "label": "Student Order (studieopholdsbekendtgørelsen, 829/2026), in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2026/829"
+      },
+      {
+        "label": "EU Residence Order (EU-opholdsbekendtgørelsen, 1457/2020), in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2020/1457"
+      },
+      {
+        "label": "Fee Order for 2026 (gebyrbekendtgørelse, 1612/2025), in Danish",
+        "url": "https://www.retsinformation.dk/eli/lta/2025/1612"
+      },
+      {
+        "label": "Life in Denmark, residence for EU/EEA/Swiss citizens",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-eu-eea-swiss-citizens"
+      },
+      {
+        "label": "Life in Denmark, residence for non-EU citizens",
+        "url": "https://lifeindenmark.borger.dk/settle-in-denmark/residence-in-denmark/residence-in-denmark-for-non-eu-citizens"
+      },
+      {
+        "label": "su.dk, rates for students living away from home, in Danish",
+        "url": "https://www.su.dk/satser/videregaaende-uddannelser-satser-for-su-til-udeboende"
+      },
+      {
+        "label": "University of Copenhagen, Danish residence permit",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit"
+      },
+      {
+        "label": "University of Copenhagen, health and safety",
+        "url": "https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark"
+      }
+    ]
   }
 }
