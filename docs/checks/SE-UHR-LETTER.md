@@ -22,7 +22,7 @@
   (`analys@uka.se`), выпускает SCB. Проходных баллов по программам в ней нет
   [поиск: scb.se, UF0206 2026]. Поэтому письмо адресовано UHR.
 
-**Когда.** Как датское — после открытия сайта 5 января, чтобы ссылка работала.
+**Когда.** Как датское — после открытия сайта 10 января, чтобы ссылка работала.
 Проходные нужны к расчёту балла Швеции (КТ-N3, 10 марта). Если ответа к
 15 февраля нет — **решение владельца 2026-12-05: собирать из поиска UHR**,
 раз в год, с паузами, в рамках `robots.txt` (адреса с `?startyear`,
@@ -44,7 +44,7 @@ Dear Sir or Madam,
 
 I run StudyPick (studypick.eu), a free, non-commercial website that helps
 school leavers in the Baltic states, and international applicants, choose a
-study programme. The website opened to the public on 5 January 2027 with
+study programme. The website opened to the public on 10 January 2027 with
 Latvia. Sweden is planned for March 2027, ahead of the national application
 round.
 

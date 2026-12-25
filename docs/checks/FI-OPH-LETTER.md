@@ -33,7 +33,7 @@
 отправкой сверить на сайте. Прежний черновой `opintopolku@oph.fi` из
 `FI-PHASE0-SOURCES.md` поиском не подтвердился — его не использовать.
 
-**Когда.** После открытия сайта 5 января, как датское. Финляндия должна быть
+**Когда.** После открытия сайта 10 января, как датское. Финляндия должна быть
 готова к 1 марта. Проходные из PDF вузов собираются вручную в любом случае,
 так что ответ ничего не блокирует. Если он придёт с файлом или интерфейсом,
 ручная работа сократится.
@@ -48,7 +48,7 @@ Dear Sir or Madam,
 
 I run StudyPick (studypick.eu), a free, non-commercial website that helps
 school leavers in the Baltic states, and international applicants, choose a
-study programme. The website opened to the public on 5 January 2027 with
+study programme. The website opened to the public on 10 January 2027 with
 Latvia. Finland is planned for early March 2027, ahead of the joint
 application to degree programmes in Finnish and Swedish.
 

@@ -24,7 +24,7 @@
 сам переадресуют в нужный отдел), копия — `kot@ufm.dk`. Перед отправкой
 открыть страницу контактов `ufsn.dk` и сверить.
 
-**Когда.** Сайт до 5 января закрыт (`SITE_CLOSED=1`), агентство по ссылке
+**Когда.** Сайт до 10 января закрыт (`SITE_CLOSED=1`), агентство по ссылке
 увидит только вход по паролю (замечание владельца 2026-11-30: «чтобы показать,
 что мы делаем, надо открыть сайт»). Варианты — в разделе «Когда отправлять» ниже.
 
@@ -39,9 +39,9 @@ Dear Sir or Madam,
 
 I run StudyPick (studypick.eu), a free, non-commercial website that helps
 school leavers in the Baltic states and international applicants choose a
-study programme. The website opens to the public on 5 January 2027 with
+study programme. The website opens to the public on 10 January 2027 with
 Latvia; Lithuania, Estonia and Denmark follow in 2027. [Если письмо уходит до
-5 января: «Until then it is in closed testing — I am happy to give you access
+10 января: «Until then it is in closed testing — I am happy to give you access
 or send screenshots.»]
 
 We have found the REST table **Kot_Opslagsark_v2**, documented in
@@ -82,12 +82,12 @@ StudyPick, studypick.eu
 продолжаем строить за флагом, а открывать ли его без ответа — решение владельца.
 
 Варианты, из которых выбирали:
-- **после 5 января** (моё предложение): сайт открыт, ссылка работает; ответ
+- **после 10 января** (моё предложение): сайт открыт, ссылка работает; ответ
   нужен к КТ-N1 (28 февраля), а госорганы обычно отвечают за 2–4 недели —
   успеваем впритык;
 - **сейчас**, с припиской о закрытой проверке и предложением дать доступ или
   снимки экрана — ответ придёт раньше, но первое впечатление слабее;
-- открывать сайт раньше 5 января ради письма я не предлагаю: это латвийский
+- открывать сайт раньше 10 января ради письма я не предлагаю: это латвийский
   запуск с его предрелизными проверками.
 
 **После ответа:** записать ответ и дату в `docs/checks/DK-PHASE0-SOURCES.md`,
