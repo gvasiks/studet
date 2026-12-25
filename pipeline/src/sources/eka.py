@@ -9,7 +9,10 @@ query-параметрах (`?parent=113&lng=eng`), без человекочи�
 Список программ и длительность взяты со страницы каталога (сайт группирует
 по уровню с общим сроком на категорию: колледж 2 года, бакалавриат
 3 года, профессиональный бакалавриат 4 года, магистратура 2 года) —
-вручную сверено в браузере 2026-09-13, на странице отдельной программы
+вручную сверено в браузере 2026-09-13. Две программы (бухгалтерия, дизайн игр)
+стояли среди профессиональных с 4 годами; страница цен EKA относит их к
+академическому бакалавриату, NIID — 3 года очно, 180 ECTS (исправлено
+2026-12-25, остальные сроки с NIID совпали). На странице отдельной программы
 длительности нет вообще, только "Language:"/"Degree to Be Achieved:"/
 "Accreditation:" в свободном тексте (парсим как у LU/BSA — по меткам,
 не по классам).
@@ -36,10 +39,10 @@ PROGRAMMES = [
     ("index.php?parent=347&lng=eng", "Law", "bachelor", 3),
     ("index.php?parent=411&lng=eng", "Marketing", "bachelor", 3),
     ("index.php?parent=272&lng=eng", "Information Technologies (Programming)", "bachelor", 4),
-    ("?parent=341&lng=eng", "Accounting and Finance Management", "bachelor", 4),
+    ("?parent=341&lng=eng", "Accounting and Finance Management", "bachelor", 3),
     ("?parent=342&lng=eng", "Interior Design", "bachelor", 4),
     ("?parent=344&lng=eng", "Culture Management", "bachelor", 4),
-    ("?parent=340&lng=eng", "Computer Game Design", "bachelor", 4),
+    ("?parent=340&lng=eng", "Computer Game Design", "bachelor", 3),
     ("?parent=123&lng=eng", "Business Administration", "master", 2),
     ("?parent=413&lng=eng", "Circular economy and social entrepreneurship", "master", 2),
     ("?parent=412&lng=eng", "International cultural project management", "master", 2),
