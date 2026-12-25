@@ -204,7 +204,7 @@ Tourism Strategic Management в Turība — цена записана неодн
 | 3090 € | [BUSINESS ADMINISTRATION](https://www.niid.lv/niid_search/program/897); [BUSINESS PSYCHOLOGY AND HUMAN RESOURCE MANAGEMENT](https://www.niid.lv/niid_search/program/24841); [INFORMATION TECHNOLOGY](https://www.niid.lv/niid_search/program/28330); [STRATEGIC COMMUNICATION MANAGEMENT](https://www.niid.lv/niid_search/program/27200) |
 | 3900 € | [AESTHETIC COSMETOLOGY](https://www.niid.lv/niid_search/program/133) |
 
-# Третий список, 2026-12-25 — ждёт подтверждения
+# Третий список — подтверждён владельцем 2026-12-25 («Подтверждаю 19 цен»), записан
 
 После двух первых списков без цены осталось 113 латвийских программ. Разобраны все.
 
