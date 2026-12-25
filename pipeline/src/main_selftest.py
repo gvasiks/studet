@@ -329,12 +329,15 @@ def selftest() -> None:
     assert _fee_and_funding("37 000 EUR - visa programma (18 500 EUR gadā) (2026./27.)", "en")[0] == 18500.0
     assert _fee_and_funding("1 220,50 EUR gadā", "lv")[0] == 1220.5
 
-    from sources.rsu import _parse_fee, _parse_places
+    from sources.rsu import _parse_fee, _parse_places, _table_fee
 
     assert _parse_fee("4000 EUR/year\n2000 EUR/year") == 4000.0 and _parse_fee("5000 EUR/year") == 5000.0
     assert _parse_fee("2000 EUR/year\n4000 EUR/year") is None and _parse_fee("Table of Tuition Fees") is None
     assert _parse_places("Places:\n36 government subsidised\n4000 EUR/year") == ("both", 36)
     assert _parse_places("Places:\n36 government subsidised") == ("budget", 36)
+
+    assert _table_fee(["13,500 EUR", "13,500 EUR", "-"]) == 13500.0
+    assert _table_fee(["3,300 EUR", "3,500 EUR"]) is None, "цена по курсам разная — одного числа нет"
 
     # дробный срок с запятой: «1,5 years» до 2026-12-24 читался как 1 год
     from sources import lbtu, rgsl, riseba, rnu, rtu_liepaja, turiba as turiba_site, venta

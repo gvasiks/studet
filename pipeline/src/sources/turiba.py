@@ -57,6 +57,11 @@ def languages_from(text: str) -> list[str]:
     return [code for code, word in (("en", "english"), ("lv", "latvian")) if word in lowered]
 
 
+# По NIID (28330, сверено 2026-12-25) латышский поток этой магистратуры — вечерний,
+# неполного времени; очный только английский. На сайте формы по языкам не разделены.
+PART_TIME_LATVIAN = {"information-technology"}
+
+
 def _parse_years(text: str) -> float | None:
     match = re.search(r"(\d+(?:[.,]\d+)?)", text)
     return float(match.group(1).replace(",", ".")) if match else None
@@ -97,7 +102,9 @@ def _scrape_detail(page: Page, url: str, degree_level: str) -> list[ProgrammeDra
             name_en=name_en,
             degree_level=degree_level,
             language_of_instruction=language,
-            study_mode="distance" if "e-studies" in slug else "full_time",
+            study_mode="distance" if "e-studies" in slug
+            else "part_time" if language == "lv" and slug in PART_TIME_LATVIAN
+            else "full_time",
             city=UNIVERSITY.city,
             funding_type="paid",
             duration_years=_parse_years(facts.get("duration", "")),

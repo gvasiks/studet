@@ -30,7 +30,7 @@ BASE_URL = "https://augstskola.lv/"
 # (query, name_en, degree_level, duration_years) — вручную собрано со
 # страницы каталога, см. docstring
 PROGRAMMES = [
-    ("?parent=345&lng=eng", "International Trade and Logistics", "college", 2),
+    ("?parent=345&lng=eng", "International Trade and Logistics", "college", 2.5),
     ("?parent=113&lng=eng", "Management", "bachelor", 3),
     ("?parent=114&lng=eng", "Business Economics", "bachelor", 3),
     ("index.php?parent=347&lng=eng", "Law", "bachelor", 3),
@@ -45,6 +45,10 @@ PROGRAMMES = [
     ("?parent=412&lng=eng", "International cultural project management", "master", 2),
     ("?parent=409&lng=eng", "Brand design", "master", 2),
 ]
+
+# Сайт форму обучения не называет; по NIID (16402, сверено 2026-12-25) эта
+# программа только заочная, 2,5 года. Остальные есть и очно.
+PART_TIME_ONLY = {"International Trade and Logistics"}
 
 UNIVERSITY = UniversityDraft(
     slug="eka",
@@ -99,7 +103,7 @@ def _scrape_programme(
             name_en=name_en,
             degree_level=degree_level,
             language_of_instruction=language,
-            study_mode="full_time",
+            study_mode="part_time" if name_en in PART_TIME_ONLY else "full_time",
             city=UNIVERSITY.city,
             funding_type="paid",
             duration_years=duration_years,

@@ -233,10 +233,33 @@ Tourism Strategic Management в Turība — цена записана неодн
 | [RAI, Elektronisko iekārtu apkalpošana (на английском)](https://www.niid.lv/niid_search/program/23561) | нет | **2800 €** | очно, на английском |
 | [DU, Skolotājs (очно)](https://www.niid.lv/niid_search/program/94) | нет | **1600 €** | «pilna laika studijas — 1600 EUR» — слова «в год» нет |
 
-## Остаются без цены (101)
+## Английские программы RSU: таблица цен вуза (4)
+
+Источник — [Tuition fees for studies in English](https://www.rsu.lv/en/study-here/admissions/tuition-fees-studies-english), 2026/27, цена одинакова на всех курсах. Сборщик теперь читает эту таблицу сам.
+
+| Программа | Станет | Что ещё в таблице |
+|---|---|---|
+| [Medicine](https://www.rsu.lv/en/study-programme/medicine) | **13 500 €** | при поступлении ещё 1800 € «registration administration fee», один раз |
+| [Dentistry](https://www.rsu.lv/en/study-programme/dentistry) | **15 500 €** | то же |
+| [Health Care, докторантура](https://www.rsu.lv/en/study-programme/health-care) | **20 000 €** | |
+| [Social Sciences, докторантура](https://www.rsu.lv/en/study-programme/social-sciences) | **6000 €** | |
+
+## Форма обучения уточнена по NIID, вместе с ней цена (2)
+
+| Программа | Форма | Станет | Что написано в NIID |
+|---|---|---|---|
+| [EKA, International Trade and Logistics](https://www.niid.lv/niid_search/program/16402) | была очная, 2 года → заочная, 2,5 года | **2250 €** | «1125 EUR semestrī (nepilna laika)» |
+| [Turība, Informācijas tehnoloģijas на латышском](https://www.niid.lv/niid_search/program/28330) | была очная → вечерняя | **2620 €** | «nepilna laika studijas vakarā (latviešu valodā) — 2620 EUR gadā» |
+
+## Остаются без цены (95)
 
 - **Платы нет, только бюджет:** LNAA, SIVA, медицинские и другие колледжи, Pirmstiesas izmeklēšana ЛУ (бакалавриат и магистратура) и подобные. Пустое место здесь верно.
 - **Цену вуз ещё не назвал:** LKA, часть RSU и ЛУ, SKMK («tiks precizēta»).
 - **Одно число обмануло бы:** Juridiskā koledža (145 или 165 € в месяц, число месяцев не сказано), JVLMA (от 3000 до 12 000 €), пилоты и техники RAI (обязательная доплата сверху), Bioloģija un biomedicīna ЛУ (2700 и 3500 € у двух направлений), английские программы BSA (зависит от гражданства).
-- **Нет источника:** RSU на английском (отдельная таблица цен), магистратуры LMA и JVLMA без страницы в NIID.
-- **Сначала форма обучения:** Turība Informācijas tehnoloģijas на латышском и EKA International Trade and Logistics стоят очными, а NIID называет цену только вечерней (2620 €) и заочной (1125 € за семестр).
+- **Нет источника:** магистратуры LMA и JVLMA без страницы в NIID.
+
+## Заметки к проверке, менять ничего не предлагается
+
+- RSU Digital Strategy and Artificial Intelligence Management: страницы программы на обоих языках называют язык латышским, а таблица английских программ и NIID (28317) — английским. Оставлен латышский.
+- RSU Biostatistics (обе записи) и Social Work with Children and Youth: «No enrolment … 2026/2027». Про 2027/28 вуз ещё ничего не написал.
+- EKA Grāmatvedība un finanšu vadība и Datorspēļu dizains: на сайте вуза 4 года, в NIID 3.

@@ -145,6 +145,29 @@ def _parse_fee(fact: str) -> float | None:
     return None
 
 
+# У части английских программ на странице вместо цены ссылка «Table of Tuition Fees».
+FEES_IN_ENGLISH = f"{BASE_URL}/en/study-here/admissions/tuition-fees-studies-english"
+
+
+def _table_fee(cells: list[str]) -> float | None:
+    """Строка таблицы — цена по курсам: «13,500 EUR | 13,500 EUR | -». Одно
+    число — только если цена на всех курсах одинаковая."""
+    values = {float(re.sub(r"\D", "", cell)) for cell in cells if "EUR" in cell}
+    return values.pop() if len(values) == 1 else None
+
+
+def _fees_in_english(page: Page) -> dict[str, float]:
+    page.goto(FEES_IN_ENGLISH, wait_until="domcontentloaded")
+    rows = page.evaluate(
+        """() => [...document.querySelectorAll("table tr")].filter(tr => tr.querySelector("a[href*='/study-programme/']"))
+            .map(tr => [tr.querySelector("a[href*='/study-programme/']").href, ...[...tr.cells].slice(1).map(td => td.textContent)])"""
+    )
+    fees = {href.rstrip("/").rsplit("/", 1)[-1].lower(): _table_fee(cells) for href, *cells in rows}
+    if not fees:
+        print("rsu: таблица цен английских программ пуста — проверьте страницу")
+    return {slug: fee for slug, fee in fees.items() if fee is not None}
+
+
 def _discover_links(page: Page) -> list[str]:
     hrefs: dict[str, str] = {}
     for listing in LISTING_PAGES:
@@ -208,6 +231,12 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
             programme = _scrape_programme(page, url)
             if programme is not None:
                 programmes.append(programme)
+
+        # цена на странице программы важнее; таблица — только где её там нет
+        table = _fees_in_english(page)
+        for programme in programmes:
+            if programme.tuition_fee_amount is None and programme.language_of_instruction == "en":
+                programme.tuition_fee_amount = table.get(programme.slug)
 
         browser.close()
 
