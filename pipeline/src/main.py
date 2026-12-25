@@ -78,7 +78,9 @@ MIN_PROGRAMME_COUNT = {
     # небольшой, РТУ меняет его каждый год.
     "sources.rtu_english": 50,
     "sources.via": 21,
-    "sources.rsu": 58,
+    # 2026-12-25: 58 -> 55, у трёх магистратур RSU пишет «No enrolment in this
+    # programme» — сборщик их пропускает (_no_enrolment в rsu.py)
+    "sources.rsu": 55,
     "sources.lka": 15,
     "sources.lma": 35,
     "sources.jvlma": 7,

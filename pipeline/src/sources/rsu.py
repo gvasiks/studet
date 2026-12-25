@@ -30,6 +30,10 @@ CLAUDE.md всё равно требует подтверждения челов
 Язык обучения — из строки "Language:"; у RSU каждый язык — отдельная
 страница ("Dentistry" и "Dentistry (LV)"), так что дублей внутри одной
 страницы не бывает.
+
+Программа с надписью "No enrolment in this programme in the Academic Year …"
+пропускается и поэтому скрыта с сайта; снимет RSU надпись — вернётся сама
+(решение владельца 2026-12-25, тогда таких было три магистратуры).
 """
 
 from __future__ import annotations
@@ -181,11 +185,19 @@ def _discover_links(page: Page) -> list[str]:
     return [hrefs[slug] for slug in sorted(hrefs)]
 
 
+def _no_enrolment(body_text: str) -> bool:
+    return re.search(r"No enrolment in this programme", body_text, re.I) is not None
+
+
 def _scrape_programme(page: Page, url: str) -> ProgrammeDraft | None:
     page.goto(url, wait_until="domcontentloaded")
     page.wait_for_timeout(600)
-    fact = _fact_file(page.locator("body").inner_text())
+    body_text = page.locator("body").inner_text()
+    fact = _fact_file(body_text)
     if not fact:
+        return None
+    if _no_enrolment(body_text):
+        print(f"  rsu: набора нет, пропущена — {url}")
         return None
 
     language_text = (_find(r"Language:\s*([^\n]+)", fact) or "").lower()

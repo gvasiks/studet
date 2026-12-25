@@ -329,8 +329,10 @@ def selftest() -> None:
     assert _fee_and_funding("37 000 EUR - visa programma (18 500 EUR gadā) (2026./27.)", "en")[0] == 18500.0
     assert _fee_and_funding("1 220,50 EUR gadā", "lv")[0] == 1220.5
 
-    from sources.rsu import _parse_fee, _parse_places, _table_fee
+    from sources.rsu import _no_enrolment, _parse_fee, _parse_places, _table_fee
 
+    assert _no_enrolment("5000 EUR/year\nNo enrolment in this programme in the Academic Year 2026/2027.")
+    assert not _no_enrolment("Places: 20 full fee\nAPPLY")
     assert _parse_fee("4000 EUR/year\n2000 EUR/year") == 4000.0 and _parse_fee("5000 EUR/year") == 5000.0
     assert _parse_fee("2000 EUR/year\n4000 EUR/year") is None and _parse_fee("Table of Tuition Fees") is None
     assert _parse_places("Places:\n36 government subsidised\n4000 EUR/year") == ("both", 36)
