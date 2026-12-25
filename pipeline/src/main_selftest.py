@@ -312,6 +312,8 @@ def selftest() -> None:
     assert _fee_and_funding("2\u00a0500 EUR gadā") == (2500.0, "paid"), "неразрывный пробел — тот же разделитель"
     assert _fee_and_funding("600 EUR semestrī") == (None, "paid"), "цена не за год не берётся"
     assert _fee_and_funding("Valsts budžets") == (None, "budget")
+    assert _fee_and_funding("Tikai budžeta vietas (2026./2027.)") == (None, "budget")
+    assert _fee_and_funding("Valsts budžets vai maksas (tiks precizēta uzņemšanas gadā)") == (None, "both")
 
     # цена потока берётся по его языку (до 2026-12-24 — всегда первая)
     by_language = "3600 EUR gadā (studijas latviešu valodā); 4700 EUR gadā (studijas angļu valodā) (2026./27.)"
@@ -326,6 +328,13 @@ def selftest() -> None:
     assert _fee_and_funding("2990 EUR gadā (latviešu vai angļu) (2026./27.)", "en")[0] == 2990.0
     assert _fee_and_funding("37 000 EUR - visa programma (18 500 EUR gadā) (2026./27.)", "en")[0] == 18500.0
     assert _fee_and_funding("1 220,50 EUR gadā", "lv")[0] == 1220.5
+
+    from sources.rsu import _parse_fee, _parse_places
+
+    assert _parse_fee("4000 EUR/year\n2000 EUR/year") == 4000.0 and _parse_fee("5000 EUR/year") == 5000.0
+    assert _parse_fee("2000 EUR/year\n4000 EUR/year") is None and _parse_fee("Table of Tuition Fees") is None
+    assert _parse_places("Places:\n36 government subsidised\n4000 EUR/year") == ("both", 36)
+    assert _parse_places("Places:\n36 government subsidised") == ("budget", 36)
 
     # дробный срок с запятой: «1,5 years» до 2026-12-24 читался как 1 год
     from sources import lbtu, rgsl, riseba, rnu, rtu_liepaja, turiba as turiba_site, venta

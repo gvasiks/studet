@@ -271,13 +271,18 @@ def _consistent_duration(years: float | None, credits_text: str, level: str) -> 
     return years
 
 
-def _funding_from(places_text: str) -> str | None:
+def _funding_from(places_text: str, fee_text: str = "") -> str | None:
     """Поля о местах на странице нет — финансирование неизвестно, а не «платно».
     До 2026-12-24 подставлялось «платно»: ЛУ переименовала поле («Number of
     student places»), и Computer Science с 220 бюджетными местами стала платной."""
     if not re.search(r"\d", places_text):
         return None
-    return "both" if _budget_places_from(places_text)[1] else "paid"
+    if not _budget_places_from(places_text)[1]:
+        return "paid"
+    # «state-funded study places - 45, study places for tuition fee - 0» (Pirmstiesas izmeklēšana)
+    paid = re.findall(r"study places for tuition fee\D{0,5}(\d+)", places_text, re.IGNORECASE)
+    # у Māszinības платных мест тоже 0, но цена названа — остаётся «both»
+    return "budget" if paid and not any(map(int, paid)) and "EUR" not in fee_text else "both"
 
 
 def _budget_places_from(text: str) -> tuple[int | None, bool]:
@@ -368,7 +373,7 @@ def _scrape_programme(page: Page, url: str, link_text: str, level: str) -> Progr
         language_of_instruction="en" if slug in ENGLISH_STREAMS and "English" in language_text else _language_from(language_text),
         study_mode=_extract_mode(f"{facts.get('form', '')} {duration_text}"),
         city=_city_from(facts.get("location", "")),
-        funding_type=_funding_from(places_text),
+        funding_type=_funding_from(places_text, fee_text),
         tuition_fee_amount=_parse_price(fee_text),
         budget_places=budget_places,
         duration_years=_consistent_duration(_parse_duration_years(duration_text), facts.get("credits", ""), level),
@@ -454,6 +459,9 @@ def selftest() -> None:
     assert _consistent_duration(2.0, "180 ECTS", "bachelor") is None and _consistent_duration(3.0, "180 ECTS", "bachelor") == 3.0
     assert _consistent_duration(2.0, "180 ECTS", "master") == 2.0 and _consistent_duration(2.0, "", "bachelor") == 2.0
     assert _funding_from("20 for tuition fee") == "paid"
+    assert _funding_from("State-funded study places - 45, study places for tuition fee - 0") == "budget"
+    assert _funding_from("State-funded study places - 150, study places for tuition fee - 0", "2100 EUR for EU") == "both"
+    assert _funding_from("State-funded study places - 4, study places for tuition fee - 15") == "both"
     assert _funding_from("") is None and _funding_from("will not be admitted") is None
     print("самотест пройден")
 

@@ -124,7 +124,9 @@ def _parse_places(fact: str) -> tuple[str | None, int | None]:
 
     subsidised = count("government subsidised")
     paying = count("full fee") + count("paid")
-    if subsidised and paying:
+    # «36 government subsidised» и ниже «4000 EUR/year» — платно тоже можно: у
+    # программы только с бюджетом цены на странице нет. NIID говорит то же.
+    if subsidised and (paying or "EUR/year" in fact):
         return "both", subsidised
     if subsidised:
         return "budget", subsidised
@@ -134,8 +136,13 @@ def _parse_places(fact: str) -> tuple[str | None, int | None]:
 
 
 def _parse_fee(fact: str) -> float | None:
-    values = {int(v.replace(" ", "")) for v in re.findall(r"(\d[\d ]*\d|\d)\s*EUR/year", fact)}
-    return float(values.pop()) if len(values) == 1 else None
+    """Две цены («4000 EUR/year», мелким «2000 EUR/year») — полная и на местах с
+    доплатой вуза (в NIID она названа «līdzfinansētajās studiju vietās»); берём
+    полную, она первая и больше. До 2026-12-25 при двух ценах не бралась никакая."""
+    values = list(dict.fromkeys(int(v.replace(" ", "")) for v in re.findall(r"(\d[\d ]*\d|\d)\s*EUR/year", fact)))
+    if len(values) == 1 or (len(values) == 2 and values[0] > values[1]):
+        return float(values[0])
+    return None
 
 
 def _discover_links(page: Page) -> list[str]:
