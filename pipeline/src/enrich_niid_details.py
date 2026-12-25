@@ -245,10 +245,12 @@ def beside_site(update: dict[str, object], row: dict, now: datetime) -> dict[str
 
     Источник и дата — в колонки NIID. Срок аккредитации пишут и сборщики
     вузов: берётся более поздний — прежний срок значит, что один из источников
-    ещё не видел новой аккредитации."""
+    ещё не видел новой аккредитации. Разница в один день — не новая аккредитация:
+    Turība пишет «до 14 декабря», NIID «до 15.12», и дата менялась бы при
+    каждом сборе туда и обратно."""
     values = {**update, "niid_extracted_at": now.isoformat()}
     known, found = row["accreditation_valid_until"], values.get("accreditation_valid_until")
-    if known and found and str(found) <= str(known)[:10]:
+    if known and found and date.fromisoformat(str(found)) <= date.fromisoformat(str(known)[:10]) + timedelta(days=1):
         del values["accreditation_valid_until"]
     return values
 
@@ -399,6 +401,8 @@ def selftest() -> None:
     fresh = beside_site(read, {"accreditation_valid_until": "2030-01-18"}, moment)
     assert "accreditation_valid_until" not in fresh, "более поздний срок не затирается"
     assert fresh["niid_extracted_at"] == moment.isoformat() and "details_source_url" not in fresh
+    one_day = beside_site(read, {"accreditation_valid_until": "2027-08-04"}, moment)
+    assert "accreditation_valid_until" not in one_day, "дата вуза и NIID расходятся на день"
     assert beside_site(read, {"accreditation_valid_until": None}, moment)["accreditation_valid_until"] == "2027-08-05"
     assert beside_site(read, {"accreditation_valid_until": "2026-01-01"}, moment)["accreditation_valid_until"] == "2027-08-05"
 
