@@ -81,7 +81,8 @@ CHANNELS: list[tuple[str, list[str | None], dict]] = [
         ["master"],
         own(
             "https://www.lu.lv/gribustudet/uznemsanas-kartiba/magistra-limena-studijas/",
-            note="На 2026-10-05 страница сообщает, что набор закончен, сведения на 2027/28 появятся позже.",
+            excerpt="Pieteikšanās klātienē fakultātē vai filiālē",
+            note="Три способа, каждый на своей странице: выпускники LU с 2003 года — электронно, выпускники других вузов — электронная анкета, лично.",
         ),
     ),
     ("lu", ["doctoral"], own("https://doktorantura.lu.lv/uznemsana/")),
@@ -245,9 +246,9 @@ CHANNELS: list[tuple[str, list[str | None], dict]] = [
         ),
     ),
     ("ekra", [None], own("https://kra.lv/studiju-programmas/studentu-uznemsana/", excerpt="Aizpildi elektronisko Pieteikuma veidlapu")),
-    ("lutera", [None], own("https://luteraakademija.lv/?ct=uznemsana")),
+    ("lutera", [None], own("https://luteraakademija.lv/?ct=uzn_not", note="Правила приёма (PDF), порядок подачи и сбор.")),
     ("rarzi", [None], own("https://www.rarzi.lv/uz%C5%86em%C5%A1ana", note="На странице — анкеты бакалавра и магистра (Google Docs).")),
-    ("rti", [None], own("https://garigais.lv/programma/", note="Кнопка «PIETEIKTIES» ведёт на страницу контактов; правила приёма — PDF 2023 года.")),
+    ("rti", [None], own("https://garigais.lv/ka-iestaties/", excerpt="DOKUMENTUS IESNIEGT VAI SŪTĪT PA PASTU: […] Katoļu iela 16, Rīga, LV-1003")),
     # ---------- колледжи ----------
     ("alberta", [None], own("https://www.alberta-koledza.lv/?parent=19&lng=lva", note="На странице ссылка на систему pieteikumi.alberta-koledza.lv.")),
     (
@@ -287,8 +288,11 @@ CHANNELS: list[tuple[str, list[str | None], dict]] = [
             ),
         ),
     ),
-    ("psmk", [None], own("https://psk.lu.lv/uznemsanas-noteikumi")),
-    ("r1mk", [None], own("https://www.rmk1.lv/lv/studiju-iespejas/uznemsana/")),
+    ("psmk", [None], own("https://psk.lu.lv/uznemsanas-noteikumi", excerpt="Nākot pieteikties studijām, pārliecinies, vai Tev ir līdzi visi nepieciešamie dokumenti:")),
+    ("r1mk", [None], own(
+        "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
+        excerpt="Dokumentu iesniegšana reģistrācijai konkursam […] notiks: 5.1. elektroniski – no 2027. gada 28. jūnija līdz 2027. gada 20. augustam; 5.2. klātienē – no 2027. gada 5. jūlija līdz 2027. gada 20. augustam;",
+    )),
     (
         "rbk",
         [None],
@@ -307,11 +311,11 @@ CHANNELS: list[tuple[str, list[str | None], dict]] = [
     ),
     ("rmk", [None], own("https://rmkoledza.lu.lv/lv/nac-studet/")),
     ("rtk", [None], own("https://www.rtk.lv/lv/uznemsana-koledza")),
-    ("siva", [None], own("https://www.siva.gov.lv/lv/izglitibas-programmas")),
+    ("siva", [None], own("https://www.siva.gov.lv/lv/uznemsana", excerpt="Piesakies studijām sev ērtākajā veidā: aizpildot elektroniskās pieteikšanās anketu")),
     ("skmk", [None], own("https://rcmc.lv/studiju-programmas/pieteiksanas-studijam/", note="Заголовок страницы — «Pieteikšanās studijām».")),
     ("ucak", [None], own("https://www.ucak.vugd.gov.lv/lv/uznemsana-studijam-0", note="Заголовок страницы — «Uzņemšana studijām».")),
     ("vpk", [None], own("https://www.policijas.koledza.gov.lv/lv/uznemsanas-noteikumi-0", note="На странице ссылка «elektroniskais pieteikums» (e-studijas.vp.gov.lv/uznemsana).")),
-    ("ljk", [None], own("https://ljk.lv/uznemsana", note="На главной ljk.lv рядом — ссылка «UZŅEMŠANAS ANKETA» (registracija.ljk.lv). 2026-10-05 сайт сначала не отвечал (HTTP 522), потом открылся.")),
+    ("ljk", [None], own("https://ljk.lv/uznemsana/pec-vidusskolas", note="Кнопки «Esmu gatavs pieteikties» — на анкету каждой программы (registracija.ljk.lv).")),
     (
         "vrsk",
         [None],

@@ -128,6 +128,15 @@
     {
       "channel_type": "university",
       "degree_level": null,
+      "source_excerpt": "Pieteikšanās studijām īsā cikla profesionālās Augstākās izglītības programmās 2026./2027. akadēmiskajam gadam notiks klātienē",
+      "source_url": "https://dmk.lv/uznemsanas-noteikumi/",
+      "university_slug": "dmk",
+      "url": "https://dmk.lv/uznemsanas-noteikumi/",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
       "source_excerpt": "Aizpildi elektronisko Pieteikuma veidlapu",
       "source_url": "https://kra.lv/studiju-programmas/studentu-uznemsana/",
       "university_slug": "ekra",
@@ -164,11 +173,65 @@
     {
       "channel_type": "university",
       "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://www.jvlma.lv/studijas/uznemsana",
+      "university_slug": "jvlma",
+      "url": "https://www.jvlma.lv/studijas/uznemsana",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://ljk.lv/uznemsana/pec-vidusskolas",
+      "university_slug": "ljk",
+      "url": "https://ljk.lv/uznemsana/pec-vidusskolas",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
       "source_excerpt": "Latvijas pilsoņi no 18 gadiem var pieteikties dažādiem dienestiem un apmācībām, aizpildot pieteikuma anketu tiešsaistē.",
       "source_url": "https://www.naa.mil.lv/lv",
       "university_slug": "lnaa",
       "url": "https://www.klustikaravirs.lv/pieteikties",
       "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": "master",
+      "source_excerpt": "Pieteikšanās klātienē fakultātē vai filiālē",
+      "source_url": "https://www.lu.lv/gribustudet/uznemsanas-kartiba/magistra-limena-studijas/",
+      "university_slug": "lu",
+      "url": "https://www.lu.lv/gribustudet/uznemsanas-kartiba/magistra-limena-studijas/",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://luteraakademija.lv/?ct=uzn_not",
+      "university_slug": "lutera",
+      "url": "https://luteraakademija.lv/?ct=uzn_not",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Nākot pieteikties studijām, pārliecinies, vai Tev ir līdzi visi nepieciešamie dokumenti:",
+      "source_url": "https://psk.lu.lv/uznemsanas-noteikumi",
+      "university_slug": "psmk",
+      "url": "https://psk.lu.lv/uznemsanas-noteikumi",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Dokumentu iesniegšana reģistrācijai konkursam […] notiks: 5.1. elektroniski – no 2027. gada 28. jūnija līdz 2027. gada 20. augustam; 5.2. klātienē – no 2027. gada 5. jūlija līdz 2027. gada 20. augustam;",
+      "source_url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
+      "university_slug": "r1mk",
+      "url": "https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
     },
     {
       "channel_type": "university",
@@ -178,6 +241,15 @@
       "university_slug": "rai",
       "url": "https://rai.lv/news/uznemsana/uznemsana-2026-2027/tiessaites-pieteikuma-forma/",
       "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://www.rarzi.lv/uz%C5%86em%C5%A1ana",
+      "university_slug": "rarzi",
+      "url": "https://www.rarzi.lv/uz%C5%86em%C5%A1ana",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
     },
     {
       "channel_type": "university",
@@ -245,6 +317,15 @@
     {
       "channel_type": "university",
       "degree_level": null,
+      "source_excerpt": "DOKUMENTUS IESNIEGT VAI SŪTĪT PA PASTU: […] Katoļu iela 16, Rīga, LV-1003",
+      "source_url": "https://garigais.lv/ka-iestaties/",
+      "university_slug": "rti",
+      "url": "https://garigais.lv/ka-iestaties/",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
       "source_excerpt": null,
       "source_url": "https://www.rtk.lv/lv/uznemsana-koledza",
       "university_slug": "rtk",
@@ -271,12 +352,30 @@
     },
     {
       "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": "Piesakies studijām sev ērtākajā veidā: aizpildot elektroniskās pieteikšanās anketu",
+      "source_url": "https://www.siva.gov.lv/lv/uznemsana",
+      "university_slug": "siva",
+      "url": "https://www.siva.gov.lv/lv/uznemsana",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
+    },
+    {
+      "channel_type": "university",
       "degree_level": "bachelor",
       "source_excerpt": "Step 1: Submit the Online Application by April 6, 2027",
       "source_url": "https://www.sseriga.edu/education/bachelor/admission",
       "university_slug": "sse-riga",
       "url": "https://www.sseriga.edu/education/bachelor/admission",
       "verified_at": "2026-12-20T13:14:43.177162+00:00"
+    },
+    {
+      "channel_type": "university",
+      "degree_level": null,
+      "source_excerpt": null,
+      "source_url": "https://www.ucak.vugd.gov.lv/lv/uznemsana-studijam-0",
+      "university_slug": "ucak",
+      "url": "https://www.ucak.vugd.gov.lv/lv/uznemsana-studijam-0",
+      "verified_at": "2026-12-25T09:37:09.235545+00:00"
     },
     {
       "channel_type": "university",
