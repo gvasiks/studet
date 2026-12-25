@@ -665,12 +665,14 @@ RTU_FORMULA_SEEDS = [
 # "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā
 # 2027./2028. akadēmiskajā gadā", 1. pielikums (VeA Senāta lēmums Nr. 26-45,
 # 30.11.2026) — копия docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf.
+# 12.12.2026 вуз заменил файл; ссылка и копия переведены на новый (решение
+# владельца 2026-12-25). Разница одна — Vadībzinātne (ENG): снята, ждёт ответа вуза.
 # Таблица на подтверждение — docs/checks/RULES-2027-28-REVIEW.md, раздел Ventspils.
 # Восемь формул совпадают с 2026/27; изменилась Vadībzinātne (ENG): математика
 # 0,2, английский 0,3, собеседование 0,4 (P3*0,4 без CE l.k.), среднее 0,1.
 # Черновики пишутся, формулы 2026/27 остаются действующими до подтверждения
 # (закрывает confirm_new_edition.py).
-VENTA_2027_SOURCE_URL = "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28.pdf"
+VENTA_2027_SOURCE_URL = "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28-8c02b295.pdf"
 VENTA_2027_SOURCE_DOC = (
     "Uzņemšanas noteikumi un imatrikulācijas kārtība Ventspils Augstskolā "
     "2027./2028. akadēmiskajā gadā, 1. pielikums "
@@ -683,8 +685,8 @@ def venta_2027_protocol() -> dict:
     return source_protocol(
         number="26-45",
         doc_date=date(2026, 11, 30),
-        copy_path="docs/source-documents/venta/uznemsanas-noteikumi-2027-28.pdf",
-        fetched_on=date(2026, 11, 30),
+        copy_path="docs/source-documents/venta/uznemsanas-noteikumi-2027-28-12122026.pdf",
+        fetched_on=date(2026, 12, 22),
     )
 
 
