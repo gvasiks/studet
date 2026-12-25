@@ -232,3 +232,26 @@ order by u.slug, ac.degree_level;
 
 Повторный запуск `seed_application_channels.py --apply` подтверждённые
 строки не трогает.
+
+## 6. Партия 2, повторный просмотр 2026-12-25
+
+Четырнадцать страниц, открытых для ИИ-агентов, прочитаны заново. **11 готовы к подтверждению**, у пяти из них ссылка заменена на точную:
+
+| Вуз | Ссылка | Что на странице |
+|---|---|---|
+| `lu`, магистратура | https://www.lu.lv/gribustudet/uznemsanas-kartiba/magistra-limena-studijas/ (прежняя) | три способа: выпускники ЛУ с 2003 года — электронно, выпускники других вузов — электронная анкета, лично на факультете |
+| `jvlma` | https://www.jvlma.lv/studijas/uznemsana (прежняя) | правила приёма 2027/28 и бланки заявлений |
+| `dmk` | https://dmk.lv/uznemsanas-noteikumi/ (прежняя) | «Pieteikšanās studijām … notiks klātienē», перечень документов; даты 2026 года |
+| `psmk` | https://psk.lu.lv/uznemsanas-noteikumi (прежняя) | правила 2027/28 и что взять с собой, «Nākot pieteikties studijām…» |
+| `rarzi` | https://www.rarzi.lv/uz%C5%86em%C5%A1ana (прежняя) | анкеты бакалавриата и магистратуры |
+| `ucak` | https://www.ucak.vugd.gov.lv/lv/uznemsana-studijam-0 (прежняя) | ведёт на страницы очного и заочного приёма; на очной правила 2027/28 и бланки |
+| `r1mk` | https://www.rmk1.lv/lv/studiju-iespejas/ieraksts/pirma-limena-profesionalas-augstakas-izglitibas-uznemsanas-noteikumi/ (**новая**) | правила 2027/28: электронно с 28 июня, лично с 5 июля, до 20 августа 2027 |
+| `ljk` | https://ljk.lv/uznemsana/pec-vidusskolas (**новая**) | кнопки «Esmu gatavs pieteikties» на анкету каждой программы |
+| `siva` | https://www.siva.gov.lv/lv/uznemsana (**новая**) | «Piesakies studijām… aizpildot elektroniskās pieteikšanās anketu»; даты 2026 года |
+| `lutera` | https://luteraakademija.lv/?ct=uzn_not (**новая**) | правила приёма 2026/27, порядок подачи и сбор |
+| `rti` | https://garigais.lv/ka-iestaties/ (**новая**) | «Dokumentus iesniegt vai sūtīt pa pastu» и адрес |
+
+**Не предлагаются (3):** `lu`, докторантура, `rmk` и `skmk` — на страницах не сказано, как подать документы. У `skmk` страница
+«Pieteikšanās studijām» сейчас — подписка на новости, другой на сайте не нашлось. Вернуться весной.
+
+**Закрыты для ИИ-агентов (7), смотрит владелец:** `lka`, `lma` (бакалавриат и магистратура), `malnavas-koledza`, `rgsl`, `tsi`, `turiba`.
