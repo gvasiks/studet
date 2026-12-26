@@ -75,6 +75,12 @@ def _slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+# Общий срок ступеней — https://www.jvlma.lv/en/studies/studies, прочитано
+# 2026-12-26: «Bachelor's Studies (4 years)», «Master's Studies (2 years)».
+# На страницах самих программ срока нет.
+STAGE_YEARS = {"bachelor": 4.0, "master": 2.0}
+
+
 def _parse_page(text: str, url: str) -> list[ProgrammeDraft]:
     lines = [line.strip() for line in text.split("\n")]
     programmes: list[ProgrammeDraft] = []
@@ -97,6 +103,7 @@ def _parse_page(text: str, url: str) -> list[ProgrammeDraft]:
                 language_of_instruction="lv",
                 study_mode="full_time",
                 city=UNIVERSITY.city,
+                duration_years=STAGE_YEARS.get(level),
                 source_url=url,
             )
         )

@@ -17,7 +17,9 @@ magistra-studijas с описаниями свободным текстом. О�
 
 Срок обучения указан на страницах программ только для части программ
 (Bībeles māksla бакалавр — 4 года; обе магистерские профессиональные —
-2 года очно); для остальных он не публикуется в явном виде — None.
+2 года очно; Karitatīvais sociālais darbs бакалавр — 4 года и Sociālais
+darbs — 2 года очно, страница pamatstudijas, 2026-12-26); где он не
+публикуется в явном виде — None.
 Язык 'lv' — предположение (в тексте языка нет; сайт и приём на
 латышском). Сайт-источник называет академию и "Latvijas Kristīgā
 akadēmija" (старое название), и "Eiropas Kristīgā akadēmija" — это одно
@@ -62,12 +64,12 @@ KNOWN_PROGRAMMES = [
         None,
     ),
     (
-        "karitativais-socialais-darbs-bachelor", "Karitatīvais sociālais darbs", "bachelor", None,
+        "karitativais-socialais-darbs-bachelor", "Karitatīvais sociālais darbs", "bachelor", 4.0,
         r"profesionālā bakalaura\) studiju programma [“„]Karitatīvais sociālais darbs”",
         rf"BAKALAURA STUDIJAS {Q}KARITATĪVAIS[^\n]*\n\s*(\d+)\s*EUR gadā",
     ),
     (
-        "socialais-darbs-bachelor", "Sociālais darbs", "bachelor", None,
+        "socialais-darbs-bachelor", "Sociālais darbs", "bachelor", 2.0,
         r"profesionālās augstākās izglītības studiju programma\s+[“„]Sociālais darbs”",
         rf"{Q}SOCIĀLAIS DARBS{QE}:\s*(\d+)\s*EUR gadā",
     ),
