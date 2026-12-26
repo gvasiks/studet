@@ -47,6 +47,8 @@ export type Programme = {
   tuition_fee_currency: string;
   budget_places: number | null;
   duration_years: number | null;
+  /** Самый длинный вариант; пусто, если срок один. */
+  duration_max_years: number | null;
   accreditation_valid_until: string | null;
   description_lv: string | null;
   description_lt: string | null;
@@ -87,7 +89,7 @@ export type ProgrammeWithUniversity = Omit<
 
 const CATALOG_LIST_COLUMNS =
   "id, university_id, slug, name_lv, name_lt, name_et, name_en, degree_level, language_of_instruction, study_mode, " +
-  "city, funding_type, tuition_fee_amount, tuition_fee_currency, budget_places, duration_years, " +
+  "city, funding_type, tuition_fee_amount, tuition_fee_currency, budget_places, duration_years, duration_max_years, " +
   "accreditation_valid_until, source_url, verified_at";
 
 // Колонки карточки программы и вуза — перечислены явно, не «*»: служебные

@@ -26,4 +26,10 @@ describe("срок обучения", () => {
     expect(durationLabel(1, "et", et)).toBe("1 aasta");
     expect(durationLabel(3, "et", et)).toBe("3 aastat");
   });
+
+  it("несколько вариантов срока — промежуток", () => {
+    expect(durationLabel(1, "lv", lv, 2.5)).toBe("1–2,5 gadi");
+    expect(durationLabel(1.5, "en", en, 2)).toBe("1.5–2 years");
+    expect(durationLabel(2, "lv", lv, null)).toBe("2 gadi");
+  });
 });

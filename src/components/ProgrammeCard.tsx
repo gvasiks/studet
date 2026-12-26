@@ -91,7 +91,7 @@ export function ProgrammeCard({
           </Chip>
           {programme.duration_years !== null && (
             <Chip icon={<ClockIcon size={13} />}>
-              {durationLabel(programme.duration_years, languageOf(locale), { one: dict.catalog.yearOne, many: dict.catalog.years })}
+              {durationLabel(programme.duration_years, languageOf(locale), { one: dict.catalog.yearOne, many: dict.catalog.years }, programme.duration_max_years)}
             </Chip>
           )}
           {/* Форма — только когда она не очная: заочный и дистанционный

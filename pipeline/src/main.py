@@ -424,6 +424,10 @@ def _check_and_save(client, now: str, key: str, university, programmes, reports:
     programme_rows = []
     for programme in programmes:
         row = programme.model_dump(exclude_none=True, mode="json")
+        # Срок прочитан и он один — прежний «самый длинный вариант» снимается.
+        # Без этого пустое поле означало бы «оставить, что было».
+        if "duration_years" in row:
+            row.setdefault("duration_max_years", None)
         row["university_id"] = university_id
         row["extracted_at"] = now
         row["source_key"] = key

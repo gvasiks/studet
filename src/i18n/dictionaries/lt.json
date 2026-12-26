@@ -189,6 +189,7 @@
     },
     "applyLink": "Atidaryti prašymų puslapį ({host})",
     "applyNote": "Taikoma stojantiesiems, įgijusiems išsilavinimą Lietuvoje; užsienio stojantiesiems tvarka gali skirtis.",
+    "durationVaries": "Yra keli variantai, dažniausiai pagal ankstesnį išsilavinimą. Tiksli trukmė nurodyta aukštosios mokyklos puslapyje.",
     "citizenshipTitle": "Kas gali stoti",
     "citizenshipText": "Aukštoji mokykla į šią programą priima tik NATO, Europos Sąjungos arba Europos laisvosios prekybos asociacijos (ELPA) valstybių narių piliečius.",
     "foreignCosts": {

@@ -42,6 +42,7 @@ CONTENT_FIELDS = (
     "tuition_fee_currency",
     "budget_places",
     "duration_years",
+    "duration_max_years",
     "accreditation_valid_until",
     "description_lv",
     "description_lt",

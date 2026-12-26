@@ -189,6 +189,7 @@
     },
     "applyLink": "Ava avalduse esitamise leht ({host})",
     "applyNote": "Kehtib Eestis hariduse omandanud kandidaatide kohta; välismaalt kandideerijatele võib kord erineda.",
+    "durationVaries": "Variante on mitu, tavaliselt sõltuvalt varasemast haridusest. Täpne kestus on kõrgkooli lehel.",
     "citizenshipTitle": "Kes saab kandideerida",
     "citizenshipText": "Kõrgkool võtab sellele õppekavale vastu ainult NATO, Euroopa Liidu või Euroopa Vabakaubanduse Assotsiatsiooni (EFTA) liikmesriikide kodanikke.",
     "foreignCosts": {

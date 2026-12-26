@@ -43,7 +43,7 @@ from urllib.parse import urljoin
 
 from playwright.sync_api import Page, sync_playwright
 
-from models import ProgrammeDraft, UniversityDraft
+from models import ProgrammeDraft, UniversityDraft, duration_span
 
 STUDY_BASE = "https://www.lu.lv/en/studies/study-programmes-1/"
 BACHELOR_BASE = f"{STUDY_BASE}bachelors-study-programmes/"
@@ -255,6 +255,15 @@ def _parse_duration_years(text: str) -> float | None:
     return float(match.group(1).replace(",", ".")) if match else None
 
 
+def _duration_variants(text: str) -> tuple[float | None, float | None]:
+    """«two (2) semesters/ four (4) semesters» → (1.0, 2.0): магистратура с двумя
+    объёмами, 60 и 120 ECTS (Computer Science). Один срок — второе поле пусто."""
+    pair = re.search(r"\((\d+)\) semesters?\s*/\s*\w+ \((\d+)\) semester", text.lower())
+    if pair:
+        return duration_span([int(pair.group(1)) / 2, int(pair.group(2)) / 2])
+    return _parse_duration_years(text), None
+
+
 class NotAdmitting(Exception):
     """На странице сказано, что набора на программу в этом году не будет."""
 
@@ -365,6 +374,7 @@ def _scrape_programme(page: Page, url: str, link_text: str, level: str) -> Progr
         raise NotAdmitting
 
     budget_places, _ = _budget_places_from(places_text)
+    shortest, longest = _duration_variants(duration_text)
 
     return ProgrammeDraft(
         slug=slug,
@@ -376,7 +386,8 @@ def _scrape_programme(page: Page, url: str, link_text: str, level: str) -> Progr
         funding_type=_funding_from(places_text, fee_text),
         tuition_fee_amount=_parse_price(fee_text),
         budget_places=budget_places,
-        duration_years=_consistent_duration(_parse_duration_years(duration_text), facts.get("credits", ""), level),
+        duration_years=_consistent_duration(shortest, facts.get("credits", ""), level),
+        duration_max_years=longest,
         accreditation_valid_until=_parse_accredited_until(accredited_text),
         source_url=url,
     )
@@ -454,6 +465,8 @@ def selftest() -> None:
     places = _parse_facts("Number of student places : 220 state-funded/ 80 for tuition fee")["places"]
     assert _budget_places_from(places) == (220, True) and _funding_from(places) == "both"
     assert _parse_duration_years("two (2) semesters/ four (4) semesters") is None
+    assert _duration_variants("two (2) semesters/ four (4) semesters") == (1.0, 2.0)
+    assert _duration_variants("full-time - 6 semesters, part-time - 7 semesters") == (3.0, None)
     assert _parse_duration_years("full time – 2,5 semesters") == 1.3 and _parse_duration_years("3 semesters") == 1.5
     assert _parse_duration_years("full-time - 6 semesters, part-time - 7 semesters") == 3.0
     assert _consistent_duration(2.0, "180 ECTS", "bachelor") is None and _consistent_duration(3.0, "180 ECTS", "bachelor") == 3.0

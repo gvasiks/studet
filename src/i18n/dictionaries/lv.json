@@ -189,6 +189,7 @@
     },
     "applyLink": "Atvērt pieteikšanās lapu ({host})",
     "applyNote": "Attiecas uz reflektantiem ar Latvijā iegūtu izglītību; ārvalstu reflektantiem kārtība var atšķirties.",
+    "durationVaries": "Ir vairāki varianti, parasti atkarībā no iepriekšējās izglītības. Precīzs ilgums norādīts augstskolas lapā.",
     "citizenshipTitle": "Kas var pieteikties",
     "citizenshipText": "Augstskola šajā programmā uzņem tikai NATO, Eiropas Savienības vai Eiropas Brīvās tirdzniecības asociācijas (EBTA) dalībvalstu pilsoņus.",
     "foreignCosts": {

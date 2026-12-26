@@ -47,7 +47,7 @@ from urllib.parse import urljoin
 
 from playwright.sync_api import Page, sync_playwright
 
-from models import ProgrammeDraft, UniversityDraft
+from models import ProgrammeDraft, UniversityDraft, duration_span
 # Запись о вузе — та же, что пишет rtu_catalog: каждый сбор перезаписывает
 # строку вуза, и со своей копией адрес источника у РТУ менялся бы от того,
 # какой из двух сборщиков отработал последним.
@@ -86,11 +86,11 @@ def map_level(text: str) -> str | None:
     return next((code for word, code in LEVELS if word in lowered), None)
 
 
-def parse_years(text: str) -> float | None:
-    """«3 years» → 3.0, «4.5 years» → 4.5. Диапазон («1.5 - 2.5 years») —
-    пусто: одним числом его не выразить."""
+def parse_years(text: str) -> tuple[float | None, float | None]:
+    """«3 years» → (3.0, None); «1.5 - 2.5 years» → (1.5, 2.5): срок зависит
+    от прошлого образования."""
     numbers = re.findall(r"\d+(?:[.,]\d+)?", text)
-    return float(numbers[0].replace(",", ".")) if len(numbers) == 1 else None
+    return duration_span([float(number.replace(",", ".")) for number in numbers])
 
 
 def parse_price(text: str) -> float | None:
@@ -165,6 +165,7 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
                     f"или город «{facts.get('venue', '')}»"
                 )
 
+            shortest, longest = parse_years(row["duration"])
             # Программа в нескольких городах — по записи на город, как в rtu_catalog.
             for city in cities or [None]:
                 programmes.append(
@@ -179,7 +180,8 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
                         study_mode=mode or "full_time",
                         city=city,
                         tuition_fee_amount=parse_price(row["price_eu"]),
-                        duration_years=parse_years(row["duration"]),
+                        duration_years=shortest,
+                        duration_max_years=longest,
                         source_url=url,
                     )
                 )
@@ -195,8 +197,8 @@ def selftest() -> None:
     assert map_level("Second-Cycle Higher Education (Professional Master) Studies:") == "master"
     assert map_level("Third-Cycle Higher Education (Doctoral) Studies:") == "doctoral"
     assert map_level("Something new") is None
-    assert parse_years("3 years") == 3.0 and parse_years("4.5 years") == 4.5 and parse_years("4,3 years") == 4.3
-    assert parse_years("1.5 - 2.5 years") is None and parse_years("") is None
+    assert parse_years("3 years") == (3.0, None) and parse_years("4,3 years") == (4.3, None)
+    assert parse_years("1.5 - 2.5 years") == (1.5, 2.5) and parse_years("") == (None, None)
     assert parse_price("€ 4 030") == 4030.0 and parse_price("€ 10 770") == 10770.0
     assert parse_price("-") is None and parse_price("") is None
     assert slug_from("/en/studies/all-study-programmes/open/civil-engineering?id=188") == "civil-engineering-188"

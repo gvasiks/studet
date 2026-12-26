@@ -56,7 +56,7 @@ from urllib.parse import urljoin
 
 from playwright.sync_api import Page, sync_playwright
 
-from models import ProgrammeDraft, UniversityDraft
+from models import ProgrammeDraft, UniversityDraft, duration_span
 from rtu_languages import card_language, extract_languages
 from sources import rtu_liepaja
 
@@ -192,14 +192,29 @@ def _parse_years(text: str) -> float | None:
     return float(match.group(1).replace(",", ".")) if match else None
 
 
-def _years_for(study_mode: str, text: str) -> float | None:
-    """«Pilna laika studijām - 2 gadi\nNepilna laika neklātienes studijām - 2.5 gadi»:
-    у заочной программы — срок из заочной строки, если она есть."""
-    if study_mode == "part_time":
-        for line in text.splitlines():
-            if line.strip().lower().startswith("nepilna"):
-                return _parse_years(line)
-    return _parse_years(text)
+def _years_for(study_mode: str, variants: list[str]) -> tuple[float | None, float | None]:
+    """Самый короткий и самый длинный срок этой формы обучения.
+
+    Каждый вариант — «Pilna laika studijām - 2 gadi\nNepilna laika neklātienes
+    studijām - 2.5 gadi». Вариантов на карточке несколько, когда срок зависит от
+    прошлого образования («1. variants», «2. variants»…): до 2026-12-26 брался
+    последний, и у 30 программ стоял случайный срок. Строк нужной формы нет ни в
+    одном варианте — берётся первое число каждого."""
+    prefix = "nepilna" if study_mode == "part_time" else "pilna"
+    lines = [line for text in variants for line in text.splitlines() if line.strip().lower().startswith(prefix)]
+    return duration_span([years for line in lines or variants if (years := _parse_years(line)) is not None])
+
+
+def _duration_variants(page: Page) -> list[str]:
+    """Все поля «Studiju ilgums» карточки — по одному на вариант."""
+    fields = page.locator("td:has(div.course_title2_container)")
+    texts: list[str] = []
+    for i in range(fields.count()):
+        value = fields.nth(i).locator(".course_contents2_container")
+        title = fields.nth(i).locator(".course_title2_container").first.inner_text().strip().lower()
+        if title == "studiju ilgums" and value.count():
+            texts.append(value.first.inner_text())
+    return texts
 
 
 def _is_legacy(row: dict) -> bool:
@@ -211,7 +226,7 @@ def _is_legacy(row: dict) -> bool:
     return len(row["venues"]) == 1 and row["venues"][0] in ("Rīga", "Rēzekne")
 
 
-def _scrape_detail(page: Page, url: str, study_mode: str) -> tuple[float | None, list[str]]:
+def _scrape_detail(page: Page, url: str, study_mode: str) -> tuple[tuple[float | None, float | None], list[str]]:
     """Срок и языки с карточки программы. Один повтор при сбое: сайт РТУ
     изредка отвечает дольше таймаута. Не вышло и со второго раза — срок
     пустой, список языков пустой: запись (main.py) оставит у программы
@@ -222,7 +237,7 @@ def _scrape_detail(page: Page, url: str, study_mode: str) -> tuple[float | None,
         try:
             page.goto(url, wait_until="domcontentloaded")
             facts = _facts(page)
-            duration = _years_for(study_mode, facts.get("studiju ilgums", ""))
+            duration = _years_for(study_mode, _duration_variants(page))
             languages = extract_languages(facts.get("īstenošanas valoda", ""))
             if not languages:
                 print(f"rtu_catalog: язык не распознан на {url}: «{facts.get('īstenošanas valoda', '')}»")
@@ -230,7 +245,7 @@ def _scrape_detail(page: Page, url: str, study_mode: str) -> tuple[float | None,
         except Exception as exc:  # noqa: BLE001
             if attempt == 2:
                 print(f"rtu_catalog: не прочиталась {url}: {type(exc).__name__}; срок и язык не прочитаны")
-    return None, []
+    return (None, None), []
 
 
 def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
@@ -275,7 +290,7 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
             legacy = _is_legacy(row)
             registry_budget = _parse_budget(row["budget"])
             study_mode, price = _mode_and_price(row["price"], row["partTimePrices"])
-            duration_years, languages = _scrape_detail(page, url, study_mode)  # одна карточка на все города
+            (duration_years, duration_max_years), languages = _scrape_detail(page, url, study_mode)  # одна карточка на все города
 
             for city in fresh:
                 programmes.append(
@@ -290,6 +305,7 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
                         tuition_fee_amount=price,
                         budget_places=None if shared else registry_budget,
                         duration_years=duration_years,
+                        duration_max_years=duration_max_years,
                         source_url=url,
                     )
                 )
@@ -297,3 +313,23 @@ def scrape() -> tuple[UniversityDraft, list[ProgrammeDraft]]:
         browser.close()
 
     return UNIVERSITY, programmes
+
+def selftest() -> None:
+    one = ["Pilna laika studijām - 2 gadi\nNepilna laika neklātienes studijām - 2.5 gadi"]
+    assert _years_for("full_time", one) == (2.0, None) and _years_for("part_time", one) == (2.5, None)
+    # «Pilsētu un reģionu teritoriālās attīstības inženierija», карточка 2026-12-26
+    three = one + [
+        "Pilna laika studijām - 1.5 gadi\nNepilna laika neklātienes studijām - 2 gadi",
+        "Pilna laika studijām - 1 gadi\nNepilna laika neklātienes studijām - 1.5 gadi",
+    ]
+    assert _years_for("full_time", three) == (1.0, 2.0) and _years_for("part_time", three) == (1.5, 2.5)
+    assert _years_for("full_time", ["Nepilna laika studijām - 3 gadi"]) == (3.0, None), "формы нет — что есть"
+    assert _years_for("full_time", []) == (None, None)
+    print("rtu_catalog: ok")
+
+
+if __name__ == "__main__":
+    import sys
+
+    if "--selftest" in sys.argv:
+        selftest()

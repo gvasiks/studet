@@ -303,7 +303,11 @@ export default async function ProgrammePage({ params }: { params: Params }) {
           <Fact label={dict.programme.studyMode} value={enumLabel(dict.catalog.studyMode, record.study_mode)} />
         )}
         {record.duration_years !== null && (
-          <Fact label={dict.programme.duration} value={durationLabel(record.duration_years, language, { one: dict.catalog.yearOne, many: dict.catalog.years })} />
+          <Fact
+            label={dict.programme.duration}
+            value={durationLabel(record.duration_years, language, { one: dict.catalog.yearOne, many: dict.catalog.years }, record.duration_max_years)}
+            note={record.duration_max_years !== null ? dict.programme.durationVaries : undefined}
+          />
         )}
         {record.city && <Fact label={dict.programme.city} value={enumLabel(dict.catalog.city, record.city)} />}
         {/* Название направления — как в официальном списке, на литовском:
@@ -723,9 +727,11 @@ function Fact({
   value,
   labelLang,
   valueLang,
+  note,
 }: {
   label: string;
   value: string;
+  note?: string;
   labelLang?: string;
   valueLang?: string;
 }) {
@@ -736,6 +742,7 @@ function Fact({
       </dt>
       <dd className="mt-1 text-zinc-900" lang={valueLang}>
         {value}
+        {note && <span className="mt-1 block text-xs text-zinc-600">{note}</span>}
       </dd>
     </div>
   );

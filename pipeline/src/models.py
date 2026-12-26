@@ -30,6 +30,14 @@ class UniversityDraft(BaseModel):
     source_url: str
 
 
+def duration_span(variants: list[float]) -> tuple[float | None, float | None]:
+    """Самый короткий и самый длинный вариант срока; второй пуст, если срок один."""
+    if not variants:
+        return None, None
+    shortest, longest = min(variants), max(variants)
+    return shortest, longest if longest > shortest else None
+
+
 class ProgrammeDraft(BaseModel):
     slug: str
     name_lv: str | None = None
@@ -58,6 +66,9 @@ class ProgrammeDraft(BaseModel):
     tuition_fee_currency: str = "EUR"
     budget_places: int | None = None
     duration_years: float | None = None
+    # Самый длинный вариант, если срок зависит от прошлого образования
+    # («1, 1.5 или 2 года»); тогда duration_years — самый короткий.
+    duration_max_years: float | None = None
     accreditation_valid_until: date | None = None
     description_lv: str | None = None
     description_en: str | None = None
@@ -86,7 +97,7 @@ class ProgrammeDraft(BaseModel):
         words = value.lower().split(" ")
         return " ".join(w if i and w in _SMALL_WORDS else w.capitalize() for i, w in enumerate(words))
 
-    @field_validator("duration_years")
+    @field_validator("duration_years", "duration_max_years")
     @classmethod
     def _as_stored(cls, value: float | None) -> float | None:
         """Один знак после запятой — столько хранит programme.duration_years
