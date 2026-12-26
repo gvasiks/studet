@@ -10,7 +10,7 @@
 // Кто может поступать — условие приёма, поэтому показывается только
 // подтверждённое человеком (правило 6): пока CONFIRMED_AT пуст, блока нет.
 // Сверять с источником — в декабре, вместе с остальными условиями приёма.
-const CONFIRMED_AT: string | null = null;
+const CONFIRMED_AT: string | null = "2026-12-26";
 
 const LU_MASTERS = "https://www.lu.lv/en/studies/study-programmes-1/masters-study-programmes";
 
