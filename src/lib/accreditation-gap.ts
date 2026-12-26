@@ -10,7 +10,7 @@
 // пока CONFIRMED_AT пуст, её нет. Дата на карточке — день сверки с реестром.
 import gaps from "./accreditation-gaps.json";
 
-const CONFIRMED_AT: string | null = null;
+const CONFIRMED_AT: string | null = "2026-12-27";
 
 const PROGRAMMES: Readonly<Record<string, { registryId: number; expiredOn: string | null }>> = gaps.programmes;
 
