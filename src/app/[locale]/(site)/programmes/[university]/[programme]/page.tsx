@@ -21,6 +21,7 @@ import { getApplicationRoundsForCards } from "@/lib/deadline-queries";
 import { isPastRound, matchRounds, roundSources, sortRounds } from "@/lib/deadlines";
 import { getAdmissionType } from "@/lib/admission-type-queries";
 import { httpUrl, matchChannel } from "@/lib/application-channel";
+import { accreditationGap } from "@/lib/accreditation-gap";
 import { citizenshipLimit } from "@/lib/citizenship-limit";
 import { getApplicationChannels } from "@/lib/application-channel-queries";
 import {
@@ -229,6 +230,7 @@ export default async function ProgrammePage({ params }: { params: Params }) {
   const universityName = localizedName(record.university, language);
   // прошедшая дата не показывается — см. currentAccreditation
   const accreditation = currentAccreditation(record.accreditation_valid_until, new Date().toISOString().slice(0, 10));
+  const gap = accreditationGap(record.university.slug, record.slug, accreditation);
   const citizenship = citizenshipLimit(record.university.slug, record.slug);
   const pageUrl = `${SITE_URL}/${locale}/programmes/${record.university.slug}/${record.slug}`;
 
@@ -344,6 +346,30 @@ export default async function ProgrammePage({ params }: { params: Params }) {
           <Fact label={dict.programme.accreditation} value={formatDate(accreditation, language)} />
         )}
       </dl>
+
+      {/* Аккредитации нет: от неё зависит, признает ли государство диплом. */}
+      {gap && (
+        <section className="mt-8 rounded-2xl bg-amber-50 p-4" aria-labelledby="accreditation-gap">
+          <h2 id="accreditation-gap" className="font-semibold text-amber-900">
+            {gap.expiredOn ? dict.programme.accreditationExpiredTitle : dict.programme.accreditationNoneTitle}
+          </h2>
+          <p className="mt-1 text-amber-900">
+            {gap.expiredOn
+              ? dict.programme.accreditationExpiredText.replace(
+                  "{date}.",
+                  formatDate(gap.expiredOn, language).replace(/\.?$/, "."),
+                )
+              : dict.programme.accreditationNoneText}{" "}
+            {dict.programme.accreditationDiploma}
+          </p>
+          <p className="mt-2 text-xs leading-relaxed text-amber-900">
+            {dict.catalog.verifiedPrefix} {formatDate(gap.checkedAt, language).replace(/\.?$/, ".")}{" "}
+            <a href={gap.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+              {dict.catalog.sourceLinkLabel}
+            </a>
+          </p>
+        </section>
+      )}
 
       {/* Условие вуза по гражданству: стоит сразу под фактами, до цены для
           иностранцев, — иначе человек узнает о нём последним. */}

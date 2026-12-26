@@ -190,6 +190,11 @@
     "applyLink": "Ava avalduse esitamise leht ({host})",
     "applyNote": "Kehtib Eestis hariduse omandanud kandidaatide kohta; välismaalt kandideerijatele võib kord erineda.",
     "durationVaries": "Variante on mitu, tavaliselt sõltuvalt varasemast haridusest. Täpne kestus on kõrgkooli lehel.",
+    "accreditationExpiredTitle": "Akrediteering on lõppenud",
+    "accreditationExpiredText": "Akrediteerimisregistri järgi lõppes akrediteering {date}. Uut tähtaega registris ei ole.",
+    "accreditationNoneTitle": "Õppekava ei ole veel akrediteeritud",
+    "accreditationNoneText": "Õppekaval on tegevusluba, seega võib seda õpetada, kuid akrediteeringut registris ei ole.",
+    "accreditationDiploma": "Riiklikult tunnustatud diplomi saab kool väljastada ainult siis, kui õppekava kuulub akrediteeritud õppesuunda. Enne kandideerimist tasub koolist küsida, millal akrediteering on oodata.",
     "citizenshipTitle": "Kes saab kandideerida",
     "citizenshipText": "Kõrgkool võtab sellele õppekavale vastu ainult NATO, Euroopa Liidu või Euroopa Vabakaubanduse Assotsiatsiooni (EFTA) liikmesriikide kodanikke.",
     "foreignCosts": {

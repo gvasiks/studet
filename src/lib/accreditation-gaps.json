@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-27",
+  "programmes": {
+    "rnu/computer-systems-master": { "registryId": 1423, "expiredOn": "2026-08-29" },
+    "rnu/computer-systems-master-en": { "registryId": 1423, "expiredOn": "2026-08-29" },
+    "rnu/information-systems-bachelor": { "registryId": 1892, "expiredOn": "2026-08-29" },
+    "rnu/information-systems-bachelor-en": { "registryId": 1892, "expiredOn": "2026-08-29" },
+    "rnu/psychology-bachelor": { "registryId": 2133, "expiredOn": null },
+    "rnu/organizational-psychology-master": { "registryId": 2134, "expiredOn": null },
+    "ekra/karitativais-socialais-darbs-bachelor": { "registryId": 1366, "expiredOn": "2026-01-18" },
+    "ekra/karitativais-socialais-darbs-master": { "registryId": 931, "expiredOn": "2026-01-18" },
+    "ekra/socialais-darbs-bachelor": { "registryId": 1192, "expiredOn": "2026-01-18" },
+    "ekra/supervizija-master": { "registryId": 1772, "expiredOn": "2026-01-18" },
+    "malnavas-koledza/28420": { "registryId": 2132, "expiredOn": null },
+    "malnavas-koledza/28562-lv": { "registryId": 2135, "expiredOn": null },
+    "malnavas-koledza/28562-en": { "registryId": 2135, "expiredOn": null }
+  },
+  "notInCatalogue": {
+    "1564": "BSA Digitālas vizualizācijas dizains",
+    "1038": "RTK Kokapstrāde",
+    "1162": "BSA Tiesību zinātne (īsais cikls)",
+    "1884": "BSA Tiesību zinātne (bakalaurs)",
+    "1953": "BSA Tiesību zinātne (maģistrs)",
+    "1516": "SIVA Viesnīcu servisa organizācija"
+  }
+}

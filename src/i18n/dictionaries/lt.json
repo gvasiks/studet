@@ -190,6 +190,11 @@
     "applyLink": "Atidaryti prašymų puslapį ({host})",
     "applyNote": "Taikoma stojantiesiems, įgijusiems išsilavinimą Lietuvoje; užsienio stojantiesiems tvarka gali skirtis.",
     "durationVaries": "Yra keli variantai, dažniausiai pagal ankstesnį išsilavinimą. Tiksli trukmė nurodyta aukštosios mokyklos puslapyje.",
+    "accreditationExpiredTitle": "Akreditacijos terminas baigėsi",
+    "accreditationExpiredText": "Akreditacijos registre nurodytas terminas baigėsi {date}. Naujas terminas registre nenurodytas.",
+    "accreditationNoneTitle": "Programa dar neakredituota",
+    "accreditationNoneText": "Programa licencijuota, todėl ją galima vykdyti, tačiau akreditacija registre nenurodyta.",
+    "accreditationDiploma": "Valstybės pripažįstamą diplomą mokykla gali išduoti tik tada, kai programa priklauso akredituotai studijų krypčiai. Prieš teikiant prašymą verta mokykloje pasiteirauti, kada numatoma akreditacija.",
     "citizenshipTitle": "Kas gali stoti",
     "citizenshipText": "Aukštoji mokykla į šią programą priima tik NATO, Europos Sąjungos arba Europos laisvosios prekybos asociacijos (ELPA) valstybių narių piliečius.",
     "foreignCosts": {

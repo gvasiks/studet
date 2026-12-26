@@ -190,6 +190,11 @@
     "applyLink": "Atvērt pieteikšanās lapu ({host})",
     "applyNote": "Attiecas uz reflektantiem ar Latvijā iegūtu izglītību; ārvalstu reflektantiem kārtība var atšķirties.",
     "durationVaries": "Ir vairāki varianti, parasti atkarībā no iepriekšējās izglītības. Precīzs ilgums norādīts augstskolas lapā.",
+    "accreditationExpiredTitle": "Akreditācijas termiņš ir beidzies",
+    "accreditationExpiredText": "Akreditācijas reģistrā norādītais termiņš beidzās {date}. Jauns termiņš reģistrā nav norādīts.",
+    "accreditationNoneTitle": "Programma vēl nav akreditēta",
+    "accreditationNoneText": "Programma ir licencēta, tāpēc to drīkst īstenot, bet akreditācija reģistrā nav norādīta.",
+    "accreditationDiploma": "Valsts atzītu diplomu izglītības iestāde var izsniegt tikai tad, ja programma ir iekļauta akreditētā studiju virzienā. Pirms pieteikšanās izglītības iestādē jānoskaidro, kad akreditācija paredzēta.",
     "citizenshipTitle": "Kas var pieteikties",
     "citizenshipText": "Augstskola šajā programmā uzņem tikai NATO, Eiropas Savienības vai Eiropas Brīvās tirdzniecības asociācijas (EBTA) dalībvalstu pilsoņus.",
     "foreignCosts": {

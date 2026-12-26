@@ -190,6 +190,11 @@
     "applyLink": "Open the application page ({host})",
     "applyNote": "Applies to applicants with Latvian education; the procedure for international applicants may differ.",
     "durationVaries": "There are several options, usually depending on your previous education. The exact length is on the university's page.",
+    "accreditationExpiredTitle": "Accreditation has expired",
+    "accreditationExpiredText": "According to the accreditation register, the accreditation expired on {date}. The register shows no new accreditation.",
+    "accreditationNoneTitle": "Not accredited yet",
+    "accreditationNoneText": "The programme is licensed, so it may be taught, but the register shows no accreditation.",
+    "accreditationDiploma": "The institution can issue a state-recognised diploma only if the programme belongs to an accredited study field. Before applying, ask the institution when accreditation is expected.",
     "citizenshipTitle": "Who can apply",
     "citizenshipText": "The university admits only citizens of NATO, European Union or European Free Trade Association (EFTA) member states to this programme.",
     "foreignCosts": {
