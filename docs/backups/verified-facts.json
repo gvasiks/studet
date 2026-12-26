@@ -8626,7 +8626,7 @@
     },
     {
       "gates": [],
-      "programme_name": "LOGOPĒDIJA",
+      "programme_name": "Logopēdija",
       "programme_slug": "gcl",
       "source_copy_fetched_on": "2026-12-12",
       "source_copy_path": "docs/source-documents/rtu/uznemsanas-noteikumi-pamatstudijas-2027-28.html",
@@ -9130,7 +9130,7 @@
     },
     {
       "gates": [],
-      "programme_name": "EIROPAS VALODU UN KULTŪRAS STUDIJAS",
+      "programme_name": "Eiropas valodu un kultūras studijas",
       "programme_slug": "hbe",
       "source_copy_fetched_on": "2026-12-12",
       "source_copy_path": "docs/source-documents/rtu/uznemsanas-noteikumi-pamatstudijas-2027-28.html",
@@ -14659,6 +14659,36 @@
     },
     {
       "academic_year": "2027/28",
+      "amount": 3460.0,
+      "applies_to": "eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "business-management-290",
+      "source_excerpt": "Business Management | 3 years | Price per year: EU countries* € 3 460 | Non EU countries € 3 460. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "academic_year": "2027/28",
+      "amount": 3460.0,
+      "applies_to": "non_eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "business-management-290",
+      "source_excerpt": "Business Management | 3 years | Price per year: EU countries* € 3 460 | Non EU countries € 3 460. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "academic_year": "2027/28",
       "amount": 6430.0,
       "applies_to": "eu",
       "currency": "EUR",
@@ -15739,6 +15769,36 @@
     },
     {
       "academic_year": "2027/28",
+      "amount": 6200.0,
+      "applies_to": "eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "laser-technologies-295",
+      "source_excerpt": "Laser Technologies | 2 years | Price per year: EU countries* € 6 200 | Non EU countries € 6 200. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "academic_year": "2027/28",
+      "amount": 6200.0,
+      "applies_to": "non_eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "laser-technologies-295",
+      "source_excerpt": "Laser Technologies | 2 years | Price per year: EU countries* € 6 200 | Non EU countries € 6 200. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "academic_year": "2027/28",
       "amount": 10770.0,
       "applies_to": "eu",
       "currency": "EUR",
@@ -15826,6 +15886,66 @@
       "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
       "university_slug": "rtu",
       "verified_at": "2026-11-15T08:13:51.730316+00:00"
+    },
+    {
+      "academic_year": "2027/28",
+      "amount": 6000.0,
+      "applies_to": "eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "management-of-smart-resilient-and-interconnected-systems-260",
+      "source_excerpt": "Management of Smart, Resilient and Interconnected Systems | 2 years | Price per year: EU countries* € 6 000 | Non EU countries € 6 000. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "academic_year": "2027/28",
+      "amount": 6000.0,
+      "applies_to": "non_eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "management-of-smart-resilient-and-interconnected-systems-260",
+      "source_excerpt": "Management of Smart, Resilient and Interconnected Systems | 2 years | Price per year: EU countries* € 6 000 | Non EU countries € 6 000. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "academic_year": "2027/28",
+      "amount": 3460.0,
+      "applies_to": "eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "management-science-293",
+      "source_excerpt": "Management Science | 2 years | Price per year: EU countries* € 3 460 | Non EU countries € 3 460. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "academic_year": "2027/28",
+      "amount": 3460.0,
+      "applies_to": "non_eu",
+      "currency": "EUR",
+      "eu_scope": "eu_efta_candidates",
+      "kind": "tuition",
+      "period": "year",
+      "programme_name": null,
+      "programme_slug": "management-science-293",
+      "source_excerpt": "Management Science | 2 years | Price per year: EU countries* € 3 460 | Non EU countries € 3 460. * Citizens of EU, EFTA member countries and EU candidate countries",
+      "source_url": "https://www.rtu.lv/en/studies/all-study-programmes",
+      "university_slug": "rtu",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
     },
     {
       "academic_year": "2027/28",
@@ -22224,6 +22344,15 @@
     },
     {
       "field_code": "345",
+      "programme_name": null,
+      "programme_slug": "business-management-290",
+      "source": "manual",
+      "university_slug": "rtu",
+      "verification_method": "manual",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "field_code": "345",
       "programme_name": "Loģistika un piegādes ķēdes drošība",
       "programme_slug": "cgh-22000",
       "source": "name-rules",
@@ -22917,7 +23046,7 @@
     },
     {
       "field_code": "726",
-      "programme_name": "LOGOPĒDIJA",
+      "programme_name": "Logopēdija",
       "programme_slug": "gcl",
       "source": "name-rules",
       "university_slug": "rtu",
@@ -23052,7 +23181,7 @@
     },
     {
       "field_code": "222",
-      "programme_name": "EIROPAS VALODU UN KULTŪRAS STUDIJAS",
+      "programme_name": "Eiropas valodu un kultūras studijas",
       "programme_slug": "hbe",
       "source": "name-rules",
       "university_slug": "rtu",
@@ -23061,7 +23190,7 @@
     },
     {
       "field_code": "213",
-      "programme_name": "JAUNO MEDIJU MĀKSLA UN DIZAINS",
+      "programme_name": "Jauno mediju māksla un dizains",
       "programme_slug": "hbm",
       "source": "name-rules",
       "university_slug": "rtu",
@@ -23467,6 +23596,15 @@
     {
       "field_code": "521",
       "programme_name": null,
+      "programme_slug": "laser-technologies-295",
+      "source": "manual",
+      "university_slug": "rtu",
+      "verification_method": "manual",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "field_code": "521",
+      "programme_name": null,
       "programme_slug": "laser-technologies-301",
       "source": "name-rules",
       "university_slug": "rtu",
@@ -23517,6 +23655,24 @@
       "university_slug": "rtu",
       "verification_method": "rule",
       "verified_at": "2026-10-10T16:05:41.30592+00:00"
+    },
+    {
+      "field_code": "481",
+      "programme_name": null,
+      "programme_slug": "management-of-smart-resilient-and-interconnected-systems-260",
+      "source": "manual",
+      "university_slug": "rtu",
+      "verification_method": "manual",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
+    },
+    {
+      "field_code": "345",
+      "programme_name": null,
+      "programme_slug": "management-science-293",
+      "source": "manual",
+      "university_slug": "rtu",
+      "verification_method": "manual",
+      "verified_at": "2026-12-26T00:17:59.548556+00:00"
     },
     {
       "field_code": "345",
@@ -34919,7 +35075,7 @@
       "verified_at": "2026-12-12T17:24:07.917577+00:00"
     },
     {
-      "programme_name": "LOGOPĒDIJA",
+      "programme_name": "Logopēdija",
       "programme_slug": "gcl",
       "requirements": [
         {
@@ -35279,7 +35435,7 @@
       "verified_at": "2026-12-12T17:24:07.917577+00:00"
     },
     {
-      "programme_name": "EIROPAS VALODU UN KULTŪRAS STUDIJAS",
+      "programme_name": "Eiropas valodu un kultūras studijas",
       "programme_slug": "hbe",
       "requirements": [
         {
@@ -35319,7 +35475,7 @@
       "verified_at": "2026-12-12T17:24:07.917577+00:00"
     },
     {
-      "programme_name": "JAUNO MEDIJU MĀKSLA UN DIZAINS",
+      "programme_name": "Jauno mediju māksla un dizains",
       "programme_slug": "hbm",
       "requirements": [
         {
