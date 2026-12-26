@@ -21,6 +21,7 @@ import { getApplicationRoundsForCards } from "@/lib/deadline-queries";
 import { isPastRound, matchRounds, roundSources, sortRounds } from "@/lib/deadlines";
 import { getAdmissionType } from "@/lib/admission-type-queries";
 import { httpUrl, matchChannel } from "@/lib/application-channel";
+import { citizenshipLimit } from "@/lib/citizenship-limit";
 import { getApplicationChannels } from "@/lib/application-channel-queries";
 import {
   getCountryCosts,
@@ -228,6 +229,7 @@ export default async function ProgrammePage({ params }: { params: Params }) {
   const universityName = localizedName(record.university, language);
   // прошедшая дата не показывается — см. currentAccreditation
   const accreditation = currentAccreditation(record.accreditation_valid_until, new Date().toISOString().slice(0, 10));
+  const citizenship = citizenshipLimit(record.university.slug, record.slug);
   const pageUrl = `${SITE_URL}/${locale}/programmes/${record.university.slug}/${record.slug}`;
 
   // Course + provider (CollegeOrUniversity) — ревью 2026-09, пункт 08.
@@ -338,6 +340,23 @@ export default async function ProgrammePage({ params }: { params: Params }) {
           <Fact label={dict.programme.accreditation} value={formatDate(accreditation, language)} />
         )}
       </dl>
+
+      {/* Условие вуза по гражданству: стоит сразу под фактами, до цены для
+          иностранцев, — иначе человек узнает о нём последним. */}
+      {citizenship && (
+        <section className="mt-8 rounded-2xl bg-amber-50 p-4" aria-labelledby="citizenship-limit">
+          <h2 id="citizenship-limit" className="font-semibold text-amber-900">
+            {dict.programme.citizenshipTitle}
+          </h2>
+          <p className="mt-1 text-amber-900">{dict.programme.citizenshipText}</p>
+          <p className="mt-2 text-xs leading-relaxed text-amber-900">
+            {dict.catalog.verifiedPrefix} {formatDate(citizenship.verifiedAt, language).replace(/\.?$/, ".")}{" "}
+            <a href={citizenship.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+              {dict.catalog.sourceLinkLabel}
+            </a>
+          </p>
+        </section>
+      )}
 
       {/* Диплом, квалификация и описание (комментарий владельца к
           USER-STORIES, 2026-09-30) — из NIID.lv или со страницы вуза. Это

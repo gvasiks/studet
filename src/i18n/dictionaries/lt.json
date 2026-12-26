@@ -189,6 +189,8 @@
     },
     "applyLink": "Atidaryti prašymų puslapį ({host})",
     "applyNote": "Taikoma stojantiesiems, įgijusiems išsilavinimą Lietuvoje; užsienio stojantiesiems tvarka gali skirtis.",
+    "citizenshipTitle": "Kas gali stoti",
+    "citizenshipText": "Aukštoji mokykla į šią programą priima tik NATO, Europos Sąjungos arba Europos laisvosios prekybos asociacijos (ELPA) valstybių narių piliečius.",
     "foreignCosts": {
       "title": "Išlaidos užsienio studentams",
       "intro": "Privalomi mokėjimai pirmaisiais studijų metais. Pragyvenimo išlaidos neįtrauktos.",

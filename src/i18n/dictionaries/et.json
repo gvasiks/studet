@@ -189,6 +189,8 @@
     },
     "applyLink": "Ava avalduse esitamise leht ({host})",
     "applyNote": "Kehtib Eestis hariduse omandanud kandidaatide kohta; välismaalt kandideerijatele võib kord erineda.",
+    "citizenshipTitle": "Kes saab kandideerida",
+    "citizenshipText": "Kõrgkool võtab sellele õppekavale vastu ainult NATO, Euroopa Liidu või Euroopa Vabakaubanduse Assotsiatsiooni (EFTA) liikmesriikide kodanikke.",
     "foreignCosts": {
       "title": "Kulud välisüliõpilastele",
       "intro": "Kohustuslikud maksed esimesel õppeaastal. Elamiskulud ei ole arvestatud.",

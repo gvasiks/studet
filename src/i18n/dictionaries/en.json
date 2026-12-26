@@ -189,6 +189,8 @@
     },
     "applyLink": "Open the application page ({host})",
     "applyNote": "Applies to applicants with Latvian education; the procedure for international applicants may differ.",
+    "citizenshipTitle": "Who can apply",
+    "citizenshipText": "The university admits only citizens of NATO, European Union or European Free Trade Association (EFTA) member states to this programme.",
     "foreignCosts": {
       "title": "Costs for international students",
       "intro": "Mandatory payments in the first year of study. Living costs are not included.",

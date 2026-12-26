@@ -189,6 +189,8 @@
     },
     "applyLink": "Atvērt pieteikšanās lapu ({host})",
     "applyNote": "Attiecas uz reflektantiem ar Latvijā iegūtu izglītību; ārvalstu reflektantiem kārtība var atšķirties.",
+    "citizenshipTitle": "Kas var pieteikties",
+    "citizenshipText": "Augstskola šajā programmā uzņem tikai NATO, Eiropas Savienības vai Eiropas Brīvās tirdzniecības asociācijas (EBTA) dalībvalstu pilsoņus.",
     "foreignCosts": {
       "title": "Izmaksas ārvalstu studentiem",
       "intro": "Obligātie maksājumi pirmajā studiju gadā. Dzīvošanas izmaksas nav ietvertas.",
