@@ -19447,6 +19447,15 @@
     {
       "field_code": "481",
       "programme_name": null,
+      "programme_slug": "cybersecurity-management-en-2-years-2-master",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "481",
+      "programme_name": null,
       "programme_slug": "cybersecurity-management-en-2-years-master",
       "source": "name-rules",
       "university_slug": "lu",
@@ -20129,6 +20138,87 @@
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
     },
     {
+      "field_code": "142",
+      "programme_name": "Izglītības zinātnes",
+      "programme_slug": "niid-25687-lv",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "227",
+      "programme_name": "Valodu un kultūru studijas",
+      "programme_slug": "niid-26512",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "310",
+      "programme_name": "Sociālās zinātnes",
+      "programme_slug": "niid-26598-lv",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "441",
+      "programme_name": "Daļiņu fizika un paātrinātāju tehnoloģijas",
+      "programme_slug": "niid-26811-en",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "441",
+      "programme_name": "Daļiņu fizika un paātrinātāju tehnoloģijas",
+      "programme_slug": "niid-26811-lv",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "345",
+      "programme_name": "Ekonomika un uzņēmējdarbība (Globālā ekonomika un līderība)",
+      "programme_slug": "niid-28341",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "313",
+      "programme_name": "Psiholoģija",
+      "programme_slug": "niid-386-lv",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "221",
+      "programme_name": "Teoloģija un reliģijpētniecība",
+      "programme_slug": "niid-393-lv",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "345",
+      "programme_name": "Ekonomika un uzņēmējdarbība (Ekonomika un vadība)",
+      "programme_slug": "niid-395-lv",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
       "field_code": "723",
       "programme_name": "Māszinības",
       "programme_slug": "nursing-lv",
@@ -20435,6 +20525,15 @@
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
     },
     {
+      "field_code": "481",
+      "programme_name": "Viedā kiberdrošība",
+      "programme_slug": "smart-cybersecurity-lv-master",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
       "field_code": "310",
       "programme_name": null,
       "programme_slug": "social-sciences-en-doctoral",
@@ -20523,6 +20622,15 @@
       "university_slug": "lu",
       "verification_method": "rule",
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
+    },
+    {
+      "field_code": "345",
+      "programme_name": null,
+      "programme_slug": "sustainable-management-and-business-analytics-en-2-years-master",
+      "source": "name-rules",
+      "university_slug": "lu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "214",
@@ -20640,6 +20748,15 @@
       "university_slug": "malnavas-koledza",
       "verification_method": "rule",
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
+    },
+    {
+      "field_code": "621",
+      "programme_name": "Ilgtspējīga dārzkopība: tehnoloģijas un uzņēmējdarbība",
+      "programme_slug": "28629",
+      "source": "name-rules",
+      "university_slug": "malnavas-koledza",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "525",
@@ -21200,6 +21317,24 @@
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
     },
     {
+      "field_code": "481",
+      "programme_name": "Lielo datu analītika",
+      "programme_slug": "niid-24939-en",
+      "source": "name-rules",
+      "university_slug": "riseba",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "481",
+      "programme_name": "Lielo datu analītika",
+      "programme_slug": "niid-24939-lv",
+      "source": "name-rules",
+      "university_slug": "riseba",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
       "field_code": "211",
       "programme_name": "Mediju māksla un radošās tehnoloģijas",
       "programme_slug": "niid-26596",
@@ -21216,6 +21351,24 @@
       "university_slug": "riseba",
       "verification_method": "rule",
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
+    },
+    {
+      "field_code": "813",
+      "programme_name": "Sporta vadība",
+      "programme_slug": "niid-26808-en",
+      "source": "name-rules",
+      "university_slug": "riseba",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "813",
+      "programme_name": "Sporta vadība",
+      "programme_slug": "niid-26808-lv",
+      "source": "name-rules",
+      "university_slug": "riseba",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "213",
@@ -21243,6 +21396,15 @@
       "university_slug": "riseba",
       "verification_method": "rule",
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
+    },
+    {
+      "field_code": "345",
+      "programme_name": "Biznesa vadība",
+      "programme_slug": "niid-705",
+      "source": "name-rules",
+      "university_slug": "riseba",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "345",
@@ -21965,6 +22127,15 @@
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
     },
     {
+      "field_code": "313",
+      "programme_name": "Psiholoģija",
+      "programme_slug": "psychology-masters",
+      "source": "name-rules",
+      "university_slug": "rsu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
       "field_code": "722",
       "programme_name": "Sabiedrības veselība",
       "programme_slug": "public-health-0",
@@ -22298,6 +22469,15 @@
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
     },
     {
+      "field_code": "524",
+      "programme_name": null,
+      "programme_slug": "biotechnology-and-bioengineering-184",
+      "source": "name-rules",
+      "university_slug": "rtu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
       "field_code": "582",
       "programme_name": "Būvniecība",
       "programme_slug": "bkb-31000-liepaja",
@@ -22431,6 +22611,15 @@
       "university_slug": "rtu",
       "verification_method": "rule",
       "verified_at": "2026-10-10T16:05:41.30592+00:00"
+    },
+    {
+      "field_code": "481",
+      "programme_name": null,
+      "programme_slug": "computer-science-and-organizational-technologies-177",
+      "source": "name-rules",
+      "university_slug": "rtu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "481",
@@ -23477,6 +23666,24 @@
       "verified_at": "2026-10-10T16:05:41.30592+00:00"
     },
     {
+      "field_code": "440",
+      "programme_name": null,
+      "programme_slug": "interdisciplinary-science-and-technology-317",
+      "source": "name-rules",
+      "university_slug": "rtu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "345",
+      "programme_name": null,
+      "programme_slug": "international-business-management-87",
+      "source": "name-rules",
+      "university_slug": "rtu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
       "field_code": "345",
       "programme_name": "Biznesa vadība",
       "programme_slug": "jba-0r000",
@@ -23709,6 +23916,15 @@
       "university_slug": "rtu",
       "verification_method": "rule",
       "verified_at": "2026-10-10T16:05:41.30592+00:00"
+    },
+    {
+      "field_code": "345",
+      "programme_name": null,
+      "programme_slug": "master-of-business-administration-86",
+      "source": "name-rules",
+      "university_slug": "rtu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "524",
@@ -24071,6 +24287,15 @@
       "verified_at": "2026-10-10T16:05:41.30592+00:00"
     },
     {
+      "field_code": "481",
+      "programme_name": "Viedā kiberdrošība",
+      "programme_slug": "tmk-33000",
+      "source": "name-rules",
+      "university_slug": "rtu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
       "field_code": "840",
       "programme_name": null,
       "programme_slug": "transport-32",
@@ -24186,6 +24411,15 @@
       "university_slug": "rtu",
       "verification_method": "rule",
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
+    },
+    {
+      "field_code": "440",
+      "programme_name": "Starpdisciplinārās dabaszinātnes un tehnoloģijas",
+      "programme_slug": "xbd-32000",
+      "source": "name-rules",
+      "university_slug": "rtu",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "345",
@@ -24384,6 +24618,24 @@
       "university_slug": "tsi",
       "verification_method": "rule",
       "verified_at": "2026-10-01T16:39:15.266533+00:00"
+    },
+    {
+      "field_code": "481",
+      "programme_name": null,
+      "programme_slug": "computer-science-cybersecurity-en",
+      "source": "name-rules",
+      "university_slug": "tsi",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
+    },
+    {
+      "field_code": "481",
+      "programme_name": "Datorzinātnes: kiberdrošība",
+      "programme_slug": "computer-science-cybersecurity-lv",
+      "source": "name-rules",
+      "university_slug": "tsi",
+      "verification_method": "rule",
+      "verified_at": "2026-12-26T10:25:08.752032+00:00"
     },
     {
       "field_code": "481",
