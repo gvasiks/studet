@@ -393,3 +393,28 @@ rehabilitācija»/«Sociālais darbs un sociālā rehabilitācija»). Добав
 (`confirm_programme_fields_by_rule.py --apply`, подпись называет эту дату).
 Без направления осталась одна программа — LMA «POST» (`lma/post-master`): по
 названию направление не определить.
+
+## 8. Партия 2026-12-26: 28 программ — ждёт решения владельца
+
+С 16 октября каталог пополнялся, а направления новым записям никто не ставил: без
+них оставались 29 видимых программ, и фильтр по направлениям их не находил. Коды
+выбраны прежними правилами; у четырёх программ — тремя новыми (отмечены *). Ни одно
+подтверждённое направление от новых правил не меняется.
+
+| Код | Программы |
+|---|---|
+| 481 | ЛУ «Viedā kiberdrošība», «Cybersecurity Management (2,5 years)»; РТУ «Viedā kiberdrošība», «Computer Science and Organizational Technologies»; TSI «Datorzinātnes: kiberdrošība» (lv, en); RISEBA «Lielo datu analītika» (lv, en) |
+| 345 | ЛУ «Ekonomika un uzņēmējdarbība» (две докторские), «Sustainable Management and Business Analytics (2 years)»; РТУ «Master of Business Administration», «International Business Management»; RISEBA «Biznesa vadība» |
+| 440 | РТУ «Starpdisciplinārās dabaszinātnes un tehnoloģijas»*, «Interdisciplinary Science and Technology»* |
+| 441 | ЛУ «Daļiņu fizika un paātrinātāju tehnoloģijas» (lv, en) |
+| 524 | РТУ «Biotechnology and Bioengineering» |
+| 621 | Malnava «Ilgtspējīga dārzkopība: tehnoloģijas un uzņēmējdarbība»* |
+| 313 | ЛУ «Psiholoģija», RSU «Psiholoģija» |
+| 310 | ЛУ «Sociālās zinātnes» |
+| 142 | ЛУ «Izglītības zinātnes» |
+| 221 | ЛУ «Teoloģija un reliģijpētniecība» |
+| 227 | ЛУ «Valodu un kultūru studijas»* |
+| 813 | RISEBA «Sporta vadība» (lv, en) |
+
+Без направления остаётся LMA «POST» (`lma/post-master`): как и в октябре, по названию
+его не определить.

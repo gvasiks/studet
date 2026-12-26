@@ -31,6 +31,11 @@ from graduate_outcomes import LEVEL_CODES_BY_DEGREE, OutcomeRow
 # общих ("medicīna"). Регулярки применяются к строке
 # "name_en | name_lv" в нижнем регистре.
 RULES: list[tuple[str, list[str]]] = [
+    # --- добавлено 2026-12-26: названия, которые общие правила не узнавали
+    # или относили к управлению по слову «uzņēmējdarbība»
+    (r"dārzkopīb|horticultur", ["621"]),
+    (r"valodu un kultūru studij", ["227", "222"]),
+    (r"starpdisciplinārās dabaszinātn|interdisciplinary science and technology", ["440"]),
     # --- право
     (r"pre-trial|pirmstiesas", ["380"]),
     (r"\blaw\b|tiesīb|tiesību", ["380"]),
