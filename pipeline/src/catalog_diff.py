@@ -171,6 +171,25 @@ def fill_missing_keys(programme_rows: list[dict], existing_by_slug: dict[str, di
     return filled
 
 
+def keep_later_accreditation(programme_rows: list[dict], existing_by_slug: dict[str, dict]) -> int:
+    """Оставить в базе более поздний срок аккредитации. Возвращает число таких строк.
+
+    Срок пишут два источника: сборщик вуза и ежемесячный NIID. NIID более ранним
+    сроком не затирает (enrich_niid_details.beside_site), а сборщик затирал: у RAI
+    страница вуза называет 17.11.2028, NIID — 18.05.2029, и дата на карточке
+    менялась туда и обратно каждый месяц (замечено 2026-12-26). Вызывать до
+    compute_diff, иначе отчёт покажет изменение, которого не будет."""
+    kept = 0
+    for row in programme_rows:
+        found = row.get("accreditation_valid_until")
+        known = (existing_by_slug.get(row["slug"]) or {}).get("accreditation_valid_until")
+        # ISO-даты: сравнение строк совпадает со сравнением дат
+        if found and known and str(found)[:10] < str(known)[:10]:
+            row["accreditation_valid_until"] = known
+            kept += 1
+    return kept
+
+
 def drop_new_without(
     programme_rows: list[dict], existing_by_slug: dict[str, dict], column: str
 ) -> tuple[list[dict], list[str], list[str]]:
@@ -326,6 +345,18 @@ def selftest() -> None:
     row5 = {"slug": "partial", "name_en": "P"}  # description_en отсутствует
     diff5 = compute_diff(existing5, [row5])
     assert not diff5.changed
+
+    # --- keep_later_accreditation: ранний срок сборщика не затирает поздний ---
+    in_db = {
+        "early": {"accreditation_valid_until": "2029-05-18"},
+        "newer": {"accreditation_valid_until": "2027-10-28"},
+        "empty": {"accreditation_valid_until": None},
+    }
+    rows = [{"slug": slug, "accreditation_valid_until": "2028-11-17"} for slug in ("early", "newer", "empty", "new")]
+    rows.append({"slug": "early"})  # сборщик срока не нашёл — ключ не появляется
+    assert keep_later_accreditation(rows, in_db) == 1
+    assert [row.get("accreditation_valid_until") for row in rows] == ["2029-05-18", "2028-11-17", "2028-11-17", "2028-11-17", None]
+    assert "accreditation_valid_until" not in rows[-1]
 
     # --- fill_missing_keys: пачка с разными ключами не обнуляет чужие поля ---
     in_db = {

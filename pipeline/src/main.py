@@ -17,6 +17,7 @@ from catalog_diff import (
     drop_new_without,
     fill_missing_keys,
     format_report,
+    keep_later_accreditation,
     suspicious_names,
 )
 from db import get_service_client
@@ -454,6 +455,7 @@ def _check_and_save(client, now: str, key: str, university, programmes, reports:
                 + (f"; оставлен прежний — {', '.join(kept[:5])}{' …' if len(kept) > 5 else ''}" if kept else "")
                 + (f"; новые НЕ ЗАПИСАНЫ — {', '.join(dropped[:5])}{' …' if len(dropped) > 5 else ''}" if dropped else "")
             )
+        keep_later_accreditation(programme_rows, existing_by_slug)
         diff = compute_diff(existing_by_slug, programme_rows)  # мутирует programme_rows при сбросе
         if diff.has_changes:
             print(format_report(diff, university.slug))
